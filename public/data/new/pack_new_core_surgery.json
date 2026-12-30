@@ -396,6 +396,14 @@
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_ulcer.jpg",
               "preserveUncropped": true
+            },
+            {
+              "src": "./images/cxr_achalasia_megaesophagus.webp",
+              "alt": "CXR showing dilated megaesophagus with air-fluid level in achalasia (arrows)",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Achalasia2010.jpg",
+              "preserveUncropped": true
             }
           ],
           "sources": [
@@ -457,6 +465,22 @@
               "sourceName": "Wikimedia Commons (Wikimedia Commons contributor)",
               "license": "Public domain",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tubulovillous_Polyp_of_the_Colon_1.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/spec_sigmoid_diverticula.webp",
+              "alt": "Gross surgical specimen of sigmoid colon diverticulosis",
+              "sourceName": "Wikimedia Commons (Haymanj, a retired pathologist from Melbourne, Australia.)",
+              "license": "Public domain",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Diverticula,_sigmoid_colon.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/diag_hemorrhoids.webp",
+              "alt": "Diagram comparing internal vs external hemorrhoids relative to pectinate line",
+              "sourceName": "Wikimedia Commons (WikipedianProlific and Mikael Häggström)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Internal_and_external_hemorrhoids.png",
               "preserveUncropped": true
             }
           ]
@@ -526,6 +550,30 @@
               "sourceName": "Wikimedia Commons (NHLBI)",
               "license": "Public domain",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Varicose_veins.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/ct_liver_abscess.webp",
+              "alt": "Contrast CT showing large multiloculated pyogenic liver abscess (arrow)",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:LargeHepaticAbscessMark.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/clin_dvt_swelling.webp",
+              "alt": "Clinical photograph showing unilateral right lower-limb swelling in DVT (arrow)",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Deep_vein_thrombosis_of_the_right_leg.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/cta_aaa_3d.webp",
+              "alt": "3D CT angiogram demonstrating infrarenal abdominal aortic aneurysm (AAA, arrows)",
+              "sourceName": "Wikimedia Commons (Michel de Villeneuve (Original uploader) Modified by Bakerstmd)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:AneurysmAortaWithArrows.jpg",
               "preserveUncropped": true
             }
           ],

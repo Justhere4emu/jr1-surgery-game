@@ -369,6 +369,384 @@
           "image": "./images/foley_catheter_diagram.webp"
         }
       ]
+    },
+    {
+      "id": "vid-knot-two-hand",
+      "title": "Two-Hand Surgical Knot Tying Tutorial",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "MiniMedLessons (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Two-Handed Surgical Square Knot - Step-by-step instructions!\".",
+      "accessType": "youtube",
+      "youtubeId": "Gu8e0nArRuY",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-suturing-knots"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-instrument-tie",
+      "title": "Instrument Tie Surgical Suturing",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Suturing & Surgical Skills By MedSync (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Your Suture Knot Will NEVER Loosen\".",
+      "accessType": "youtube",
+      "youtubeId": "Psw-_y32XOg",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-suturing-knots"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-vertical-mattress",
+      "title": "Vertical Mattress Suture — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Vertical Mattress Suture - OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "-Sa7VMcMCJA",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-suturing-knots"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-subcuticular",
+      "title": "Subcuticular Continuous Suture Technique",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Knife Skills (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"The running subcuticular stitch. Suturing and sewing  #doctor  #surgeryinstruments # surgery\".",
+      "accessType": "youtube",
+      "youtubeId": "0ldsq4ETm-0",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-suturing-knots"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-abscess-id",
+      "title": "Incision and Drainage (I&D) of Skin Abscess",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Dr Chintan B Patel - Best Bariatric / Laparoscopic & General Surgeon in Surat, Gujarat, India (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"PERIANAL ABSCESS TREATMENT\".",
+      "accessType": "youtube",
+      "youtubeId": "h4WXMjhoUB4",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-id-debride"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-ng-tube",
+      "title": "Nasogastric (NG / Ryle's) Tube Insertion OSCE",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Nasogastric (NG) Tube Insertion - OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "WZvIw0SnYrE",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-ryles-foley"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-female-foley",
+      "title": "Female Urethral Catheterisation (Foley) OSCE",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Female Catheterisation | OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "fGCwMWod3BM",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-ryles-foley"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-piv-cannula",
+      "title": "Peripheral IV Cannulation — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Intravenous (IV) cannulation | OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "vE99rZ7JT3Q",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-piv-abg"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-paracentesis",
+      "title": "Abdominal Paracentesis (Diagnostic & Therapeutic)",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Larry B. Mellick, MD (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"How to Do a Peritoneal Tap to Drain Ascites Fluid\".",
+      "accessType": "youtube",
+      "youtubeId": "IGASYCevWag",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-shock-resus",
+        "gs-biliary-pancreatitis"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-thoracentesis",
+      "title": "Thoracentesis (Pleural Aspiration) Procedure",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Sonosite (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"How To: Ultrasound Guided Thoracentesis Exam 3D Video\".",
+      "accessType": "youtube",
+      "youtubeId": "x1XR4AOi8q0",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-icd-insertion"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-lp",
+      "title": "Lumbar Puncture Procedure & Landmarks",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "EM:RAP Medical Education  (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Lumbar Puncture Tutorial\".",
+      "accessType": "youtube",
+      "youtubeId": "WpXGUn7eGZE",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "reg-as-pitviper-je"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-trauma-xabcde",
+      "title": "Trauma Primary Survey (ATLS xABCDE) Demo",
+      "category": "Trauma & ER",
+      "wing": "Trauma & Resus",
+      "sourceName": " Sachin Dohar  (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"ATLS Protocol Explained in 60 Seconds | ABCDE Approach 🆘🚑| MBBS Surgery #medicalcouncilofindia\".",
+      "accessType": "youtube",
+      "youtubeId": "YHzqWR7vw38",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-trauma-xabcde"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-cric",
+      "title": "Emergency Cricothyroidotomy (Surgical Airway)",
+      "category": "Trauma & ER",
+      "wing": "Trauma & Resus",
+      "sourceName": "OpenAirway.org (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Surgical Cricothyroidotomy - DAS 2015 Technique\".",
+      "accessType": "youtube",
+      "youtubeId": "DuLPCAM6ZhA",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "ent-airway-deep-neck",
+        "anes-preop-airway"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-io-access",
+      "title": "Intraosseous (IO) Vascular Access in Shock",
+      "category": "Trauma & ER",
+      "wing": "Trauma & Resus",
+      "sourceName": "Master Prehospital Care (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Live demo: Intraosseous access (EZ IO)\".",
+      "accessType": "youtube",
+      "youtubeId": "RSI2lDHCZ8U",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-trauma-xabcde",
+        "gs-shock-resus"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-lap-appy",
+      "title": "Laparoscopic Appendectomy — Step-by-Step",
+      "category": "Laparoscopic & OT",
+      "wing": "Acute Abdomen",
+      "sourceName": "SAGES - Minimally Invasive Surgery Videos (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Laparoscopic appendectomy\".",
+      "accessType": "youtube",
+      "youtubeId": "xdk8qj4mHZA",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-acute-appendicitis"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-lichtenstein",
+      "title": "Open Lichtenstein Inguinal Hernia Mesh Repair",
+      "category": "Laparoscopic & OT",
+      "wing": "Core Surgery",
+      "sourceName": "Healthium Medtech Ltd. (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"TRULENE Mesh: Lichtenstein Technique\".",
+      "accessType": "youtube",
+      "youtubeId": "y8n-PjiU7HU",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-hernias",
+        "prep-hernia-jaundice-viva"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-thyroidectomy",
+      "title": "Total Thyroidectomy & RLN Identification",
+      "category": "Laparoscopic & OT",
+      "wing": "Core Surgery",
+      "sourceName": "Surgery by Prof. Chintamani (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"1 Minute • 1 Step • 1 Operation | Thyroid Surgery: FIND THE RECURRENT LARYNGEAL NERVE! 🔴\".",
+      "accessType": "youtube",
+      "youtubeId": "aA1yjeTPkqY",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-thyroid",
+        "prep-thyroid-bethesda"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-abdo-exam",
+      "title": "Abdominal Examination — Surgery OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Abdominal Examination - OSCE Guide (Latest) | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "PYAnF6GJY2I",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-acute-appendicitis",
+        "viva-labs-core"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-breast-exam",
+      "title": "Breast Examination — Surgery OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Breast Examination - OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "76g_tNWMhCE",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-breast",
+        "prep-breast-triple"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-thyroid-exam",
+      "title": "Thyroid / Neck Examination — Surgery OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Thyroid Status Examination - OSCE Guide | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "ziaYBkgEZNU",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-thyroid",
+        "prep-thyroid-bethesda"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-arterial-exam",
+      "title": "Lower Limb Arterial Examination — OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Peripheral Vascular Examination - OSCE Guide (Latest) | UKMLA | CPSA | PLAB 2\".",
+      "accessType": "youtube",
+      "youtubeId": "1kfg1mYRJ-g",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "prep-ali-rutherford",
+        "mod-new-hpb-vascular"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-venous-exam",
+      "title": "Lower Limb Venous / Varicose Veins Exam OSCE",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Surgery Decoded - Dr Mujahid  (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Varicose Veins Examination | Complete Clinical Examination & Special Tests | Surgery Long Case\".",
+      "accessType": "youtube",
+      "youtubeId": "oYU6LquuDaM",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-hpb-vascular"
+      ],
+      "chapters": [],
+      "storyboard": []
+    },
+    {
+      "id": "vid-hernia-exam",
+      "title": "Groin / Inguinal Hernia Examination — OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Viva & OSCE",
+      "sourceName": "Templates of Surgery By Dr Attique Sadiq (YouTube Embedded)",
+      "licenseNote": "Verified via YouTube oEmbed — \"Examination of Inguinal Hernia,Direct Inguinal Hernia,Indirect Inguinal Hernia, Inguinal Lymph Nodes\".",
+      "accessType": "youtube",
+      "youtubeId": "tyJM-VljV30",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "mod-new-hernias",
+        "prep-hernia-jaundice-viva"
+      ],
+      "chapters": [],
+      "storyboard": []
     }
   ]
 }

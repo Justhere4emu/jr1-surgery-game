@@ -1,0 +1,789 @@
+{
+  "schemaVersion": "1.0",
+  "packId": "pack_new_atlas_wave_a",
+  "packVersion": "1.0.0",
+  "title": "Wave A Diagnostic Atlas — Radiology, CT, USG, ECG, Derm & Pathology",
+  "priority": "P6",
+  "origin": "new",
+  "modules": [
+    {
+      "id": "mod-new-wave-a-atlas",
+      "title": "Wave A Master Spotter Atlas (31 Real Scans & Photos)",
+      "subject": "Radiology, CT, USG, ECG, Derm & Gross Pathology",
+      "wing": "Spotters & OT",
+      "priority": "P6",
+      "origin": "new",
+      "estMinutes": 35,
+      "briefing": [
+        {
+          "id": "wave-a-b01",
+          "title": "Intracranial vs Extracranial Hemorrhage Layers & Biliary/Anorectal Classics",
+          "body": "Review these high-yield visual references before diving into the **30 real-case diagnostic spotters** covering **Chest/Abdomen/Ortho X-rays, CTs, Ultrasound, Emergency ECGs (WPW-AFib, SVT, VF, 3rd° AV block), Derm (BCC, SCC histology, Melanoma, Hypertrophic scar), and Gross Surgical Pathology**.",
+          "media": [
+            {
+              "src": "./images/diag_head_hemorrhage_layers.webp",
+              "alt": "Diagram of intracranial & extracranial hemorrhage layers (epidural, subdural, subarachnoid, cephalohematoma, subgaleal, caput)",
+              "sourceName": "Wikimedia Commons (Nadezdha D. Kiriyak)",
+              "license": "CC BY 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Illustration_depicting_hemorrhages_by_location_within_the_different_layers_of_the_meninges_(left_of_image)_and_scalp_(right_of_image).webp",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/spec_giant_gallstone.webp",
+              "alt": "Surgical specimen of excised giant pigmented gallstone",
+              "sourceName": "Wikimedia Commons (haitham alfalah)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Big_Gallstone.JPG",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/diag_choledocholithiasis.webp",
+              "alt": "Illustration of gallstone obstructing the common bile duct / ampulla",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gallstones.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/diag_long_qt.webp",
+              "alt": "ECG teaching diagram showing prolonged QTc (>480 ms)",
+              "sourceName": "Wikimedia Commons (PeaBrainC)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Long_QT_syndrome_type_1.jpg",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [
+            {
+              "citation": "Wikimedia Commons Physician-Curated CC Medical Atlas",
+              "badge": "Atlas",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "spot-w2-pneumonia",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Post-op febrile patient with productive cough and tachypnea. CXR shows:",
+          "media": {
+            "src": "./images/cxr_lobar_pneumonia.webp",
+            "alt": "Upright CXR showing right middle/lower zone lobar consolidation (red arrow)",
+            "sourceName": "Wikimedia Commons (Mikael Häggström, M.D. Author info - Reusing images- Conflicts of)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:X-ray_of_lobar_pneumonia.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Right middle/lower zone lobar consolidation",
+            "Tension pneumothorax",
+            "Normal CXR",
+            "Pneumoperitoneum"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Lobar Pneumonia / Consolidation",
+          "rationale": "Classic airspace opacity with air bronchograms — in post-op fever think 'Wind' (POD 1–2 atelectasis/pneumonia)."
+        },
+        {
+          "id": "spot-w2-cecal-volvulus",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Acute distension with bilious vomiting. Massive gas-filled loop sweeping toward the LUQ/epigastrium:",
+          "media": {
+            "src": "./images/axr_cecal_volvulus.webp",
+            "alt": "Abdominal radiograph showing cecal volvulus (massive kidney-shaped loop)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:CecalVolvulusXray.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Cecal volvulus",
+            "Simple constipation",
+            "Renal stone",
+            "Free air only"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Cecal Volvulus (Kidney-Bean Sign)",
+          "rationale": "Unlike sigmoid volvulus (points RUQ), **cecal volvulus points LUQ/epigastrium** and typically requires **operative right hemicolectomy** (endoscopic decompression rarely succeeds!)."
+        },
+        {
+          "id": "spot-w2-pneumomed",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Blunt chest trauma CXR showing radiolucent streaks along the heart border/neck AND bilateral lung edge collapse:",
+          "media": {
+            "src": "./images/cxr_pneumomediastinum.webp",
+            "alt": "CXR showing bilateral pneumothorax and pneumomediastinum (arrows)",
+            "sourceName": "Wikimedia Commons (Morgan Le Guen, Catherine Beigelman, Belaid Bouhemad, Yang Wenjïe)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bilateral_pneumothorax_pneumomediastinum.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Bilateral pneumothorax + pneumomediastinum",
+            "Cardiomegaly alone",
+            "Pleural effusion",
+            "Normal thymus"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Bilateral PTX + Pneumomediastinum",
+          "rationale": "Always rule out **tracheobronchial injury or esophageal rupture (Boerhaave)** when pneumomediastinum follows trauma or vomiting!"
+        },
+        {
+          "id": "spot-w2-im-nail",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Identify this standard definitive orthopedic fixation implant for an adult mid-shaft femur fracture:",
+          "media": {
+            "src": "./images/xr_femur_im_nail.webp",
+            "alt": "Radiograph/model demonstrating interlocking intramedullary femoral nail fixation",
+            "sourceName": "Wikimedia Commons (Fry72 Karel Frydrýšek)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Femur-fractura-nail-artificial-bone.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Interlocking intramedullary (IM) femoral nail",
+            "Dynamic hip screw alone",
+            "External pin fixator",
+            "Kirschner wire"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Interlocking Intramedullary (IM) Nail",
+          "rationale": "Gold standard for adult diaphyseal femur fractures — allows early mobilization. Watch for **fat embolism syndrome** (dyspnea, petechiae, confusion 24–72h post-injury)!"
+        },
+        {
+          "id": "spot-w2-wpw-afib",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "HR ~220 bpm, **Fast, Broad, Irregular (FBI)** ECG! Which medication is **CONTRAINDICATED / LETHAL** here?",
+          "media": {
+            "src": "./images/ecg_preexcited_afib.webp",
+            "alt": "12-lead ECG showing pre-excited atrial fibrillation (WPW: fast, broad, irregular)",
+            "sourceName": "Wikimedia Commons (QuietPixel7)",
+            "license": "CC BY 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:16_Pre-Excited_Atrial_Fibrillation_-_ECG.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Electrical cardioversion if unstable",
+            "IV Amiodarone / Procainamide",
+            "IV AV nodal blockers (Adenosine, Verapamil, Diltiazem, Digoxin, Beta-blocker)",
+            "Continuous monitoring"
+          ],
+          "answerIndex": 2,
+          "findingTitle": "Pre-Excited Atrial Fibrillation (WPW)",
+          "rationale": "AV nodal blockers force ALL impulses down the accessory bypass tract → accelerates straight into **ventricular fibrillation!** Use **synchronized cardioversion** (or IV procainamide if stable)."
+        },
+        {
+          "id": "spot-w2-svt",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "Stable 28F with sudden palpitations (HR 180, regular narrow QRS, no clear P waves). First-line vagal/drug therapy?",
+          "media": {
+            "src": "./images/ecg_svt_strip.webp",
+            "alt": "Lead II ECG strip demonstrating regular narrow-complex SVT",
+            "sourceName": "Wikimedia Commons (SVT_Lead_II.JPG: Displaced derivative work: James Heilman, MD (ta)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:SVT_Lead_II-2.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Modified Valsalva maneuver → IV rapid-push Adenosine",
+            "Synchronized shock at 200J immediately",
+            "IV atropine",
+            "Oral calcium alone"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Regular Narrow-Complex SVT",
+          "rationale": "Hemodynamically stable SVT: **Modified Valsalva** first → rapid-push **Adenosine** (6 mg → 12 mg). Unstable → immediate synchronized cardioversion!"
+        },
+        {
+          "id": "spot-w2-pulm-edema",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Elderly post-op patient after aggressive fluid boluses develops pink frothy sputum and SpO2 84%. Read the CXR:",
+          "media": {
+            "src": "./images/cxr_pulmonary_edema.webp",
+            "alt": "Sitting CXR demonstrating acute pulmonary edema / bilateral alveolar congestion",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:PulmEdema.PNG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Acute pulmonary edema / fluid overload",
+            "Tension pneumothorax",
+            "Pneumoperitoneum",
+            "Isolated apical TB"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Acute Pulmonary Edema (Volume Overload)",
+          "rationale": "Sit upright, O2/NIV (CPAP/BiPAP), IV loop diuretic + nitrates if normotensive/hypertensive, and stop excess crystalloids!"
+        },
+        {
+          "id": "spot-w2-hemothorax",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Stab wound to left chest with dullness to percussion, hypotension, and this CXR. Immediate surgical procedure?",
+          "media": {
+            "src": "./images/cxr_left_hemothorax.webp",
+            "alt": "CXR demonstrating large left hemothorax with opacified hemithorax",
+            "sourceName": "Wikimedia Commons (Salim S, more on site)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:PMC2567296_1757-1626-1-225-2.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Large-bore chest tube (28–32 Fr ICD) + resuscitate",
+            "Needle decompression only at 2nd ICS",
+            "Send home on oral NSAIDs",
+            "Elective MRI next week"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Massive Left Hemothorax",
+          "rationale": "Watch ICD output: **≥1,500 mL immediately OR >200 mL/hr for 2–4 hrs** = indication for **emergency thoracotomy**!"
+        },
+        {
+          "id": "spot-w2-subcut-emph",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "Axial CT demonstrates air tracking extensively within the anterior/posterior subcutaneous tissue (arrows). What is the classic palpation feel?",
+          "media": {
+            "src": "./images/ct_subcut_emphysema.webp",
+            "alt": "Axial CT demonstrating subcutaneous emphysema tracking in abdominal wall (arrows)",
+            "sourceName": "Wikimedia Commons (http://gruntdoc.com)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Subcutaneous_emphysema_abdomen_arrows2.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Fluctuant boggy mass",
+            "Crackling 'Rice Krispies' crepitus",
+            "Pulsatile thrill",
+            "Stony hard nodule"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Subcutaneous Emphysema",
+          "rationale": "Always hunt for the source: pneumothorax, tracheobronchial injury, esophageal perforation, or necrotizing soft-tissue infection (gas gangrene)!"
+        },
+        {
+          "id": "spot-w2-flail-chest",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "High-speed RTA 3D CT showing fractures of ribs 3–9. What is the **#1 cause of hypoxia** in flail chest?",
+          "media": {
+            "src": "./images/ct_flail_chest_3d.webp",
+            "alt": "3D CT chest reconstruction demonstrating multiple contiguous rib fractures (flail chest, arrows)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Flailchest3to9.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Paradoxical motion alone",
+            "Underlying pulmonary contusion + severe splinting pain",
+            "Isolated clavicle bruising",
+            "Hypocalcemia"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Flail Chest / Multiple Rib Fractures",
+          "rationale": "≥3 contiguous ribs broken in ≥2 places. Cornerstone therapy: **multimodal analgesia (epidural/nerve block) + pulmonary toilet + judicious fluids** (avoid drowning contused lungs!)."
+        },
+        {
+          "id": "spot-w2-achalasia",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Long-standing dysphagia to both **solids AND liquids** with regurgitation. Notice the widened mediastinum with air-fluid level:",
+          "media": {
+            "src": "./images/cxr_achalasia_megaesophagus.webp",
+            "alt": "CXR showing dilated megaesophagus with air-fluid level in achalasia (arrows)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Achalasia2010.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Achalasia (megaesophagus)",
+            "Peptic stricture only",
+            "Tension pneumothorax",
+            "Right middle lobe collapse"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Megaesophagus (Achalasia Cardia)",
+          "rationale": "Confirm with **high-resolution esophageal manometry (HRM)** and endoscopy (rule out pseudoachalasia / GEJ cancer!)."
+        },
+        {
+          "id": "spot-w2-colles",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "FOOSH injury in a 68F with 'dinner-fork' wrist deformity. Identify this fracture:",
+          "media": {
+            "src": "./images/xr_colles_fracture.webp",
+            "alt": "AP & lateral wrist X-ray demonstrating distal radius (Colles') fracture with dorsal angulation",
+            "sourceName": "Wikimedia Commons (Lucien Monfils)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Collesfracture.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Colles' fracture (extra-articular distal radius, dorsal angulation)",
+            "Smith's fracture (volar angulation)",
+            "Scaphoid waist fracture",
+            "Bennet's thumb fracture"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Colles' Fracture (Dorsal Displacement)",
+          "rationale": "Check **median nerve** (carpal tunnel) sensation and radial artery pulse BEFORE and AFTER closed reduction & below-elbow cast!"
+        },
+        {
+          "id": "spot-w2-hip-fx",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Elderly female fell; leg is shortened and externally rotated. X-ray shows:",
+          "media": {
+            "src": "./images/xr_femoral_neck_fx.webp",
+            "alt": "Hip X-ray demonstrating acute femoral neck fracture (arrow)",
+            "sourceName": "Wikimedia Commons (Booyabazooka)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cdm_hip_fracture_343.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Femoral neck fracture (high AVN risk if displaced!)",
+            "Anterior hip dislocation",
+            "Isolated pubic ramus bruise",
+            "Normal hip"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Intracapsular Femoral Neck Fracture",
+          "rationale": "Displaced fracture in elderly disrupts retinacular vessels → high avascular necrosis (AVN) risk → **hemiarthroplasty or total hip arthroplasty** (early surgery <24–48h!)."
+        },
+        {
+          "id": "spot-w2-pelvis-fx",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "High-energy RTA with hypotension and this AP pelvis X-ray showing wide pubic symphysis separation. Immediate bedside maneuver?",
+          "media": {
+            "src": "./images/xr_pelvic_diastasis.webp",
+            "alt": "AP pelvis radiograph showing open-book pubic symphysis diastasis (arrow)",
+            "sourceName": "Wikimedia Commons (Nevit Dilmen (talk))",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Diastasis_symphysis_pubis_1300500.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Log-roll violently every 2 minutes",
+            "Apply pelvic binder centered over the **greater trochanters**",
+            "Insert blind urethral Foley even with blood at meatus",
+            "Spring the pelvis repeatedly"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Open-Book Pelvic Fracture (Pubic Diastasis)",
+          "rationale": "Center the pelvic binder over the **GREATER TROCHANTERS** (NOT iliac crests!) to close pelvic volume and tamponade venous hemorrhage!"
+        },
+        {
+          "id": "spot-w2-aaa",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "72M smoker with sudden tearing back pain, hypotension & pulsatile abdominal mass. 3D CTA shows:",
+          "media": {
+            "src": "./images/cta_aaa_3d.webp",
+            "alt": "3D CT angiogram demonstrating infrarenal abdominal aortic aneurysm (AAA, arrows)",
+            "sourceName": "Wikimedia Commons (Michel de Villeneuve (Original uploader) Modified by Bakerstmd)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:AneurysmAortaWithArrows.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Infrarenal Abdominal Aortic Aneurysm (AAA)",
+            "Horseshoe kidney",
+            "Sigmoid volvulus",
+            "Psoas abscess"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Abdominal Aortic Aneurysm (AAA)",
+          "rationale": "Elective repair threshold: **≥5.5 cm (men)**, **≥5.0 cm (women)**, or rapid growth (>0.5 cm/6 mo). Ruptured → **permissive hypotension** + rush to OT/EVAR!"
+        },
+        {
+          "id": "spot-w2-sah",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "Sudden 'worst thunderclap headache of my life' with neck stiffness. NCCT head shows bright blood in the basal cisterns:",
+          "media": {
+            "src": "./images/ct_sah_basal.webp",
+            "alt": "NCCT head showing acute subarachnoid hemorrhage in basal cisterns (arrow)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:SubarachnoidP.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Subarachnoid hemorrhage (SAH)",
+            "Epidural hematoma",
+            "Chronic subdural hygroma",
+            "Normal scan"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Acute Subarachnoid Hemorrhage (SAH)",
+          "rationale": "Stabilize BP, start **oral nimodipine** (prevents delayed cerebral ischemia/vasospasm!), urgent neurosurgery/endovascular consult for ruptured aneurysm."
+        },
+        {
+          "id": "spot-w2-liver-abscess",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "High spiking fevers, RUQ pain & leukocytosis. Contrast CT shows large hypodense septated liver lesion:",
+          "media": {
+            "src": "./images/ct_liver_abscess.webp",
+            "alt": "Contrast CT showing large multiloculated pyogenic liver abscess (arrow)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:LargeHepaticAbscessMark.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Pyogenic / amoebic liver abscess",
+            "Simple biliary cyst",
+            "Focal nodular hyperplasia",
+            "Pneumoperitoneum"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Large Multiloculated Hepatic Abscess",
+          "rationale": "IV broad-spectrum antibiotics (cover *E. histolytica* too if endemic!) + **image-guided percutaneous drainage**!"
+        },
+        {
+          "id": "spot-w2-spleen",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Left lower rib trauma + left shoulder tip pain (**Kehr's sign**) + shock. Gross specimen shows:",
+          "media": {
+            "src": "./images/spec_splenic_rupture.webp",
+            "alt": "Gross surgical specimen of traumatic splenic rupture/laceration",
+            "sourceName": "Wikimedia Commons (Thomas Zimmermann (THWZ))",
+            "license": "CC BY-SA 3.0 de",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Milzruptur_THWZ.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Grade IV/V splenic rupture (laceration/avulsion)",
+            "Liver abscess",
+            "Normal kidney",
+            "Staghorn calculus"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Traumatic Splenic Rupture",
+          "rationale": "Unstable → emergency **splenectomy** (vaccinate post-op against **encapsulated organisms**: Pneumococcus, Meningococcus, *H. influenzae* type b!)."
+        },
+        {
+          "id": "spot-w2-diverticula",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Resected left colon specimen showing multiple mucosal outpouchings (pseudodiverticula). Most common site?",
+          "media": {
+            "src": "./images/spec_sigmoid_diverticula.webp",
+            "alt": "Gross surgical specimen of sigmoid colon diverticulosis",
+            "sourceName": "Wikimedia Commons (Haymanj, a retired pathologist from Melbourne, Australia.)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Diverticula,_sigmoid_colon.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Sigmoid colon (high intraluminal pressure)",
+            "Cecum only",
+            "Duodenum",
+            "Stomach"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Sigmoid Colonic Diverticulosis",
+          "rationale": "Most common site of acute diverticulitis = sigmoid (LLQ pain). Hinchey I–II: antibiotics ± drainage; III–IV: surgery (Hartmann's or washout/resection)."
+        },
+        {
+          "id": "spot-w2-hydro",
+          "type": "spotter",
+          "category": "USG",
+          "prompt": "Acute flank pain radiating to groin with hematuria and fever. Renal ultrasound demonstrates dilated anechoic collecting system:",
+          "media": {
+            "src": "./images/usg_hydronephrosis.webp",
+            "alt": "Renal ultrasound demonstrating moderate-severe hydronephrosis",
+            "sourceName": "Wikimedia Commons (morning2k)",
+            "license": "CC BY 2.5",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hydro.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Hydronephrosis (obstructed infected kidney = EMERGENCY!)",
+            "Normal renal cortex",
+            "Gallstones",
+            "Free pelvic fluid"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Hydronephrosis on Renal USG",
+          "rationale": "**Obstructed + infected** kidney (pyonephrosis/sepsis) = urologic emergency → urgent **decompressive ureteric stent or percutaneous nephrostomy (PCN)** + IV antibiotics!"
+        },
+        {
+          "id": "spot-w2-ascites",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Shifting dullness & fluid thrill present. When performing **diagnostic paracentesis** in new-onset ascites, which lab index distinguishes portal HTN from malignancy/TB?",
+          "media": {
+            "src": "./images/clin_ascites_abdomen.webp",
+            "alt": "Clinical photograph of tense abdominal distension due to ascites",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hepaticfailure.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Serum-Ascites Albumin Gradient (SAAG ≥1.1 g/dL = portal HTN)",
+            "Serum amylase only",
+            "ESR alone",
+            "Serum calcium"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Tense Abdominal Ascites (SAAG Rule)",
+          "rationale": "**SAAG ≥1.1 g/dL** = portal hypertension (cirrhosis, CHF, Budd-Chiari). Always send cell count (**PMN ≥250/mm³ = SBP!**), culture, albumin & protein."
+        },
+        {
+          "id": "spot-w2-dvt",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "POD-6 pelvic surgery patient with unilateral right calf swelling, warmth & tenderness. Best initial **confirmatory** test?",
+          "media": {
+            "src": "./images/clin_dvt_swelling.webp",
+            "alt": "Clinical photograph showing unilateral right lower-limb swelling in DVT (arrow)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Deep_vein_thrombosis_of_the_right_leg.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Compression venous duplex ultrasound",
+            "Serum amylase",
+            "Plain calf X-ray",
+            "Colonoscopy"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Deep Vein Thrombosis (DVT)",
+          "rationale": "Calculate **Wells score** first; moderate/high probability → compression duplex USG + therapeutic anticoagulation (watch for **PE**!)."
+        },
+        {
+          "id": "spot-w2-vfib",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "Unresponsive patient, NO pulse, chaotic irregular wavy baseline on monitor. Immediate FIRST action?",
+          "media": {
+            "src": "./images/ecg_vfib.webp",
+            "alt": "12-lead ECG demonstrating chaotic ventricular fibrillation (shockable arrest rhythm)",
+            "sourceName": "Wikimedia Commons (Jer5150)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ventricular_fibrillation.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Give 500 mL saline slowly",
+            "Start CPR & **IMMEDIATE unsynchronized defibrillation**",
+            "Order 2D Echo",
+            "Wait for lab K+"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Ventricular Fibrillation (VF — Shockable!)",
+          "rationale": "High-quality CPR + **immediate shock** (biphasic 120–200J) + epinephrine/amiodarone per ACLS! Every minute without defibrillation drops survival ~7–10%."
+        },
+        {
+          "id": "spot-w2-avblock",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "Syncope, HR 34 bpm, independent marching P waves & wide escape QRS (**AV dissociation**). Definitive acute management?",
+          "media": {
+            "src": "./images/ecg_complete_av_block.webp",
+            "alt": "12-lead ECG showing complete (3rd-degree) AV heart block with AV dissociation",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:CompleteHeartBlock.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Oral beta-blocker",
+            "Atropine bridge → **transcutaneous/transvenous pacing**",
+            "Discharge home",
+            "Adrenaline nebulizer"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Complete (3rd-Degree) AV Heart Block",
+          "rationale": "Complete dissociation between atria & ventricles — atropine often fails in infranodal block, so **prepare pacing pads IMMEDIATELY**!"
+        },
+        {
+          "id": "spot-w2-bcc",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Sun-exposed trunk patch with shiny rolled pearly edge and slow growth. Diagnosis & key behavior?",
+          "media": {
+            "src": "./images/derm_superficial_bcc.webp",
+            "alt": "Clinical photo of superficial basal cell carcinoma (BCC)",
+            "sourceName": "Wikimedia Commons (Kelly Nelson, M.D., (Photographer))",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Superficial_basal_cell_carcinoma.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Basal cell carcinoma (locally invasive, rarely metastasizes)",
+            "Benign mole",
+            "Herpes zoster",
+            "Lipoma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Basal Cell Carcinoma (BCC)",
+          "rationale": "Most common skin cancer; locally destructive ('rodent ulcer') with <0.1% metastasis. Complete surgical excision with clear margin."
+        },
+        {
+          "id": "spot-w2-scc-path",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Biopsy of an ulcerated chronic burn-scar lesion (Marjolin's ulcer) shows **intercellular bridges + keratin pearls**. Diagnosis?",
+          "media": {
+            "src": "./images/path_scc_histology.webp",
+            "alt": "Histopathology of squamous cell carcinoma (intercellular bridges & keratinization)",
+            "sourceName": "Wikimedia Commons (Mikael Häggström)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Histopathology_of_squamous-cell_carcinoma.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Squamous cell carcinoma (SCC)",
+            "Melanoma",
+            "Basal cell carcinoma",
+            "Liposarcoma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Squamous Cell Carcinoma (Histopathology)",
+          "rationale": "Chronic non-healing ulcers/burn scars transforming into SCC (**Marjolin's ulcer**) carry **high metastatic potential** — always biopsy suspicious chronic ulcers!"
+        },
+        {
+          "id": "spot-w2-melanoma",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Pigmented skin lesion showing Asymmetry, irregular Borders, variegated Colors, >6 mm Diameter. Best initial diagnostic biopsy?",
+          "media": {
+            "src": "./images/derm_melanoma_abcde.webp",
+            "alt": "Clinical photograph of cutaneous malignant melanoma showing ABCDE asymmetry & color variation",
+            "sourceName": "Wikimedia Commons (Unknown authorUnknown author)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Melanoma.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Shave off only the top layer",
+            "Full-thickness **excisional biopsy** with narrow (1–2 mm) margin",
+            "Cryotherapy without biopsy",
+            "Reassure for 5 years"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Cutaneous Malignant Melanoma (ABCDE)",
+          "rationale": "Full-thickness excisional biopsy preserves **Breslow depth** (single best prognostic factor guiding WLE margin & SLNB!)."
+        },
+        {
+          "id": "spot-w2-fournier",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Diabetic male with fever, tachycardia & rapidly spreading necrotic perineal/scrotal infection. Cornerstone emergency therapy?",
+          "media": {
+            "src": "./images/clin_fournier_gangrene.webp",
+            "alt": "Clinical surgical photograph of Fournier's gangrene / necrotizing soft-tissue infection",
+            "sourceName": "Wikimedia Commons (Hayk Margaryan)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Fournier%27s_gangrene_1.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Oral antibiotics and hot packs at home",
+            "Resuscitation + broad-spectrum IV antibiotics + **immediate radical surgical debridement**",
+            "Wait 48h for MRI",
+            "Topical steroid cream"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Fournier's Gangrene (Necrotizing Fasciitis)",
+          "rationale": "Polymicrobial surgical emergency with extreme mortality if delayed — **time to first OT debridement saves lives!**"
+        },
+        {
+          "id": "spot-w2-hypertrophic",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Raised erythematous post-injury scars **strictly confined within the original wound boundaries**. Contrast with keloid:",
+          "media": {
+            "src": "./images/derm_hypertrophic_scar.webp",
+            "alt": "Clinical photo of hypertrophic scars confined within original wound margins",
+            "sourceName": "Wikimedia Commons (User:Cgomez447)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hypertrophic_scar_-4_months_after_incident-_2013-04-05_00-46.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Hypertrophic scar (stays inside borders, may regress)",
+            "Keloid (invades beyond borders, never regresses)",
+            "Basal cell carcinoma",
+            "Melanoma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Hypertrophic Scar vs Keloid",
+          "rationale": "Classic surgical distinction: **Hypertrophic** stays *within* borders (appears early, improves over time); **Keloid** spills *beyond* borders (earlobe/sternum/deltoid, recurs after excision alone)."
+        },
+        {
+          "id": "spot-w2-hemorrhoids",
+          "type": "spotter",
+          "category": "Diagrams",
+          "prompt": "Which anatomical line divides **painless visceral internal hemorrhoids** from **painful somatic external hemorrhoids**?",
+          "media": {
+            "src": "./images/diag_hemorrhoids.webp",
+            "alt": "Diagram comparing internal vs external hemorrhoids relative to pectinate line",
+            "sourceName": "Wikimedia Commons (WikipedianProlific and Mikael Häggström)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Internal_and_external_hemorrhoids.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Pectinate (dentate) line",
+            "Linea alba",
+            "White line of Toldt",
+            "Arcuate line"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Internal vs External Hemorrhoids",
+          "rationale": "Above pectinate line = endoderm (autonomic, **painless** bleeding); below pectinate line = ectoderm (pudendal somatic pain → thrombosed external hemorrhoid is exquisitely painful!)."
+        },
+        {
+          "id": "spot-w2-nec-bowel",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Gross surgical specimen from a premature infant with bloody stools, abdominal distension and pneumatosis intestinalis. Diagnosis?",
+          "media": {
+            "src": "./images/spec_nec_bowel.webp",
+            "alt": "Gross surgical pathology of necrotizing enterocolitis / ischemic bowel",
+            "sourceName": "Wikimedia Commons (CDC / Public Health Image Library)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Neonatal_necrotizing_enterocolitis,_gross_pathology_of_small_intestine.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Necrotizing enterocolitis (NEC) with bowel necrosis",
+            "Benign Meckel diverticulum",
+            "Normal appendix",
+            "Simple constipation"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Necrotizing Enterocolitis (NEC)",
+          "rationale": "Pneumoperitoneum (free air) on X-ray = **absolute indication for surgery** alongside bowel rest, NG decompression and IV broad-spectrum antibiotics."
+        }
+      ],
+      "cheatCard": [
+        "Cecal volvulus points LUQ/epigastrium; Sigmoid volvulus points RUQ.",
+        "WPW + AFib (FBI: Fast, Broad, Irregular) → NO AV nodal blockers! Cardiovert!",
+        "Pelvic binder goes over the **GREATER TROCHANTERS** (not iliac crests).",
+        "Fournier's gangrene → immediate radical OT debridement (never delay!)."
+      ]
+    }
+  ]
+}

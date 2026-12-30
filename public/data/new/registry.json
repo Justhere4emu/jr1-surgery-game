@@ -46,6 +46,15 @@
       "origin": "new",
       "expectedModules": 1,
       "summary": "Structured oral exam rubrics & multi-field ABG / electrolyte / ECG interpretation labs."
+    },
+    {
+      "packId": "pack_new_atlas_wave_a",
+      "title": "Wave A Diagnostic Atlas (30 Real Scans)",
+      "priority": "P6",
+      "path": "./data/new/pack_new_atlas_wave_a.json",
+      "origin": "new",
+      "expectedModules": 1,
+      "summary": "30 visually verified CXR, AXR, Ortho XR, CT, USG, ECG, Derm & Gross Pathology spotters."
     }
   ]
 }
