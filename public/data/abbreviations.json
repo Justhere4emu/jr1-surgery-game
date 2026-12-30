@@ -6,6 +6,12 @@
     "Clean, dry glass tube — viper coagulopathy screen"
   ],
   [
+    "4F-PCC",
+    "4-Factor Prothrombin Complex Concentrate",
+    "Surgery",
+    "Preferred rapid warfarin reversal alongside IV vitamin K"
+  ],
+  [
     "AAA",
     "Abdominal Aortic Aneurysm",
     "Clinical",
@@ -22,6 +28,12 @@
     "Acute Angle-Closure Glaucoma",
     "Clinical",
     "Ophthalmology emergency"
+  ],
+  [
+    "AAL",
+    "Anterior Axillary Line",
+    "Clinical",
+    "ECG precordial lead V5 landmark (5th ICS, level with V4)"
   ],
   [
     "AAO-HNS",
@@ -60,6 +72,12 @@
     "WHO 5 Moments hand hygiene"
   ],
   [
+    "ABI",
+    "Ankle-Brachial Index",
+    "Labs/Rad",
+    "Same as ABPI; >1.3–1.4 suggests calcified vessels in DM/CKD"
+  ],
+  [
     "ABLS",
     "Advanced Burn Life Support",
     "Guidelines",
@@ -88,6 +106,12 @@
     "American College of Gastroenterology",
     "Guidelines",
     ""
+  ],
+  [
+    "ACIP",
+    "Advisory Committee on Immunization Practices",
+    "Guidelines",
+    "CDC immunization schedule committee"
   ],
   [
     "ACLS",
@@ -288,6 +312,12 @@
     "Surgical antibiotic prophylaxis"
   ],
   [
+    "ASIS",
+    "Anterior Superior Iliac Spine",
+    "Clinical",
+    "Ventrogluteal IM injection & inguinal ligament landmark"
+  ],
+  [
     "ASPEN",
     "American Society for Parenteral and Enteral Nutrition",
     "Guidelines",
@@ -486,6 +516,12 @@
     ""
   ],
   [
+    "BT",
+    "Blood Transfusion",
+    "Surgery",
+    "Dedicated filtered Y-set primed only with 0.9% NS"
+  ],
+  [
     "BTF",
     "Brain Trauma Foundation",
     "Guidelines",
@@ -562,6 +598,12 @@
     "Cartridge-Based Nucleic Acid Amplification Test",
     "Labs/Rad",
     "GeneXpert; rapid TB + rifampicin resistance"
+  ],
+  [
+    "CCCR",
+    "Calcium-to-Creatinine Clearance Ratio",
+    "Labs/Rad",
+    "<0.01 suggests FHH rather than primary hyperparathyroidism"
   ],
   [
     "CCY",
@@ -672,6 +714,12 @@
     "C46-A2 rules"
   ],
   [
+    "CLTI",
+    "Chronic Limb-Threatening Ischemia",
+    "Clinical",
+    "ABPI <0.4–0.5 / rest pain / gangrene — urgent vascular consult"
+  ],
+  [
     "cmH2O",
     "Centimeters of Water",
     "Labs/Rad",
@@ -690,6 +738,12 @@
     ""
   ],
   [
+    "CO",
+    "Carbon Monoxide",
+    "Clinical",
+    "Standard SpO2 is falsely normal — check COHb & give 100% O2"
+  ],
+  [
     "CO2",
     "Carbon Dioxide",
     "Labs/Rad",
@@ -700,6 +754,12 @@
     "Coagulation Mode (Electrosurgery)",
     "Surgery",
     "Blue Bovie button: interrupted high-voltage hemostasis"
+  ],
+  [
+    "COHb",
+    "Carboxyhemoglobin",
+    "Labs/Rad",
+    "Co-oximetry marker for CO poisoning in smoke inhalation"
   ],
   [
     "COPD",
@@ -1152,6 +1212,12 @@
     "Waveform capnography confirms endotracheal tube placement"
   ],
   [
+    "EtO",
+    "Ethylene Oxide",
+    "Surgery",
+    "Low-temperature gas sterilization for heat-sensitive scopes"
+  ],
+  [
     "ETT",
     "Endotracheal Tube",
     "Surgery",
@@ -1224,6 +1290,12 @@
     "Universal donor = AB plasma"
   ],
   [
+    "FHH",
+    "Familial Hypocalciuric Hypercalcemia",
+    "Clinical",
+    "Benign calcium-sensing defect; exclude before parathyroidectomy"
+  ],
+  [
     "FiO2",
     "Fraction of Inspired Oxygen",
     "Labs/Rad",
@@ -1276,6 +1348,12 @@
     "Follicular Thyroid Carcinoma",
     "Clinical",
     "Hematogenous spread; cannot exclude from adenoma on FNAC alone"
+  ],
+  [
+    "FTS",
+    "Filariasis Test Strip",
+    "Labs/Rad",
+    "Rapid antigen test used with night blood smear (NCVBDC)"
   ],
   [
     "GA",
@@ -1362,6 +1440,12 @@
     ""
   ],
   [
+    "H2RA",
+    "Histamine-2 Receptor Antagonist",
+    "Surgery",
+    "Acid-suppressing drug; can raise gastric aspirate pH >5.5"
+  ],
+  [
     "HAGMA",
     "High Anion Gap Metabolic Acidosis",
     "Labs/Rad",
@@ -1444,6 +1528,12 @@
     "Hepatitis C Virus",
     "Clinical",
     "NSI follow-up serology/RNA"
+  ],
+  [
+    "HELLP",
+    "Hemolysis, Elevated Liver enzymes, Low Platelets",
+    "Clinical",
+    "Severe pregnancy/OBG complication requiring urgent delivery"
   ],
   [
     "HER2",
@@ -1560,6 +1650,12 @@
     "Chest Tube; triangle of safety insertion"
   ],
   [
+    "ICH",
+    "Intracerebral Hemorrhage",
+    "Clinical",
+    "Acute parenchymal bleed; urgent BP & reversal management"
+  ],
+  [
     "ICP",
     "Intracranial Pressure",
     "Clinical",
@@ -1612,6 +1708,12 @@
     "Immunohistochemistry",
     "Labs/Rad",
     "ER/PR/HER2 & lymphoma marker staining on biopsy"
+  ],
+  [
+    "IHD",
+    "Ischemic Heart Disease",
+    "Clinical",
+    "Individualize transfusion threshold in active bleed/ACS"
   ],
   [
     "IJV",
@@ -1704,6 +1806,12 @@
     ""
   ],
   [
+    "ISH",
+    "In Situ Hybridization",
+    "Labs/Rad",
+    "Reflex test (e.g., FISH) when breast HER2 IHC is equivocal (2+)"
+  ],
+  [
     "ISO",
     "International Organization for Standardization",
     "Guidelines",
@@ -1788,6 +1896,12 @@
     "AKI staging"
   ],
   [
+    "Ki-67",
+    "Proliferation Index Marker Ki-67",
+    "Labs/Rad",
+    "Higher index helps distinguish Luminal B from Luminal A breast cancer"
+  ],
+  [
     "LAMA",
     "Leave Against Medical Advice",
     "Law/Regional",
@@ -1804,6 +1918,12 @@
     "Look, Evaluate 3-3-2, Mallampati, Obstruction, Neck mobility",
     "Guidelines",
     ""
+  ],
+  [
+    "LES",
+    "Lower Esophageal Sphincter",
+    "Clinical",
+    "Fails to relax in achalasia (elevated IRP on HRM)"
   ],
   [
     "LFCN",
@@ -1902,6 +2022,12 @@
     "TEG clot strength / platelets"
   ],
   [
+    "MAL",
+    "Mid-Axillary Line",
+    "Clinical",
+    "ECG V6 & ICD triangle-of-safety landmark"
+  ],
+  [
     "MANTRELS",
     "Migration, Anorexia, Nausea, Tenderness, Rebound, Elevation of temp, Leukocytosis, Shift left",
     "Guidelines",
@@ -1932,6 +2058,18 @@
     "ROTEM platelets + fibrinogen"
   ],
   [
+    "MCL",
+    "Mid-Clavicular Line",
+    "Clinical",
+    "ECG lead V4 landmark (5th ICS)"
+  ],
+  [
+    "MDA",
+    "Mass Drug Administration",
+    "Guidelines",
+    "NCVBDC annual filariasis elimination program (DEC + albendazole)"
+  ],
+  [
     "MDT",
     "Multidisciplinary Team",
     "Surgery",
@@ -1942,6 +2080,12 @@
     "Model for End-Stage Liver Disease",
     "Guidelines",
     ""
+  ],
+  [
+    "MEN",
+    "Multiple Endocrine Neoplasia",
+    "Clinical",
+    "Hereditary endocrine tumor syndromes (MEN 1 / MEN 2A / 2B)"
   ],
   [
     "MEN2",
@@ -2364,16 +2508,34 @@
     ""
   ],
   [
+    "PAIR",
+    "Puncture, Aspiration, Injection, Re-aspiration",
+    "Surgery",
+    "Minimally invasive liver hydatid cyst treatment (avoid if cystobiliary fistula)"
+  ],
+  [
     "PaO2",
     "Arterial Partial Pressure of Oxygen",
     "Labs/Rad",
     ""
   ],
   [
+    "PBD",
+    "Preoperative Biliary Drainage",
+    "Surgery",
+    "Routine PBD for bilirubin <14.6 mg/dL raises complications (van der Gaag 2010)"
+  ],
+  [
     "PCA",
     "Patient-Controlled Analgesia",
     "Surgery",
     ""
+  ],
+  [
+    "PCC",
+    "Prothrombin Complex Concentrate",
+    "Surgery",
+    "Rapid clotting factor replacement for warfarin reversal (see 4F-PCC)"
   ],
   [
     "PCN",
@@ -2500,6 +2662,12 @@
     "Post-Operative Day",
     "Surgery",
     ""
+  ],
+  [
+    "POEM",
+    "Peroral Endoscopic Myotomy",
+    "Surgery",
+    "Endoscopic treatment option for achalasia"
   ],
   [
     "PONV",
@@ -2710,6 +2878,12 @@
     "Right Iliac Fossa",
     "Clinical",
     "Appendicitis tenderness site"
+  ],
+  [
+    "RIG",
+    "Rabies Immunoglobulin",
+    "Surgery",
+    "Passive immunization for Category III animal bites alongside vaccine"
   ],
   [
     "RL",
@@ -3150,6 +3324,18 @@
     "ter die sumendus"
   ],
   [
+    "TED",
+    "Thyroid Eye Disease",
+    "Clinical",
+    "Graves' ophthalmopathy — avoid RAI in moderate-to-severe active disease"
+  ],
+  [
+    "TEF",
+    "Tracheoesophageal Fistula",
+    "Clinical",
+    "Avoid hyperosmolar Gastrografin swallow if high aspiration/TEF risk"
+  ],
+  [
     "TEG",
     "Thromboelastography",
     "Labs/Rad",
@@ -3178,6 +3364,12 @@
     "Thyroid Imaging Reporting and Data System",
     "Guidelines",
     "ACR ultrasound risk stratification for thyroid nodules"
+  ],
+  [
+    "TIF",
+    "Tracheoinnominate Fistula",
+    "Clinical",
+    "Sentinel bleed post-tracheostomy; hyperinflate cuff & emergent OR"
   ],
   [
     "TIG",
@@ -3434,8 +3626,8 @@
   [
     "WLE",
     "Wide Local Excision",
-    "Clinical",
-    ""
+    "Surgery",
+    "Definitive melanoma/sarcoma resection with Breslow-guided margins"
   ],
   [
     "WPW",

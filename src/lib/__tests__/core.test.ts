@@ -1,0 +1,207 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import {
+  defaultGameState,
+  importSavePayload,
+} from '@/lib/storage';
+import {
+  findMatchingAbbreviations,
+  formatInlineMarkdown,
+  getRankInfo,
+  safeUrl,
+  todayIsoDate,
+} from '@/lib/format';
+
+function readPublicJson<T>(relPath: string): T {
+  const full = resolve(process.cwd(), 'public', relPath);
+  return JSON.parse(readFileSync(full, 'utf-8')) as T;
+}
+
+describe('storage.ts merge & Red-Tag streak invariants', () => {
+  it('initializes day1Log as an empty object', () => {
+    const s = defaultGameState();
+    expect(s.day1Log).toEqual({});
+    expect(s.xp).toBe(0);
+  });
+
+  it('preserves newer active Red-Tag streak instead of resurrecting stale higher streak', () => {
+    const local = defaultGameState();
+    local.progress['d1'] = {
+      attempts: 3,
+      correctStreak: 2,
+      mastered: true,
+      redTagged: false,
+      lastAttemptAt: '2026-12-29T10:00:00.000Z',
+    };
+    const remote = {
+      ...defaultGameState(),
+      progress: {
+        d1: {
+          attempts: 4,
+          correctStreak: 0,
+          mastered: false,
+          redTagged: true,
+          lastAttemptAt: '2026-12-30T10:00:00.000Z',
+        },
+      },
+    };
+    const merged = importSavePayload(local, remote, 'merge');
+    expect(merged.progress['d1'].redTagged).toBe(true);
+    expect(merged.progress['d1'].mastered).toBe(false);
+    expect(merged.progress['d1'].correctStreak).toBe(0);
+    expect(merged.progress['d1'].attempts).toBe(4);
+  });
+
+  it('prefers local record when timestamps tie', () => {
+    const local = defaultGameState();
+    local.progress['tie'] = {
+      attempts: 2,
+      correctStreak: 1,
+      mastered: false,
+      redTagged: false,
+      lastAttemptAt: '2026-12-30T08:00:00.000Z',
+    };
+    const incoming = {
+      progress: {
+        tie: {
+          attempts: 1,
+          correctStreak: 0,
+          mastered: false,
+          redTagged: true,
+          lastAttemptAt: '2026-12-30T08:00:00.000Z',
+        },
+      },
+    };
+    const merged = importSavePayload(local, incoming, 'merge');
+    expect(merged.progress['tie'].redTagged).toBe(false);
+    expect(merged.progress['tie'].attempts).toBe(2);
+  });
+
+  it('merges day1Log counters monotonically and unions checked tray items', () => {
+    const local = defaultGameState();
+    local.day1Log = {
+      'd1-piv-cannula': {
+        observed: 2,
+        supervised: 1,
+        independent: 0,
+        trayChecked: ['Tourniquet'],
+        lastPracticedAt: '2026-12-29T10:00:00.000Z',
+      },
+    };
+    const incoming = {
+      day1Log: {
+        'd1-piv-cannula': {
+          observed: 1,
+          supervised: 3,
+          independent: 1,
+          trayChecked: ['Tourniquet', 'Gloves'],
+          lastPracticedAt: '2026-12-30T10:00:00.000Z',
+        },
+      },
+    };
+    const merged = importSavePayload(local, incoming, 'merge');
+    expect(merged.day1Log?.['d1-piv-cannula']).toEqual({
+      observed: 2,
+      supervised: 3,
+      independent: 1,
+      trayChecked: ['Tourniquet', 'Gloves'],
+      lastPracticedAt: '2026-12-30T10:00:00.000Z',
+    });
+  });
+
+  it('estimates XP when importing a legacy save lacking xp field', () => {
+    const local = defaultGameState();
+    const legacy = {
+      progress: {
+        m1: { mastered: true },
+        b1: { read: true },
+      },
+      dailyLog: {
+        '2026-12-28': { actions: 2, modulesTouched: ['mod1'], modulesCleared: ['mod1'] },
+      },
+    };
+    const merged = importSavePayload(local, legacy, 'merge');
+    expect(merged.xp).toBe(12 + 8 + 60);
+  });
+});
+
+describe('format.ts utilities', () => {
+  it('computes PUBG-style rank tiers accurately', () => {
+    expect(getRankInfo(0).current.tierLabel).toBe('BRONZE');
+    expect(getRankInfo(1400).current.tierLabel).toBe('PLATINUM');
+    expect(getRankInfo(9500).current.tierLabel).toBe('CONQUEROR');
+    expect(getRankInfo(9500).pct).toBe(100);
+  });
+
+  it('escapes XSS while preserving markdown emphasis and avoiding double-escaping', () => {
+    const out = formatInlineMarkdown('<script>alert(1)</script> **bold** *italic* `code` &lt;5.5');
+    expect(out).not.toContain('<script>');
+    expect(out).toContain('&lt;script&gt;');
+    expect(out).toContain('<strong>bold</strong>');
+    expect(out).toContain('<em>italic</em>');
+    expect(out).toContain('<code');
+    expect(out).toContain('&lt;5.5');
+    expect(out).not.toContain('&amp;lt;');
+  });
+
+  it('blocks unsafe URL schemes and allows safe ones', () => {
+    expect(safeUrl('javascript:alert(1)')).toBeNull();
+    expect(safeUrl('data:text/html,hi')).toBeNull();
+    expect(safeUrl('./images/iv_cannula_colors.webp')).toBe('./images/iv_cannula_colors.webp');
+    expect(safeUrl('https://commons.wikimedia.org/wiki/Test')).toBe('https://commons.wikimedia.org/wiki/Test');
+  });
+
+  it('returns local YYYY-MM-DD date string', () => {
+    expect(todayIsoDate()).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('matches abbreviations on whole word boundaries only', () => {
+    const abbrs = [{ term: 'ABG', full: 'Arterial Blood Gas', category: 'Labs/Rad' }];
+    expect(findMatchingAbbreviations('Order radial ABG now', abbrs)).toHaveLength(1);
+    expect(findMatchingAbbreviations('Schedule CABG surgery', abbrs)).toHaveLength(0);
+  });
+});
+
+describe('clinical & data regression invariants', () => {
+  it('validates abbreviations.json 4-tuples, zero duplicates, categories, and proofread terms', () => {
+    const data = readPublicJson<[string, string, string, string][]>('data/abbreviations.json');
+    expect(Array.isArray(data)).toBe(true);
+    expect(data.length).toBeGreaterThanOrEqual(600);
+
+    const validCats = new Set(['Clinical', 'Labs/Rad', 'Surgery', 'Guidelines', 'Law/Regional']);
+    const seen = new Set<string>();
+    for (const row of data) {
+      expect(Array.isArray(row)).toBe(true);
+      expect(row).toHaveLength(4);
+      const key = row[0].toLowerCase();
+      expect(seen.has(key)).toBe(false);
+      seen.add(key);
+      expect(validCats.has(row[2])).toBe(true);
+    }
+
+    for (const required of ['CLTI', 'FHH', 'CCCR', 'COHb', '4F-PCC', 'RIG', 'TED', 'TIF', 'PAIR', 'PBD', 'WLE', 'F(ab\')2', 'β-hCG', 'α-angle']) {
+      expect(seen.has(required.toLowerCase())).toBe(true);
+    }
+  });
+
+  it('locks down critical clinical proofread fixes', () => {
+    const waveA = readPublicJson<{ modules: { drills: { id: string; options: string[]; answerIndex: number }[] }[] }>('data/new/pack_new_atlas_wave_a.json');
+    const wpw = waveA.modules.flatMap((m) => m.drills).find((d) => d.id === 'spot-w2-wpw-afib');
+    expect(wpw).toBeDefined();
+    expect(wpw!.options[1].toLowerCase()).not.toContain('amiodarone');
+    expect(wpw!.options[wpw!.answerIndex].toLowerCase()).toContain('amiodarone');
+
+    const inst = readPublicJson<{ instruments: { id: string; vivaTrap: string }[] }>('data/new/instruments.json');
+    const trach = inst.instruments.find((i) => i.id === 'inst-tracheostomy');
+    expect(trach?.vivaTrap.toLowerCase()).toContain('laryngectomy');
+
+    const day1 = readPublicJson<{ skills: { id: string; gaugePill: string }[] }>('data/new/day1.json');
+    const fFoley = day1.skills.find((s) => s.id === 'd1-female-foley');
+    expect(fFoley?.gaugePill).toContain('20–24 Fr');
+
+    const pack3c = readPublicJson<{ modules: { drills: { id: string; answerIndex?: number }[] }[] }>('data/legacy/pack3c_pharma_med_crossovers.json');
+    const q12 = pack3c.modules.flatMap((m) => m.drills).find((d) => d.id === 'reg-6state-chronic-phrases-q12');
+    expect(q12?.answerIndex).toBe(0);
+  });
+});
