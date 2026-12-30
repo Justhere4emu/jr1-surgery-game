@@ -1,6 +1,8 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, Search, X } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
+
+const CATEGORIES = ['All', 'Clinical', 'Labs/Rad', 'Surgery', 'Guidelines', 'Law/Regional'] as const;
 
 export function LegendDrawer() {
   const open = useGameStore((s) => s.legendOpen);
@@ -8,70 +10,92 @@ export function LegendDrawer() {
   const setQuery = useGameStore((s) => s.setLegendQuery);
   const close = useGameStore((s) => s.closeLegend);
   const entries = useGameStore((s) => s.abbreviations);
+  const [cat, setCat] = useState<(typeof CATEGORIES)[number]>('All');
 
+  // Escape key & mobile Back button (popstate) close drawer cleanly
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close();
     };
+    const onPop = () => {
+      useGameStore.setState({ legendOpen: false });
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('popstate', onPop);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('popstate', onPop);
+    };
   }, [open, close]);
 
-  const grouped = useMemo(() => {
+  // Reset category filter when jumping to a specific abbreviation from a card
+  useEffect(() => {
+    if (open && query) setCat('All');
+  }, [open, query]);
+
+  const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const filtered = entries.filter(
-      (e) =>
-        !q ||
-        e.term.toLowerCase().includes(q) ||
-        e.full.toLowerCase().includes(q) ||
-        e.category.toLowerCase().includes(q) ||
-        (e.note || '').toLowerCase().includes(q)
-    );
-    const map = new Map<string, typeof filtered>();
-    for (const item of filtered) {
-      const list = map.get(item.category) || [];
-      list.push(item);
-      map.set(item.category, list);
-    }
-    return Array.from(map.entries());
-  }, [entries, query]);
+    return entries
+      .filter((e) => {
+        if (cat !== 'All' && e.category !== cat) return false;
+        if (!q) return true;
+        return (
+          e.term.toLowerCase().includes(q) ||
+          e.full.toLowerCase().includes(q) ||
+          e.category.toLowerCase().includes(q) ||
+          (e.note || '').toLowerCase().includes(q)
+        );
+      })
+      .sort((a, b) => a.term.localeCompare(b.term));
+  }, [entries, query, cat]);
 
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-[90] flex justify-end bg-black/60 backdrop-blur-xs" onClick={close}>
+    <div
+      className="fixed inset-0 z-[90] flex justify-end bg-black/60 backdrop-blur-xs"
+      onClick={close}
+    >
       <aside
         className="w-full max-w-md h-full card-surface flex flex-col border-l border-[var(--border)] pop-in"
         onClick={(e) => e.stopPropagation()}
+        role="dialog"
+        aria-label="Abbreviations and Full-Form Legend"
       >
+        {/* Header */}
         <div className="p-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <BookOpen className="w-5 h-5 text-[var(--accent)]" />
-            <div>
-              <h2 className="font-bold text-base leading-tight">Abbreviations Legend</h2>
-              <p className="text-xs text-[var(--text-muted)]">{entries.length} surgical &amp; JR1 short forms explained</p>
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-teal-500/15 border border-teal-500/35 flex items-center justify-center shrink-0">
+              <BookOpen className="w-4 h-4 text-teal-500 dark:text-teal-300" />
+            </div>
+            <div className="min-w-0">
+              <h2 className="font-bold text-base leading-tight truncate">Abbreviations &amp; Full-Form Legend</h2>
+              <p className="text-xs font-mono text-[var(--text-muted)]">
+                {filtered.length} / {entries.length} short forms shown
+              </p>
             </div>
           </div>
           <button
             type="button"
             onClick={close}
-            className="p-2 rounded-lg hover:bg-[var(--bg-subtle)]"
-            aria-label="Close legend"
+            className="p-2 rounded-lg hover:bg-[var(--bg-subtle)] shrink-0"
+            aria-label="Close abbreviations drawer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="p-3 border-b border-[var(--border)]">
+        {/* Search Input + Horizontal Category Chips */}
+        <div className="p-3 border-b border-[var(--border)] space-y-2.5">
           <div className="relative">
             <Search className="w-4 h-4 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search short form (e.g. ASBO, TG18, BNS, ICD, CVS)..."
-              className="w-full pl-9 pr-8 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]"
+              placeholder="Search code, full form, category, or note..."
+              className="w-full pl-9 pr-8 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-sm focus:outline-none focus:ring-2 focus:ring-teal-400"
               autoFocus
             />
             {query && (
@@ -79,42 +103,61 @@ export function LegendDrawer() {
                 type="button"
                 onClick={() => setQuery('')}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text)]"
+                aria-label="Clear search"
               >
                 <X className="w-4 h-4" />
               </button>
             )}
           </div>
+
+          <div className="flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+            {CATEGORIES.map((c) => {
+              const active = cat === c;
+              return (
+                <button
+                  key={c}
+                  type="button"
+                  onClick={() => setCat(c)}
+                  className={`px-3 py-1 rounded-full text-xs font-bold border whitespace-nowrap shrink-0 transition-all ${
+                    active
+                      ? 'bg-teal-500 text-slate-950 border-teal-500 shadow-sm'
+                      : 'bg-[var(--bg-subtle)] border-[var(--border)] text-[var(--text-muted)] hover:border-teal-400/60'
+                  }`}
+                >
+                  {c}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-3 space-y-4">
-          {grouped.length === 0 ? (
-            <div className="text-sm text-[var(--text-muted)] text-center py-8">
-              No short forms matching &ldquo;{query}&rdquo;.
+        {/* Alphabetical Rows (100% XSS-safe React text rendering) */}
+        <div className="flex-1 overflow-y-auto p-3 space-y-1.5">
+          {filtered.length === 0 ? (
+            <div className="text-sm text-[var(--text-muted)] text-center py-10">
+              No short forms matching &ldquo;{query}&rdquo;
+              {cat !== 'All' ? ` in ${cat}` : ''}.
             </div>
           ) : (
-            grouped.map(([category, items]) => (
-              <div key={category}>
-                <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--accent)] mb-1.5 px-1">
-                  {category} ({items.length})
+            filtered.map((item) => (
+              <div
+                key={item.term}
+                className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)]"
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-baseline gap-2 min-w-0">
+                    <span className="font-mono font-extrabold text-xs px-2 py-0.5 rounded-md bg-teal-500/15 text-teal-700 dark:text-teal-300 border border-teal-500/30 shrink-0">
+                      {item.term}
+                    </span>
+                    <span className="text-sm font-bold leading-snug break-words">{item.full}</span>
+                  </div>
+                  <span className="text-[10px] font-semibold text-[var(--text-muted)] shrink-0 mt-0.5">
+                    {item.category}
+                  </span>
                 </div>
-                <div className="space-y-1.5">
-                  {items.map((item) => (
-                    <div
-                      key={`${category}-${item.term}`}
-                      className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)]"
-                    >
-                      <div className="flex items-baseline gap-2">
-                        <span className="font-mono font-extrabold text-xs px-1.5 py-0.5 rounded bg-[var(--accent-soft)] text-[var(--accent)] shrink-0">
-                          {item.term}
-                        </span>
-                        <span className="text-sm font-semibold leading-snug">{item.full}</span>
-                      </div>
-                      {item.note && (
-                        <p className="text-xs text-[var(--text-muted)] mt-1 leading-snug">{item.note}</p>
-                      )}
-                    </div>
-                  ))}
-                </div>
+                {item.note && (
+                  <p className="text-xs text-[var(--text-muted)] mt-1 leading-snug">{item.note}</p>
+                )}
               </div>
             ))
           )}

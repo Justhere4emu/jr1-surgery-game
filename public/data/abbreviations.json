@@ -1,129 +1,3104 @@
-{
-  "version": "1.0.0",
-  "entries": [
-    { "term": "ABG", "full": "Arterial Blood Gas", "category": "Critical Care & Resus", "note": "Measures pH, PaCO2, PaO2, HCO3-, lactate, and electrolytes." },
-    { "term": "ACG", "full": "American College of Gastroenterology", "category": "Guidelines & Scores", "note": "Source of the 2024 Acute Pancreatitis guideline." },
-    { "term": "AG", "full": "Anion Gap", "category": "Critical Care & Resus", "note": "Na - (Cl + HCO3); normal ~8–12 mEq/L (albumin-corrected)." },
-    { "term": "AIR", "full": "Appendicitis Inflammatory Response Score", "category": "Guidelines & Scores", "note": "Clinical-lab score for acute appendicitis stratification." },
-    { "term": "AKI", "full": "Acute Kidney Injury", "category": "Critical Care & Resus" },
-    { "term": "ALI", "full": "Acute Limb Ischemia", "category": "Vascular & Trauma", "note": "6 Ps; staged with Rutherford I, IIa, IIb, III." },
-    { "term": "ARDS", "full": "Acute Respiratory Distress Syndrome", "category": "Critical Care & Resus", "note": "Global Definition 2024 includes HFNO/SpO2:FiO2." },
-    { "term": "ASA", "full": "American Society of Anesthesiologists (Physical Status Classification)", "category": "Peri-Op & OT", "note": "Classes I–VI + E for emergency." },
-    { "term": "ASBO", "full": "Adhesive Small Bowel Obstruction", "category": "GI & General Surgery", "note": "WSES Bologna guideline; WSC trial if no strangulation." },
-    { "term": "ATLS", "full": "Advanced Trauma Life Support", "category": "Vascular & Trauma", "note": "11e emphasizes xABCDE primary survey." },
-    { "term": "AVF", "full": "Arteriovenous Fistula", "category": "Vascular & Trauma", "note": "Never take BP or insert IV on a dialysis fistula limb." },
-    { "term": "AXR", "full": "Abdominal X-Ray (Radiograph)", "category": "Imaging & Diagnostics" },
-    { "term": "BCS", "full": "Breast-Conserving Surgery", "category": "Breast & Endocrine", "note": "Lumpectomy/WLE + adjuvant whole-breast radiotherapy." },
-    { "term": "BI-RADS", "full": "Breast Imaging Reporting and Data System", "category": "Breast & Endocrine", "note": "Categories 0–6 guiding biopsy vs surveillance." },
-    { "term": "BMW", "full": "Biomedical Waste", "category": "Ward Safety & Law", "note": "Color-coded bins: Yellow, Red, White (sharps), Blue (glass)." },
-    { "term": "BNS", "full": "Bharatiya Nyaya Sanhita (2023)", "category": "Ward Safety & Law", "note": "Replaced IPC in India effective July 2024." },
-    { "term": "BNSS", "full": "Bharatiya Nagarik Suraksha Sanhita (2023)", "category": "Ward Safety & Law", "note": "Replaced CrPC in India effective July 2024." },
-    { "term": "BPH", "full": "Benign Prostatic Hyperplasia", "category": "Urology & Peds" },
-    { "term": "BSA", "full": "Bharatiya Sakshya Adhiniyam (2023)", "category": "Ward Safety & Law", "note": "Replaced Indian Evidence Act." },
-    { "term": "BTF", "full": "Brain Trauma Foundation", "category": "Guidelines & Scores", "note": "4th edition severe TBI guideline (ICP >22 mmHg)." },
-    { "term": "CBD", "full": "Common Bile Duct", "category": "GI & General Surgery" },
-    { "term": "CEAP", "full": "Clinical, Etiological, Anatomical, Pathophysiological", "category": "Vascular & Trauma", "note": "Standard classification for chronic venous disease (C0–C6)." },
-    { "term": "CECT", "full": "Contrast-Enhanced Computed Tomography", "category": "Imaging & Diagnostics" },
-    { "term": "CRC", "full": "Colorectal Cancer", "category": "GI & General Surgery" },
-    { "term": "CRM", "full": "Circumferential Resection Margin", "category": "GI & General Surgery", "note": "Key prognostic factor in rectal cancer TME; ≤1 mm is positive." },
-    { "term": "CTPA", "full": "Computed Tomography Pulmonary Angiography", "category": "Imaging & Diagnostics", "note": "Gold standard for suspected PE in hemodynamically stable patients." },
-    { "term": "CVI", "full": "Chronic Venous Insufficiency", "category": "Vascular & Trauma" },
-    { "term": "CVS", "full": "Critical View of Safety", "category": "Peri-Op & OT", "note": "Strasberg's 3 criteria before clipping in laparoscopic cholecystectomy." },
-    { "term": "CXR", "full": "Chest X-Ray (Radiograph)", "category": "Imaging & Diagnostics" },
-    { "term": "D2", "full": "D2 Lymphadenectomy", "category": "GI & General Surgery", "note": "Standard nodal dissection for curable gastric adenocarcinoma." },
-    { "term": "DPL", "full": "Diagnostic Peritoneal Lavage", "category": "Vascular & Trauma" },
-    { "term": "DVT", "full": "Deep Vein Thrombosis", "category": "Vascular & Trauma" },
-    { "term": "EBM", "full": "Evidence-Based Medicine", "category": "Ward Safety & Law" },
-    { "term": "EBSLN", "full": "External Branch of Superior Laryngeal Nerve", "category": "Breast & Endocrine", "note": "Innervates cricothyroid; injury causes loss of high-pitch voice." },
-    { "term": "ECG", "full": "Electrocardiogram", "category": "Imaging & Diagnostics" },
-    { "term": "EDH", "full": "Epidural (Extradural) Hematoma", "category": "Vascular & Trauma", "note": "Biconvex/lentiform on NCCT; middle meningeal artery; does not cross sutures." },
-    { "term": "eFAST", "full": "Extended Focused Assessment with Sonography for Trauma", "category": "Imaging & Diagnostics", "note": "Adds thoracic views for pneumothorax/hemothorax to FAST." },
-    { "term": "EHS", "full": "European Hernia Society", "category": "Guidelines & Scores", "note": "Standard groin hernia classification (L/M/F, 1–3)." },
-    { "term": "ENT", "full": "Ear, Nose & Throat (Otorhinolaryngology)", "category": "Specialties" },
-    { "term": "ER", "full": "Emergency Room / Estrogen Receptor", "category": "General & Oncology", "note": "Context-dependent: casualty department or breast receptor status." },
-    { "term": "ERAS", "full": "Enhanced Recovery After Surgery", "category": "Peri-Op & OT" },
-    { "term": "ERCP", "full": "Endoscopic Retrograde Cholangiopancreatography", "category": "GI & General Surgery" },
-    { "term": "ESVS", "full": "European Society for Vascular Surgery", "category": "Guidelines & Scores" },
-    { "term": "EUS", "full": "Endoscopic Ultrasound", "category": "Imaging & Diagnostics", "note": "Best for T/N staging of esophageal and rectal tumors." },
-    { "term": "FAST", "full": "Focused Assessment with Sonography for Trauma", "category": "Imaging & Diagnostics", "note": "4 views: Morison's pouch, splenorenal, pelvis, pericardial." },
-    { "term": "FCR", "full": "Flexor Carpi Radialis", "category": "Anatomy & Procedures", "note": "Radial artery lies just lateral to the FCR tendon." },
-    { "term": "FMT", "full": "Forensic Medicine & Toxicology", "category": "Ward Safety & Law" },
-    { "term": "FNAC", "full": "Fine-Needle Aspiration Cytology", "category": "Breast & Endocrine", "note": "Used in thyroid (Bethesda); core needle biopsy preferred in breast cancer." },
-    { "term": "GBC", "full": "Gallbladder Carcinoma", "category": "GI & General Surgery", "note": "High incidence in Gangetic belt & Assam." },
-    { "term": "GCS", "full": "Glasgow Coma Scale", "category": "Vascular & Trauma", "note": "E4 V5 M6 = 15 max, 3 min. GCS ≤8 → consider intubation." },
-    { "term": "GERD", "full": "Gastroesophageal Reflux Disease", "category": "GI & General Surgery" },
-    { "term": "GI", "full": "Gastrointestinal", "category": "GI & General Surgery" },
-    { "term": "GLP-1", "full": "Glucagon-Like Peptide-1 Receptor Agonist", "category": "Peri-Op & OT", "note": "Delays gastric emptying; peri-op aspiration risk." },
-    { "term": "GOO", "full": "Gastric Outlet Obstruction", "category": "GI & General Surgery", "note": "Classic hypochloremic, hypokalemic metabolic alkalosis + paradoxical aciduria." },
-    { "term": "HER2", "full": "Human Epidermal Growth Factor Receptor 2", "category": "Breast & Endocrine" },
-    { "term": "HPB", "full": "Hepatopancreatobiliary", "category": "GI & General Surgery" },
-    { "term": "HPS", "full": "Hypertrophic Pyloric Stenosis", "category": "Urology & Peds" },
-    { "term": "HR", "full": "Heart Rate", "category": "Critical Care & Resus" },
-    { "term": "I&D", "full": "Incision and Drainage", "category": "Anatomy & Procedures" },
-    { "term": "IBD", "full": "Inflammatory Bowel Disease", "category": "GI & General Surgery" },
-    { "term": "ICD", "full": "Intercostal Drain (Chest Tube / Tube Thoracostomy)", "category": "Anatomy & Procedures", "note": "Placed in the Triangle of Safety (4th/5th ICS, mid-axillary line)." },
-    { "term": "ICP", "full": "Intracranial Pressure", "category": "Vascular & Trauma", "note": "BTF threshold for treatment: >22 mmHg." },
-    { "term": "ICS", "full": "Intercostal Space", "category": "Anatomy & Procedures" },
-    { "term": "ICU", "full": "Intensive Care Unit", "category": "Critical Care & Resus" },
-    { "term": "IPAA", "full": "Ileal Pouch–Anal Anastomosis", "category": "GI & General Surgery" },
-    { "term": "ISBAR", "full": "Identify, Situation, Background, Assessment, Recommendation", "category": "Ward Safety & Law", "note": "Standard structured clinical handover & escalation tool." },
-    { "term": "IV", "full": "Intravenous", "category": "Critical Care & Resus" },
-    { "term": "JE", "full": "Japanese Encephalitis", "category": "Specialties" },
-    { "term": "JR1", "full": "Junior Resident 1 (First-Year Postgraduate Trainee)", "category": "Ward Safety & Law" },
-    { "term": "LFT", "full": "Liver Function Test", "category": "Imaging & Diagnostics" },
-    { "term": "MCCD", "full": "Medical Certification of Cause of Death", "category": "Ward Safety & Law", "note": "Form 4 (institutional) / Form 4A (non-institutional) under RBD Act." },
-    { "term": "MDT", "full": "Multidisciplinary Team", "category": "General & Oncology" },
-    { "term": "MLC", "full": "Medico-Legal Case", "category": "Ward Safety & Law" },
-    { "term": "MRCP", "full": "Magnetic Resonance Cholangiopancreatography", "category": "Imaging & Diagnostics" },
-    { "term": "MRM", "full": "Modified Radical Mastectomy", "category": "Breast & Endocrine", "note": "Removes breast + nipple-areola + level I–II axillary nodes; spares pectoralis major." },
-    { "term": "NCCT", "full": "Non-Contrast Computed Tomography", "category": "Imaging & Diagnostics" },
-    { "term": "NG", "full": "Nasogastric (Ryle's) Tube", "category": "Anatomy & Procedures" },
-    { "term": "NMBA", "full": "Neuromuscular Blocking Agent", "category": "Peri-Op & OT" },
-    { "term": "NMSC", "full": "Non-Melanoma Skin Cancer", "category": "Specialties" },
-    { "term": "NPO", "full": "Nil Per Os (Nothing by Mouth)", "category": "Peri-Op & OT" },
-    { "term": "OBG", "full": "Obstetrics and Gynaecology", "category": "Specialties" },
-    { "term": "OSCE", "full": "Objective Structured Clinical Examination", "category": "General & Oncology" },
-    { "term": "OT", "full": "Operating Theatre", "category": "Peri-Op & OT" },
-    { "term": "PAD", "full": "Peripheral Arterial Disease", "category": "Vascular & Trauma" },
-    { "term": "PE", "full": "Pulmonary Embolism", "category": "Critical Care & Resus" },
-    { "term": "PEP", "full": "Post-Exposure Prophylaxis", "category": "Ward Safety & Law", "note": "Start HIV PEP ideally within 2 hours (max 72 hours)." },
-    { "term": "PIV", "full": "Peripheral Intravenous (Cannula)", "category": "Anatomy & Procedures", "note": "Short, wide bore gives highest Poiseuille flow (16G Grey > 18G Green)." },
-    { "term": "PPU", "full": "Perforated Peptic Ulcer", "category": "GI & General Surgery", "note": "Boey score predicts peri-op mortality (0–3)." },
-    { "term": "PR", "full": "Per Rectum / Progesterone Receptor", "category": "General & Oncology" },
-    { "term": "PTH", "full": "Parathyroid Hormone", "category": "Breast & Endocrine" },
-    { "term": "PUD", "full": "Peptic Ulcer Disease", "category": "GI & General Surgery" },
-    { "term": "RCRI", "full": "Revised Cardiac Risk Index", "category": "Peri-Op & OT" },
-    { "term": "RFT", "full": "Renal Function Test", "category": "Imaging & Diagnostics" },
-    { "term": "RLN", "full": "Recurrent Laryngeal Nerve", "category": "Breast & Endocrine", "note": "Runs in tracheoesophageal groove; bilateral injury → airway obstruction." },
-    { "term": "RSI", "full": "Rapid Sequence Intubation", "category": "Peri-Op & OT" },
-    { "term": "RTA", "full": "Road Traffic Accident", "category": "Vascular & Trauma" },
-    { "term": "SBO", "full": "Small Bowel Obstruction", "category": "GI & General Surgery" },
-    { "term": "SCD", "full": "Sickle Cell Disease", "category": "Specialties" },
-    { "term": "SDH", "full": "Subdural Hematoma", "category": "Vascular & Trauma", "note": "Crescentic, crosses sutures (not falx/tentorium); bridging veins." },
-    { "term": "SGLT2i", "full": "Sodium-Glucose Cotransporter-2 Inhibitor", "category": "Peri-Op & OT", "note": "Hold 3–4 days pre-op to prevent euglycemic DKA." },
-    { "term": "SJS", "full": "Stevens-Johnson Syndrome", "category": "Specialties", "note": "<10% BSA epidermal detachment; TEN is >30%." },
-    { "term": "SLNB", "full": "Sentinel Lymph Node Biopsy", "category": "Breast & Endocrine" },
-    { "term": "SOAP", "full": "Subjective, Objective, Assessment, Plan", "category": "Ward Safety & Law" },
-    { "term": "SpO2", "full": "Peripheral Capillary Oxygen Saturation", "category": "Critical Care & Resus" },
-    { "term": "SSC", "full": "Surviving Sepsis Campaign", "category": "Guidelines & Scores" },
-    { "term": "SSI", "full": "Surgical Site Infection", "category": "Peri-Op & OT" },
-    { "term": "TAPP", "full": "Transabdominal Preperitoneal (Hernia Repair)", "category": "GI & General Surgery" },
-    { "term": "TBI", "full": "Traumatic Brain Injury", "category": "Vascular & Trauma" },
-    { "term": "TBSA", "full": "Total Body Surface Area", "category": "Vascular & Trauma", "note": "Adult burns estimated by Wallace Rule of Nines." },
-    { "term": "TBSRTC", "full": "The Bethesda System for Reporting Thyroid Cytopathology", "category": "Breast & Endocrine", "note": "3rd Edition (2023): Categories I–VI." },
-    { "term": "TEN", "full": "Toxic Epidermal Necrolysis", "category": "Specialties" },
-    { "term": "TEP", "full": "Totally Extraperitoneal (Hernia Repair)", "category": "GI & General Surgery" },
-    { "term": "TG18", "full": "Tokyo Guidelines 2018", "category": "Guidelines & Scores", "note": "Severity grading (I–III) for acute cholecystitis & cholangitis." },
-    { "term": "TME", "full": "Total Mesorectal Excision", "category": "GI & General Surgery", "note": "Sharp dissection in Heald's 'holy plane' for rectal cancer." },
-    { "term": "TNM", "full": "Tumor, Node, Metastasis (Cancer Staging)", "category": "General & Oncology" },
-    { "term": "TPN", "full": "Total Parenteral Nutrition", "category": "Critical Care & Resus" },
-    { "term": "TWIST", "full": "Testicular Workup for Ischemia and Suspected Torsion", "category": "Urology & Peds" },
-    { "term": "UGIB", "full": "Upper Gastrointestinal Bleeding", "category": "GI & General Surgery" },
-    { "term": "USG", "full": "Ultrasonography / Ultrasound", "category": "Imaging & Diagnostics" },
-    { "term": "UWS", "full": "Underwater Seal (Chest Drainage System)", "category": "Anatomy & Procedures" },
-    { "term": "WLE", "full": "Wide Local Excision", "category": "General & Oncology" },
-    { "term": "WSC", "full": "Water-Soluble Contrast (Gastrografin)", "category": "GI & General Surgery", "note": "Diagnostic & therapeutic in uncomplicated ASBO." },
-    { "term": "WSES", "full": "World Society of Emergency Surgery", "category": "Guidelines & Scores" },
-    { "term": "xABCDE", "full": "Exsanguinating hemorrhage, Airway, Breathing, Circulation, Disability, Exposure", "category": "Vascular & Trauma", "note": "ATLS 11e prioritizes catastrophic external bleed control first." }
+[
+  [
+    "20WBCT",
+    "20-Minute Whole Blood Clotting Test",
+    "Labs/Rad",
+    "Clean, dry glass tube — viper coagulopathy screen"
+  ],
+  [
+    "AAA",
+    "Abdominal Aortic Aneurysm",
+    "Clinical",
+    "Repair threshold ≥5.5 cm men / ≥5.0 cm women"
+  ],
+  [
+    "AABB",
+    "Association for the Advancement of Blood & Biotherapies",
+    "Guidelines",
+    ""
+  ],
+  [
+    "AACG",
+    "Acute Angle-Closure Glaucoma",
+    "Clinical",
+    "Ophthalmology emergency"
+  ],
+  [
+    "AAO-HNS",
+    "American Academy of Otolaryngology–Head & Neck Surgery",
+    "Guidelines",
+    "Epistaxis"
+  ],
+  [
+    "AB",
+    "Blood Group AB",
+    "Labs/Rad",
+    "Universal plasma — no anti-A / anti-B"
+  ],
+  [
+    "ABA",
+    "American Burn Association",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ABCDE",
+    "Airway, Breathing, Circulation, Disability, Exposure",
+    "Clinical",
+    "Primary survey; ATLS 11e adds x"
+  ],
+  [
+    "ABG",
+    "Arterial Blood Gas",
+    "Labs/Rad",
+    "Radial draw in dry heparinized syringe"
+  ],
+  [
+    "ABHR",
+    "Alcohol-Based Hand Rub",
+    "Surgery",
+    "WHO 5 Moments hand hygiene"
+  ],
+  [
+    "ABLS",
+    "Advanced Burn Life Support",
+    "Guidelines",
+    "ABA"
+  ],
+  [
+    "ABO",
+    "ABO Blood Group System",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "ABPI",
+    "Ankle-Brachial Pressure Index",
+    "Labs/Rad",
+    "Arterial vs venous ulcer cutoff"
+  ],
+  [
+    "ACC",
+    "American College of Cardiology",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ACG",
+    "American College of Gastroenterology",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ACOG",
+    "American College of Obstetricians & Gynecologists",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ACR",
+    "American College of Radiology",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ACR-NKF",
+    "American College of Radiology / National Kidney Foundation",
+    "Guidelines",
+    "Contrast safety"
+  ],
+  [
+    "ACS",
+    "Acute Compartment Syndrome",
+    "Clinical",
+    "Surgical emergency — do not wait for pulselessness"
+  ],
+  [
+    "ACTH",
+    "Adrenocorticotropic Hormone",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "ADH",
+    "Antidiuretic Hormone",
+    "Clinical",
+    "Vasopressin"
+  ],
+  [
+    "AES",
+    "Acute Encephalitis Syndrome",
+    "Clinical",
+    "Chamki Bukhar — Bihar/UP pediatric alert"
+  ],
+  [
+    "AF",
+    "Atrial Fibrillation",
+    "Clinical",
+    ""
+  ],
+  [
+    "AFB",
+    "Acid-Fast Bacilli",
+    "Labs/Rad",
+    "TB microscopy"
+  ],
+  [
+    "AFE",
+    "Amniotic Fluid Embolism",
+    "Clinical",
+    "OBG emergency"
+  ],
+  [
+    "AFP",
+    "Alpha-Fetoprotein",
+    "Labs/Rad",
+    "HCC / yolk sac tumor marker"
+  ],
+  [
+    "AG",
+    "Anion Gap (Na − (Cl + HCO3))",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "AHRQ",
+    "Agency for Healthcare Research and Quality",
+    "Guidelines",
+    "SBAR tool"
+  ],
+  [
+    "AHTR",
+    "Acute Hemolytic Transfusion Reaction",
+    "Clinical",
+    "ABO incompatibility emergency"
+  ],
+  [
+    "AIIMS",
+    "All India Institute of Medical Sciences",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "AIR",
+    "Appendicitis Inflammatory Response Score",
+    "Guidelines",
+    ""
+  ],
+  [
+    "AJRCCM",
+    "American Journal of Respiratory and Critical Care Medicine",
+    "Guidelines",
+    ""
+  ],
+  [
+    "AKI",
+    "Acute Kidney Injury",
+    "Clinical",
+    "Staged by KDIGO criteria"
+  ],
+  [
+    "ALI",
+    "Acute Limb Ischemia",
+    "Clinical",
+    "6 Ps; staged by Rutherford I–III"
+  ],
+  [
+    "ALP",
+    "Alkaline Phosphatase",
+    "Labs/Rad",
+    "Cholestatic LFT marker"
+  ],
+  [
+    "ALT",
+    "Alanine Aminotransferase",
+    "Labs/Rad",
+    "Hepatocellular LFT marker"
+  ],
+  [
+    "ANP",
+    "Atrial Natriuretic Peptide",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "anti-HBs",
+    "Antibody to Hepatitis B Surface Antigen",
+    "Labs/Rad",
+    "Confirms HBV immunity, ≥10 mIU/mL"
+  ],
+  [
+    "anti-HCV",
+    "Antibody to Hepatitis C Virus",
+    "Labs/Rad",
+    "HCV screening test"
+  ],
+  [
+    "AP",
+    "Anteroposterior",
+    "Labs/Rad",
+    "X-ray projection"
+  ],
+  [
+    "aPTT",
+    "Activated Partial Thromboplastin Time",
+    "Labs/Rad",
+    "Intrinsic pathway / UFH monitoring"
+  ],
+  [
+    "ARDS",
+    "Acute Respiratory Distress Syndrome",
+    "Clinical",
+    "Non-cardiogenic bilateral pulmonary infiltrates"
+  ],
+  [
+    "ARR",
+    "Absolute Risk Reduction",
+    "Guidelines",
+    "NNT = 1 / ARR"
+  ],
+  [
+    "AS",
+    "Assam",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "ASA",
+    "American Society of Anesthesiologists",
+    "Guidelines",
+    "Physical status class I–VI"
+  ],
+  [
+    "ASBO",
+    "Adhesive Small Bowel Obstruction",
+    "Clinical",
+    "WSC protocol when stable"
+  ],
+  [
+    "ASHP",
+    "American Society of Health-System Pharmacists",
+    "Guidelines",
+    "Surgical antibiotic prophylaxis"
+  ],
+  [
+    "ASPEN",
+    "American Society for Parenteral and Enteral Nutrition",
+    "Guidelines",
+    "Refeeding syndrome"
+  ],
+  [
+    "AST",
+    "Aspartate Aminotransferase",
+    "Labs/Rad",
+    "Hepatocellular LFT marker"
+  ],
+  [
+    "ASV",
+    "Anti-Snake Venom",
+    "Surgery",
+    ""
+  ],
+  [
+    "ATLS",
+    "Advanced Trauma Life Support",
+    "Guidelines",
+    "11th Ed., 2025"
+  ],
+  [
+    "ATN",
+    "Acute Tubular Necrosis",
+    "Clinical",
+    ""
+  ],
+  [
+    "ATS",
+    "American Thoracic Society",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ATT",
+    "Anti-Tetanus Toxoid",
+    "Surgery",
+    "Also Anti-Tubercular Therapy in TB context"
+  ],
+  [
+    "AUD",
+    "Alcohol Use Disorder",
+    "Clinical",
+    ""
+  ],
+  [
+    "AUS",
+    "Atypia of Undetermined Significance",
+    "Guidelines",
+    "Bethesda 2023 Category III"
+  ],
+  [
+    "AV",
+    "Arteriovenous / Atrioventricular",
+    "Clinical",
+    "e.g. AV fistula or AV block"
+  ],
+  [
+    "AVF",
+    "Arteriovenous Fistula",
+    "Surgery",
+    "Never take BP or insert IV on a dialysis fistula limb"
+  ],
+  [
+    "AVN",
+    "Avascular Necrosis",
+    "Clinical",
+    ""
+  ],
+  [
+    "AVPU",
+    "Alert, Verbal, Pain, Unresponsive",
+    "Clinical",
+    "Rapid consciousness check"
+  ],
+  [
+    "AXR",
+    "Abdominal X-Ray",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "B1",
+    "Vitamin B1",
+    "Surgery",
+    "Thiamine; give BEFORE glucose in alcohol withdrawal / Wernicke risk"
+  ],
+  [
+    "B12",
+    "Vitamin B12",
+    "Surgery",
+    "Cobalamin"
+  ],
+  [
+    "BCC",
+    "Basal Cell Carcinoma",
+    "Clinical",
+    ""
+  ],
+  [
+    "BCS",
+    "Breast-Conserving Surgery",
+    "Surgery",
+    "Negative margin = 'no ink on tumor'; requires adjuvant RT"
+  ],
+  [
+    "BG",
+    "Blood Glucose / Blood Group",
+    "Labs/Rad",
+    "Context-dependent"
+  ],
+  [
+    "Bi-AV",
+    "Bivalent Antivenom",
+    "Surgery",
+    "IASST Guwahati NE pit viper antivenom — preclinical research"
+  ],
+  [
+    "BI-RADS",
+    "Breast Imaging Reporting and Data System",
+    "Labs/Rad",
+    "Categories 0–6 guiding biopsy vs surveillance"
+  ],
+  [
+    "BID",
+    "Twice Daily",
+    "Surgery",
+    "bis in die"
+  ],
+  [
+    "BISAP",
+    "Bedside Index for Severity in Acute Pancreatitis",
+    "Guidelines",
+    ""
+  ],
+  [
+    "BMI",
+    "Body Mass Index",
+    "Clinical",
+    "kg/m²"
+  ],
+  [
+    "BMW",
+    "Biomedical Waste",
+    "Law/Regional",
+    "Color-coded segregation rules"
+  ],
+  [
+    "BNP",
+    "B-Type Natriuretic Peptide",
+    "Labs/Rad",
+    "Heart failure / TACO biomarker"
+  ],
+  [
+    "BNS",
+    "Bharatiya Nyaya Sanhita",
+    "Law/Regional",
+    "2023; replaces IPC — e.g. BNS Sec 30 = IPC Sec 92"
+  ],
+  [
+    "BNSS",
+    "Bharatiya Nagarik Suraksha Sanhita",
+    "Law/Regional",
+    "2023; replaces CrPC"
+  ],
+  [
+    "BP",
+    "Blood Pressure",
+    "Clinical",
+    ""
+  ],
+  [
+    "BPH",
+    "Benign Prostatic Hyperplasia",
+    "Clinical",
+    ""
+  ],
+  [
+    "BR",
+    "Bihar",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "BSA",
+    "Bharatiya Sakshya Adhiniyam (2023; replaces IEA — e.g. BSA Sec 26(a) = IEA Sec 32(1))",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "BTF",
+    "Brain Trauma Foundation",
+    "Guidelines",
+    "4th Ed. severe TBI"
+  ],
+  [
+    "BTS",
+    "British Thoracic Society",
+    "Guidelines",
+    "2023 pleural disease / ICD"
+  ],
+  [
+    "BUN",
+    "Blood Urea Nitrogen",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "BWPS",
+    "Burch-Wartofsky Point Scale",
+    "Guidelines",
+    "Thyroid storm"
+  ],
+  [
+    "C. diff",
+    "Clostridioides difficile",
+    "Clinical",
+    "Antibiotic-associated colitis"
+  ],
+  [
+    "C46-A2",
+    "CLSI C46-A2 Blood Gas Pre-analytical Standard",
+    "Guidelines",
+    ""
+  ],
+  [
+    "CA-125",
+    "Cancer Antigen 125",
+    "Labs/Rad",
+    "Ovarian epithelial tumor marker"
+  ],
+  [
+    "CAM",
+    "Confusion Assessment Method",
+    "Clinical",
+    "Post-op delirium screening tool"
+  ],
+  [
+    "CAT",
+    "Combat Application Tourniquet",
+    "Surgery",
+    "Apply 5–8 cm proximal to arterial bleed; record time"
+  ],
+  [
+    "CBC",
+    "Complete Blood Count",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "CBD",
+    "Common Bile Duct",
+    "Surgery",
+    ""
+  ],
+  [
+    "CBMWTF",
+    "Common Bio-Medical Waste Treatment Facility",
+    "Law/Regional",
+    "India BMW disposal"
+  ],
+  [
+    "CBNAAT",
+    "Cartridge-Based Nucleic Acid Amplification Test",
+    "Labs/Rad",
+    "GeneXpert; rapid TB + rifampicin resistance"
+  ],
+  [
+    "CCY",
+    "Cholecystectomy",
+    "Surgery",
+    ""
+  ],
+  [
+    "CDC",
+    "Centers for Disease Control & Prevention",
+    "Guidelines",
+    ""
+  ],
+  [
+    "CDT",
+    "Catheter-Directed Thrombolysis",
+    "Surgery",
+    "Rutherford I/IIa ALI"
+  ],
+  [
+    "CEA",
+    "Carcinoembryonic Antigen",
+    "Labs/Rad",
+    "Colorectal cancer marker"
+  ],
+  [
+    "CEAP",
+    "Clinical, Etiological, Anatomical, Pathophysiological",
+    "Guidelines",
+    "Chronic venous disease grading (C0–C6)"
+  ],
+  [
+    "CECT",
+    "Contrast-Enhanced Computed Tomography",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "CER",
+    "Control Event Rate",
+    "Guidelines",
+    "EBM / NNT"
+  ],
+  [
+    "CFT",
+    "Capillary Fill Time / Complement Fixation Test",
+    "Clinical",
+    "Context-dependent"
+  ],
+  [
+    "CG",
+    "Chhattisgarh",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "CHD",
+    "Common Hepatic Duct / Coronary Heart Disease",
+    "Surgery",
+    "Context-dependent"
+  ],
+  [
+    "CHF",
+    "Congestive Heart Failure",
+    "Clinical",
+    ""
+  ],
+  [
+    "CICO",
+    "Can't Intubate, Can't Oxygenate",
+    "Clinical",
+    "Emergency front-of-neck airway / cricothyroidotomy"
+  ],
+  [
+    "CIWA",
+    "Clinical Institute Withdrawal Assessment",
+    "Guidelines",
+    "for Alcohol"
+  ],
+  [
+    "CK",
+    "Creatine Kinase",
+    "Labs/Rad",
+    "also CPK; rhabdomyolysis / muscle necrosis marker"
+  ],
+  [
+    "CKD",
+    "Chronic Kidney Disease",
+    "Clinical",
+    "Adjust renally cleared drug doses"
+  ],
+  [
+    "CLSI",
+    "Clinical & Laboratory Standards Institute",
+    "Guidelines",
+    "C46-A2 rules"
+  ],
+  [
+    "CNB",
+    "Core Needle Biopsy",
+    "Surgery",
+    "Preferred over FNAC for solid breast masses"
+  ],
+  [
+    "CNS",
+    "Central Nervous System",
+    "Clinical",
+    ""
+  ],
+  [
+    "CO2",
+    "Carbon Dioxide",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "COPD",
+    "Chronic Obstructive Pulmonary Disease",
+    "Clinical",
+    ""
+  ],
+  [
+    "CPAP",
+    "Continuous Positive Airway Pressure",
+    "Surgery",
+    ""
+  ],
+  [
+    "CPCB",
+    "Central Pollution Control Board",
+    "Law/Regional",
+    "India BMW rules oversight"
+  ],
+  [
+    "CPK",
+    "Creatine Phosphokinase",
+    "Labs/Rad",
+    "same as CK"
+  ],
+  [
+    "CPP",
+    "Cerebral Perfusion Pressure",
+    "Clinical",
+    "MAP − ICP; BTF target 60–70 mmHg"
+  ],
+  [
+    "CPR",
+    "Cardiopulmonary Resuscitation",
+    "Clinical",
+    ""
+  ],
+  [
+    "CRC",
+    "Colorectal Cancer",
+    "Clinical",
+    "Harvest ≥12 lymph nodes for accurate N staging"
+  ],
+  [
+    "CRM",
+    "Circumferential Resection Margin",
+    "Labs/Rad",
+    "Rectal cancer TME prognostic margin (≤1 mm = positive)"
+  ],
+  [
+    "CRP",
+    "C-Reactive Protein",
+    "Labs/Rad",
+    "Inflammatory marker"
+  ],
+  [
+    "CrPC",
+    "Code of Criminal Procedure",
+    "Law/Regional",
+    "legacy; replaced by BNSS 2023"
+  ],
+  [
+    "Cryo",
+    "Cryoprecipitate",
+    "Surgery",
+    "Fibrinogen-rich blood product"
+  ],
+  [
+    "CSF",
+    "Cerebrospinal Fluid",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "CSSD",
+    "Central Sterile Supply Department",
+    "Surgery",
+    "Hospital sterilization / Spaulding"
+  ],
+  [
+    "CT",
+    "Computed Tomography",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "CTA",
+    "CT Angiography",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "CTG",
+    "Cardiotocography",
+    "Labs/Rad",
+    "Fetal monitoring in pregnancy trauma"
+  ],
+  [
+    "CTPA",
+    "CT Pulmonary Angiography",
+    "Labs/Rad",
+    "Gold standard for suspected PE"
+  ],
+  [
+    "CVC",
+    "Central Venous Catheter",
+    "Surgery",
+    ""
+  ],
+  [
+    "CVD",
+    "Cardiovascular Disease",
+    "Clinical",
+    ""
+  ],
+  [
+    "CVI",
+    "Chronic Venous Insufficiency",
+    "Clinical",
+    "Check ABPI ≥0.8 before full 40 mmHg compression"
+  ],
+  [
+    "CVS",
+    "Cardiovascular System / Critical View of Safety",
+    "Clinical",
+    "Context-dependent: medical system or Strasberg lap chole landmark"
+  ],
+  [
+    "CXR",
+    "Chest X-Ray",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "D-dimer",
+    "Fibrin Degradation Fragment D-dimer",
+    "Labs/Rad",
+    "Rule-out test for low pre-test VTE/PE"
+  ],
+  [
+    "D2",
+    "D2 Lymphadenectomy",
+    "Surgery",
+    "Standard nodal dissection for curable gastric cancer"
+  ],
+  [
+    "D5",
+    "5% Dextrose in Water",
+    "Surgery",
+    "Pediatric burn maintenance add-on"
+  ],
+  [
+    "D5LR",
+    "5% Dextrose in Lactated Ringer's",
+    "Surgery",
+    ""
+  ],
+  [
+    "D5W",
+    "5% Dextrose in Water",
+    "Surgery",
+    ""
+  ],
+  [
+    "DAA",
+    "Direct-Acting Antiviral",
+    "Surgery",
+    "Hepatitis C therapy"
+  ],
+  [
+    "DBP",
+    "Diastolic Blood Pressure",
+    "Clinical",
+    ""
+  ],
+  [
+    "DCIS",
+    "Ductal Carcinoma In Situ",
+    "Clinical",
+    "Non-invasive breast neoplasia"
+  ],
+  [
+    "DDAVP",
+    "Desmopressin",
+    "Surgery",
+    "1-deamino-8-D-arginine vasopressin"
+  ],
+  [
+    "DFU",
+    "Diabetic Foot Ulcer",
+    "Clinical",
+    "Neuropathic/ischemic ulceration"
+  ],
+  [
+    "DIC",
+    "Disseminated Intravascular Coagulation",
+    "Clinical",
+    "Consumptive coagulopathy"
+  ],
+  [
+    "DKA",
+    "Diabetic Ketoacidosis",
+    "Clinical",
+    ""
+  ],
+  [
+    "DM",
+    "Diabetes Mellitus",
+    "Clinical",
+    ""
+  ],
+  [
+    "DNA",
+    "Deoxyribonucleic Acid",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "DOAC",
+    "Direct Oral Anticoagulant",
+    "Surgery",
+    "Apixaban, rivaroxaban, dabigatran, etc."
+  ],
+  [
+    "DOB",
+    "Date of Birth",
+    "Law/Regional",
+    "Patient identifier"
+  ],
+  [
+    "DPG",
+    "2,3-Diphosphoglycerate",
+    "Labs/Rad",
+    "2,3-BPG; O2-Hb dissociation curve"
+  ],
+  [
+    "DPL",
+    "Diagnostic Peritoneal Lavage",
+    "Clinical",
+    ""
+  ],
+  [
+    "DRE",
+    "Digital Rectal Examination",
+    "Clinical",
+    "Always precede anoscope/proctoscope insertion"
+  ],
+  [
+    "DRESS",
+    "Drug Reaction with Eosinophilia and Systemic Symptoms",
+    "Clinical",
+    "Severe drug rash"
+  ],
+  [
+    "DVT",
+    "Deep Vein Thrombosis",
+    "Clinical",
+    ""
+  ],
+  [
+    "E/V/M",
+    "Eye / Verbal / Motor Response",
+    "Clinical",
+    "GCS 3–15 components: E1–4, V1–5, M1–6"
+  ],
+  [
+    "EAU",
+    "European Association of Urology",
+    "Guidelines",
+    ""
+  ],
+  [
+    "EBL",
+    "Estimated Blood Loss",
+    "Surgery",
+    ""
+  ],
+  [
+    "EBM",
+    "Evidence-Based Medicine",
+    "Guidelines",
+    ""
+  ],
+  [
+    "EBSLN",
+    "External Branch of Superior Laryngeal Nerve",
+    "Surgery",
+    "Thyroid surgery landmark"
+  ],
+  [
+    "ECG",
+    "Electrocardiogram",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "EDH",
+    "Epidural Hematoma",
+    "Clinical",
+    "Biconvex CT, stops at sutures"
+  ],
+  [
+    "EDTA",
+    "Ethylenediaminetetraacetic Acid",
+    "Labs/Rad",
+    "Purple-top anticoagulant tube"
+  ],
+  [
+    "EER",
+    "Experimental Event Rate",
+    "Guidelines",
+    "EBM / ARR & NNT"
+  ],
+  [
+    "eFAST",
+    "Extended Focused Assessment with Sonography in Trauma",
+    "Labs/Rad",
+    "FAST + bilateral lung US"
+  ],
+  [
+    "EFV",
+    "Efavirenz",
+    "Surgery",
+    "HIV antiretroviral"
+  ],
+  [
+    "EGD",
+    "Esophagogastroduodenoscopy",
+    "Surgery",
+    "Upper GI endoscopy"
+  ],
+  [
+    "eGFR",
+    "Estimated Glomerular Filtration Rate",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "EHPVO",
+    "Extrahepatic Portal Vein Obstruction",
+    "Clinical",
+    "Cause of variceal bleed in India"
+  ],
+  [
+    "EHS",
+    "European Hernia Society",
+    "Guidelines",
+    "Groin hernia classification"
+  ],
+  [
+    "ENT",
+    "Ear, Nose & Throat",
+    "Surgery",
+    "Otorhinolaryngology"
+  ],
+  [
+    "EPO",
+    "Erythropoietin",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "EPOS",
+    "European Position Paper on Rhinosinusitis and Nasal Polyps",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ER",
+    "Emergency Room / Estrogen Receptor",
+    "Clinical",
+    "Context-dependent: casualty department or breast receptor status."
+  ],
+  [
+    "ER/PR",
+    "Estrogen Receptor / Progesterone Receptor",
+    "Labs/Rad",
+    "Breast cancer IHC on CNB"
+  ],
+  [
+    "ERAS",
+    "Enhanced Recovery After Surgery",
+    "Surgery",
+    ""
+  ],
+  [
+    "ERCP",
+    "Endoscopic Retrograde Cholangiopancreatography",
+    "Surgery",
+    ""
+  ],
+  [
+    "ESGE",
+    "European Society of Gastrointestinal Endoscopy",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ESR",
+    "Erythrocyte Sedimentation Rate",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "ESVS",
+    "European Society for Vascular Surgery",
+    "Guidelines",
+    "2020 ALI guideline"
+  ],
+  [
+    "ETT",
+    "Endotracheal Tube",
+    "Surgery",
+    ""
+  ],
+  [
+    "EUGOGO",
+    "European Group on Graves' Orbitopathy",
+    "Guidelines",
+    ""
+  ],
+  [
+    "EUS",
+    "Endoscopic Ultrasound",
+    "Labs/Rad",
+    "Best T/N staging for esophageal and rectal tumors"
+  ],
+  [
+    "EVAR",
+    "Endovascular Aneurysm Repair",
+    "Surgery",
+    "Minimally invasive stent-graft repair for AAA"
+  ],
+  [
+    "EVL",
+    "Endoscopic Variceal Ligation",
+    "Surgery",
+    "First-line banding for bleeding esophageal varices"
+  ],
+  [
+    "F(ab')2",
+    "Divalent Pepsin-Digested IgG Antibody Fragment",
+    "Surgery",
+    "Antivenom: 2 Fab arms, Fc removed"
+  ],
+  [
+    "FAST",
+    "Focused Assessment with Sonography in Trauma",
+    "Labs/Rad",
+    "4-view bedside free-fluid exam"
+  ],
+  [
+    "FCR",
+    "Flexor Carpi Radialis",
+    "Surgery",
+    "Tendon landmark lateral to radial artery"
+  ],
+  [
+    "FDA",
+    "U.S. Food and Drug Administration",
+    "Guidelines",
+    ""
+  ],
+  [
+    "FES",
+    "Fat Embolism Syndrome",
+    "Clinical",
+    "Gurd criteria after long-bone fracture"
+  ],
+  [
+    "FFP",
+    "Fresh Frozen Plasma",
+    "Surgery",
+    "Universal donor = AB plasma"
+  ],
+  [
+    "FiO2",
+    "Fraction of Inspired Oxygen",
+    "Labs/Rad",
+    "Room air = 0.21"
+  ],
+  [
+    "FIR",
+    "First Information Report",
+    "Law/Regional",
+    "Never delay resuscitation for FIR"
+  ],
+  [
+    "FLUS",
+    "Follicular Lesion of Undetermined Significance",
+    "Guidelines",
+    "legacy; merged into AUS in Bethesda 2023"
+  ],
+  [
+    "FMT",
+    "Forensic Medicine & Toxicology",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "FNAC",
+    "Fine-Needle Aspiration Cytology",
+    "Surgery",
+    ""
+  ],
+  [
+    "FOOSH",
+    "Fall On Outstretched Hand",
+    "Clinical",
+    "Classic mechanism for Colles' & scaphoid fractures"
+  ],
+  [
+    "FRC",
+    "Functional Residual Capacity",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "GA",
+    "General Anesthesia",
+    "Surgery",
+    "or Gestational Age; context-dependent"
+  ],
+  [
+    "GBC",
+    "Gallbladder Cancer",
+    "Clinical",
+    "High incidence in Gangetic belt: UP/BR/WB/AS"
+  ],
+  [
+    "GBS",
+    "Glasgow-Blatchford Score",
+    "Guidelines",
+    "or Guillain-Barré Syndrome; context-dependent"
+  ],
+  [
+    "GCS",
+    "Glasgow Coma Scale",
+    "Clinical",
+    "Severe TBI = post-resus GCS 3–8"
+  ],
+  [
+    "GERD",
+    "Gastroesophageal Reflux Disease",
+    "Clinical",
+    ""
+  ],
+  [
+    "GFN",
+    "Genitofemoral Nerve",
+    "Surgery",
+    "Laparoscopic groin triangle of pain"
+  ],
+  [
+    "GGT",
+    "Gamma-Glutamyl Transferase",
+    "Labs/Rad",
+    "Biliary / alcohol LFT marker"
+  ],
+  [
+    "GI",
+    "Gastrointestinal",
+    "Clinical",
+    ""
+  ],
+  [
+    "GLP-1",
+    "Glucagon-Like Peptide-1 Receptor Agonist",
+    "Surgery",
+    "Pre-op aspiration / hold review"
+  ],
+  [
+    "GOO",
+    "Gastric Outlet Obstruction",
+    "Clinical",
+    "HypoCl, hypoK metabolic alkalosis + paradoxical aciduria"
+  ],
+  [
+    "H2O2",
+    "Hydrogen Peroxide",
+    "Surgery",
+    ""
+  ],
+  [
+    "HAGMA",
+    "High Anion Gap Metabolic Acidosis",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "Hb",
+    "Hemoglobin",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "HbA",
+    "Adult Hemoglobin",
+    "Labs/Rad",
+    "α2β2"
+  ],
+  [
+    "HBeAg",
+    "Hepatitis B e-Antigen",
+    "Labs/Rad",
+    "High HBV infectivity"
+  ],
+  [
+    "HbF",
+    "Fetal Hemoglobin",
+    "Labs/Rad",
+    "α2γ2; protective in SCD"
+  ],
+  [
+    "HBIG",
+    "Hepatitis B Immune Globulin",
+    "Surgery",
+    "NSI PEP for non-immune staff"
+  ],
+  [
+    "HbS",
+    "Sickle Hemoglobin",
+    "Labs/Rad",
+    "Mutant β-globin driving SCD"
+  ],
+  [
+    "HBsAg",
+    "Hepatitis B Surface Antigen",
+    "Labs/Rad",
+    "Active HBV marker"
+  ],
+  [
+    "HBV",
+    "Hepatitis B Virus",
+    "Clinical",
+    "NSI PEP depends on HBsAg/anti-HBs"
+  ],
+  [
+    "HCC",
+    "Hepatocellular Carcinoma",
+    "Clinical",
+    ""
+  ],
+  [
+    "HCO3",
+    "Bicarbonate",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "HCV",
+    "Hepatitis C Virus",
+    "Clinical",
+    "NSI follow-up serology/RNA"
+  ],
+  [
+    "HER2",
+    "Human Epidermal Growth Factor Receptor 2",
+    "Labs/Rad",
+    "Breast cancer receptor assay"
+  ],
+  [
+    "HFNO",
+    "High-Flow Nasal Oxygen",
+    "Surgery",
+    ""
+  ],
+  [
+    "HIV",
+    "Human Immunodeficiency Virus",
+    "Clinical",
+    "NSI PEP started ASAP within 72 hr"
+  ],
+  [
+    "HPA",
+    "Hypothalamic-Pituitary-Adrenal Axis",
+    "Clinical",
+    "Peri-op stress steroid consideration"
+  ],
+  [
+    "HPB",
+    "Hepatopancreatobiliary",
+    "Surgery",
+    ""
+  ],
+  [
+    "HPLC",
+    "High-Performance Liquid Chromatography",
+    "Labs/Rad",
+    "Confirms SCD / trait"
+  ],
+  [
+    "HPS",
+    "Hypertrophic Pyloric Stenosis",
+    "Clinical",
+    "Pediatric non-bilious projectile vomiting"
+  ],
+  [
+    "HR",
+    "Heart Rate",
+    "Clinical",
+    ""
+  ],
+  [
+    "HRM",
+    "High-Resolution Esophageal Manometry",
+    "Labs/Rad",
+    "Gold standard diagnostic test for achalasia"
+  ],
+  [
+    "HS",
+    "At Bedtime",
+    "Surgery",
+    "hora somni"
+  ],
+  [
+    "I&D",
+    "Incision and Drainage",
+    "Surgery",
+    "Rule out pseudoaneurysm first"
+  ],
+  [
+    "IAP",
+    "Intra-Abdominal Pressure",
+    "Clinical",
+    "Abdominal compartment syndrome monitoring"
+  ],
+  [
+    "IASST",
+    "Institute of Advanced Study in Science and Technology",
+    "Law/Regional",
+    "Guwahati, Assam"
+  ],
+  [
+    "IBD",
+    "Inflammatory Bowel Disease",
+    "Clinical",
+    "Ulcerative colitis vs Crohn's disease"
+  ],
+  [
+    "ICD",
+    "Intercostal Drain",
+    "Surgery",
+    "Chest Tube; triangle of safety insertion"
+  ],
+  [
+    "ICP",
+    "Intracranial Pressure",
+    "Clinical",
+    "BTF 4e treat threshold >22 mmHg"
+  ],
+  [
+    "ICS",
+    "Intercostal Space",
+    "Surgery",
+    "ICD insertion landmark: 4th/5th ICS"
+  ],
+  [
+    "ICU",
+    "Intensive Care Unit",
+    "Surgery",
+    ""
+  ],
+  [
+    "IDSA",
+    "Infectious Diseases Society of America",
+    "Guidelines",
+    ""
+  ],
+  [
+    "IEA",
+    "Indian Evidence Act",
+    "Law/Regional",
+    "legacy; replaced by BSA 2023"
+  ],
+  [
+    "IFU",
+    "Instructions For Use",
+    "Surgery",
+    ""
+  ],
+  [
+    "IgE",
+    "Immunoglobulin E",
+    "Labs/Rad",
+    "Anaphylaxis / type I hypersensitivity"
+  ],
+  [
+    "IL-1",
+    "Interleukin-1",
+    "Labs/Rad",
+    "Pro-inflammatory cytokine"
+  ],
+  [
+    "IL-6",
+    "Interleukin-6",
+    "Labs/Rad",
+    "Pro-inflammatory / surgical stress cytokine"
+  ],
+  [
+    "ILBS",
+    "Institute of Liver and Biliary Sciences",
+    "Law/Regional",
+    "New Delhi"
+  ],
+  [
+    "ILCOR",
+    "International Liaison Committee on Resuscitation",
+    "Guidelines",
+    ""
+  ],
+  [
+    "IM",
+    "Intramuscular",
+    "Surgery",
+    ""
+  ],
+  [
+    "INR",
+    "International Normalized Ratio",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "IOP",
+    "Intraocular Pressure",
+    "Clinical",
+    "Elevated in AACG / retrobulbar hemorrhage"
+  ],
+  [
+    "IPAA",
+    "Ileal Pouch–Anal Anastomosis",
+    "Surgery",
+    "Curative reconstructive surgery for ulcerative colitis"
+  ],
+  [
+    "IPC",
+    "Indian Penal Code",
+    "Law/Regional",
+    "legacy; replaced by BNS 2023; also Infection Prev & Control in PSM"
+  ],
+  [
+    "ISBAR",
+    "Identify, Situation, Background, Assessment, Recommendation",
+    "Surgery",
+    "Clinical handover tool"
+  ],
+  [
+    "ISBT",
+    "International Society of Blood Transfusion",
+    "Guidelines",
+    ""
+  ],
+  [
+    "ISO",
+    "International Organization for Standardization",
+    "Guidelines",
+    "IV cannula sizing/color"
+  ],
+  [
+    "IU",
+    "International Unit",
+    "Labs/Rad",
+    "TIG, insulin, heparin dosing unit"
+  ],
+  [
+    "IUP",
+    "Intrauterine Pregnancy",
+    "Clinical",
+    "Key exclusion in ectopic workup"
+  ],
+  [
+    "IV",
+    "Intravenous",
+    "Surgery",
+    ""
+  ],
+  [
+    "IVC",
+    "Inferior Vena Cava",
+    "Surgery",
+    ""
+  ],
+  [
+    "IVF",
+    "Intravenous Fluid(s)",
+    "Surgery",
+    "or In Vitro Fertilization; context-dependent"
+  ],
+  [
+    "JE",
+    "Japanese Encephalitis",
+    "Clinical",
+    "Endemic acute encephalitis — UP/Assam"
+  ],
+  [
+    "JH",
+    "Jharkhand",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "JNA",
+    "Juvenile Nasopharyngeal Angiofibroma",
+    "Clinical",
+    "ENT vascular tumor — do not biopsy"
+  ],
+  [
+    "JP",
+    "Jackson-Pratt Closed-Suction Drain",
+    "Surgery",
+    "Compress bulb to keep active negative pressure"
+  ],
+  [
+    "JR1",
+    "Junior Resident Year 1",
+    "Surgery",
+    ""
+  ],
+  [
+    "JVP",
+    "Jugular Venous Pressure",
+    "Clinical",
+    ""
+  ],
+  [
+    "KCl",
+    "Potassium Chloride",
+    "Surgery",
+    "Never give undiluted IV push!"
+  ],
+  [
+    "KDIGO",
+    "Kidney Disease: Improving Global Outcomes",
+    "Guidelines",
+    "AKI staging"
+  ],
+  [
+    "LAMA",
+    "Leave Against Medical Advice",
+    "Law/Regional",
+    "Document informed refusal carefully"
+  ],
+  [
+    "LAST",
+    "Local Anesthetic Systemic Toxicity",
+    "Clinical",
+    "Treated with 20% lipid emulsion"
+  ],
+  [
+    "LEMON",
+    "Look, Evaluate 3-3-2, Mallampati, Obstruction, Neck mobility",
+    "Guidelines",
+    ""
+  ],
+  [
+    "LFCN",
+    "Lateral Femoral Cutaneous Nerve",
+    "Surgery",
+    "Laparoscopic groin triangle of pain"
+  ],
+  [
+    "LFT",
+    "Liver Function Tests",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "LMA",
+    "Laryngeal Mask Airway",
+    "Surgery",
+    "Supraglottic rescue device; incomplete aspiration seal"
+  ],
+  [
+    "LMIC",
+    "Low- and Middle-Income Countries",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "LMN",
+    "Lower Motor Neuron",
+    "Clinical",
+    ""
+  ],
+  [
+    "LMP",
+    "Last Menstrual Period",
+    "Clinical",
+    ""
+  ],
+  [
+    "LMWH",
+    "Low-Molecular-Weight Heparin",
+    "Surgery",
+    "e.g. Enoxaparin"
+  ],
+  [
+    "LOS",
+    "Length of Stay",
+    "Surgery",
+    ""
+  ],
+  [
+    "LR",
+    "Lactated Ringer's",
+    "Surgery",
+    "Ringer's Lactate; balanced crystalloid"
+  ],
+  [
+    "LUD",
+    "Left Uterine Displacement",
+    "Surgery",
+    "Trauma in pregnancy, ≥20 wk"
+  ],
+  [
+    "LUQ",
+    "Left Upper Quadrant",
+    "Clinical",
+    ""
+  ],
+  [
+    "LY30",
+    "Lysis at 30 Minutes",
+    "Labs/Rad",
+    "TEG hyperfibrinolysis parameter"
+  ],
+  [
+    "M6G",
+    "Morphine-6-Glucuronide",
+    "Surgery",
+    "Active metabolite — accumulates in renal failure"
+  ],
+  [
+    "MA",
+    "Maximum Amplitude",
+    "Labs/Rad",
+    "TEG clot strength / platelets"
+  ],
+  [
+    "MANTRELS",
+    "Migration, Anorexia, Nausea, Tenderness, Rebound, Elevation of temp, Leukocytosis, Shift left",
+    "Guidelines",
+    "Alvarado"
+  ],
+  [
+    "MAP",
+    "Mean Arterial Pressure",
+    "Clinical",
+    "Diastolic + 1/3 pulse pressure"
+  ],
+  [
+    "MBP",
+    "Mechanical Bowel Preparation",
+    "Surgery",
+    "ERAS colorectal"
+  ],
+  [
+    "MCCD",
+    "Medical Certificate of Cause of Death",
+    "Law/Regional",
+    "Form 4 hospital / Form 4A home"
+  ],
+  [
+    "MCF",
+    "Maximum Clot Firmness",
+    "Labs/Rad",
+    "ROTEM platelets + fibrinogen"
+  ],
+  [
+    "MDT",
+    "Multidisciplinary Team",
+    "Surgery",
+    ""
+  ],
+  [
+    "MELD",
+    "Model for End-Stage Liver Disease",
+    "Guidelines",
+    ""
+  ],
+  [
+    "mEq/L",
+    "Milliequivalents per Liter",
+    "Labs/Rad",
+    "Electrolyte concentration unit"
+  ],
+  [
+    "MHRA",
+    "Medicines and Healthcare products Regulatory Agency",
+    "Guidelines",
+    "UK"
+  ],
+  [
+    "ML",
+    "Maximum Lysis",
+    "Labs/Rad",
+    "ROTEM hyperfibrinolysis marker"
+  ],
+  [
+    "mL/hr",
+    "Milliliters per Hour",
+    "Labs/Rad",
+    "IV infusion rate"
+  ],
+  [
+    "mL/kg/hr",
+    "Milliliters per Kilogram per Hour",
+    "Labs/Rad",
+    "Weight-based UOP / fluid target"
+  ],
+  [
+    "MLC",
+    "Medico-Legal Case",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "mmHg",
+    "Millimeters of Mercury",
+    "Labs/Rad",
+    "Pressure unit"
+  ],
+  [
+    "mmol/L",
+    "Millimoles per Liter",
+    "Labs/Rad",
+    "SI concentration unit"
+  ],
+  [
+    "MoHFW",
+    "Ministry of Health & Family Welfare",
+    "Law/Regional",
+    "India"
+  ],
+  [
+    "MRCP",
+    "Magnetic Resonance Cholangiopancreatography",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "MRI",
+    "Magnetic Resonance Imaging",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "MRM",
+    "Modified Radical Mastectomy",
+    "Surgery",
+    "Removes breast + NAC + level I–II nodes; spares pec major"
+  ],
+  [
+    "MRSA",
+    "Methicillin-Resistant Staphylococcus aureus",
+    "Clinical",
+    ""
+  ],
+  [
+    "MTP",
+    "Massive Transfusion Protocol",
+    "Surgery",
+    "or Medical Termination of Pregnancy; context-dependent"
+  ],
+  [
+    "MTX",
+    "Methotrexate",
+    "Surgery",
+    "Medical ectopic pregnancy option"
+  ],
+  [
+    "N/V",
+    "Nausea / Vomiting",
+    "Clinical",
+    ""
+  ],
+  [
+    "NaCl",
+    "Sodium Chloride",
+    "Surgery",
+    "0.9% NaCl = Normal Saline"
+  ],
+  [
+    "NACO",
+    "National AIDS Control Organisation",
+    "Law/Regional",
+    "India HIV PEP"
+  ],
+  [
+    "NAGMA",
+    "Normal Anion Gap Metabolic Acidosis",
+    "Labs/Rad",
+    "Hyperchloremic acidosis"
+  ],
+  [
+    "NAP-SE",
+    "National Action Plan for Prevention and Control of Snakebite Envenoming",
+    "Law/Regional",
+    "India; Helpline 15400"
+  ],
+  [
+    "NASPGHAN",
+    "North American Society for Pediatric Gastroenterology, Hepatology & Nutrition",
+    "Guidelines",
+    "Button battery/FB"
+  ],
+  [
+    "NBF",
+    "Neutral Buffered Formalin",
+    "Labs/Rad",
+    "10% histopathology fixative"
+  ],
+  [
+    "NCCT",
+    "Non-Contrast Computed Tomography",
+    "Labs/Rad",
+    "First-line imaging in acute head trauma / renal stone"
+  ],
+  [
+    "NCVBDC",
+    "National Center for Vector Borne Diseases Control",
+    "Law/Regional",
+    "India malaria/JE/Kala-azar"
+  ],
+  [
+    "NE",
+    "Northeast India",
+    "Law/Regional",
+    "Regional pit viper / Assam belt"
+  ],
+  [
+    "NEC",
+    "Necrotizing Enterocolitis",
+    "Clinical",
+    "Pediatric emergency; pneumoperitoneum = absolute OR indication"
+  ],
+  [
+    "NEX",
+    "Nose–Earlobe–Xiphoid",
+    "Surgery",
+    "External NG tube length estimate"
+  ],
+  [
+    "NG",
+    "Nasogastric",
+    "Surgery",
+    "Ryle's Tube"
+  ],
+  [
+    "NGT",
+    "Nasogastric Tube",
+    "Surgery",
+    ""
+  ],
+  [
+    "NHS",
+    "National Health Service",
+    "Guidelines",
+    "UK"
+  ],
+  [
+    "NICE",
+    "National Institute for Health & Care Excellence",
+    "Guidelines",
+    "NG12 cancer referral"
+  ],
+  [
+    "NIFTP",
+    "Noninvasive Follicular Thyroid Neoplasm with Papillary-like Nuclear Features",
+    "Clinical",
+    "Bethesda 2023 ROM impact"
+  ],
+  [
+    "NJ",
+    "Nasojejunal Tube",
+    "Surgery",
+    "Post-pyloric enteral feeding"
+  ],
+  [
+    "NKF",
+    "National Kidney Foundation",
+    "Guidelines",
+    ""
+  ],
+  [
+    "NMBA",
+    "Neuromuscular Blocking Agent",
+    "Surgery",
+    "e.g. Succinylcholine, rocuronium"
+  ],
+  [
+    "NMSC",
+    "Non-Melanoma Skin Cancer",
+    "Clinical",
+    "Basal cell carcinoma & squamous cell carcinoma"
+  ],
+  [
+    "NNT",
+    "Number Needed to Treat",
+    "Guidelines",
+    "1 / ARR"
+  ],
+  [
+    "NOM",
+    "Non-Operative Management",
+    "Surgery",
+    "e.g. Solid organ trauma"
+  ],
+  [
+    "NPA",
+    "Nasopharyngeal Airway",
+    "Surgery",
+    "Avoid in suspected base-of-skull fracture"
+  ],
+  [
+    "NPO",
+    "Nil Per Os",
+    "Surgery",
+    "Nothing by Mouth"
+  ],
+  [
+    "NPSA",
+    "National Patient Safety Agency",
+    "Guidelines",
+    "UK; NG confirmation alerts"
+  ],
+  [
+    "NPV",
+    "Negative Predictive Value (TN / (TN + FN))",
+    "Guidelines",
+    ""
+  ],
+  [
+    "NS",
+    "Normal Saline",
+    "Surgery",
+    "0.9% NaCl"
+  ],
+  [
+    "NSAID",
+    "Nonsteroidal Anti-Inflammatory Drug",
+    "Surgery",
+    ""
+  ],
+  [
+    "NSCAEM",
+    "National Sickle Cell Anaemia Elimination Mission",
+    "Law/Regional",
+    "Screening card check"
+  ],
+  [
+    "NSF",
+    "Nephrogenic Systemic Fibrosis",
+    "Clinical",
+    "Gadolinium risk in severe CKD"
+  ],
+  [
+    "NSI",
+    "Needle-Stick Injury",
+    "Clinical",
+    "Occupational sharps exposure"
+  ],
+  [
+    "NSTI",
+    "Necrotizing Soft Tissue Infection",
+    "Clinical",
+    "Surgical debridement emergency"
+  ],
+  [
+    "NT-proBNP",
+    "N-Terminal pro-B-Type Natriuretic Peptide",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "O2",
+    "Oxygen",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "OBG",
+    "Obstetrics & Gynecology",
+    "Surgery",
+    ""
+  ],
+  [
+    "OD",
+    "Once Daily (omne in die) — or Right Eye (oculus dexter); context-dependent",
+    "Surgery",
+    ""
+  ],
+  [
+    "ODS",
+    "Osmotic Demyelination Syndrome",
+    "Clinical",
+    "Rapid sodium overcorrection risk"
+  ],
+  [
+    "OPA",
+    "Oropharyngeal (Guedel) Airway",
+    "Surgery",
+    "Unconscious patients lacking a gag reflex only"
+  ],
+  [
+    "OPD",
+    "Outpatient Department",
+    "Surgery",
+    ""
+  ],
+  [
+    "OR / OT",
+    "Operating Room / Operating Theatre",
+    "Surgery",
+    ""
+  ],
+  [
+    "ORGI",
+    "Office of the Registrar General of India",
+    "Law/Regional",
+    "Oversees MCCD / CRS"
+  ],
+  [
+    "ORS",
+    "Oral Rehydration Solution",
+    "Surgery",
+    ""
+  ],
+  [
+    "OSCE",
+    "Objective Structured Clinical Examination",
+    "Guidelines",
+    ""
+  ],
+  [
+    "OT",
+    "Operating Theatre",
+    "Surgery",
+    ""
+  ],
+  [
+    "P/F",
+    "PaO2 / FiO2 Ratio",
+    "Labs/Rad",
+    "ARDS oxygenation severity index"
+  ],
+  [
+    "PaCO2",
+    "Arterial Partial Pressure of Carbon Dioxide",
+    "Labs/Rad",
+    "Normal 35–45 mmHg"
+  ],
+  [
+    "PAD",
+    "Peripheral Artery Disease",
+    "Clinical",
+    ""
+  ],
+  [
+    "PaO2",
+    "Arterial Partial Pressure of Oxygen",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "PCA",
+    "Patient-Controlled Analgesia",
+    "Surgery",
+    ""
+  ],
+  [
+    "PCN",
+    "Percutaneous Nephrostomy / Penicillin",
+    "Surgery",
+    "Context-dependent"
+  ],
+  [
+    "PDS",
+    "Polydioxanone Suture",
+    "Surgery",
+    "Absorbable monofilament"
+  ],
+  [
+    "PE",
+    "Pulmonary Embolism",
+    "Clinical",
+    "Also Physical Exam in context"
+  ],
+  [
+    "PEEP",
+    "Positive End-Expiratory Pressure",
+    "Surgery",
+    ""
+  ],
+  [
+    "PEP",
+    "Post-Exposure Prophylaxis",
+    "Surgery",
+    "After NSI"
+  ],
+  [
+    "PERC",
+    "Pulmonary Embolism Rule-Out Criteria",
+    "Guidelines",
+    ""
+  ],
+  [
+    "pH",
+    "Negative Log of Hydrogen Ion Concentration",
+    "Labs/Rad",
+    "Normal arterial pH 7.35–7.45"
+  ],
+  [
+    "PID",
+    "Pelvic Inflammatory Disease",
+    "Clinical",
+    ""
+  ],
+  [
+    "PIV",
+    "Peripheral Intravenous Cannula",
+    "Surgery",
+    ""
+  ],
+  [
+    "PKDL",
+    "Post-Kala-azar Dermal Leishmaniasis",
+    "Clinical",
+    "Eastern UP/Bihar endemic cue"
+  ],
+  [
+    "PMH",
+    "Past Medical History",
+    "Clinical",
+    ""
+  ],
+  [
+    "PMN",
+    "Polymorphonuclear Leukocyte",
+    "Labs/Rad",
+    "Neutrophil"
+  ],
+  [
+    "PO",
+    "By Mouth",
+    "Surgery",
+    "per os"
+  ],
+  [
+    "PO2",
+    "Partial Pressure of Oxygen",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "PO4",
+    "Phosphate",
+    "Labs/Rad",
+    "Refeeding syndrome electrolyte"
+  ],
+  [
+    "POC",
+    "Point-of-Care",
+    "Labs/Rad",
+    "e.g. POC glucose"
+  ],
+  [
+    "POCSO",
+    "Protection of Children from Sexual Offences Act",
+    "Law/Regional",
+    "2012; mandatory reporting"
+  ],
+  [
+    "POCUS",
+    "Point-of-Care Ultrasound",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "POD",
+    "Post-Operative Day",
+    "Surgery",
+    ""
+  ],
+  [
+    "PONV",
+    "Post-Operative Nausea and Vomiting",
+    "Clinical",
+    ""
+  ],
+  [
+    "PPI",
+    "Proton Pump Inhibitor",
+    "Surgery",
+    ""
+  ],
+  [
+    "PPU",
+    "Perforated Peptic Ulcer",
+    "Clinical",
+    "Surgical abdomen emergency"
+  ],
+  [
+    "PPV",
+    "Positive Predictive Value (TP / (TP + FP))",
+    "Guidelines",
+    ""
+  ],
+  [
+    "PR",
+    "Per Rectum",
+    "Surgery",
+    "or PR Interval on ECG; context-dependent"
+  ],
+  [
+    "PRBC",
+    "Packed Red Blood Cells",
+    "Surgery",
+    "Universal donor = O−"
+  ],
+  [
+    "PRN",
+    "As Needed",
+    "Surgery",
+    "pro re nata"
+  ],
+  [
+    "PSM",
+    "Preventive & Social Medicine",
+    "Law/Regional",
+    "Community Medicine"
+  ],
+  [
+    "PT/INR",
+    "Prothrombin Time / International Normalized Ratio",
+    "Labs/Rad",
+    "Extrinsic pathway / warfarin"
+  ],
+  [
+    "PTH",
+    "Parathyroid Hormone",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "PTU",
+    "Propylthiouracil",
+    "Surgery",
+    "Thyroid storm antithyroid agent"
+  ],
+  [
+    "PTX",
+    "Pneumothorax",
+    "Clinical",
+    ""
+  ],
+  [
+    "PUD",
+    "Peptic Ulcer Disease",
+    "Clinical",
+    "Anterior duodenal ulcer perforates; posterior bleeds (GDA)"
+  ],
+  [
+    "q4h",
+    "Every 4 Hours",
+    "Surgery",
+    ""
+  ],
+  [
+    "q6h",
+    "Every 6 Hours",
+    "Surgery",
+    ""
+  ],
+  [
+    "q8h",
+    "Every 8 Hours",
+    "Surgery",
+    ""
+  ],
+  [
+    "QRS",
+    "QRS Complex",
+    "Labs/Rad",
+    "ECG; widens in severe hyperkalemia"
+  ],
+  [
+    "QT",
+    "QT Interval",
+    "Labs/Rad",
+    "ECG"
+  ],
+  [
+    "QTc",
+    "Corrected QT Interval",
+    "Labs/Rad",
+    "ECG; torsades risk if prolonged"
+  ],
+  [
+    "RA",
+    "Room Air",
+    "Clinical",
+    "21% FiO2 when documenting SpO2"
+  ],
+  [
+    "RAAS",
+    "Renin-Angiotensin-Aldosterone System",
+    "Clinical",
+    ""
+  ],
+  [
+    "RAI",
+    "Radioactive Iodine (I-131)",
+    "Surgery",
+    "Can worsen Graves' orbitopathy; used post-op in DTC"
+  ],
+  [
+    "RAPD",
+    "Relative Afferent Pupillary Defect",
+    "Clinical",
+    "Optic nerve / retrobulbar injury sign"
+  ],
+  [
+    "RBC",
+    "Red Blood Cell",
+    "Surgery",
+    "s"
+  ],
+  [
+    "RBD",
+    "Registration of Births and Deaths Act",
+    "Law/Regional",
+    "1969; Sec 10 mandates MCCD"
+  ],
+  [
+    "RBH",
+    "Retrobulbar Hemorrhage",
+    "Clinical",
+    "Emergency lateral canthotomy/cantholysis"
+  ],
+  [
+    "RCRI",
+    "Revised Cardiac Risk Index",
+    "Guidelines",
+    "Peri-op cardiac risk"
+  ],
+  [
+    "RDT",
+    "Rapid Diagnostic Test",
+    "Labs/Rad",
+    "e.g. malaria antigen strip"
+  ],
+  [
+    "RFT",
+    "Renal Function Tests",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "Rh / RhD",
+    "Rhesus Blood Group / D Antigen",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "RIF",
+    "Right Iliac Fossa",
+    "Clinical",
+    "Appendicitis tenderness site"
+  ],
+  [
+    "RL",
+    "Ringer's Lactate",
+    "Surgery",
+    "same as LR"
+  ],
+  [
+    "RLN",
+    "Recurrent Laryngeal Nerve",
+    "Surgery",
+    "Thyroid surgery landmark"
+  ],
+  [
+    "RLQ",
+    "Right Lower Quadrant",
+    "Clinical",
+    ""
+  ],
+  [
+    "RMP",
+    "Registered Medical Practitioner",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "RNA",
+    "Ribonucleic Acid",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "ROM",
+    "Risk of Malignancy",
+    "Guidelines",
+    "Bethesda thyroid"
+  ],
+  [
+    "ROSC",
+    "Return of Spontaneous Circulation",
+    "Clinical",
+    ""
+  ],
+  [
+    "ROTEM",
+    "Rotational Thromboelastometry",
+    "Labs/Rad",
+    "Viscoelastic coagulation assay"
+  ],
+  [
+    "RR",
+    "Respiratory Rate",
+    "Clinical",
+    ""
+  ],
+  [
+    "RRR",
+    "Relative Risk Reduction",
+    "Guidelines",
+    ""
+  ],
+  [
+    "RRT",
+    "Renal Replacement Therapy",
+    "Surgery",
+    "Dialysis"
+  ],
+  [
+    "RSI",
+    "Rapid Sequence Intubation",
+    "Surgery",
+    ""
+  ],
+  [
+    "RTA",
+    "Road Traffic Accident",
+    "Law/Regional",
+    "or Renal Tubular Acidosis; context-dependent"
+  ],
+  [
+    "RUG",
+    "Retrograde Urethrogram",
+    "Labs/Rad",
+    "Before Foley if urethral injury suspected"
+  ],
+  [
+    "RUQ",
+    "Right Upper Quadrant",
+    "Clinical",
+    ""
+  ],
+  [
+    "S/F",
+    "SpO2 / FiO2 Ratio",
+    "Labs/Rad",
+    "Non-invasive oxygenation surrogate"
+  ],
+  [
+    "SA",
+    "Subarachnoid / Sinoatrial / Share-Alike",
+    "Clinical",
+    "Context-dependent"
+  ],
+  [
+    "SAAG",
+    "Serum-Ascites Albumin Gradient",
+    "Labs/Rad",
+    "≥1.1 g/dL indicates portal hypertension"
+  ],
+  [
+    "SAP",
+    "Severe Acute Pancreatitis",
+    "Clinical",
+    "or Surgical Antibiotic Prophylaxis; context-dependent"
+  ],
+  [
+    "SBAR",
+    "Situation, Background, Assessment, Recommendation",
+    "Surgery",
+    "See ISBAR"
+  ],
+  [
+    "SBO",
+    "Small Bowel Obstruction",
+    "Clinical",
+    ""
+  ],
+  [
+    "SBP",
+    "Systolic Blood Pressure",
+    "Clinical",
+    "or Spontaneous Bacterial Peritonitis; context-dependent"
+  ],
+  [
+    "SC",
+    "Subcutaneous",
+    "Surgery",
+    ""
+  ],
+  [
+    "SCC",
+    "Squamous Cell Carcinoma",
+    "Clinical",
+    "or Surviving Sepsis Campaign; context-dependent"
+  ],
+  [
+    "SCCM",
+    "Society of Critical Care Medicine",
+    "Guidelines",
+    ""
+  ],
+  [
+    "SCD",
+    "Sickle Cell Disease",
+    "Clinical",
+    "Chhattisgarh tribal screening alert"
+  ],
+  [
+    "SCI",
+    "Spinal Cord Injury",
+    "Clinical",
+    ""
+  ],
+  [
+    "SCORTEN",
+    "SCORe of Toxic Epidermal Necrosis",
+    "Guidelines",
+    "SJS/TEN mortality"
+  ],
+  [
+    "SDH",
+    "Subdural Hematoma",
+    "Clinical",
+    "Crescentic CT, crosses sutures"
+  ],
+  [
+    "SGLT2i",
+    "Sodium-Glucose Cotransporter-2 Inhibitor",
+    "Surgery",
+    "Pre-op hold for euglycemic DKA risk"
+  ],
+  [
+    "SI",
+    "Shock Index",
+    "Clinical",
+    "HR / SBP; ≥0.9–1.0 raises occult shock concern"
+  ],
+  [
+    "SIPA",
+    "Shock Index, Pediatric Age-Adjusted",
+    "Guidelines",
+    ""
+  ],
+  [
+    "SIRS",
+    "Systemic Inflammatory Response Syndrome",
+    "Clinical",
+    "Temp, HR, RR/PaCO2, WBC"
+  ],
+  [
+    "SJS",
+    "Stevens-Johnson Syndrome",
+    "Clinical",
+    "Severe mucocutaneous drug reaction, <10% BSA"
+  ],
+  [
+    "SLNB",
+    "Sentinel Lymph Node Biopsy",
+    "Surgery",
+    "Axillary staging in clinically node-negative breast cancer"
+  ],
+  [
+    "SMA",
+    "Superior Mesenteric Artery",
+    "Surgery",
+    ""
+  ],
+  [
+    "SMV",
+    "Superior Mesenteric Vein",
+    "Surgery",
+    ""
+  ],
+  [
+    "SOAP",
+    "Subjective, Objective, Assessment, Plan",
+    "Surgery",
+    "Ward round note format"
+  ],
+  [
+    "SOFA",
+    "Sequential Organ Failure Assessment",
+    "Guidelines",
+    "Sepsis-3"
+  ],
+  [
+    "SOP",
+    "Standard Operating Procedure",
+    "Surgery",
+    "Always verify local hospital SOP"
+  ],
+  [
+    "SPCB",
+    "State Pollution Control Board",
+    "Law/Regional",
+    "India"
+  ],
+  [
+    "SPIKES",
+    "Setting, Perception, Invitation, Knowledge, Emotions, Strategy/Summary",
+    "Guidelines",
+    ""
+  ],
+  [
+    "SpO2",
+    "Peripheral Oxygen Saturation",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "SPS",
+    "Sodium Polystyrene Sulfonate",
+    "Surgery",
+    "Legacy potassium binder"
+  ],
+  [
+    "SRB",
+    "SRB's Manual of Surgery",
+    "Guidelines",
+    "Standard Indian surgery textbook"
+  ],
+  [
+    "SSC",
+    "Surviving Sepsis Campaign",
+    "Guidelines",
+    ""
+  ],
+  [
+    "SSI",
+    "Surgical Site Infection",
+    "Clinical",
+    ""
+  ],
+  [
+    "SSKI",
+    "Saturated Solution of Potassium Iodide",
+    "Surgery",
+    "Thyroid storm after PTU/methimazole"
+  ],
+  [
+    "SSTI",
+    "Skin and Soft Tissue Infection",
+    "Clinical",
+    ""
+  ],
+  [
+    "STG",
+    "Standard Treatment Guidelines",
+    "Law/Regional",
+    ""
+  ],
+  [
+    "SVR",
+    "Systemic Vascular Resistance",
+    "Clinical",
+    ""
+  ],
+  [
+    "SVT",
+    "Supraventricular Tachycardia",
+    "Clinical",
+    "Stable: Modified Valsalva → rapid-push Adenosine"
+  ],
+  [
+    "T3",
+    "Triiodothyronine",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "T4",
+    "Thyroxine",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "TACO",
+    "Transfusion-Associated Circulatory Overload",
+    "Clinical",
+    "Differentiate from TRALI"
+  ],
+  [
+    "TAE",
+    "Transcatheter Arterial Embolization",
+    "Surgery",
+    ""
+  ],
+  [
+    "TAPP",
+    "Transabdominal Preperitoneal",
+    "Surgery",
+    "Laparoscopic inguinal hernia repair"
+  ],
+  [
+    "TB",
+    "Tuberculosis",
+    "Clinical",
+    ""
+  ],
+  [
+    "TBI",
+    "Traumatic Brain Injury",
+    "Clinical",
+    ""
+  ],
+  [
+    "TBI (idx)",
+    "Toe-Brachial Index",
+    "Labs/Rad",
+    "Used when calcified vessels falsely elevate ABPI"
+  ],
+  [
+    "TBSA",
+    "Total Body Surface Area",
+    "Clinical",
+    "Burn size — Rule of Nines / Lund-Browder"
+  ],
+  [
+    "TBSRTC",
+    "The Bethesda System for Reporting Thyroid Cytopathology",
+    "Guidelines",
+    "3rd Ed., 2023"
+  ],
+  [
+    "TDF",
+    "Tenofovir Disoproxil Fumarate",
+    "Surgery",
+    "HIV PEP backbone"
+  ],
+  [
+    "TDS",
+    "Three Times Daily",
+    "Surgery",
+    "ter die sumendus"
+  ],
+  [
+    "TEG",
+    "Thromboelastography",
+    "Labs/Rad",
+    "Viscoelastic coagulation assay"
+  ],
+  [
+    "TEN",
+    "Toxic Epidermal Necrolysis",
+    "Clinical",
+    "Severe mucocutaneous reaction, >30% BSA"
+  ],
+  [
+    "TEP",
+    "Totally Extraperitoneal",
+    "Surgery",
+    "Laparoscopic inguinal hernia repair"
+  ],
+  [
+    "TG18",
+    "Tokyo Guidelines 2018",
+    "Guidelines",
+    "Cholecystitis & cholangitis"
+  ],
+  [
+    "TIG",
+    "Tetanus Immune Globulin",
+    "Surgery",
+    "Passive immunization for dirty wounds"
+  ],
+  [
+    "TLD",
+    "Tenofovir + Lamivudine + Dolutegravir",
+    "Surgery",
+    "HIV PEP regimen — India/WHO"
+  ],
+  [
+    "TME",
+    "Total Mesorectal Excision",
+    "Surgery",
+    "Sharp dissection in Heald's 'holy plane' for rectal cancer"
+  ],
+  [
+    "TNM",
+    "Tumor, Node, Metastasis",
+    "Guidelines",
+    "Cancer staging"
+  ],
+  [
+    "TOA",
+    "Tubo-Ovarian Abscess",
+    "Clinical",
+    ""
+  ],
+  [
+    "TOF",
+    "Train-of-Four",
+    "Surgery",
+    "Neuromuscular blockade monitoring"
+  ],
+  [
+    "TOFC",
+    "Train-of-Four Count",
+    "Surgery",
+    ""
+  ],
+  [
+    "TPN",
+    "Total Parenteral Nutrition",
+    "Surgery",
+    ""
+  ],
+  [
+    "TRALI",
+    "Transfusion-Related Acute Lung Injury",
+    "Clinical",
+    "Non-cardiogenic edema ≤6 hr post-transfusion"
+  ],
+  [
+    "TSH",
+    "Thyroid-Stimulating Hormone",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "TVS",
+    "Transvaginal Sonography",
+    "Labs/Rad",
+    "Ultrasound"
+  ],
+  [
+    "TWIST",
+    "Testicular Workup for Ischemia & Suspected Torsion",
+    "Guidelines",
+    "Score 0–7"
+  ],
+  [
+    "TXA",
+    "Tranexamic Acid",
+    "Surgery",
+    "Antifibrinolytic — trauma, epistaxis"
+  ],
+  [
+    "UC",
+    "Ulcerative Colitis",
+    "Clinical",
+    "Continuous rectal-origin mucosal disease; cured by surgery"
+  ],
+  [
+    "UFH",
+    "Unfractionated Heparin",
+    "Surgery",
+    "Immediate anticoagulation in ALI"
+  ],
+  [
+    "UGI",
+    "Upper Gastrointestinal",
+    "Clinical",
+    ""
+  ],
+  [
+    "UGIB",
+    "Upper Gastrointestinal Bleed",
+    "Clinical",
+    ""
+  ],
+  [
+    "UKKA",
+    "UK Kidney Association",
+    "Guidelines",
+    "Hyperkalemia guideline"
+  ],
+  [
+    "ULBT",
+    "Upper Lip Bite Test",
+    "Guidelines",
+    "Airway prediction"
+  ],
+  [
+    "UOP",
+    "Urine Output",
+    "Clinical",
+    "Key resuscitation endpoint"
+  ],
+  [
+    "UP",
+    "Uttar Pradesh",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "US / USG",
+    "Ultrasound / Ultrasonography",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "USG",
+    "Ultrasonography / Ultrasound",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "USP",
+    "United States Pharmacopeia",
+    "Surgery",
+    "Suture sizing: 2-0, 3-0"
+  ],
+  [
+    "UTI",
+    "Urinary Tract Infection",
+    "Clinical",
+    ""
+  ],
+  [
+    "UWS",
+    "Underwater Seal",
+    "Surgery",
+    "One-way chest tube drainage system"
+  ],
+  [
+    "V/Q",
+    "Ventilation-Perfusion Scan / Ratio",
+    "Labs/Rad",
+    "PE imaging option in pregnancy/CKD"
+  ],
+  [
+    "VBG",
+    "Venous Blood Gas",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "VF",
+    "Ventricular Fibrillation",
+    "Clinical",
+    "Shockable cardiac arrest rhythm"
+  ],
+  [
+    "VICC",
+    "Venom-Induced Consumption Coagulopathy",
+    "Clinical",
+    "Viper envenoming — screened via 20WBCT"
+  ],
+  [
+    "VLU",
+    "Venous Leg Ulcer",
+    "Clinical",
+    ""
+  ],
+  [
+    "VTE",
+    "Venous Thromboembolism",
+    "Clinical",
+    "DVT + PE"
+  ],
+  [
+    "WB",
+    "West Bengal",
+    "Law/Regional",
+    "State filter tag"
+  ],
+  [
+    "WBC",
+    "White Blood Cell count",
+    "Labs/Rad",
+    ""
+  ],
+  [
+    "WHO",
+    "World Health Organization",
+    "Guidelines",
+    ""
+  ],
+  [
+    "WJES",
+    "World Journal of Emergency Surgery",
+    "Guidelines",
+    ""
+  ],
+  [
+    "WLE",
+    "Wide Local Excision",
+    "Clinical",
+    ""
+  ],
+  [
+    "WPW",
+    "Wolff-Parkinson-White Syndrome",
+    "Clinical",
+    "Pre-excited AFib (FBI) → NO AV nodal blockers! Cardiovert!"
+  ],
+  [
+    "WSC",
+    "Water-Soluble Contrast",
+    "Labs/Rad",
+    "Gastrografin challenge in ASBO"
+  ],
+  [
+    "WSES",
+    "World Society of Emergency Surgery",
+    "Guidelines",
+    ""
+  ],
+  [
+    "xABCDE",
+    "Exsanguinating hemorrhage + Airway, Breathing, Circulation, Disability, Exposure",
+    "Clinical",
+    "ATLS 11e primary survey"
+  ],
+  [
+    "α-angle",
+    "Alpha Angle",
+    "Labs/Rad",
+    "TEG/ROTEM rate of clot formation / fibrinogen activity"
+  ],
+  [
+    "β-hCG",
+    "Beta Human Chorionic Gonadotropin",
+    "Labs/Rad",
+    "Pregnancy / ectopic / germ cell tumor marker"
   ]
-}
+]

@@ -52,7 +52,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col">
       {/* Sticky Monitor Header */}
       <header className="sticky top-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/90 border-b border-[var(--border)]">
-        <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+        <div className="max-w-6xl mx-auto px-2.5 sm:px-4 py-2 flex items-center justify-between gap-1.5 sm:gap-2">
           {/* Brand + Clickable Rank/Level */}
           <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
             <button
@@ -148,11 +148,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <button
               type="button"
               onClick={() => openLegend('')}
-              className="px-2.5 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-[var(--accent)] text-xs font-bold inline-flex items-center gap-1"
-              title="Open Abbreviations Legend"
+              className="px-1.5 sm:px-2.5 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-teal-400 text-[11px] sm:text-xs font-bold inline-flex items-center gap-1"
+              title="Open Abbreviations & Full-Form Legend (517 short forms)"
+              aria-label="Open Abbreviations Legend"
             >
-              <BookOpen className="w-3.5 h-3.5 text-[var(--accent)]" />
-              <span className="hidden md:inline">Legend</span>
+              <BookOpen className="hidden sm:inline w-3.5 h-3.5 text-teal-400" />
+              <span className="font-mono text-teal-600 dark:text-teal-300">Abbr</span>
             </button>
             <a
               href="./legacy/index.html"

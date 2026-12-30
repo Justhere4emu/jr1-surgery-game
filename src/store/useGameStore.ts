@@ -244,8 +244,23 @@ export const useGameStore = create<GameStore>((set, get) => ({
         fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/legacy/registry.json'),
         fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/new/registry.json'),
         fetchJsonSafe<{ videos: VideoEntry[] }>('./data/new/videos.json'),
-        fetchJsonSafe<{ entries: AbbreviationEntry[] }>('./data/abbreviations.json'),
+        fetchJsonSafe<([string, string, string, string] | AbbreviationEntry)[] | { entries: AbbreviationEntry[] }>('./data/abbreviations.json'),
       ]);
+
+      const rawAbbrs = Array.isArray(abbrData) ? abbrData : abbrData?.entries || [];
+      const normalizedAbbrs: AbbreviationEntry[] = rawAbbrs
+        .map((row) =>
+          Array.isArray(row)
+            ? {
+                term: String(row[0] ?? ''),
+                full: String(row[1] ?? ''),
+                category: String(row[2] ?? 'Clinical'),
+                note: row[3] ? String(row[3]) : undefined,
+              }
+            : row
+        )
+        .filter((e) => Boolean(e.term && e.full))
+        .sort((a, b) => a.term.localeCompare(b.term));
 
       const regEntries = [...(legacyReg?.packs || []), ...(newReg?.packs || [])];
       const loadedPacks = (
@@ -289,7 +304,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
         modules,
         allDrills,
         videos: videosData?.videos || [],
-        abbreviations: abbrData?.entries || [],
+        abbreviations: normalizedAbbrs,
       });
 
       // Auto-sync on start across every device when Secret Gist is configured
@@ -393,10 +408,28 @@ export const useGameStore = create<GameStore>((set, get) => ({
   },
 
   openLegend: (initialQuery = '') => {
+    if (!get().legendOpen && typeof window !== 'undefined') {
+      try {
+        window.history.pushState({ jr1AbbrDrawer: true }, '');
+      } catch {
+        // ignore history API failure
+      }
+    }
     set({ legendOpen: true, legendQuery: initialQuery });
   },
 
-  closeLegend: () => set({ legendOpen: false }),
+  closeLegend: () => {
+    if (get().legendOpen) {
+      set({ legendOpen: false });
+      if (typeof window !== 'undefined' && (window.history.state as { jr1AbbrDrawer?: boolean } | null)?.jr1AbbrDrawer) {
+        try {
+          window.history.back();
+        } catch {
+          // ignore
+        }
+      }
+    }
+  },
   setLegendQuery: (q) => set({ legendQuery: q }),
   openRankModal: () => set({ rankModalOpen: true }),
   closeRankModal: () => set({ rankModalOpen: false }),

@@ -187,14 +187,16 @@ def main() -> int:
             if re.search(r"AIza[0-9A-Za-z_-]{30,}", txt):
                 add("CRITICAL", f"Possible Google API key leak in {f}")
 
-    # Abbreviations duplicates check
+    # Abbreviations duplicates check (supports 4-tuple array or legacy { entries } format)
     ab_p = DATA / "abbreviations.json"
     if ab_p.is_file():
-        ab = json.loads(ab_p.read_text(encoding="utf-8")).get("entries", [])
-        terms = [e["term"] for e in ab]
+        raw_ab = json.loads(ab_p.read_text(encoding="utf-8"))
+        ab = raw_ab if isinstance(raw_ab, list) else raw_ab.get("entries", [])
+        terms = [str(e[0] if isinstance(e, list) else e["term"]).lower() for e in ab]
         dups = sorted({t for t in terms if terms.count(t) > 1})
         if dups:
-            add("LOW", f"Duplicate abbreviation terms: {dups}")
+            add("HIGH", f"Duplicate abbreviation terms: {dups}")
+        print(f"Abbreviations: {len(ab)} unique entries (format={'4-tuple' if isinstance(raw_ab, list) else 'object'})")
 
     # Report
     print("=== JR1 SURGERY QUEST — FULL STRUCTURAL AUDIT ===")
