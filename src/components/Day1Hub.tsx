@@ -201,39 +201,56 @@ export function Day1Hub() {
         {survivalTab === 'bmw' && (
           <div className="rounded-xl p-3 bg-[var(--bg-subtle)] border border-[var(--border)] space-y-2.5 pop-in">
             <div className="text-xs font-extrabold">India Biomedical Waste (BMW 2016/2026) — 4-Bin Quick Chart</div>
-            <svg viewBox="0 0 640 165" className="w-full h-auto rounded-lg" role="img" aria-label="India BMW 2016 4-bin segregation chart">
-              <rect x="0" y="0" width="152" height="160" rx="14" fill="#ca8a04" />
-              <rect x="162" y="0" width="152" height="160" rx="14" fill="#dc2626" />
-              <rect x="324" y="0" width="152" height="160" rx="14" fill="#e2e8f0" stroke="#475569" strokeWidth="2" />
-              <rect x="486" y="0" width="154" height="160" rx="14" fill="#2563eb" />
-              <text x="76" y="30" textAnchor="middle" fill="#ffffff" fontWeight="800" fontSize="16">YELLOW</text>
-              <text x="76" y="54" textAnchor="middle" fill="#fef9c3" fontSize="11" fontWeight="600">Anatomical waste</text>
-              <text x="76" y="74" textAnchor="middle" fill="#fef9c3" fontSize="11" fontWeight="600">Soiled cotton/gauze</text>
-              <text x="76" y="94" textAnchor="middle" fill="#fef9c3" fontSize="11" fontWeight="600">Blood bags &amp; BT sets</text>
-              <text x="76" y="114" textAnchor="middle" fill="#fef9c3" fontSize="11" fontWeight="600">Expired medicines</text>
-              <text x="76" y="142" textAnchor="middle" fill="#fef08a" fontSize="10" fontWeight="700">Incineration / Deep burial</text>
-
-              <text x="238" y="30" textAnchor="middle" fill="#ffffff" fontWeight="800" fontSize="16">RED</text>
-              <text x="238" y="54" textAnchor="middle" fill="#fee2e2" fontSize="11" fontWeight="600">Recyclable plastics</text>
-              <text x="238" y="74" textAnchor="middle" fill="#fee2e2" fontSize="11" fontWeight="600">IV sets, tubing, gloves</text>
-              <text x="238" y="94" textAnchor="middle" fill="#fee2e2" fontSize="11" fontWeight="600">Syringes (NO needle)</text>
-              <text x="238" y="114" textAnchor="middle" fill="#fee2e2" fontSize="11" fontWeight="600">Foley, Ryle&apos;s, urobags</text>
-              <text x="238" y="142" textAnchor="middle" fill="#fecaca" fontSize="10" fontWeight="700">Autoclave + Shred</text>
-
-              <text x="400" y="30" textAnchor="middle" fill="#0f172a" fontWeight="800" fontSize="16">WHITE (SHARPS)</text>
-              <text x="400" y="54" textAnchor="middle" fill="#1e293b" fontSize="11" fontWeight="600">Puncture-proof bin</text>
-              <text x="400" y="74" textAnchor="middle" fill="#1e293b" fontSize="11" fontWeight="600">Needles &amp; stylets</text>
-              <text x="400" y="94" textAnchor="middle" fill="#1e293b" fontSize="11" fontWeight="600">Scalpels &amp; blades</text>
-              <text x="400" y="114" textAnchor="middle" fill="#1e293b" fontSize="11" fontWeight="600">Suture needles</text>
-              <text x="400" y="142" textAnchor="middle" fill="#334155" fontSize="10" fontWeight="700">Metal sharps only!</text>
-
-              <text x="563" y="30" textAnchor="middle" fill="#ffffff" fontWeight="800" fontSize="16">BLUE (GLASS)</text>
-              <text x="563" y="54" textAnchor="middle" fill="#dbeafe" fontSize="11" fontWeight="600">Broken glassware</text>
-              <text x="563" y="74" textAnchor="middle" fill="#dbeafe" fontSize="11" fontWeight="600">Ampoules &amp; vials</text>
-              <text x="563" y="94" textAnchor="middle" fill="#dbeafe" fontSize="11" fontWeight="600">Glass slides</text>
-              <text x="563" y="114" textAnchor="middle" fill="#dbeafe" fontSize="11" fontWeight="600">Metallic body implants</text>
-              <text x="563" y="142" textAnchor="middle" fill="#bfdbfe" fontSize="10" fontWeight="700">Disinfect + Recycle</text>
-            </svg>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2" role="region" aria-label="India BMW 2016 4-bin segregation chart">
+              <div className="rounded-xl p-2.5 bg-yellow-600 text-white space-y-1">
+                <div className="text-xs font-black tracking-wide text-center">YELLOW</div>
+                <ul className="text-[11px] leading-snug text-yellow-50 font-semibold space-y-0.5 text-center">
+                  <li>Anatomical waste</li>
+                  <li>Soiled cotton / gauze</li>
+                  <li>Blood bags &amp; BT sets</li>
+                  <li>Expired medicines</li>
+                </ul>
+                <div className="text-[9.5px] font-bold text-yellow-200 text-center pt-1 border-t border-yellow-400/40">
+                  Incineration / Deep burial
+                </div>
+              </div>
+              <div className="rounded-xl p-2.5 bg-red-600 text-white space-y-1">
+                <div className="text-xs font-black tracking-wide text-center">RED</div>
+                <ul className="text-[11px] leading-snug text-red-50 font-semibold space-y-0.5 text-center">
+                  <li>Recyclable plastics</li>
+                  <li>IV sets, tubing, gloves</li>
+                  <li>Syringes (NO needle)</li>
+                  <li>Foley, Ryle&apos;s, urobags</li>
+                </ul>
+                <div className="text-[9.5px] font-bold text-red-200 text-center pt-1 border-t border-red-400/40">
+                  Autoclave + Shred
+                </div>
+              </div>
+              <div className="rounded-xl p-2.5 bg-slate-200 text-slate-900 border border-slate-500 space-y-1">
+                <div className="text-xs font-black tracking-wide text-center">WHITE (SHARPS)</div>
+                <ul className="text-[11px] leading-snug text-slate-800 font-semibold space-y-0.5 text-center">
+                  <li>Puncture-proof bin</li>
+                  <li>Needles &amp; stylets</li>
+                  <li>Scalpels &amp; blades</li>
+                  <li>Suture needles</li>
+                </ul>
+                <div className="text-[9.5px] font-bold text-slate-700 text-center pt-1 border-t border-slate-400/60">
+                  Metal sharps only!
+                </div>
+              </div>
+              <div className="rounded-xl p-2.5 bg-blue-600 text-white space-y-1">
+                <div className="text-xs font-black tracking-wide text-center">BLUE (GLASS)</div>
+                <ul className="text-[11px] leading-snug text-blue-50 font-semibold space-y-0.5 text-center">
+                  <li>Broken glassware</li>
+                  <li>Ampoules &amp; vials</li>
+                  <li>Glass slides</li>
+                  <li>Metallic body implants</li>
+                </ul>
+                <div className="text-[9.5px] font-bold text-blue-200 text-center pt-1 border-t border-blue-400/40">
+                  Disinfect + Recycle
+                </div>
+              </div>
+            </div>
           </div>
         )}
 
@@ -295,8 +312,8 @@ export function Day1Hub() {
       </section>
 
       {/* Filter Chips + Search */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-        <div className="flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-1.5">
           {CATEGORIES.map((c) => {
             const active = cat === c;
             const count = c === 'All' ? skills.length : skills.filter((s) => s.category === c).length;
@@ -305,7 +322,7 @@ export function Day1Hub() {
                 key={c}
                 type="button"
                 onClick={() => setCat(c)}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap shrink-0 transition-all ${
+                className={`px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap shrink-0 transition-all ${
                   active
                     ? 'bg-emerald-500 text-slate-950 border-emerald-500 shadow-sm'
                     : 'bg-[var(--bg-elevated)] border-[var(--border)] text-[var(--text-muted)] hover:border-emerald-400/60'

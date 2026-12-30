@@ -110,7 +110,7 @@ export function LegendDrawer() {
             )}
           </div>
 
-          <div className="flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+          <div className="flex flex-wrap gap-1.5">
             {CATEGORIES.map((c) => {
               const active = cat === c;
               return (
@@ -118,7 +118,7 @@ export function LegendDrawer() {
                   key={c}
                   type="button"
                   onClick={() => setCat(c)}
-                  className={`px-3 py-1 rounded-full text-xs font-bold border whitespace-nowrap shrink-0 transition-all ${
+                  className={`px-2.5 py-1 rounded-full text-xs font-bold border whitespace-nowrap shrink-0 transition-all ${
                     active
                       ? 'bg-teal-500 text-slate-950 border-teal-500 shadow-sm'
                       : 'bg-[var(--bg-subtle)] border-[var(--border)] text-[var(--text-muted)] hover:border-teal-400/60'
