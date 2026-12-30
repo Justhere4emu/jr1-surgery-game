@@ -151,9 +151,11 @@ def main() -> int:
 
     # Videos
     vid_p = DATA / "new" / "videos.json"
+    all_video_ids: set[str] = set()
     if vid_p.is_file():
         vdata = json.loads(vid_p.read_text(encoding="utf-8"))
         for v in vdata.get("videos", []):
+            all_video_ids.add(v["id"])
             for mid in v.get("moduleIds", []):
                 if mid not in all_mod_ids:
                     add("MEDIUM", f"Video {v['id']}: unknown moduleId '{mid}'")
@@ -168,6 +170,32 @@ def main() -> int:
                 ai = cp.get("answerIndex")
                 if not isinstance(ai, int) or ai < 0 or ai >= len(cp.get("options", [])):
                     add("CRITICAL", f"Video {v['id']}: invalid checkpoint answerIndex={ai}")
+
+    # Day 1 JR1 Playbook
+    day1_p = DATA / "new" / "day1.json"
+    if day1_p.is_file():
+        d1data = json.loads(day1_p.read_text(encoding="utf-8"))
+        seen_d1: set[str] = set()
+        for sk in d1data.get("skills", []):
+            if sk["id"] in seen_d1:
+                add("CRITICAL", f"Day1 duplicate skill id '{sk['id']}'")
+            seen_d1.add(sk["id"])
+            if sk.get("linkedModuleId") and sk["linkedModuleId"] not in all_mod_ids:
+                add("HIGH", f"Day1 {sk['id']}: unknown linkedModuleId '{sk['linkedModuleId']}'")
+            for vid in sk.get("videoIds", []):
+                if vid not in all_video_ids:
+                    add("HIGH", f"Day1 {sk['id']}: unknown videoId '{vid}'")
+            for md in sk.get("media", []):
+                src = md.get("src", "")
+                if src.startswith("./images/"):
+                    used_images.add(Path(src).name)
+                    if not (PUB / src.lstrip("./")).is_file():
+                        add("CRITICAL", f"Day1 {sk['id']}: missing image '{src}'")
+        for adv in d1data.get("advancedLinks", []):
+            if adv.get("moduleId") and adv["moduleId"] not in all_mod_ids:
+                add("HIGH", f"Day1 advancedLink unknown moduleId '{adv['moduleId']}'")
+            if adv.get("videoId") and adv["videoId"] not in all_video_ids:
+                add("HIGH", f"Day1 advancedLink unknown videoId '{adv['videoId']}'")
 
     # Orphaned images in public/images/
     all_disk_imgs = {p.name for p in (PUB / "images").glob("*.webp")}

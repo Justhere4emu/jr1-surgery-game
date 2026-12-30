@@ -978,6 +978,291 @@
       ],
       "chapters": [],
       "storyboard": []
+    },
+    {
+      "id": "vid-venepuncture-osce",
+      "title": "Venepuncture & Vacutainer Blood Sampling — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "DzTmDlcE_3U",
+      "url": "https://www.youtube.com/watch?v=DzTmDlcE_3U",
+      "durationLabel": "7–9 min",
+      "moduleIds": [
+        "skill-piv-abg"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Consent & Tray Setup",
+          "note": "Check patient ID band & required vacutainer tubes."
+        },
+        {
+          "time": "02:30",
+          "title": "Tourniquet & Vein Selection",
+          "note": "Clean with 70% alcohol / chlorhexidine & let dry completely."
+        },
+        {
+          "time": "04:30",
+          "title": "Draw & Order of Draw",
+          "note": "Release tourniquet before withdrawing; invert gently, never shake."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Verify ID & Tubes",
+          "caption": "Label tubes at the bedside after filling — never pre-label before drawing.",
+          "image": "./images/day1_vacutainer_tubes.webp",
+          "tip": "CLSI Order of Draw: Culture → Blue → Red/Yellow → Green → Purple → Grey."
+        },
+        {
+          "step": 2,
+          "title": "Draw Smoothly & Dispose Sharps",
+          "caption": "Anchor the vein distally, insert bevel-up at 15–30°, release tourniquet, withdraw onto dry gauze, and drop needle directly into the White sharps bin.",
+          "tip": "Never recap a used needle!"
+        }
+      ]
+    },
+    {
+      "id": "vid-abg-interp-osce",
+      "title": "ABG Interpretation — Systematic Acid-Base OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "nBRC1A87aDs",
+      "url": "https://www.youtube.com/watch?v=nBRC1A87aDs",
+      "durationLabel": "10–12 min",
+      "moduleIds": [
+        "skill-piv-abg",
+        "biochem-abg-interp"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Clinical Context & FiO2",
+          "note": "Always interpret PaO2 relative to FiO2 (room air = 0.21)."
+        },
+        {
+          "time": "03:00",
+          "title": "pH, PaCO2 & HCO3",
+          "note": "Identify primary respiratory vs metabolic disorder."
+        },
+        {
+          "time": "06:30",
+          "title": "Compensation & Anion Gap",
+          "note": "Calculate AG = Na − (Cl + HCO3) in metabolic acidosis."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Check pH & Oxygenation First",
+          "caption": "Confirm arterial sample (pulsatile fill, PaO2 vs SpO2) and record exact FiO2 on the slip."
+        },
+        {
+          "step": 2,
+          "title": "Classify Primary Disorder & AG",
+          "caption": "Check PaCO2 (35–45), HCO3 (22–26), lactate, K+, and anion gap (normal 8–12)."
+        }
+      ]
+    },
+    {
+      "id": "vid-ecg-record-osce",
+      "title": "How to Record a 12-Lead ECG — Electrode Placement OSCE",
+      "category": "Bedside Skills",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "1k4B_fIX_t0",
+      "url": "https://www.youtube.com/watch?v=1k4B_fIX_t0",
+      "durationLabel": "6–8 min",
+      "moduleIds": [
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Privacy & Skin Prep",
+          "note": "Explain exposure; shave/dry skin if poor contact."
+        },
+        {
+          "time": "02:00",
+          "title": "Chest Leads V1–V6",
+          "note": "Count from sternal angle (2nd rib) down to 4th/5th ICS."
+        },
+        {
+          "time": "04:30",
+          "title": "Limb Leads & Printout",
+          "note": "Label Name, ID, Date/Time, and Chest Pain status."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Place Precordial Leads Accurately",
+          "caption": "V1 (4th ICS R), V2 (4th ICS L), V4 (5th ICS MCL), V3 midway between V2 & V4, V5 (AAL), V6 (MAL).",
+          "image": "./images/day1_ecg_placement.webp",
+          "tip": "Misplacing V1/V2 high mimics anterior Q waves or Brugada-like pattern."
+        }
+      ]
+    },
+    {
+      "id": "vid-im-injection-osce",
+      "title": "Intramuscular (IM) Injection — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "pfAhHZQpenM",
+      "url": "https://www.youtube.com/watch?v=pfAhHZQpenM",
+      "durationLabel": "6–8 min",
+      "moduleIds": [
+        "skill-piv-abg"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "5 Rights & Allergy Check",
+          "note": "Verify drug, dose, route, time, patient, and expiry."
+        },
+        {
+          "time": "02:30",
+          "title": "Deltoid / Ventrogluteal Landmark",
+          "note": "2–3 fingerbreadths below acromion process."
+        },
+        {
+          "time": "04:00",
+          "title": "90° Dart Entry & Z-Track",
+          "note": "Inject steadily; dispose sharps into White bin."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Pick the Safe Injection Angle",
+          "caption": "IM = 90°, SC = 45°, IV = 25°, ID = 10–15°.",
+          "image": "./images/day1_injection_angles.webp"
+        },
+        {
+          "step": 2,
+          "title": "Locate Safe Deltoid Triangle",
+          "caption": "Avoid the radial nerve and deep brachial artery below the deltoid insertion.",
+          "image": "./images/day1_im_deltoid.webp"
+        }
+      ]
+    },
+    {
+      "id": "vid-sc-injection-osce",
+      "title": "Subcutaneous (SC) Injection — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "YwOQinOq9pg",
+      "url": "https://www.youtube.com/watch?v=YwOQinOq9pg",
+      "durationLabel": "5–7 min",
+      "moduleIds": [
+        "skill-piv-abg"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Indications & Site Rotation",
+          "note": "Insulin, LMWH (enoxaparin) — rotate abdomen sites."
+        },
+        {
+          "time": "02:30",
+          "title": "Pinch Fold & 45° / 90° Entry",
+          "note": "45° standard; 90° with short insulin pen needle."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Insert at 45° into Skin Fold",
+          "caption": "For LMWH (enoxaparin), do NOT expel the air bubble and do NOT rub the site after injection.",
+          "image": "./images/day1_injection_angles.webp"
+        }
+      ]
+    },
+    {
+      "id": "vid-blood-transfusion-types",
+      "title": "Blood Groups (ABO/Rh) & Transfusion Compatibility",
+      "category": "Bedside Skills",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "RegisteredNurseRN (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "0aQ21iwx9cA",
+      "url": "https://www.youtube.com/watch?v=0aQ21iwx9cA",
+      "durationLabel": "10–12 min",
+      "moduleIds": [
+        "prep-blood-transfusion-orders",
+        "psych-heme-delirium-transfusion"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Universal PRBC vs Plasma Donors",
+          "note": "O− PRBC; AB plasma (FFP)."
+        },
+        {
+          "time": "06:00",
+          "title": "Crossmatch & Reaction Check",
+          "note": "2-person bedside check + stay first 15 minutes."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Prime Filter Tubing with 0.9% NS Only",
+          "caption": "Never co-infuse Ringer's Lactate or Dextrose in the same line as PRBCs (clotting/hemolysis risk).",
+          "image": "./images/day1_blood_transfusion.webp"
+        }
+      ]
+    },
+    {
+      "id": "vid-bvm-ventilation",
+      "title": "Bag-Valve-Mask (AMBU) Ventilation — Practical Guide",
+      "category": "Trauma & ER",
+      "wing": "Day 1 Ward Skills",
+      "sourceName": "ABCs of Anaesthesia (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
+      "youtubeId": "1U_voTdZpdM",
+      "url": "https://www.youtube.com/watch?v=1U_voTdZpdM",
+      "durationLabel": "14–18 min",
+      "moduleIds": [
+        "gs-trauma-xabcde"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Mask Sizing & O2 Reservoir",
+          "note": "Connect 15 L/min O2 with reservoir bag."
+        },
+        {
+          "time": "05:00",
+          "title": "C-E Clamp & Two-Person Grip",
+          "note": "Two-person thenar grip beats one-handed C-E seal."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Seal Mask Tightly & Watch Chest Rise",
+          "caption": "Give 1 gentle breath every 5–6 seconds (10–12/min) in apnea with a pulse — avoid hyperventilation!",
+          "image": "./images/day1_bvm_ambu.webp"
+        }
+      ]
     }
   ]
 }

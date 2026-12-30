@@ -36,6 +36,7 @@ export function defaultGameState(): GameState {
     shiftHistory: [],
     badges: [],
     customVideos: [],
+    day1Log: {},
     importedFromLegacyAt: null,
   };
 }
@@ -62,6 +63,7 @@ export function mergeWithDefaults(raw: Partial<GameState> | null | undefined): G
     shiftHistory: Array.isArray(raw.shiftHistory) ? raw.shiftHistory : [],
     badges: Array.isArray(raw.badges) ? raw.badges : [],
     customVideos: Array.isArray(raw.customVideos) ? raw.customVideos : [],
+    day1Log: raw.day1Log && typeof raw.day1Log === 'object' ? { ...raw.day1Log } : {},
   };
   // Backfill cleared flag inside progress[moduleId] from dailyLog.modulesCleared if missing
   Object.values(merged.dailyLog).forEach((entry) => {
@@ -169,6 +171,31 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
   const noteById = new Map<string, (typeof current.parkingLot)[number]>();
   [...current.parkingLot, ...safeIncoming.parkingLot].forEach((n) => noteById.set(n.id, n));
 
+  const mergedDay1Log: NonNullable<GameState['day1Log']> = { ...(current.day1Log || {}) };
+  for (const [sid, inc] of Object.entries(safeIncoming.day1Log || {})) {
+    const cur = mergedDay1Log[sid];
+    if (!cur) {
+      mergedDay1Log[sid] = {
+        observed: inc.observed || 0,
+        supervised: inc.supervised || 0,
+        independent: inc.independent || 0,
+        trayChecked: Array.isArray(inc.trayChecked) ? [...inc.trayChecked] : [],
+        lastPracticedAt: inc.lastPracticedAt,
+      };
+    } else {
+      mergedDay1Log[sid] = {
+        observed: Math.max(cur.observed || 0, inc.observed || 0),
+        supervised: Math.max(cur.supervised || 0, inc.supervised || 0),
+        independent: Math.max(cur.independent || 0, inc.independent || 0),
+        trayChecked: Array.from(new Set([...(cur.trayChecked || []), ...(inc.trayChecked || [])])),
+        lastPracticedAt:
+          (inc.lastPracticedAt || '') > (cur.lastPracticedAt || '')
+            ? inc.lastPracticedAt
+            : cur.lastPracticedAt,
+      };
+    }
+  }
+
   return {
     ...current,
     progress: mergedProgress,
@@ -178,6 +205,7 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
     xp: Math.max(current.xp, importedXp),
     badges: Array.from(new Set([...current.badges, ...safeIncoming.badges])),
     shiftHistory: mergedShifts,
+    day1Log: mergedDay1Log,
     parkingLot: Array.from(noteById.values()),
     customVideos: [...current.customVideos, ...safeIncoming.customVideos].filter(
       (v, i, arr) => arr.findIndex((x) => x.id === v.id) === i

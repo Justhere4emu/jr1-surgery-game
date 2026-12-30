@@ -13,6 +13,7 @@ import {
   Siren,
   Stethoscope,
   Sun,
+  Syringe,
   Zap,
 } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
@@ -21,6 +22,7 @@ import type { NavTab } from '@/types/schema';
 
 const NAV_ITEMS: { id: NavTab; label: string; icon: React.ReactNode }[] = [
   { id: 'dashboard', label: 'HQ', icon: <Home className="w-4 h-4" /> },
+  { id: 'day1', label: 'Day 1', icon: <Syringe className="w-4 h-4" /> },
   { id: 'shift', label: 'Shift', icon: <Siren className="w-4 h-4" /> },
   { id: 'syllabus', label: 'Syllabus', icon: <Layers className="w-4 h-4" /> },
   { id: 'spotters', label: 'Spotters', icon: <Crosshair className="w-4 h-4" /> },
@@ -218,32 +220,28 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      {/* Mobile Bottom Nav (7 tabs incl. Viva!) */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/95 border-t border-[var(--border)] px-0.5 pb-[env(safe-area-inset-bottom)]">
-        <div className="grid grid-cols-7 gap-0 py-1.5">
-          {([
-            NAV_ITEMS[0],
-            NAV_ITEMS[1],
-            NAV_ITEMS[2],
-            NAV_ITEMS[3],
-            NAV_ITEMS[4],
-            NAV_ITEMS[5],
-            NAV_ITEMS[6],
-          ]).map((item) => {
+      {/* Mobile Bottom Nav (ALL tabs preserved — horizontal scroll on compact screens) */}
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/95 border-t border-[var(--border)] px-1 pb-[env(safe-area-inset-bottom)]">
+        <div className="flex items-center gap-0.5 overflow-x-auto no-scrollbar py-1.5">
+          {NAV_ITEMS.slice(0, 8).map((item) => {
             const active = activeTab === item.id;
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setTab(item.id)}
-                className={`relative flex flex-col items-center justify-center py-1 rounded-xl text-[9.5px] font-bold ${
-                  active ? 'text-[var(--accent)] bg-[var(--accent-soft)]' : 'text-[var(--text-muted)]'
+                className={`relative flex-1 min-w-[46px] flex flex-col items-center justify-center py-1 px-0.5 rounded-xl text-[9.5px] font-bold whitespace-nowrap shrink-0 ${
+                  active
+                    ? 'text-[var(--accent)] bg-[var(--accent-soft)]'
+                    : item.id === 'day1'
+                    ? 'text-emerald-600 dark:text-emerald-300'
+                    : 'text-[var(--text-muted)]'
                 }`}
               >
                 {item.icon}
                 <span className="mt-0.5 leading-none">{item.label}</span>
                 {item.id === 'redtag' && redTagDueCount > 0 && (
-                  <span className="absolute top-0 right-1 w-3.5 h-3.5 rounded-full bg-rose-500 text-white text-[8px] font-black flex items-center justify-center">
+                  <span className="absolute top-0 right-0.5 w-3.5 h-3.5 rounded-full bg-rose-500 text-white text-[8px] font-black flex items-center justify-center">
                     {redTagDueCount > 9 ? '9+' : redTagDueCount}
                   </span>
                 )}

@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useGameStore } from '@/store/useGameStore';
 import { AppShell } from '@/components/AppShell';
 import { Dashboard } from '@/components/Dashboard';
+import { Day1Hub } from '@/components/Day1Hub';
 import { ShiftMode } from '@/components/ShiftMode';
 import { SyllabusView } from '@/components/SyllabusView';
 import { SpotterArena } from '@/components/SpotterArena';
@@ -50,6 +51,7 @@ export default function App() {
   return (
     <AppShell>
       {activeTab === 'dashboard' && <Dashboard />}
+      {activeTab === 'day1' && <Day1Hub />}
       {activeTab === 'shift' && <ShiftMode />}
       {activeTab === 'syllabus' && <SyllabusView />}
       {activeTab === 'spotters' && <SpotterArena />}

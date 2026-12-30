@@ -12,6 +12,7 @@ import {
   Siren,
   Sparkles,
   Stethoscope,
+  Syringe,
   Trophy,
   Upload,
 } from 'lucide-react';
@@ -23,6 +24,8 @@ export function Dashboard() {
   const modules = useGameStore((s) => s.modules);
   const allDrills = useGameStore((s) => s.allDrills);
   const videos = useGameStore((s) => s.videos);
+  const day1Skills = useGameStore((s) => s.day1Skills);
+  const day1Log = useGameStore((s) => s.state.day1Log || {});
   const setTab = useGameStore((s) => s.setTab);
   const openModule = useGameStore((s) => s.openModule);
   const openLegend = useGameStore((s) => s.openLegend);
@@ -48,6 +51,10 @@ export function Dashboard() {
   const spotterCount = allDrills.filter((d) => d.type === 'spotter').length;
   const vivaCount = allDrills.filter((d) => d.type === 'viva').length;
   const labCount = allDrills.filter((d) => d.type === 'lab_interp').length;
+  const day1Started = day1Skills.filter((sk) => {
+    const l = day1Log[sk.id];
+    return l && l.observed + l.supervised + l.independent > 0;
+  }).length;
 
   const nextModule =
     modules.find((m) => !clearedSet.has(m.id) && (state.settings.originFilter === 'all' || m.origin === state.settings.originFilter)) ||
@@ -200,6 +207,28 @@ export function Dashboard() {
           <div className="text-[10px] text-[var(--text-muted)]">{todayLog?.actions || 0} actions today</div>
         </div>
       </div>
+
+      {/* Indian JR1 Day 1 Quick Access Banner */}
+      <button
+        type="button"
+        onClick={() => setTab('day1')}
+        className="w-full rounded-2xl p-4 text-left bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-sky-500/15 border border-emerald-500/40 hover:border-emerald-400 transition-all flex items-center justify-between gap-3"
+      >
+        <div className="min-w-0">
+          <div className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-300">
+            <Syringe className="w-3.5 h-3.5" /> New · Indian JR1 Day 1 Playbook
+          </div>
+          <div className="text-base sm:text-lg font-extrabold mt-0.5 leading-snug">
+            IV Cannula, Foley, Ryle&apos;s, ABG, Vacutainers, ECG &amp; Ward Survival
+          </div>
+          <p className="text-xs text-[var(--text-muted)] mt-0.5">
+            {day1Skills.length} step-by-step bedside guides with real photos, embedded OSCE videos, tickable trays, BMW 4-bin chart &amp; O/S/I logbook ({day1Started}/{day1Skills.length} started).
+          </p>
+        </div>
+        <span className="px-3.5 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs shrink-0 inline-flex items-center gap-1">
+          Open Day 1 <ArrowRight className="w-3.5 h-3.5" />
+        </span>
+      </button>
 
       {/* Existing vs New Split Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

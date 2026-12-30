@@ -93,19 +93,24 @@ export function SettingsView() {
       './data/new/registry.json',
       './data/new/videos.json',
       './data/new/instruments.json',
+      './data/new/day1.json',
       './data/abbreviations.json',
     ];
     try {
-      const [leg, nw, inst] = await Promise.all([
+      const [leg, nw, inst, d1] = await Promise.all([
         fetch('./data/legacy/registry.json').then((r) => (r.ok ? r.json() : { packs: [] })),
         fetch('./data/new/registry.json').then((r) => (r.ok ? r.json() : { packs: [] })),
         fetch('./data/new/instruments.json').then((r) => (r.ok ? r.json() : { instruments: [] })),
+        fetch('./data/new/day1.json').then((r) => (r.ok ? r.json() : { skills: [] })),
       ]);
       [...(leg.packs || []), ...(nw.packs || [])].forEach((p: { path?: string }) => {
         if (p.path) dataUrls.push(p.path);
       });
       (inst.instruments || []).forEach((it: { media?: { src?: string } }) => {
         if (it.media?.src) imgSet.add(it.media.src);
+      });
+      (d1.skills || []).forEach((sk: { media?: { src?: string }[] }) => {
+        sk.media?.forEach((md) => { if (md.src) imgSet.add(md.src); });
       });
     } catch {
       // fallback to base list

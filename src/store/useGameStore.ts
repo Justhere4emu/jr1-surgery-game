@@ -2,6 +2,8 @@ import { create } from 'zustand';
 import type {
   AbbreviationEntry,
   ContentPack,
+  Day1AdvancedLink,
+  Day1Skill,
   DrillItem,
   GameState,
   ModuleDef,
@@ -46,6 +48,8 @@ interface GameStore {
   allDrills: DrillItem[];
   videos: VideoEntry[];
   abbreviations: AbbreviationEntry[];
+  day1Skills: Day1Skill[];
+  day1AdvancedLinks: Day1AdvancedLink[];
 
   activeTab: NavTab;
   activeModuleId: string | null;
@@ -88,6 +92,9 @@ interface GameStore {
   addParkingNote: (text: string, moduleId?: string) => void;
   removeParkingNote: (id: string) => void;
   applySaveImport: (payload: Record<string, unknown>, mode: 'merge' | 'replace') => void;
+  bumpDay1Log: (skillId: string, field: 'observed' | 'supervised' | 'independent', delta: 1 | -1) => void;
+  toggleDay1TrayItem: (skillId: string, item: string) => void;
+  resetDay1Tray: (skillId: string) => void;
   resetCombo: () => void;
   resetAllProgress: () => void;
 }
@@ -217,6 +224,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
   allDrills: [],
   videos: [],
   abbreviations: [],
+  day1Skills: [],
+  day1AdvancedLinks: [],
 
   activeTab: 'dashboard',
   activeModuleId: null,
@@ -240,11 +249,12 @@ export const useGameStore = create<GameStore>((set, get) => ({
     }
 
     try {
-      const [legacyReg, newReg, videosData, abbrData] = await Promise.all([
+      const [legacyReg, newReg, videosData, abbrData, day1Data] = await Promise.all([
         fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/legacy/registry.json'),
         fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/new/registry.json'),
         fetchJsonSafe<{ videos: VideoEntry[] }>('./data/new/videos.json'),
         fetchJsonSafe<([string, string, string, string] | AbbreviationEntry)[] | { entries: AbbreviationEntry[] }>('./data/abbreviations.json'),
+        fetchJsonSafe<{ skills: Day1Skill[]; advancedLinks: Day1AdvancedLink[] }>('./data/new/day1.json'),
       ]);
 
       const rawAbbrs = Array.isArray(abbrData) ? abbrData : abbrData?.entries || [];
@@ -305,6 +315,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
         allDrills,
         videos: videosData?.videos || [],
         abbreviations: normalizedAbbrs,
+        day1Skills: day1Data?.skills || [],
+        day1AdvancedLinks: day1Data?.advancedLinks || [],
       });
 
       // Auto-sync on start across every device when Secret Gist is configured
@@ -668,6 +680,78 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const total = Object.keys(next.progress).length;
     const mastered = Object.values(next.progress).filter((p) => p?.mastered).length;
     get().pushToast(`Save imported (${mode}): ${total} records, ${mastered} mastered!`, 'ok');
+  },
+
+  bumpDay1Log: (skillId, field, delta) => {
+    const cur = get().state;
+    const prevLog = cur.day1Log?.[skillId] || {
+      observed: 0,
+      supervised: 0,
+      independent: 0,
+      trayChecked: [],
+    };
+    const nextVal = Math.max(0, (prevLog[field] || 0) + delta);
+    if (nextVal === prevLog[field]) return;
+    const xpGain = delta > 0 ? (field === 'independent' ? 20 : field === 'supervised' ? 15 : 10) : 0;
+    let next = xpGain > 0 ? touchDailyAndStreak(cur, undefined, undefined, xpGain) : { ...cur };
+    next = {
+      ...next,
+      day1Log: {
+        ...(next.day1Log || {}),
+        [skillId]: {
+          ...prevLog,
+          [field]: nextVal,
+          lastPracticedAt: new Date().toISOString(),
+        },
+      },
+    };
+    saveGameState(next);
+    set({ state: next });
+    if (delta > 0) {
+      playSfx('correct', next.settings.soundEnabled, next.settings.hapticsEnabled);
+      get().pushToast(
+        `Logged +1 ${field} (+${xpGain} XP)`,
+        'ok'
+      );
+    }
+    scheduleCloudPush(get().syncCloudNow);
+  },
+
+  toggleDay1TrayItem: (skillId, item) => {
+    const cur = get().state;
+    const prevLog = cur.day1Log?.[skillId] || {
+      observed: 0,
+      supervised: 0,
+      independent: 0,
+      trayChecked: [],
+    };
+    const setItems = new Set(prevLog.trayChecked || []);
+    if (setItems.has(item)) setItems.delete(item);
+    else setItems.add(item);
+    const next: GameState = {
+      ...cur,
+      day1Log: {
+        ...(cur.day1Log || {}),
+        [skillId]: { ...prevLog, trayChecked: Array.from(setItems) },
+      },
+    };
+    saveGameState(next);
+    set({ state: next });
+  },
+
+  resetDay1Tray: (skillId) => {
+    const cur = get().state;
+    const prevLog = cur.day1Log?.[skillId];
+    if (!prevLog) return;
+    const next: GameState = {
+      ...cur,
+      day1Log: {
+        ...(cur.day1Log || {}),
+        [skillId]: { ...prevLog, trayChecked: [] },
+      },
+    };
+    saveGameState(next);
+    set({ state: next });
   },
 
   resetCombo: () => set({ sessionCombo: 0 }),

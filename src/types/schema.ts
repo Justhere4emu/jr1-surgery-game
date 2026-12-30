@@ -376,6 +376,41 @@ export interface UserSettings {
   originFilter: 'all' | 'legacy' | 'new';
 }
 
+export interface Day1Skill {
+  id: string;
+  order: number;
+  tier: string;
+  category: 'Tubes & Lines' | 'Sampling & Labs' | 'Wounds & OT' | 'Ward Safety & Law';
+  title: string;
+  subtitle: string;
+  gaugePill: string;
+  bmwBin: string;
+  bmwNote: string;
+  linkedModuleId: string;
+  targets: { observed: number; supervised: number; independent: number };
+  videoIds: string[];
+  media: MediaRef[];
+  beforeYouTouch: string[];
+  tray: string[];
+  steps: string[];
+  indianWardPitfalls: string[];
+}
+
+export interface Day1AdvancedLink {
+  title: string;
+  moduleId: string;
+  videoId: string;
+  tag: string;
+}
+
+export interface Day1SkillLog {
+  observed: number;
+  supervised: number;
+  independent: number;
+  trayChecked: string[];
+  lastPracticedAt?: string;
+}
+
 export interface GameState {
   saveSchemaVersion: string;
   lastBackupAt: string | null;
@@ -391,11 +426,13 @@ export interface GameState {
   shiftHistory: ShiftRecord[];
   badges: string[];
   customVideos: VideoEntry[];
+  day1Log?: Record<string, Day1SkillLog>;
   importedFromLegacyAt?: string | null;
 }
 
 export type NavTab =
   | 'dashboard'
+  | 'day1'
   | 'shift'
   | 'syllabus'
   | 'spotters'
