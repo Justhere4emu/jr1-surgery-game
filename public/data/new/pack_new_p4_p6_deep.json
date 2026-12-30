@@ -18,7 +18,7 @@
         {
           "id": "new-burns-b01",
           "title": "ATLS/ABLS Fluid Formula, Inhalation Injury & Escharotomy",
-          "body": "Calculate %TBSA using **Wallace Rule of Nines** (adults) — **count ONLY partial- and full-thickness burns** (EXCLUDE superficial/first-degree erythema!). Use **2 mL/kg/%TBSA** (adult thermal) or **3 mL/kg/%TBSA** (pediatric) or **4 mL/kg/%TBSA** (high-voltage electrical) of **Lactated Ringer's** over 24h: give **half in the first 8 hours from the TIME OF BURN** (not arrival!), half over the next 16h. Titrate to **UOP 0.5 mL/kg/h** (adult) or **1 mL/kg/h** (peds/electrical).",
+          "body": "Calculate %TBSA using **Wallace Rule of Nines** (adults) — **count ONLY partial- and full-thickness burns** (EXCLUDE superficial/first-degree erythema!). Use **2 mL/kg/%TBSA** (adult thermal) or **3 mL/kg/%TBSA** (pediatric) or **4 mL/kg/%TBSA** (high-voltage electrical) of **Lactated Ringer's** over 24h: give **half in the first 8 hours from the TIME OF BURN** (not arrival!), half over the next 16h. Titrate to **UOP 0.5 mL/kg/h** (adult) or **1 mL/kg/h** (peds/electrical).\n\n**Threshold & Pediatrics:** Start formula resuscitation for **≥20% TBSA (adult)** or **≥10–15% TBSA (pediatric)**. In **children (<30 kg / <14 y)** also add **dextrose-containing maintenance fluid** (prevents hypoglycemia).",
           "media": [
             {
               "src": "./images/rule_of_nines_burns.webp",
@@ -31,17 +31,24 @@
           ],
           "checklist": {
             "indications": [
-              "Early intubation red flags: singed nasal hairs, carbonaceous sputum, hoarseness, stridor, circumferential neck burns, enclosed-space smoke."
+              "Early intubation red flags: singed nasal hairs, carbonaceous sputum, hoarseness, stridor, circumferential neck burns, enclosed-space smoke.",
+              "Standard SpO2 is falsely normal in CO poisoning — give 100% O2, check COHb on blood gas, and suspect cyanide toxicity if severe lactic acidosis persists in enclosed-space fires."
             ],
             "steps": [
-              "Stop burning process + remove rings/watches/clothing (keep warm — avoid hypothermia).",
+              "Stop burning process + remove rings/watches/clothing (keep warm — avoid ice/very cold water & hypothermia; verify tetanus prophylaxis).",
               "Estimate partial + full-thickness %TBSA; start LR based on time of injury.",
               "Insert Foley catheter early to titrate UOP (prevent fluid creep!).",
               "Perform bedside escharotomy for circumferential full-thickness chest/limb burns with impaired ventilation or pulses."
             ]
           },
           "seniorTrap": "Never wait for stridor to become severe in inhalation injury — delayed laryngeal edema makes intubation impossible!",
-          "sources": [{ "citation": "ATLS 11e / ABA ABLS Burn Resuscitation", "badge": "Guideline", "verified": true }]
+          "sources": [
+            {
+              "citation": "ATLS 11e / ABA ABLS Burn Resuscitation",
+              "badge": "Guideline",
+              "verified": true
+            }
+          ]
         }
       ],
       "cases": [
@@ -53,22 +60,75 @@
             "n1": {
               "vitals": "HR 132 | BP 96/60 | SpO2 94% | Hoarse voice, carbonaceous sputum | 70 kg male",
               "prompt": "Rescued from an enclosed room fire 2 hours ago with 35% deep partial-thickness burns on anterior chest, both arms, and face. Hoarse voice + soot in oropharynx. FIRST priority?",
-              "meters": { "stability": 55, "trust": 65, "clockMin": 0 },
+              "meters": {
+                "stability": 55,
+                "trust": 65,
+                "clockMin": 0
+              },
               "choices": [
-                { "label": "Secure airway early with cuffed endotracheal tube (don't cut tube too short — expect facial edema!)", "nextNode": "n2", "delta": { "stability": 20, "trust": 20, "clockMin": 5 }, "optimal": true, "feedback": "Textbook airway priority! Facial/oropharyngeal edema worsens rapidly during fluid resuscitation." },
-                { "label": "Send directly for chest X-ray and burn wound dressing first", "nextNode": "n_bad", "delta": { "stability": -30, "trust": -25, "clockMin": 20 }, "fatal": true, "feedback": "Fatal delay! Sudden airway closure from edema can happen within minutes." }
+                {
+                  "label": "Secure airway early with cuffed endotracheal tube (don't cut tube too short — expect facial edema!)",
+                  "nextNode": "n2",
+                  "delta": {
+                    "stability": 20,
+                    "trust": 20,
+                    "clockMin": 5
+                  },
+                  "optimal": true,
+                  "feedback": "Textbook airway priority! Facial/oropharyngeal edema worsens rapidly during fluid resuscitation."
+                },
+                {
+                  "label": "Send directly for chest X-ray and burn wound dressing first",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -30,
+                    "trust": -25,
+                    "clockMin": 20
+                  },
+                  "fatal": true,
+                  "feedback": "Fatal delay! Sudden airway closure from edema can happen within minutes."
+                }
               ]
             },
             "n2": {
               "vitals": "Airway secured | 2h elapsed since burn | 70 kg × 2 mL × 35% = 4,900 mL / 24h",
               "prompt": "Calculate the LR rate for the **FIRST 8 hours from time of burn** (remember 2 hours already passed → 6 hours remain for the first half = 2,450 mL!):",
               "choices": [
-                { "label": "Start LR at ~408 mL/hr (2,450 mL over remaining 6 hrs) & place Foley for UOP 35 mL/hr", "nextNode": "n_good", "delta": { "stability": 20, "trust": 20, "clockMin": 10 }, "optimal": true, "feedback": "Exact! Subtracting time already elapsed prevents under-resuscitation." },
-                { "label": "Give 4,900 mL as a rapid push in 1 hour", "nextNode": "n_bad", "delta": { "stability": -20, "trust": -20, "clockMin": 10 }, "feedback": "Causes severe fluid creep, compartment syndrome, pulmonary edema, and ARDS!" }
+                {
+                  "label": "Start LR at ~408 mL/hr (2,450 mL over remaining 6 hrs) & place Foley for UOP 35 mL/hr",
+                  "nextNode": "n_good",
+                  "delta": {
+                    "stability": 20,
+                    "trust": 20,
+                    "clockMin": 10
+                  },
+                  "optimal": true,
+                  "feedback": "Exact! Subtracting time already elapsed prevents under-resuscitation."
+                },
+                {
+                  "label": "Give 4,900 mL as a rapid push in 1 hour",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -20,
+                    "trust": -20,
+                    "clockMin": 10
+                  },
+                  "feedback": "Causes severe fluid creep, compartment syndrome, pulmonary edema, and ARDS!"
+                }
               ]
             },
-            "n_good": { "isEnd": true, "outcomeType": "win", "outcome": "Burn Resuscitation On Target!", "teachingPoint": "Airway first in inhalation injury, count time from **burn onset**, and titrate LR to **UOP 0.5 mL/kg/h** (not blindly over-infusing)." },
-            "n_bad": { "isEnd": true, "outcomeType": "fail", "outcome": "Critical Burn Management Error.", "teachingPoint": "Secure airway early in hoarseness/soot, and avoid rapid bolus over-resuscitation (fluid creep)." }
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Burn Resuscitation On Target!",
+              "teachingPoint": "Airway first in inhalation injury, count time from **burn onset**, and titrate LR to **UOP 0.5 mL/kg/h** (not blindly over-infusing)."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Critical Burn Management Error.",
+              "teachingPoint": "Secure airway early in hoarseness/soot, and avoid rapid bolus over-resuscitation (fluid creep)."
+            }
           }
         }
       ],
@@ -77,7 +137,12 @@
           "id": "new-burns-q01",
           "type": "mcq",
           "prompt": "When calculating %TBSA for fluid resuscitation in an adult flame burn, which burn depth MUST be **EXCLUDED**?",
-          "options": ["Superficial / 1st-degree erythema (sunburn-like)", "Superficial partial-thickness", "Deep partial-thickness", "Full-thickness (3rd degree)"],
+          "options": [
+            "Superficial / 1st-degree erythema (sunburn-like)",
+            "Superficial partial-thickness",
+            "Deep partial-thickness",
+            "Full-thickness (3rd degree)"
+          ],
           "answerIndex": 0,
           "rationale": "First-degree (superficial epidermal) erythema does NOT cause systemic capillary leak — exclude it from %TBSA fluid calculations."
         },
@@ -85,7 +150,12 @@
           "id": "new-burns-q02",
           "type": "mcq",
           "prompt": "A patient with high-voltage electrical injury has dark tea-colored urine (myoglobinuria). Target adult hourly urine output?",
-          "options": ["0.2 mL/kg/hr", "0.5 mL/kg/hr", "1.0 mL/kg/hr (until urine clears)", "No urine monitoring needed"],
+          "options": [
+            "0.2 mL/kg/hr",
+            "0.5 mL/kg/hr",
+            "1.0 mL/kg/hr (until urine clears)",
+            "No urine monitoring needed"
+          ],
           "answerIndex": 2,
           "rationale": "High-voltage electrical burns use **4 mL/kg/%TBSA** starting formula and target higher **UOP ≥1.0 mL/kg/hr** to flush myoglobin and prevent AKI."
         },
@@ -105,9 +175,32 @@
           "type": "loadout",
           "scenario": "Choose your immediate bedside burn resuscitation setup for an 80 kg adult with 30% TBSA thermal burn (2h post-burn).",
           "slots": [
-            { "key": "fluid", "label": "Preferred Crystalloid", "options": ["Lactated Ringer's (LR)", "5% Dextrose", "3% Hypertonic saline"] },
-            { "key": "target", "label": "Target Urine Output", "options": ["40 mL/hr (0.5 mL/kg/hr)", "10 mL/hr", "150 mL/hr"] },
-            { "key": "access", "label": "IV Access", "options": ["2 large-bore PIVs (through unburned skin preferred)", "Single 24G cannula"] }
+            {
+              "key": "fluid",
+              "label": "Preferred Crystalloid",
+              "options": [
+                "Lactated Ringer's (LR)",
+                "5% Dextrose",
+                "3% Hypertonic saline"
+              ]
+            },
+            {
+              "key": "target",
+              "label": "Target Urine Output",
+              "options": [
+                "40 mL/hr (0.5 mL/kg/hr)",
+                "10 mL/hr",
+                "150 mL/hr"
+              ]
+            },
+            {
+              "key": "access",
+              "label": "IV Access",
+              "options": [
+                "2 large-bore PIVs (through unburned skin preferred)",
+                "Single 24G cannula"
+              ]
+            }
           ],
           "answerMap": {
             "fluid": "Lactated Ringer's (LR)",
@@ -135,15 +228,23 @@
         {
           "id": "new-aun-b01",
           "title": "Rutherford ALI Staging, TWIST Score & BTF 4e TBI Thresholds",
-          "body": "**ALI (6 Ps):** Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia. **Rutherford I** (viable) → heparin + urgent imaging; **IIa** (marginally threatened) → heparin + prompt revasc; **IIb** (immediately threatened — motor deficit/rest pain!) → **emergent surgical thrombectomy/revasc (<6h)**; **III** (irreversible — fixed mottling, rigor!) → **primary amputation** (revasc risks lethal reperfusion hyperkalemia/myoglobinuria!).\n\n**Severe TBI (BTF 4e):** Intubate GCS ≤8, avoid hypotension (SBP ≥100–110) & hypoxia (SpO2 >90%), treat **ICP >22 mmHg**, target **CPP 60–70 mmHg**.",
+          "body": "**ALI (6 Ps):** Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia. **Rutherford I** (viable; arterial & venous Doppler audible) → heparin + urgent imaging; **IIa** (marginally threatened; arterial inaudible, venous audible, no motor loss) → heparin + prompt revasc; **IIb** (immediately threatened; arterial inaudible, venous audible, mild-moderate motor deficit + rest pain!) → **emergent surgical thrombectomy/revasc (<6h)**; **III** (irreversible; BOTH arterial & venous inaudible, fixed mottling, rigor!) → **primary amputation** (revasc risks lethal reperfusion hyperkalemia/myoglobinuria!).\n\n**TWIST Score (0–7, Testicular Torsion):** Swelling (2), hard testis (2), absent cremasteric reflex (1), nausea/vomiting (1), high-riding testis (1) → **0–2** low · **3–4** Doppler USG · **5–7** immediate OT exploration (<6h, no Doppler delay!).\n\n**Severe TBI (BTF 4e):** Intubate GCS ≤8, maintain **SBP ≥100 mmHg (age 50–69 y) or ≥110 mmHg (age 15–49 or >70 y)**, avoid SpO2 <90% (target ≥94%), treat **ICP >22 mmHg**, target **CPP 60–70 mmHg**.",
           "checklist": {
             "indications": [
               "Testicular torsion high suspicion (sudden pain, nausea, high-riding horizontal lie, absent cremasteric reflex) → **immediate OT exploration <6h** (don't delay for Doppler!)."
             ]
           },
           "sources": [
-            { "citation": "ESVS 2020 Acute Limb Ischemia Guideline", "badge": "Guideline", "verified": true },
-            { "citation": "BTF 4th Edition Severe TBI Guideline", "badge": "Guideline", "verified": true }
+            {
+              "citation": "ESVS 2020 Acute Limb Ischemia Guideline",
+              "badge": "Guideline",
+              "verified": true
+            },
+            {
+              "citation": "BTF 4th Edition Severe TBI Guideline",
+              "badge": "Guideline",
+              "verified": true
+            }
           ]
         }
       ],
@@ -156,14 +257,48 @@
             "n1": {
               "vitals": "HR 118 (irregularly irregular) | BP 138/84 | SpO2 98%",
               "prompt": "70M with untreated AFib develops sudden right leg pain 4 hours ago. Foot is pale, cool, numb to toes, with mild ankle dorsiflexion weakness. No arterial Doppler signal, audible venous signal. Diagnosis & first med?",
-              "meters": { "stability": 75, "trust": 65, "clockMin": 0 },
+              "meters": {
+                "stability": 75,
+                "trust": 65,
+                "clockMin": 0
+              },
               "choices": [
-                { "label": "Rutherford IIb ALI → immediate IV unfractionated heparin + emergent vascular surgery consult for embolectomy", "nextNode": "n_good", "delta": { "stability": 15, "trust": 25, "clockMin": 10 }, "optimal": true, "feedback": "Textbook! Immediate heparin prevents clot propagation; motor weakness = IIb = rush to revascularization!" },
-                { "label": "Discharge on aspirin and book outpatient Doppler in 1 week", "nextNode": "n_bad", "delta": { "stability": -40, "trust": -40, "clockMin": 120 }, "fatal": true, "feedback": "Catastrophic limb loss within 6–8 hours!" }
+                {
+                  "label": "Rutherford IIb ALI → immediate IV unfractionated heparin + emergent vascular surgery consult for embolectomy",
+                  "nextNode": "n_good",
+                  "delta": {
+                    "stability": 15,
+                    "trust": 25,
+                    "clockMin": 10
+                  },
+                  "optimal": true,
+                  "feedback": "Textbook! Immediate heparin prevents clot propagation; motor weakness = IIb = rush to revascularization! (Verify no active bleeding / UFH contraindications before starting heparin.)"
+                },
+                {
+                  "label": "Discharge on aspirin and book outpatient Doppler in 1 week",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -40,
+                    "trust": -40,
+                    "clockMin": 120
+                  },
+                  "fatal": true,
+                  "feedback": "Catastrophic limb loss within 6–8 hours!"
+                }
               ]
             },
-            "n_good": { "isEnd": true, "outcomeType": "win", "outcome": "Limb Salvaged with Fogarty Embolectomy!", "teachingPoint": "Motor deficit in ALI = **Rutherford IIb** → heparin immediately + emergent revascularization (and watch for **post-reperfusion compartment syndrome**!)." },
-            "n_bad": { "isEnd": true, "outcomeType": "fail", "outcome": "Missed Vascular Emergency.", "teachingPoint": "Never send a cold, numb, weak limb home. Time is muscle!" }
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Limb Salvaged with Fogarty Embolectomy!",
+              "teachingPoint": "Motor deficit in ALI = **Rutherford IIb** → heparin immediately + emergent revascularization (and watch for **post-reperfusion compartment syndrome**!)."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Missed Vascular Emergency.",
+              "teachingPoint": "Never send a cold, numb, weak limb home. Time is muscle!"
+            }
           }
         }
       ],
@@ -172,7 +307,12 @@
           "id": "new-aun-q01",
           "type": "mcq",
           "prompt": "In Acute Limb Ischemia (ALI), which finding mandates **primary amputation** rather than attempted revascularization?",
-          "options": ["Mild foot pallor alone", "Absent distal pulse with intact sensation", "Rutherford III: fixed mottling, muscle rigor & complete sensorimotor paralysis", "Atrial fibrillation on ECG"],
+          "options": [
+            "Mild foot pallor alone",
+            "Absent distal pulse with intact sensation",
+            "Rutherford III: fixed mottling, muscle rigor & complete sensorimotor paralysis",
+            "Atrial fibrillation on ECG"
+          ],
           "answerIndex": 2,
           "rationale": "Revascularizing a dead, rigid limb (Rutherford III) causes lethal reperfusion hyperkalemia, acidosis, rhabdomyolysis, and renal failure."
         },
@@ -180,7 +320,12 @@
           "id": "new-aun-q02",
           "type": "mcq",
           "prompt": "After successful Fogarty embolectomy for a 6-hour femoral artery embolus, the patient develops severe calf pain on passive stretch. Best immediate procedure?",
-          "options": ["Elevate leg tightly wrapped in cast", "Four-compartment lower-leg fasciotomy", "Oral ibuprofen only", "Wait 48 hours"],
+          "options": [
+            "Elevate leg tightly wrapped in cast",
+            "Four-compartment lower-leg fasciotomy",
+            "Oral ibuprofen only",
+            "Wait 48 hours"
+          ],
           "answerIndex": 1,
           "rationale": "Ischemia–reperfusion edema causes acute compartment syndrome — immediate **four-compartment fasciotomy** saves the limb!"
         },
@@ -188,7 +333,12 @@
           "id": "new-aun-q03",
           "type": "mcq",
           "prompt": "According to Brain Trauma Foundation (BTF 4e) guidelines, intracranial pressure (ICP) treatment is triggered above:",
-          "options": ["10 mmHg", "15 mmHg", "22 mmHg", "40 mmHg"],
+          "options": [
+            "10 mmHg",
+            "15 mmHg",
+            "22 mmHg",
+            "40 mmHg"
+          ],
           "answerIndex": 2,
           "rationale": "BTF 4th edition threshold: treat **ICP > 22 mmHg** (maintain CPP 60–70 mmHg)."
         },
@@ -196,7 +346,12 @@
           "id": "new-aun-q04",
           "type": "mcq",
           "prompt": "A 15M presents 2 hours after sudden severe left scrotal pain, vomiting, and absent cremasteric reflex. Ultrasound technician is 2 hours away. Next best step?",
-          "options": ["Wait 2 hours for Doppler", "Proceed immediately to OT for scrotal exploration, detorsion & bilateral orchidopexy", "Send home on oral cefixime", "Perform needle aspiration"],
+          "options": [
+            "Wait 2 hours for Doppler",
+            "Proceed immediately to OT for scrotal exploration, detorsion & bilateral orchidopexy",
+            "Send home on oral cefixime",
+            "Perform needle aspiration"
+          ],
           "answerIndex": 1,
           "rationale": "Classic high-risk torsion (<6h salvage window >90%) — **NEVER delay OT for Doppler**! Always fix the contralateral testis too (bell-clapper deformity is bilateral)."
         }
@@ -214,8 +369,14 @@
         {
           "id": "new-p4s-b01",
           "title": "Indian Legal Essentials Every JR1 Gets Tested On",
-          "body": "**Samira Kohli v. Dr. Prabha Manchanda (Supreme Court of India):** Consent for **diagnostic laparoscopy** does **NOT** authorize removing uterus/ovaries unless there is an **imminent life-threatening emergency**! Always obtain **specific, separate, informed consent**.\n\n**MCCD (RBD Act):** Form 4 (institutional/hospital death) vs Form 4A (non-institutional). NEVER write 'cardiorespiratory arrest' as the sole cause of death — document the **underlying disease sequence**!",
-          "sources": [{ "citation": "Supreme Court of India — Samira Kohli (2008) / RBD Act Form 4", "badge": "Law", "verified": true }]
+          "body": "**Parmanand Katara (SC 1989):** NEVER delay life-saving emergency care for police FIR, MLC paperwork, or payment!\n\n**BNS Sec 30 (ex-IPC Sec 92):** Protects good-faith emergency life-saving treatment performed without consent when the patient cannot consent.\n\n**Samira Kohli v. Dr. Prabha Manchanda (SC 2008):** Consent for **diagnostic laparoscopy** does **NOT** authorize non-emergent extra procedures (e.g., removing uterus/ovaries) unless an **imminent life-threatening emergency** arises — obtain **specific, separate, informed consent**.\n\n**POCSO Act (2012) & BNSS Sec 397 (ex-CrPC 357C):** Mandatory reporting for suspected sexual offenses involving minors (<18 y); free immediate emergency treatment for sexual assault / acid-attack victims.\n\n**MCCD (RBD Act 1969):** Form 4 (institutional/hospital death) vs Form 4A (non-institutional). NEVER write 'cardiorespiratory arrest' as the sole cause of death — document the **underlying causal sequence**!",
+          "sources": [
+            {
+              "citation": "Supreme Court of India — Samira Kohli (2008) / RBD Act Form 4",
+              "badge": "Law",
+              "verified": true
+            }
+          ]
         }
       ],
       "cases": [],
@@ -224,15 +385,25 @@
           "id": "new-p4s-q01",
           "type": "mcq",
           "prompt": "During a **two-person bedside blood transfusion check**, if a patient develops sudden fever, chills, flank pain, and dark red urine 10 minutes into a PRBC transfusion, what is the **FIRST** immediate action?",
-          "options": ["Slow the infusion rate by half", "STOP the transfusion immediately, keep IV line open with 0.9% NS, and check clerical ID", "Give paracetamol and finish the bag", "Discard the blood bag straight into the bin"],
+          "options": [
+            "Slow the infusion rate by half",
+            "STOP the transfusion immediately, keep IV line open with FRESH 0.9% NS via NEW tubing, and check clerical ID",
+            "Give paracetamol and finish the bag",
+            "Discard the blood bag straight into the bin"
+          ],
           "answerIndex": 1,
-          "rationale": "Suspected acute hemolytic transfusion reaction (ABO incompatibility): **STOP immediately**, keep line open with NS, re-verify bag/patient ID, send blood bag + tubing + fresh EDTA/urine samples back to blood bank!"
+          "rationale": "Suspected acute hemolytic transfusion reaction (ABO incompatibility): **STOP immediately**, keep line open with fresh 0.9% NS using NEW tubing (never flush old BT tubing!), re-verify bag/patient ID, send blood bag + tubing + fresh EDTA/urine samples back to blood bank!"
         },
         {
           "id": "new-p4s-q02",
           "type": "mcq",
           "prompt": "Which of the following is **INVALID** as the underlying cause of death on an Indian MCCD (Form 4)?",
-          "options": ["Perforated duodenal ulcer with septic shock", "Acute myocardial infarction secondary to coronary artery disease", "Cardiorespiratory arrest alone", "Severe traumatic brain injury due to road traffic accident"],
+          "options": [
+            "Perforated duodenal ulcer with septic shock",
+            "Acute myocardial infarction secondary to coronary artery disease",
+            "Cardiorespiratory arrest alone",
+            "Severe traumatic brain injury due to road traffic accident"
+          ],
           "answerIndex": 2,
           "rationale": "'Cardiorespiratory arrest' is the **mode** of dying, not the **cause** of death — always record the pathological chain leading to death."
         },
@@ -240,7 +411,12 @@
           "id": "new-p4s-q03",
           "type": "mcq",
           "prompt": "Under **Samira Kohli** Indian consent law, if a surgeon finds a benign ovarian cyst during an unrelated elective diagnostic procedure (no life threat), they must:",
-          "options": ["Excise it immediately without telling the family", "Avoid unauthorized extra procedure; close, inform patient, and obtain separate consent", "Ask the ward nurse to sign consent", "Remove both ovaries as prophylaxis"],
+          "options": [
+            "Excise it immediately without telling the family",
+            "Avoid unauthorized extra procedure; close, inform patient, and obtain separate consent",
+            "Ask the ward nurse to sign consent",
+            "Remove both ovaries as prophylaxis"
+          ],
           "answerIndex": 1,
           "rationale": "Only an imminent life-threatening emergency permits acting beyond the consented procedure without fresh consent from the competent patient."
         },

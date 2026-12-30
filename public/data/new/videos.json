@@ -25,7 +25,7 @@
         {
           "time": "02:30",
           "title": "Triangle of Safety",
-          "note": "Pec major, latissimus dorsi, 5th ICS (nipple level)."
+          "note": "Lateral border pec major, anterior border latissimus dorsi, 4th–5th ICS mid-to-anterior axillary line (nipple line varies in females/obesity)."
         },
         {
           "time": "06:00",
@@ -1067,7 +1067,7 @@
         {
           "step": 2,
           "title": "Classify Primary Disorder & AG",
-          "caption": "Check PaCO2 (35–45), HCO3 (22–26), lactate, K+, and anion gap (normal 8–12)."
+          "caption": "Check PaCO2 (35–45 mmHg), HCO3 (22–26 mEq/L), lactate, K+, and **albumin-corrected anion gap** (normal ~8–12 mEq/L without K+; add `2.5 × (4 − albumin g/dL)`)."
         }
       ]
     },
@@ -1106,7 +1106,7 @@
         {
           "step": 1,
           "title": "Place Precordial Leads Accurately",
-          "caption": "V1 (4th ICS R), V2 (4th ICS L), V4 (5th ICS MCL), V3 midway between V2 & V4, V5 (AAL), V6 (MAL).",
+          "caption": "V1 (4th ICS right sternal border), V2 (4th ICS left sternal border), V4 (5th ICS MCL), V3 midway between V2 & V4, V5 (AAL, horizontal w/ V4), V6 (MAL, horizontal w/ V4).",
           "image": "./images/day1_ecg_placement.webp",
           "tip": "Misplacing V1/V2 high mimics anterior Q waves or Brugada-like pattern."
         }
@@ -1135,7 +1135,7 @@
         {
           "time": "02:30",
           "title": "Deltoid / Ventrogluteal Landmark",
-          "note": "2–3 fingerbreadths below acromion process."
+          "note": "Deltoid: 2–3 fingerbreadths below acromion (max 1–2 mL). Ventrogluteal: heel of palm on greater trochanter, index to ASIS, middle along iliac crest."
         },
         {
           "time": "04:00",
@@ -1212,7 +1212,7 @@
         {
           "time": "00:00",
           "title": "Universal PRBC vs Plasma Donors",
-          "note": "O− PRBC; AB plasma (FFP)."
+          "note": "O− PRBC (O+ acceptable in MTP shortage for males / non-childbearing females); AB plasma (FFP)."
         },
         {
           "time": "06:00",
@@ -1259,7 +1259,7 @@
         {
           "step": 1,
           "title": "Seal Mask Tightly & Watch Chest Rise",
-          "caption": "Give 1 gentle breath every 5–6 seconds (10–12/min) in apnea with a pulse — avoid hyperventilation!",
+          "caption": "Give 1 gentle breath every **6 seconds (10/min)** in adult apnea with a pulse — avoid hyperventilation!",
           "image": "./images/day1_bvm_ambu.webp"
         }
       ]

@@ -85,7 +85,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Graves' Orbitopathy (Thyroid Eye Disease)",
-          "rationale": "Autoantibodies activate orbital fibroblasts (TSH-R & IGF-1R). Remember: **radioactive iodine (RAI) can worsen ophthalmopathy** — prefer antithyroid drugs or surgery + steroids if moderate-severe!"
+          "rationale": "Autoantibodies activate orbital fibroblasts (TSH-R & IGF-1R). **Avoid RAI in moderate-to-severe/active TED** (worsens ophthalmopathy) — use antithyroid drugs or surgery; moderate-severe active disease requires systemic IV steroids (mild active TED: steroid cover if RAI chosen)."
         },
         {
           "id": "spot-wb-thyroglossal",
@@ -292,7 +292,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Paraphimosis (Urologic Emergency)",
-          "rationale": "Constriction ring causes venous engorgement → ischemia/necrosis of glans! Reduce urgently (osmotic sugar/ice + steady compression → dorsal slit if irreducible)."
+          "rationale": "Constriction ring causes venous engorgement → ischemia/necrosis of glans! Give **penile block/analgesia**, apply steady manual compression (± osmotic granulated sugar; avoid prolonged direct ice on ischemic glans) → **dorsal slit** if irreducible."
         },
         {
           "id": "spot-wb-arterial-ulcer",
@@ -315,7 +315,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Arterial Insufficiency Ulcer",
-          "rationale": "Severe pain relieved by hanging leg over bed! **Never apply compression** (ABPI <0.5–0.6 = critical limb ischemia → vascular surgery revasc!)."
+          "rationale": "Severe pain relieved by hanging leg over bed! **Never apply compression** if **ABPI <0.6** (**ABPI <0.4–0.5** suggests CLTI → urgent vascular surgery; check **toe pressure/TBI** if diabetic calcified vessels give ABPI >1.3–1.4)."
         },
         {
           "id": "spot-wb-cellulitis",
@@ -844,7 +844,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Lymphatic Filariasis (*W. bancrofti*)",
-          "rationale": "Major endemic cause of hydrocele & elephantiasis in UP/Bihar/Assam/coastal India — treat active infection with **DEC** (avoid acute flare in co-endemic areas)!"
+          "rationale": "Major endemic cause of hydrocele & elephantiasis in UP/Bihar/Assam/coastal India — **DEC** treats active microfilaremia/infection, **NOT established chronic hydrocele or lymphedema** (which require surgical hydrocelectomy & skin/hygiene lymphedema care; DEC is avoided only in *Onchocerca*/*Loa loa* co-endemic regions outside India)."
         },
         {
           "id": "spot-wd-hydatid",
@@ -959,7 +959,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Bleeding Esophageal Varices",
-          "rationale": "Remember **permissive resuscitation** (Hb target ~7–8 g/dL — over-transfusing raises portal pressure and re-bleeds!), **IV octreotide + prophylactic ceftriaxone**, urgent **EVL banding**!"
+          "rationale": "Use **restrictive RBC transfusion** (transfuse if **Hb <7 g/dL**, target **7–9 g/dL**; over-transfusing raises portal pressure and re-bleeds — individualize higher if massive bleed/IHD!), **IV octreotide + prophylactic ceftriaxone**, urgent **EVL banding**!"
         },
         {
           "id": "spot-wd-ptc",
@@ -982,7 +982,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Papillary Thyroid Carcinoma (PTC)",
-          "rationale": "Best prognosis thyroid cancer (~95%+ survival!). **PTC = Lymphatic; Follicular (FTC) = Hematogenous; Medullary (MTC) = Calcitonin / RET / MEN2!**"
+          "rationale": "Best prognosis thyroid cancer (>95% 10-year disease-specific survival!). **PTC = Lymphatic; Follicular (FTC) = Hematogenous; Medullary (MTC) = Calcitonin / RET / MEN2!**"
         },
         {
           "id": "spot-wd-reed-sternberg",
@@ -1136,7 +1136,7 @@
             "preserveUncropped": true
           },
           "options": [
-            "~10 weeks old, **10 lb (~4.5 kg)**, **Hb ≥10 g/dL**",
+            "~10 weeks old, **10 lb (~4.5 kg)**, **Hb ≥10 g/dL**, **WBC <10,000/mm³** (historical benchmark)",
             "10 days old, 10 kg, Hb 20",
             "10 years old only",
             "Operate immediately at birth"

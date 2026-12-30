@@ -18,7 +18,7 @@
         {
           "id": "new-ward-b01",
           "title": "The 5 Most Common Night-Duty Pager Calls (Fast Triage)",
-          "body": "Always **go see the patient at the bedside** with vitals & chart before ordering anything over the phone. Use the classic 5-W post-op fever screen: **Wind** (atelectasis/pneumonia, POD 1–2), **Water** (UTI, POD 3–5), **Wound** (SSI, POD 5–7), **Walking** (DVT/PE, POD 5+), **Wonder drugs** (drug fever / lines).",
+          "body": "Always **go see the patient at the bedside** with vitals & chart before ordering anything over the phone. Use the classic 5-W post-op fever screen: **Wind** (atelectasis/pneumonia, POD 1–2), **Water** (UTI, POD 3–5), **Wound** (SSI, POD 5–7), **Walking** (DVT/PE, POD 5+), **Wonder drugs** (drug fever / lines). *(Note: POD 1–2 atelectasis is traditionally taught in 5 Ws, though high fever requires excluding pneumonia, leak, or sepsis!)*",
           "table": {
             "headers": [
               "3 AM Call",
@@ -152,7 +152,7 @@
             "Keloid formation"
           ],
           "answerIndex": 1,
-          "rationale": "Salmon-pink drainage = peritoneal fluid leaking through separated fascia. Immediately lay flat, cover with warm sterile saline-soaked gauze, give analgesia, call senior surgeon for urgent OT re-closure."
+          "rationale": "Salmon-pink drainage = peritoneal fluid leaking through separated fascia. Immediately lay supine with knees gently flexed (reduces fascial tension), cover with warm sterile saline-soaked gauze, give analgesia, call senior surgeon for urgent OT re-closure."
         },
         {
           "id": "new-ward-s01",
@@ -200,12 +200,12 @@
               [
                 "Melanoma",
                 "ABCDE rule; **Breslow thickness** = single best prognostic factor",
-                "Excisional biopsy (1–2 mm margin) → WLE by depth ± SLNB"
+                "Excisional biopsy (1–3 mm margin) → WLE (0.5–1 cm in situ; invasive: 1 / 1–2 / 2 cm by Breslow) ± SLNB → WLE by depth ± SLNB"
               ],
               [
                 "Acute Urinary Retention",
                 "Suprapubic fullness, pain, inability to void",
-                "Foley (if trauma/blood at meatus → **NO blind Foley!** Use suprapubic)"
+                "Foley (if trauma/blood at meatus/high-riding prostate/perineal hematoma → **NO blind Foley!** Order RUG + Urology consult; suprapubic catheter if indicated)"
               ]
             ]
           },
@@ -249,7 +249,7 @@
             "Presence of mild pruritus"
           ],
           "answerIndex": 1,
-          "rationale": "Breslow thickness (mm from granular layer to deepest melanoma cell) drives prognosis, WLE margin (0.5–2 cm), and indication for SLNB."
+          "rationale": "Breslow thickness (mm from granular layer to deepest melanoma cell) drives prognosis, WLE margin (0.5–1 cm for in situ; invasive: 1 cm if ≤1 mm, 1–2 cm if 1.01–2 mm, 2 cm if >2 mm), and indication for SLNB."
         },
         {
           "id": "new-opu-q02",

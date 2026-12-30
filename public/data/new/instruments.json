@@ -79,9 +79,9 @@
       "aka": "Atraumatic Needle + Thread",
       "category": "Suturing & Closure",
       "howToIdentify": "Foil/paper card showing USP gauge (e.g. 2-0, 3-0), absorbable vs non-absorbable, length, needle curvature (3/8 vs 1/2 circle), and tip icon (triangle = cutting, dot = round body).",
-      "howToRemember": "More zeros = thinner! (5-0 face, 3-0 limbs, 1/0-loop mass closure). Triangle icon cuts tough skin; circle dot spares soft bowel/vessels.",
+      "howToRemember": "More zeros = thinner! (5-0 face, 3-0 limbs, 0 or #1 loop mass closure). Triangle icon cuts tough skin; circle dot spares soft bowel/vessels.",
       "primaryUse": "Skin closure (nylon/prolene cutting), fascia (PDS/nylon loop), bowel/vessels (vicryl/prolene round-body).",
-      "vivaTrap": "Never use plain cutting needle on delicate bowel — use round-body tapered needle to avoid tearing!",
+      "vivaTrap": "Never use cutting needle on delicate bowel — use round-body tapered needle to avoid tearing!",
       "media": {
         "src": "./images/suture_packet.webp",
         "alt": "Opened surgical suture card showing swaged curved needle",
@@ -257,7 +257,7 @@
       "aka": "NG Tube (14–16 Fr adults)",
       "category": "Airway, Tubes & Access",
       "howToIdentify": "Flexible transparent tube with radiopaque stripe, centimeter depth markings, weighted/rounded distal fenestrated tip, and universal funnel port.",
-      "howToRemember": "'NEX measurement' = Nose → Ear → Xiphoid (typically ~50–60 cm in adults) + confirm tip below diaphragm on CXR before feeding!",
+      "howToRemember": "'NEX measurement' = Nose → Ear → Xiphoid (typically ~50–55 cm in adults). Before ANY feed/med/flush: **1st line = aspirate pH ≤ 5.5** (CE-marked strip; **whoosh test is unreliable!**); **2nd line = CXR** if no aspirate, pH > 5.5, or high-risk patient.",
       "primaryUse": "Decompression in bowel obstruction/ileus/PPU/pancreatitis, gastric lavage, or enteral feeding.",
       "vivaTrap": "**Contraindicated** via nose in suspected **base-of-skull fracture** (cribriform plate breach → intracranial tube!). Place orogastric instead.",
       "media": {
@@ -274,9 +274,9 @@
       "name": "Foley Indwelling Urinary Catheter",
       "aka": "2-Way / 3-Way Balloon Catheter",
       "category": "Airway, Tubes & Access",
-      "howToIdentify": "Soft silicone/latex tube with a distal side-eyelet, inflatable retention balloon (5–10 mL sterile water), drainage port, and color-coded valve (3-way adds an irrigation port).",
+      "howToIdentify": "Soft silicone/latex tube with a distal side-eyelet, inflatable retention balloon (typically 10 mL sterile water for 2-way; check printed volume — 3-way hemostatic catheters often take 30 mL), drainage port, and color-coded valve (3-way adds an irrigation port).",
       "howToRemember": "'HUB FIRST, THEN BALLOON' — always advance to the Y-junction and see urine before inflating!",
-      "primaryUse": "Hourly UOP monitoring in shock/post-op, acute urinary retention, continuous bladder irrigation (3-way for clot retention/hematuria).",
+      "primaryUse": "Hourly UOP monitoring in shock/post-op, acute urinary retention, continuous bladder irrigation (**20–24 Fr 3-way** for clot retention/hematuria).",
       "vivaTrap": "Never inflate balloon with normal saline (crystals can jam valve!) and **never insert blindly** with blood at urethral meatus!",
       "media": {
         "src": "./images/foley_catheter_diagram.webp",
@@ -365,7 +365,7 @@
       "aka": "Oral/Nasal Airway Tube (7.0–7.5 F, 7.5–8.0 M)",
       "category": "Airway, Tubes & Access",
       "howToIdentify": "Curved clear PVC tube with **universal 15 mm connector**, **centimeter depth marks**, **radiopaque line**, distal **inflatable cuff + blue pilot balloon**, and side **Murphy eye**.",
-      "howToRemember": "'21 for Women, 23 for Men' at the teeth (rule of thumb!) — inflate pilot balloon ONLY until gentle seal (no air leak); confirm with **waveform EtCO2**!",
+      "howToRemember": "'21 for Women, 23 for Men' at the teeth (rule of thumb!) — target cuff pressure **20–30 cmH2O** by manometer (palpation alone is unreliable); confirm with **waveform EtCO2**!",
       "primaryUse": "Definitive airway in GCS ≤8, trauma/RSI, burns with inhalation injury, general anesthesia, respiratory failure.",
       "vivaTrap": "Unilateral breath sounds post-intubation = **right mainstem bronchus intubation** (pull back 2–3 cm and re-auscultate!).",
       "media": {
@@ -385,7 +385,7 @@
       "howToIdentify": "Short, strongly curved neck airway tube with **neck flange (tape slots)**, **outer cannula**, removable **inner cannula** (for easy bedside cleaning!), and blunt **obturator** (for insertion).",
       "howToRemember": "'INNER CANNULA SAVES LIVES' — if a tracheostomy blocks with mucus plug, unlock & pull the inner cannula FIRST while oxygenating!",
       "primaryUse": "Prolonged mechanical ventilation, upper airway obstruction, head & neck surgery, severe facial trauma.",
-      "vivaTrap": "Fresh (<7 days) accidental dislodgement: do NOT blindly force tube back in (creates false tract in neck!). Re-secure airway orally if in doubt and call senior/ENT.",
+      "vivaTrap": "Fresh (<7 days) accidental **tracheostomy** dislodgement: do NOT blindly force tube back in (false tract risk) — re-secure airway **orally** if in doubt & call senior/ENT. **EXCEPTION — Total laryngectomy (permanent end-stoma):** NO oral/nasal airway connection; oxygenate/ventilate/re-intubate **via the neck stoma only**!",
       "media": {
         "src": "./images/inst_tracheostomy.webp",
         "alt": "Metallic double-lumen Jackson tracheostomy tube showing outer cannula, inner cannula, and neck flange",
@@ -455,7 +455,7 @@
       "aka": "Color-Coded Bite-Block Airway",
       "category": "Airway, Tubes & Access",
       "howToIdentify": "Curved J-shaped rigid plastic airway with a **color-coded reinforced bite block** and flat flange that rests against the lips.",
-      "howToRemember": "Sizing = **corner of mouth to angle of mandible (or earlobe)**. Insert inverted 180° → rotate in adults; straight with tongue depressor in children!",
+      "howToRemember": "Sizing = **center of incisors / corner of mouth to angle of mandible (nose-to-earlobe is for NPA!)**. Insert inverted 180° → rotate in adults; straight with tongue depressor in children!",
       "primaryUse": "Preventing tongue fallback during bag-valve-mask ventilation in **unconscious patients lacking a gag reflex**.",
       "vivaTrap": "**Contraindicated in conscious/semi-conscious patients with intact gag reflex** (triggers vomiting & aspiration!) — use NPA instead!",
       "media": {

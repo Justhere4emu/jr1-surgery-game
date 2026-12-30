@@ -55,7 +55,7 @@
         "Drop angle flat (5–10°), advance 2–3 mm further so the plastic sheath enters the lumen.",
         "Hold needle steady and smoothly thread ONLY the plastic catheter off into the vein.",
         "Release tourniquet, occlude vein tip proximally with finger, withdraw stylet straight into White sharps bin.",
-        "Cap/connect 3-way, flush briskly with 5 mL 0.9% NS (watch for swelling/pain), dress securely, and write DATE & TIME on tape."
+        "Cap/connect 3-way, flush gently (push-pause) with 5 mL 0.9% NS (watch for swelling/pain), dress securely, and write DATE & TIME on tape."
       ],
       "indianWardPitfalls": [
         "Never re-insert the metal stylet back into a plastic cannula (shears off catheter → embolus!).",
@@ -111,7 +111,7 @@
         "Fill in strict Order of Draw: (1) Blood Cultures → (2) Light Blue (Citrate) → (3) Red / Yellow SST → (4) Green (Heparin) → (5) Purple (EDTA) → (6) Grey (Fluoride: Glucose/Lactate).",
         "Fill Light Blue (PT/INR) EXACTLY to the etched line (9:1 blood:citrate ratio!).",
         "Release tourniquet before withdrawing the last tube/needle; press firmly with dry gauze.",
-        "GENTLY invert additive tubes 5–8 times immediately (never shake — causes hemolysis!).",
+        "GENTLY invert tubes immediately (Light Blue citrate: 3–4 inversions; other additive tubes: 5–8 per manufacturer) (never shake — causes hemolysis!).",
         "Label every tube AT THE BEDSIDE with Name, ID, Date/Time, and your initials."
       ],
       "indianWardPitfalls": [
@@ -154,7 +154,7 @@
       "beforeYouTouch": [
         "Document current FiO2 / O2 device (Room Air = 21% FiO2; wait 15–20 min after O2 change if non-emergency).",
         "Check coagulopathy / platelets / anticoagulants and avoid AV fistula arm or overlying infection.",
-        "Perform Modified Allen test (occlude both radial & ulnar → blanch fist → release ulnar → palm pinks in <5–10 s)."
+        "Perform Modified Allen test (occlude both radial & ulnar → blanch fist → release ulnar → palm pinks in <5–10 s). If palm stays pale/delayed (>5–10 s), avoid that radial artery and use another site."
       ],
       "tray": [
         "Pre-heparinized ABG syringe (or 2 mL syringe rinsed with heparin & fully expelled!)",
@@ -169,8 +169,8 @@
         "Insert needle bevel-UP at 30–45° directly toward the pulse point.",
         "Watch for bright-red PULSATILE flashback — let arterial pressure fill 1–1.5 mL automatically.",
         "Withdraw needle cleanly and immediately apply FIRM DIRECT PRESSURE with dry gauze for ≥5 full minutes (10+ min if anticoagulated).",
-        "Discard needle into White bin safely (no recap). Immediately expel ALL air bubbles, cap airtight, and roll gently to mix.",
-        "Label with FiO2, temperature, time, and patient ID; analyze within 15 minutes (CLSI C46-A2)."
+        "Discard needle into White bin safely (no recap). Immediately expel ALL air bubbles & cap airtight (one-handed or via assistant) while maintaining firm direct pressure ≥5 min; roll gently to mix.",
+        "Label with FiO2, temperature, time, and patient ID; analyze within **15–30 minutes at room temperature** per lab SOP (CLSI C46-A2 ≤30 min for plastic syringes — do NOT ice!)."
       ],
       "indianWardPitfalls": [
         "Excess liquid heparin lowers PaCO2 and HCO3- proportionally by dilution (pH usually changes minimally) — expel all excess completely!",
@@ -228,7 +228,7 @@
         "Once resistance felt at posterior nasopharynx, flex patient neck forward (chin to chest) and ask them to swallow sips of water while advancing smoothly.",
         "If violent coughing, gagging, cyanosis, or stridor → PULL OUT IMMEDIATELY (tracheal entry!).",
         "Advance to marked NEX length and secure to nose bridge with split tape (no pressure necrosis on ala nasi!).",
-        "CONFIRM POSITION before ANY feed/med: aspirate gastric fluid (pH ≤5.5) AND obtain CXR if feeding tube / obtunded / high-risk patient (tube bisects carina, tip below left diaphragm!)."
+        "CONFIRM POSITION before ANY feed/flush/med: **1st-line = CE-marked pH strip (safe range `1 to 5.5` / `≤5.5`)**; obtain **CXR** if aspirate unavailable, pH >5.5 (common with PPIs/H2RAs/feeds), or high-risk/obtunded patient (tube follows esophagus, bisects carina, crosses diaphragm in midline, tip below left hemidiaphragm)."
       ],
       "indianWardPitfalls": [
         "The 'whoosh test' (air insufflation + epigastric auscultation) is UNRELIABLE and misses bronchial placement — NEVER start feeds on whoosh test alone!",
@@ -243,7 +243,7 @@
       "category": "Tubes & Lines",
       "title": "Male Foley Catheterization",
       "subtitle": "2% lignocaine jelly dwell, hub-first rule & urine before balloon!",
-      "gaugePill": "14–16 Fr · Clot retention: 20–24 Fr (3-way) · 10 mL Sterile Water",
+      "gaugePill": "14–16 Fr (10 mL sterile water) · Clot retention: 20–24 Fr 3-way (balloon per label, typically 30 mL)",
       "bmwBin": "red-yellow",
       "bmwNote": "Catheter/urobag/gloves/syringes → Red · Swabs/gauze → Yellow",
       "linkedModuleId": "skill-ryles-foley",
@@ -281,7 +281,7 @@
       ],
       "steps": [
         "Strict aseptic prep: clean glans outward in circular motion with betadine swabs ×3 (retract foreskin!). Drape.",
-        "Instill 10–15 mL sterile 2% lignocaine jelly gently into the urethra; pinch glans & wait 2–3 minutes for anesthesia & lubrication.",
+        "Instill 10–15 mL sterile 2% lignocaine jelly gently into the urethra; pinch glans & wait 3–5 minutes for anesthesia & lubrication.",
         "Hold penis perpendicular (90°) to body with non-dominant hand (now contaminated).",
         "Advance sterile Foley smoothly using sterile forceps/hand without touching the shaft. At bulbar urethra (~15 cm), lower penis slightly toward thighs to glide past prostate.",
         "HUB FIRST: advance ALL THE WAY to the Y-junction bifurcation — NEVER stop early!",
@@ -301,7 +301,7 @@
       "category": "Tubes & Lines",
       "title": "Female Foley Catheterization",
       "subtitle": "Frog-leg positioning, meatal landmark & avoiding vaginal placement",
-      "gaugePill": "12–14 Fr (16 Fr if clots) · 10 mL Sterile Water",
+      "gaugePill": "12–14 Fr (10 mL sterile water) · Clot retention: 20–24 Fr 3-way (balloon per label, typically 30 mL)",
       "bmwBin": "red-yellow",
       "bmwNote": "Catheter/urobag/gloves → Red · Swabs/gauze → Yellow",
       "linkedModuleId": "skill-ryles-foley",
@@ -405,7 +405,7 @@
       "steps": [
         "Check expiry date, drug clarity, and double-check dilution before drawing up.",
         "IM (90°): Deltoid (max 1–2 mL; 2–3 fingers below acromion) or Ventrogluteal/Vastus lateralis (larger volumes). Stretch skin taut (Z-track), dart in at 90°, inject slowly.",
-        "SC (45°): Abdomen (2 in from umbilicus), outer thigh, or posterior arm. Pinch fold. For LMWH (enoxaparin): DO NOT expel air bubble & DO NOT rub afterwards.",
+        "SC (45°, or 90° with short 4–6 mm pen needles): Abdomen (2 in from umbilicus), outer thigh, or posterior arm. Pinch fold. For LMWH (enoxaparin): DO NOT expel air bubble & DO NOT rub afterwards.",
         "ID (10–15°): Inner forearm; bevel UP just beneath epidermis to raise a pale 6–8 mm wheal/bleb (Mantoux / test dose). Circle bleb lightly with pen.",
         "Drop needle directly into White sharps container — NEVER recap!"
       ],
@@ -459,7 +459,7 @@
       "beforeYouTouch": [
         "Check neurovascular status & tendon function distal to the wound BEFORE injecting local anesthetic!",
         "Assess Tetanus (TT / TIG) status and ask about dirty/soil/rusty injury or animal bite (wash 15 min, NEVER suture tight primary bite!).",
-        "Check max 1% Lignocaine dose (~4.5 mg/kg plain; ~7 mg/kg with adrenaline)."
+        "Check max 1% Lignocaine dose (~4.5 mg/kg plain; ~7 mg/kg with adrenaline; adult ceiling **300 mg** plain / **500 mg** with adrenaline)."
       ],
       "tray": [
         "Sterile suture pack (Mayo-Hegar needle holder, toothed Adson, suture scissors)",
@@ -579,7 +579,7 @@
         "Disposable razor (only if heavy chest hair prevents contact)"
       ],
       "steps": [
-        "Lie patient flat at 45°, relaxed and still (reduces muscle tremor artifact).",
+        "Position semi-recumbent (30–45°, or supine if tolerated), relaxed and still (reduces muscle tremor artifact).",
         "Limb leads (fleshy muscle, avoid bone): RA = Red · LA = Yellow · LL = Green · RL = Black.",
         "Palpate Sternal Angle (Angle of Louis) = 2nd rib; space below is 2nd ICS. Walk down to 4th ICS.",
         "Chest leads: V1 (4th ICS right sternal border) · V2 (4th ICS left sternal border) · V4 (5th ICS MCL) · V3 (midway V2–V4) · V5 (AAL, level w/ V4) · V6 (MAL, level w/ V4).",
@@ -682,7 +682,7 @@
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oropharyngeal_airways.jpg",
           "preserveUncropped": true,
-          "caption": "Size OPA from incisors/mouth corner to angle of mandible. Deeply unconscious patients lacking gag reflex only!"
+          "caption": "Size OPA from corner of mouth (or center of incisors) to angle of mandible. Deeply unconscious patients lacking gag reflex only!"
         }
       ],
       "beforeYouTouch": [
@@ -742,11 +742,12 @@
         "INDIAN LAW — Parmanand Katara (SC 1989): NEVER delay life-saving emergency resuscitation for police FIR, payment, or MLC paperwork!",
         "BNS Sec 30 (ex-IPC Sec 92): Protects good-faith emergency life-saving treatment performed without consent when the patient cannot consent.",
         "Samira Kohli Consent Standard: informed, specific, written consent by patient (risks/alternatives/benefits) — NOT blanket signatures.",
-        "POCSO Act (2012): mandatory reporting for suspected sexual offenses involving minors (<18 yr)."
+        "POCSO Act (2012): mandatory reporting for suspected sexual offenses involving minors (<18 yr).",
+        "BNSS Sec 397 (ex-CrPC 357C): Mandatory free immediate emergency treatment for sexual assault / acid-attack victims."
       ],
       "tray": [
         "Admission chart + MLC register (if RTA/assault/burn/poison/suicide)",
-        "MCCD Form 4 (hospital death) — write cause sequence cleanly (never 'cardiac arrest' alone!)",
+        "MCCD Form 4 (institutional death) / Form 4A (non-institutional) — write underlying causal sequence (never \"cardiac arrest\" alone!)",
         "Latest vitals, urine output, labs & pending imaging list"
       ],
       "steps": [
@@ -800,7 +801,7 @@
       "indianWardPitfalls": [
         "Most JR1 needle-sticks happen when RECAPPING used needles — NEVER recap!",
         "Broken glass ampoules go in BLUE (glassware), NOT White (metal sharps)!",
-        "Save India's National Snakebite Helpline: 15400 (NAP-SE); 20WBCT in clean, dry glass tube!"
+        "Save India's National Snakebite Helpline: 15400 (NAP-SE — pilot rollout in select states/UTs; confirm local availability); **20WBCT** in clean, dry glass tube, undisturbed 20 min, tip gently once!"
       ]
     }
   ],

@@ -105,7 +105,7 @@
             {
               "label": "Bethesda 2023",
               "prompt": "If USG-guided FNAC returns Bethesda VI (Malignant), what is the classic diagnosis & next step?",
-              "modelAnswer": "Most likely Papillary Thyroid Carcinoma (~97–99% ROM). Assess nodal compartments, voice/vocal cords, and proceed to lobectomy (selected low-risk 1–4 cm) vs total thyroidectomy.",
+              "modelAnswer": "Most likely Papillary Thyroid Carcinoma (~97% mean ROM (range 97–100%, TBSRTC 2023)). Assess nodal compartments, voice/vocal cords, and proceed to lobectomy (selected low-risk 1–4 cm) vs total thyroidectomy.",
               "keyPoints": [
                 "Identify Papillary Thyroid Carcinoma",
                 "Mention preoperative vocal cord / laryngoscopy check"
@@ -114,7 +114,7 @@
             {
               "label": "Post-Op Emergencies",
               "prompt": "Name the 2 life-threatening emergencies in the first 48h post-thyroidectomy.",
-              "modelAnswer": "1) Expanding neck hematoma → immediate bedside suture removal (SCOOP) BEFORE waiting for OT! 2) Acute symptomatic hypocalcemia (Chvostek/Trousseau, stridor/tetany) → IV calcium gluconate.",
+              "modelAnswer": "1) Expanding neck hematoma → immediate bedside suture removal (SCOOP) BEFORE waiting for OT! 2) Acute symptomatic hypocalcemia (Chvostek/Trousseau, stridor/tetany) → 10% calcium gluconate 10–20 mL slow IV over 10 min on ECG monitor + check Mg2+.",
               "keyPoints": [
                 "Open neck sutures immediately at bedside for expanding hematoma",
                 "Recognize acute hypocalcemia & give IV calcium gluconate"
@@ -150,7 +150,7 @@
               ]
             }
           ],
-          "examinerTrap": "Do NOT routinely stent resectable pancreatic head cancer pre-op unless cholangitis, severe pruritus, bilirubin >15–20 mg/dL, or neoadjuvant therapy is planned — stenting increases post-op SSI!"
+          "examinerTrap": "Do NOT routinely stent resectable pancreatic head cancer pre-op unless cholangitis, severe pruritus, bilirubin >15–20 mg/dL, or neoadjuvant therapy is planned — stenting increases post-op SSI! (Per van der Gaag NEJM 2010, routine PBD for bilirubin <14.6 mg/dL increases complications.)"
         },
         {
           "id": "viva-04-groin-hernia",
@@ -171,7 +171,7 @@
             {
               "label": "OT Anatomy Traps",
               "prompt": "Name the borders & contents of the Triangle of Doom and Triangle of Pain in TEP/TAPP.",
-              "modelAnswer": "Doom: vas deferens (medial), gonadal vessels (lateral) → external iliac vessels (NO tacks!). Pain: gonadal vessels (medial), iliopubic tract (lateral) → femoral/genitofemoral/LFCN nerves (NO tacks!).",
+              "modelAnswer": "Doom: vas deferens (medial), gonadal vessels (lateral) → external iliac vessels (NO tacks!). Pain: gonadal vessels (medial), iliopubic tract (superior/superolateral), peritoneal reflection (inferior/lateral) → LFCN, femoral branch of genitofemoral & femoral nerves (NO tacks!).",
               "keyPoints": [
                 "Triangle of Doom → external iliac vessels",
                 "Triangle of Pain → cutaneous/femoral nerves"
@@ -189,7 +189,7 @@
             {
               "label": "Resuscitation & Imaging",
               "prompt": "State your immediate bedside orders and quickest confirmatory X-ray.",
-              "modelAnswer": "Two large-bore PIVs, balanced crystalloids, NPO, NG decompression, Foley for UOP, IV broad-spectrum antibiotics + PPI + analgesia, bloods/lactate/group & crossmatch. Erect CXR (looking for free air under right hemidiaphragm).",
+              "modelAnswer": "Two large-bore PIVs, balanced crystalloids, NPO, NG decompression, Foley for UOP, IV broad-spectrum antibiotics + PPI + analgesia, bloods/lactate/group & crossmatch. Erect CXR (looking for free air under right hemidiaphragm). (If unable to stand → left lateral decubitus; ~20–30% lack free air → CT abdomen if negative & high suspicion!)",
               "keyPoints": [
                 "Start resuscitation, antibiotics, PPI, NPO/NG & Foley immediately",
                 "Request erect chest radiograph for pneumoperitoneum"
@@ -198,7 +198,7 @@
             {
               "label": "Risk Score & Surgery",
               "prompt": "Name the classic mortality prediction score and standard emergency operation.",
-              "modelAnswer": "Boey Score (0–3): shock on admission, severe medical illness, perforation >24h. Classic surgery: Graham's omental patch repair with thorough peritoneal lavage & H. pylori eradication post-op.",
+              "modelAnswer": "Boey Score (0–3): shock on admission, severe medical illness, perforation >24h. Classic surgery: Graham's omental patch repair with thorough peritoneal lavage & H. pylori eradication post-op. Always biopsy gastric ulcers to exclude malignancy.",
               "keyPoints": [
                 "Cite all 3 Boey score factors",
                 "Graham's omental patch repair + lavage + H. pylori eradication"
@@ -217,7 +217,7 @@
             {
               "label": "Ulcer Classification",
               "prompt": "Contrast venous vs arterial vs neuropathic ulcer features at the bedside.",
-              "modelAnswer": "Venous: gaiter area, shallow, irregular, painless/mild ache, hemosiderin, warm limb. Arterial: punched-out toes/pressure points, severe pain relieved by dependency, pale/cool, absent pulses. Neuropathic: plantar/heel callus, painless, bounding pulses.",
+              "modelAnswer": "Venous: gaiter area, shallow, irregular, painless/mild ache, hemosiderin, warm limb. Arterial: punched-out toes/pressure points, severe pain relieved by dependency, pale/cool, absent pulses. Neuropathic: plantar/heel callus, painless, bounding pulses. (Check pulses/ABI/TBI even if neuropathic — mixed disease is common!)",
               "keyPoints": [
                 "Classic gaiter location + hemosiderin for venous ulcer",
                 "Distinguish punched-out painful arterial ulcer & plantar neuropathic ulcer"
@@ -226,7 +226,7 @@
             {
               "label": "Mandatory Check",
               "prompt": "Which single bedside test MUST precede high-grade compression bandaging?",
-              "modelAnswer": "Ankle-Brachial Pressure Index (ABPI) via handheld Doppler — avoid compression if <0.5–0.6, modified only 0.6–0.8, full 40 mmHg if ≥0.8. Also screen chronic non-healing ulcers for Marjolin's ulcer (biopsy edge if rolled/everted).",
+              "modelAnswer": "ESVS 2022: **ABPI >0.8** = full compression · **0.6–0.8** = modified/reduced compression only if ankle pressure >60 mmHg & toe pressure >30 mmHg · **<0.6** = contraindicated · **>1.3–1.4** (calcified vessels in DM/CKD) = unreliable; check toe-brachial index / toe pressure!",
               "keyPoints": [
                 "Always measure ABPI before compression therapy",
                 "Consider biopsy to exclude Marjolin's ulcer (SCC)"
@@ -306,7 +306,7 @@
               "correct": "0.9% Normal Saline + KCl replacement"
             }
           ],
-          "rationale": "Classic GOO triad: **hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria**. Fix volume & chloride first with 0.9% NS + KCl (once urine output confirmed) BEFORE any surgery or endoscopy!"
+          "rationale": "Classic GOO triad: **hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria**. Fix volume & chloride first with 0.9% NS + KCl (once urine output confirmed) BEFORE any surgery or endoscopy! Check **Mg2+**, monitor on **ECG**, and infuse diluted IV KCl strictly by rate limit (peripheral ≤10 mEq/h, central ≤20 mEq/h on telemetry — never IV push)."
         },
         {
           "id": "lab-02-septic-shock-abg",
@@ -454,7 +454,7 @@
               "correct": "GI bicarbonate loss distal to pylorus"
             }
           ],
-          "rationale": "AG = 136 − (112 + 14) = **10 mEq/L** → classic hyperchloremic NAGMA from pancreatic/small-bowel bicarbonate loss (remember **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea/Fistula, Ureterosigmoidostomy, Pancreatic fistula)."
+          "rationale": "AG = 136 − (112 + 14) = **10 mEq/L** → classic hyperchloremic NAGMA from pancreatic/small-bowel bicarbonate loss (remember **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea/Fistula, Ureterosigmoidostomy, Pancreatic fistula). Always correct AG for hypoalbuminemia: **Corrected AG = AG + 2.5 × (4 − albumin g/dL)**."
         },
         {
           "id": "lab-04-hypercalcemia-phpt",
@@ -507,14 +507,15 @@
               "correct": "Neck USG + Tc-99m Sestamibi (or 4D-CT)"
             }
           ],
-          "rationale": "High Ca2+ + low PO4 + unsuppressed/elevated PTH = **Primary Hyperparathyroidism** (~85% single parathyroid adenoma). Remember: localization does NOT make the diagnosis — biochemistry does!"
+          "rationale": "High Ca2+ + low PO4 + unsuppressed/elevated PTH = **Primary Hyperparathyroidism** (~85% single parathyroid adenoma). Remember: localization does NOT make the diagnosis — biochemistry does! Rule out **FHH** (24h urine Ca / CCCR <0.01), check **25-OH Vitamin D**, and screen for **MEN 1/2A** in young/multigland/familial cases before parathyroidectomy."
         }
       ],
       "phrases": [],
       "cheatCard": [
         "GOO = HypoCl, HypoK, Metabolic Alkalosis + Paradoxical Aciduria.",
         "AG = Na − (Cl + HCO3); normal ~8–12 mEq/L.",
-        "Always check Mg2+ in refractory hypokalemia!"
+        "Always check Mg2+ in refractory hypokalemia!",
+        "Albumin-corrected AG = AG + 2.5 × (4 − albumin g/dL) — prevents missed HAGMA in hypoalbuminemic surgical patients."
       ]
     }
   ]

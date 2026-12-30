@@ -171,13 +171,13 @@
           },
           "options": [
             "Electrical cardioversion if unstable",
-            "IV Amiodarone / Procainamide",
-            "IV AV nodal blockers (Adenosine, Verapamil, Diltiazem, Digoxin, Beta-blocker)",
+            "IV Procainamide / Ibutilide (if hemodynamically stable)",
+            "IV AV nodal blockers (Adenosine, Verapamil, Diltiazem, Digoxin, Beta-blocker) & IV Amiodarone",
             "Continuous monitoring"
           ],
           "answerIndex": 2,
           "findingTitle": "Pre-Excited Atrial Fibrillation (WPW)",
-          "rationale": "AV nodal blockers force ALL impulses down the accessory bypass tract → accelerates straight into **ventricular fibrillation!** Use **synchronized cardioversion** (or IV procainamide if stable)."
+          "rationale": "AV nodal blockers force ALL impulses down the accessory bypass tract → accelerates straight into **ventricular fibrillation!** Use **synchronized cardioversion** (or IV procainamide if stable). (Avoid **IV amiodarone** as well — Class III harm in acute pre-excited AFib!)"
         },
         {
           "id": "spot-w2-svt",
@@ -334,7 +334,7 @@
             "Colles' fracture (extra-articular distal radius, dorsal angulation)",
             "Smith's fracture (volar angulation)",
             "Scaphoid waist fracture",
-            "Bennet's thumb fracture"
+            "Bennett's thumb fracture"
           ],
           "answerIndex": 0,
           "findingTitle": "Colles' Fracture (Dorsal Displacement)",
@@ -499,7 +499,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Sigmoid Colonic Diverticulosis",
-          "rationale": "Most common site of acute diverticulitis = sigmoid (LLQ pain). Hinchey I–II: antibiotics ± drainage; III–IV: surgery (Hartmann's or washout/resection)."
+          "rationale": "Most common site of acute diverticulitis = sigmoid (LLQ pain). Hinchey 0/mild Ia: selective no-antibiotic option in stable immunocompetent patients; Ib/II abscess (>4 cm): IV antibiotics + percutaneous drainage; III–IV: emergency resection (primary anastomosis ± diverting ileostomy if stable, Hartmann's if unstable/fecal peritonitis)."
         },
         {
           "id": "spot-w2-hydro",
@@ -568,7 +568,7 @@
           ],
           "answerIndex": 0,
           "findingTitle": "Deep Vein Thrombosis (DVT)",
-          "rationale": "Calculate **Wells score** first; moderate/high probability → compression duplex USG + therapeutic anticoagulation (watch for **PE**!)."
+          "rationale": "Use **2-level Wells score**: **≥2 (DVT likely)** → compression duplex USG (+ anticoagulation if confirmed/high suspicion); **<2 (unlikely)** → D-dimer first (watch for **PE**!)."
         },
         {
           "id": "spot-w2-vfib",
@@ -723,7 +723,7 @@
           },
           "options": [
             "Hypertrophic scar (stays inside borders, may regress)",
-            "Keloid (invades beyond borders, never regresses)",
+            "Keloid (invades beyond borders, rarely regresses spontaneously)",
             "Basal cell carcinoma",
             "Melanoma"
           ],

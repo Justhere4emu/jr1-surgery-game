@@ -18,7 +18,7 @@
         {
           "id": "new-breast-b01",
           "title": "Triple Assessment, BI-RADS & Molecular Subtypes",
-          "body": "Every breast lump demands **Triple Assessment**: (1) Clinical exam (breast + bilateral axillae + supraclavicular), (2) Imaging (USG in <40y / dense; **bilateral mammogram ± USG in ≥40y**), (3) **Core Needle Biopsy** (preferred over FNAC so architecture, invasion, ER/PR/HER2 & Ki-67 are preserved).",
+          "body": "Every breast lump demands **Triple Assessment**: (1) Clinical exam (breast + bilateral axillae + supraclavicular), (2) Imaging (USG in <40y / dense; **bilateral mammogram ± USG in ≥40y**), (3) **Core Needle Biopsy** (preferred over FNAC so architecture, invasion, ER/PR/HER2 & Ki-67 are preserved).\n\n**Imaging & Biopsy Caveats:** USG first in <40 y, dense breasts, or pregnancy/lactation; CNB is reported **B1–B5** with reflex **ISH/FISH if HER2 IHC 2+**.",
           "table": {
             "headers": [
               "Subtype",
@@ -37,7 +37,7 @@
                 "Luminal B",
                 "+ / ±",
                 "±",
-                "Higher Ki-67; often needs chemo + endocrine"
+                "Higher Ki-67 / low PR; often needs chemo + endocrine (+ anti-HER2 if HER2+)"
               ],
               [
                 "HER2-enriched",
@@ -106,7 +106,7 @@
               "prompt": "Imaging confirms a single 2.6 cm cT2N0 TNBC mass. How do you counsel the patient?",
               "choices": [
                 {
-                  "label": "Discuss MDT plan: neoadjuvant chemotherapy first, then BCS + RT + SLNB (or mastectomy if preferred)",
+                  "label": "Discuss MDT plan: neoadjuvant chemotherapy (± immunotherapy if eligible) first, then BCS + SLNB followed by adjuvant RT (or mastectomy ± reconstruction)",
                   "nextNode": "n_end_good",
                   "delta": {
                     "stability": 0,
@@ -229,7 +229,7 @@
             ],
             "complications": [
               "Expanding neck hematoma → open sutures IMMEDIATELY at bedside!",
-              "Hypocalcemia (transient #1) → Chvostek/Trousseau → IV calcium gluconate if symptomatic."
+              "Hypocalcemia (transient #1) → Chvostek/Trousseau → 10% calcium gluconate 10–20 mL slow IV over 10 min on ECG monitor; check Mg2+ if symptomatic."
             ]
           },
           "media": [
@@ -264,7 +264,7 @@
             "Send serum calcium and wait for result"
           ],
           "answerIndex": 1,
-          "rationale": "Expanding post-thyroidectomy hematoma causes venous laryngeal edema and fatal airway loss — evacuate at the bedside immediately (SCOOP protocol), then take to OT!"
+          "rationale": "Expanding post-thyroidectomy hematoma causes venous laryngeal edema and fatal airway loss — evacuate at the bedside immediately (SCOOP protocol), then take to OT! (SCOOP = Skin exposure, Cut sutures, Open skin, Open strap muscles, Pack wound.)"
         },
         {
           "id": "new-thyroid-q02",
@@ -287,7 +287,7 @@
         }
       ],
       "cheatCard": [
-        "Suppressed TSH → radioiodine uptake scan. Normal/high TSH → USG + FNAC.",
+        "Suppressed TSH → neck USG + radioiodine uptake scan (CONTRAINDICATED in pregnancy!). Normal/high TSH or cold nodule → USG + FNAC.",
         "MTC → check RET + rule out pheochromocytoma first!",
         "Post-op stridor + tense neck → OPEN THE WOUND AT BEDSIDE."
       ]
@@ -364,7 +364,7 @@
             "Resuscitate: NPO, NG tube, IV crystalloids, broad-spectrum antibiotics",
             "Take straight to OT (avoid forceful taxis)",
             "Inspect bowel viability carefully BEFORE releasing completely into abdomen",
-            "Resect non-viable bowel; perform tissue repair (e.g., Bassini/Shouldice) if gross contamination"
+            "Resect non-viable bowel; perform non-mesh tissue repair (e.g., Shouldice/Bassini for inguinal, McVay for femoral) if gross contamination"
           ]
         },
         {
@@ -387,7 +387,7 @@
         {
           "id": "new-ugi-b01",
           "title": "Boerhaave vs Mallory-Weiss, Achalasia & Gastric Cancer",
-          "body": "**Boerhaave syndrome** = full-thickness distal esophageal rupture after forceful vomiting (**Mackler's triad**: vomiting + chest pain + subcutaneous emphysema; left pleural effusion). **Mallory-Weiss** = superficial mucosal tear (usually self-limiting). **Achalasia** = bird-beak barium swallow + failed LES relaxation on manometry (Heller myotomy + fundoplication or POEM).",
+          "body": "**Boerhaave syndrome** = full-thickness distal esophageal rupture after forceful vomiting (**Mackler's triad**: vomiting + chest pain + subcutaneous emphysema; left pleural effusion). **Mallory-Weiss** = superficial mucosal tear (usually self-limiting). **Achalasia** = bird-beak barium swallow + failed LES relaxation on manometry (Heller myotomy + fundoplication or POEM). Complete Mackler's triad is seen in <50% — absence of crepitus does NOT exclude Boerhaave!",
           "media": [
             {
               "src": "./images/peptic_ulcer_endoscopy.webp",
@@ -428,7 +428,7 @@
             "Discharge with PPI"
           ],
           "answerIndex": 1,
-          "rationale": "Suspected Boerhaave syndrome → CT chest with water-soluble oral contrast (NEVER barium — causes chemical mediastinitis!)."
+          "rationale": "Suspected Boerhaave syndrome → CT chest with water-soluble oral contrast (NEVER barium — causes chemical mediastinitis!). (If water-soluble swallow is negative but suspicion remains high, proceed to CT esophagogram / cautious thin barium; avoid Gastrografin if high aspiration/TEF risk.)"
         },
         {
           "id": "new-ugi-f01",
@@ -450,7 +450,7 @@
         {
           "id": "new-crc-b01",
           "title": "Rectal Cancer TME, Diverticulitis (Hinchey) & Anal Fistula",
-          "body": "**Rectal Cancer**: MRI pelvis for T/N & CRM; **Total Mesorectal Excision (TME)** in Heald's 'holy plane' slashes local recurrence. **Hinchey Diverticulitis**: I pericolic abscess, II pelvic abscess, III purulent peritonitis, IV feculent peritonitis. **Goodsall's Rule**: anterior opening → straight radial tract; posterior opening → curved tract to **posterior midline**.",
+          "body": "**Rectal Cancer**: MRI pelvis for T/N & CRM; **Total Mesorectal Excision (TME)** in Heald's 'holy plane' slashes local recurrence. **Hinchey Diverticulitis**: I pericolic abscess, II pelvic abscess, III purulent peritonitis, IV feculent peritonitis. **Goodsall's Rule**: anterior opening → straight radial tract; posterior opening → curved tract to **posterior midline**. (Goodsall exception: anterior openings >3 cm from verge may curve posteriorly; MRI pelvis is gold standard for complex/recurrent fistulas. Modified Hinchey subdivides I into Ia phlegmon / Ib pericolic abscess.)",
           "sources": [
             {
               "citation": "ASCRS / ESMO Rectal Cancer Guidelines",
@@ -534,7 +534,7 @@
         {
           "id": "new-hpb-b01",
           "title": "Liver Abscess, Hydatid Cyst & Venous Ulcers",
-          "body": "**Amoebic liver abscess** (*E. histolytica*): solitary right lobe, anchovy-sauce pus → **metronidazole** first (aspirate if left lobe, >5–10 cm, impending rupture, or no response in 72h). **Pyogenic**: often polymicrobial/biliary → IV antibiotics + drainage. **Hydatid** (*E. granulosus*): never blindly aspirate/spill (anaphylaxis!); albendazole + PAIR or pericystectomy. **Venous ulcer**: painless, shallow, irregular, **gaiter area** (medial malleolus) with hemosiderin & lipodermatosclerosis → compression (ONLY after checking ABPI ≥0.8!).",
+          "body": "**Amoebic liver abscess** (*E. histolytica*): solitary right lobe, anchovy-sauce pus → **metronidazole** first **followed by a luminal amoebicide** (e.g., paromomycin / diloxanide furoate) to prevent relapse (aspirate/drain if left lobe, >5–10 cm, impending rupture, or no response in 72h). **Pyogenic**: often polymicrobial/biliary → IV antibiotics + drainage. **Hydatid** (*E. granulosus*): never blindly aspirate/spill (anaphylaxis!); albendazole + PAIR (avoid PAIR if cystobiliary communication, calcified/solid CE4–CE5, or high rupture risk) or pericystectomy/endocystectomy. **Venous ulcer**: painless, shallow, irregular, **gaiter area** (medial malleolus) with hemosiderin & lipodermatosclerosis → compression (ONLY after checking ESVS 2022: **ABPI >0.8** full compression · **0.6–0.8** modified (only if ankle >60 & toe >30 mmHg) · **<0.6** contraindicated · **>1.3–1.4** (DM/CKD) unreliable — check TBI!!).",
           "media": [
             {
               "src": "./images/venous_ulcer_leg.webp",
@@ -577,7 +577,7 @@
               "preserveUncropped": true
             }
           ],
-          "seniorTrap": "NEVER apply high-grade compression stockings to a leg ulcer before checking **ABPI** — if arterial disease is present (ABPI <0.5–0.6), compression causes limb necrosis!",
+          "seniorTrap": "NEVER apply high-grade compression stockings to a leg ulcer before checking **ABPI** — if arterial disease is present (ABPI <0.6 (or >1.3–1.4 calcified DM/CKD — check TBI!)), compression causes limb necrosis!",
           "sources": [
             {
               "citation": "ESVS Chronic Venous Disease Guideline 2022",
@@ -618,7 +618,7 @@
             "Routine liver transplantation"
           ],
           "answerIndex": 1,
-          "rationale": "Left-lobe amoebic abscesses carry high risk of rupture into the **pericardium** (fatal tamponade) → lower threshold for prompt drainage plus metronidazole!"
+          "rationale": "Left-lobe amoebic abscesses carry high risk of rupture into the **pericardium** (fatal tamponade) → lower threshold for prompt drainage plus metronidazole! Always follow metronidazole with a **luminal amoebicide** (paromomycin / diloxanide furoate) to clear intestinal cysts and prevent relapse!"
         }
       ]
     }
