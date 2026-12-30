@@ -1,5 +1,6 @@
 import {
   BookOpen,
+  Calculator,
   Cloud,
   Crosshair,
   Flame,
@@ -39,6 +40,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const combo = useGameStore((s) => s.sessionCombo);
   const updateSettings = useGameStore((s) => s.updateSettings);
   const openLegend = useGameStore((s) => s.openLegend);
+  const openCalc = useGameStore((s) => s.openCalc);
   const abbrCount = useGameStore((s) => s.abbreviations.length);
   const openRankModal = useGameStore((s) => s.openRankModal);
   const cloudStatus = useGameStore((s) => s.cloudStatus);
@@ -148,6 +150,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 />
               </button>
             )}
+            <button
+              type="button"
+              onClick={openCalc}
+              className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-amber-400 text-xs font-bold items-center gap-1"
+              title="Open Offline Bedside Calculators (Burns, ABG, 4-2-1 Fluids, Scores)"
+              aria-label="Open Bedside Calculators"
+            >
+              <Calculator className="w-3.5 h-3.5 text-amber-400" />
+              <span className="font-mono text-amber-600 dark:text-amber-300">Calc</span>
+            </button>
             <button
               type="button"
               onClick={() => openLegend('')}

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   ArrowRight,
+  Calculator,
   CheckCircle2,
   CheckSquare,
   ChevronDown,
@@ -68,6 +69,7 @@ export function Day1Hub() {
   const toggleDay1TrayItem = useGameStore((s) => s.toggleDay1TrayItem);
   const resetDay1Tray = useGameStore((s) => s.resetDay1Tray);
   const openModule = useGameStore((s) => s.openModule);
+  const openCalc = useGameStore((s) => s.openCalc);
   const openVideoInTheater = useGameStore((s) => s.openVideoInTheater);
 
   const [cat, setCat] = useState<(typeof CATEGORIES)[number]>('All');
@@ -210,6 +212,13 @@ export function Day1Hub() {
           )}
         </div>
         <div className="flex gap-2 overflow-x-auto pb-0.5 no-scrollbar">
+          <button
+            type="button"
+            onClick={openCalc}
+            className="px-3 py-1.5 rounded-xl text-xs font-black border border-amber-400/60 bg-amber-500/15 text-amber-600 dark:text-amber-300 whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 hover:bg-amber-500/25"
+          >
+            <Calculator className="w-3.5 h-3.5" /> Calculators
+          </button>
           {([
             ['bmw', 'India BMW 4-Bins', 'border-amber-400/50 text-amber-500 dark:text-amber-300'],
             ['cannula', 'IV Cannula Colors', 'border-emerald-400/50 text-emerald-600 dark:text-emerald-300'],

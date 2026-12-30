@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Award,
   BookOpen,
+  Calculator,
   Crosshair,
   Flame,
   History,
@@ -29,6 +30,7 @@ export function Dashboard() {
   const setTab = useGameStore((s) => s.setTab);
   const openModule = useGameStore((s) => s.openModule);
   const openLegend = useGameStore((s) => s.openLegend);
+  const openCalc = useGameStore((s) => s.openCalc);
   const openRankModal = useGameStore((s) => s.openRankModal);
   const applySaveImport = useGameStore((s) => s.applySaveImport);
   const pushToast = useGameStore((s) => s.pushToast);
@@ -208,27 +210,46 @@ export function Dashboard() {
         </div>
       </div>
 
-      {/* Indian JR1 Day 1 Quick Access Banner */}
-      <button
-        type="button"
-        onClick={() => setTab('day1')}
-        className="w-full rounded-2xl p-4 text-left bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-sky-500/15 border border-emerald-500/40 hover:border-emerald-400 transition-all flex items-center justify-between gap-3"
-      >
-        <div className="min-w-0">
-          <div className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-300">
-            <Syringe className="w-3.5 h-3.5" /> New · Indian JR1 Day 1 Playbook
+      {/* Indian JR1 Day 1 Quick Access Banner + Offline Calculators */}
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-3">
+        <button
+          type="button"
+          onClick={() => setTab('day1')}
+          className="w-full rounded-2xl p-4 text-left bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-sky-500/15 border border-emerald-500/40 hover:border-emerald-400 transition-all flex items-center justify-between gap-3"
+        >
+          <div className="min-w-0">
+            <div className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-300">
+              <Syringe className="w-3.5 h-3.5" /> New · Indian JR1 Day 1 Playbook
+            </div>
+            <div className="text-base sm:text-lg font-extrabold mt-0.5 leading-snug">
+              IV Cannula, Foley, Ryle&apos;s, ABG, Vacutainers, ECG &amp; Ward Survival
+            </div>
+            <p className="text-xs text-[var(--text-muted)] mt-0.5">
+              {day1Skills.length} step-by-step bedside guides with real photos, embedded OSCE videos, tickable trays, BMW 4-bin chart &amp; O/S/I logbook ({day1Started}/{day1Skills.length} started).
+            </p>
           </div>
-          <div className="text-base sm:text-lg font-extrabold mt-0.5 leading-snug">
-            IV Cannula, Foley, Ryle&apos;s, ABG, Vacutainers, ECG &amp; Ward Survival
+          <span className="px-3.5 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs shrink-0 inline-flex items-center gap-1">
+            Open Day 1 <ArrowRight className="w-3.5 h-3.5" />
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={openCalc}
+          className="rounded-2xl p-4 text-left bg-gradient-to-br from-amber-500/15 to-orange-500/10 border border-amber-500/40 hover:border-amber-400 transition-all flex lg:flex-col items-center lg:items-start justify-between gap-2 lg:w-52"
+        >
+          <div className="flex items-center gap-2">
+            <Calculator className="w-5 h-5 text-amber-400 shrink-0" />
+            <div>
+              <div className="text-xs font-black text-amber-600 dark:text-amber-300 uppercase">Calculators</div>
+              <div className="text-[11px] text-[var(--text-muted)]">Burns · ABG · 4-2-1 · 5 Scores</div>
+            </div>
           </div>
-          <p className="text-xs text-[var(--text-muted)] mt-0.5">
-            {day1Skills.length} step-by-step bedside guides with real photos, embedded OSCE videos, tickable trays, BMW 4-bin chart &amp; O/S/I logbook ({day1Started}/{day1Skills.length} started).
-          </p>
-        </div>
-        <span className="px-3.5 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs shrink-0 inline-flex items-center gap-1">
-          Open Day 1 <ArrowRight className="w-3.5 h-3.5" />
-        </span>
-      </button>
+          <span className="px-3 py-1.5 rounded-xl bg-amber-400 text-slate-950 font-black text-[11px] shrink-0">
+            Open Calc
+          </span>
+        </button>
+      </div>
 
       {/* Existing vs New Split Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

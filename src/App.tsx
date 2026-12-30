@@ -11,6 +11,7 @@ import { VivaBooth } from '@/components/VivaBooth';
 import { RedTagQueue } from '@/components/RedTagQueue';
 import { SettingsView } from '@/components/SettingsView';
 import { LegendDrawer } from '@/components/LegendDrawer';
+import { CalcDrawer } from '@/components/CalcDrawer';
 import { RankModal } from '@/components/RankModal';
 
 export default function App() {
@@ -60,6 +61,7 @@ export default function App() {
       {activeTab === 'redtag' && <RedTagQueue />}
       {activeTab === 'settings' && <SettingsView />}
       <LegendDrawer />
+      <CalcDrawer />
       <RankModal />
     </AppShell>
   );

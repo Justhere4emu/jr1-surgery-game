@@ -56,6 +56,7 @@ interface GameStore {
   selectedVideoId: string | null;
   legendOpen: boolean;
   legendQuery: string;
+  calcOpen: boolean;
   rankModalOpen: boolean;
   sessionCombo: number;
   maxCombo: number;
@@ -76,6 +77,8 @@ interface GameStore {
   openLegend: (initialQuery?: string) => void;
   closeLegend: () => void;
   setLegendQuery: (q: string) => void;
+  openCalc: () => void;
+  closeCalc: () => void;
   openRankModal: () => void;
   closeRankModal: () => void;
   pushToast: (message: string, tone?: ToastItem['tone']) => void;
@@ -234,6 +237,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
   selectedVideoId: null,
   legendOpen: false,
   legendQuery: '',
+  calcOpen: false,
   rankModalOpen: false,
   sessionCombo: 0,
   maxCombo: 0,
@@ -462,6 +466,28 @@ export const useGameStore = create<GameStore>((set, get) => ({
     }
   },
   setLegendQuery: (q) => set({ legendQuery: q }),
+  openCalc: () => {
+    if (!get().calcOpen && typeof window !== 'undefined') {
+      try {
+        window.history.pushState({ jr1CalcDrawer: true }, '');
+      } catch {
+        // ignore
+      }
+    }
+    set({ calcOpen: true });
+  },
+  closeCalc: () => {
+    if (get().calcOpen) {
+      set({ calcOpen: false });
+      if (typeof window !== 'undefined' && (window.history.state as { jr1CalcDrawer?: boolean } | null)?.jr1CalcDrawer) {
+        try {
+          window.history.back();
+        } catch {
+          // ignore
+        }
+      }
+    }
+  },
   openRankModal: () => set({ rankModalOpen: true }),
   closeRankModal: () => set({ rankModalOpen: false }),
 
