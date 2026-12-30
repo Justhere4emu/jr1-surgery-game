@@ -62,17 +62,29 @@ export function ShiftMode() {
     const mcqs = drills.filter((d) => d.type === 'mcq');
 
     let picked: ShiftRound[] = [];
+    const topUp = (current: ShiftRound['item'][], targetCount: number) => {
+      const usedIds = new Set(current.map((d) => d.id));
+      const extras = pickRandom(
+        [...mcqs, ...seqs, ...loadouts, ...labs, ...spotters].filter((d) => !usedIds.has(d.id)),
+        Math.max(0, targetCount - current.length)
+      );
+      return [...current, ...extras];
+    };
+
     if (kind === 'trauma_blitz') {
-      const ds = pickRandom([...mcqs, ...seqs, ...loadouts, ...spotters], 5);
+      const ds = pickRandom([...mcqs, ...seqs, ...loadouts, ...spotters, ...labs], 5);
       picked = ds.map((d, i) => ({ kind: 'drill', item: d, callTime: TIMES[i], ward: WARDS[i % WARDS.length] }));
     } else if (kind === 'mixed_boss') {
-      const chosenDrills = [
-        ...pickRandom(spotters, 2),
-        ...pickRandom(seqs, 1),
-        ...pickRandom(loadouts, 1),
-        ...pickRandom(labs, 1),
-        ...pickRandom(mcqs, 1),
-      ].slice(0, 5);
+      const chosenDrills = topUp(
+        [
+          ...pickRandom(spotters, 2),
+          ...pickRandom(seqs, 1),
+          ...pickRandom(loadouts, 1),
+          ...pickRandom(labs, 1),
+          ...pickRandom(mcqs, 1),
+        ].slice(0, 5),
+        5
+      );
       picked = chosenDrills.map((d, i) => ({
         kind: 'drill',
         item: d,
@@ -81,15 +93,18 @@ export function ShiftMode() {
       }));
       if (cases.length > 0) {
         const c = pickRandom(cases, 1)[0];
-        picked.splice(2, 0, { kind: 'case', item: c, callTime: '02:30', ward: 'Trauma Bay 1' });
+        picked.splice(Math.min(2, picked.length), 0, { kind: 'case', item: c, callTime: '02:30', ward: 'Trauma Bay 1' });
       }
     } else {
-      const chosenDrills = [
-        ...pickRandom(spotters, 1),
-        ...pickRandom(seqs, 1),
-        ...pickRandom(loadouts, 1),
-        ...pickRandom(mcqs, 1),
-      ];
+      const chosenDrills = topUp(
+        [
+          ...pickRandom(spotters, 1),
+          ...pickRandom(seqs, 1),
+          ...pickRandom(loadouts, 1),
+          ...pickRandom(mcqs, 1),
+        ],
+        4
+      );
       picked = chosenDrills.map((d, i) => ({
         kind: 'drill',
         item: d,
@@ -101,6 +116,8 @@ export function ShiftMode() {
         picked.push({ kind: 'case', item: c, callTime: '04:45', ward: 'Surgical ICU' });
       }
     }
+
+    if (picked.length === 0) return;
 
     const labelMap = {
       standard: 'Standard Duty Shift',
@@ -305,7 +322,9 @@ export function ShiftMode() {
         <CasePlayer
           caseDef={cur.item}
           onComplete={(_stab, _trust, won) => {
-            if (won && !scoredRounds.has(idx)) {
+            if (!won) {
+              resetCombo();
+            } else if (!scoredRounds.has(idx)) {
               setScoredRounds((s) => new Set(s).add(idx));
               setScore((s) => s + 1);
             }

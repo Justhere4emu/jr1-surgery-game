@@ -140,7 +140,11 @@ def main() -> int:
     inst_p = DATA / "new" / "instruments.json"
     if inst_p.is_file():
         inst_data = json.loads(inst_p.read_text(encoding="utf-8"))
+        seen_inst: set[str] = set()
         for it in inst_data.get("instruments", []):
+            if it["id"] in seen_inst:
+                add("CRITICAL", f"Instrument duplicate id '{it['id']}'")
+            seen_inst.add(it["id"])
             src = it.get("media", {}).get("src", "")
             if src.startswith("./images/"):
                 used_images.add(Path(src).name)
@@ -148,6 +152,8 @@ def main() -> int:
                     add("CRITICAL", f"Instrument {it['id']}: missing image '{src}'")
             if not it.get("howToIdentify") or not it.get("howToRemember"):
                 add("HIGH", f"Instrument {it['id']}: missing Identify or Remember note")
+            if not it.get("media", {}).get("license"):
+                add("MEDIUM", f"Instrument {it['id']}: missing license field")
 
     # Videos
     vid_p = DATA / "new" / "videos.json"
@@ -215,8 +221,9 @@ def main() -> int:
             if re.search(r"AIza[0-9A-Za-z_-]{30,}", txt):
                 add("CRITICAL", f"Possible Google API key leak in {f}")
 
-    # Abbreviations duplicates check (supports 4-tuple array or legacy { entries } format)
+    # Abbreviations duplicates & category check (supports 4-tuple array or legacy { entries } format)
     ab_p = DATA / "abbreviations.json"
+    valid_cats = {"Clinical", "Labs/Rad", "Surgery", "Guidelines", "Law/Regional"}
     if ab_p.is_file():
         raw_ab = json.loads(ab_p.read_text(encoding="utf-8"))
         ab = raw_ab if isinstance(raw_ab, list) else raw_ab.get("entries", [])
@@ -224,6 +231,9 @@ def main() -> int:
         dups = sorted({t for t in terms if terms.count(t) > 1})
         if dups:
             add("HIGH", f"Duplicate abbreviation terms: {dups}")
+        bad_cats = sorted({str(e[2]) for e in ab if isinstance(e, list) and (len(e) < 3 or str(e[2]) not in valid_cats)})
+        if bad_cats:
+            add("HIGH", f"Invalid abbreviation categories: {bad_cats}")
         print(f"Abbreviations: {len(ab)} unique entries (format={'4-tuple' if isinstance(raw_ab, list) else 'object'})")
 
     # Report

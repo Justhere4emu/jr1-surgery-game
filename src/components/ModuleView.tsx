@@ -59,15 +59,26 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
   }, [allModuleDrills]);
 
   const testPool: DrillItem[] = useMemo(() => {
-    if (mixedTest) {
-      const nonMcq = allModuleDrills.filter((d) => d.type !== 'mcq' && d.type !== 'flashcard');
-      const mcqs = allModuleDrills.filter((d) => d.type === 'mcq');
-      return [...mcqs.slice(0, 8), ...nonMcq.slice(0, 4)].slice(0, 12);
-    }
-    const pooled =
+    const nonMcq = allModuleDrills.filter((d) => d.type !== 'mcq' && d.type !== 'flashcard');
+    const mcqs = allModuleDrills.filter((d) => d.type === 'mcq');
+    const curated =
       mod.testPoolIds && mod.testPoolIds.length > 0
-        ? mod.testPoolIds.map((id) => allModuleDrills.find((d) => d.id === id)).filter((x): x is DrillItem => Boolean(x))
-        : allModuleDrills.filter((d) => d.type === 'mcq');
+        ? mod.testPoolIds
+            .map((id) => allModuleDrills.find((d) => d.id === id))
+            .filter((x): x is DrillItem => Boolean(x))
+        : [];
+    if (mixedTest) {
+      const usedIds = new Set(curated.map((d) => d.id));
+      const base = [
+        ...curated,
+        ...mcqs.filter((d) => !usedIds.has(d.id)).slice(0, Math.max(0, 8 - curated.length)),
+      ];
+      const baseIds = new Set(base.map((d) => d.id));
+      const extras = nonMcq.filter((d) => !baseIds.has(d.id)).slice(0, Math.max(0, 12 - base.length));
+      const combined = [...base, ...extras].slice(0, 12);
+      return combined.length > 0 ? combined : allModuleDrills.slice(0, 12);
+    }
+    const pooled = curated.length > 0 ? curated : mcqs.length > 0 ? mcqs : nonMcq.length > 0 ? nonMcq : allModuleDrills;
     return pooled.slice(0, 12);
   }, [allModuleDrills, mod.testPoolIds, mixedTest]);
 
