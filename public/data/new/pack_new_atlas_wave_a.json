@@ -643,7 +643,7 @@
           "id": "spot-w2-scc-path",
           "type": "spotter",
           "category": "Derm",
-          "prompt": "Biopsy of an ulcerated chronic burn-scar lesion (Marjolin's ulcer) shows **intercellular bridges + keratin pearls**. Diagnosis?",
+          "prompt": "This teaching histopathology shows SCC (intercellular bridges & keratin pearls). What is the eponym for **aggressive SCC arising in a chronic burn scar or non-healing ulcer**?",
           "media": {
             "src": "./images/path_scc_histology.webp",
             "alt": "Histopathology of squamous cell carcinoma (intercellular bridges & keratinization)",
@@ -653,10 +653,10 @@
             "preserveUncropped": true
           },
           "options": [
-            "Squamous cell carcinoma (SCC)",
-            "Melanoma",
-            "Basal cell carcinoma",
-            "Liposarcoma"
+            "Marjolin's ulcer",
+            "Curling's ulcer",
+            "Cushing's ulcer",
+            "Rodent ulcer"
           ],
           "answerIndex": 0,
           "findingTitle": "Squamous Cell Carcinoma (Histopathology)",
@@ -689,7 +689,7 @@
           "id": "spot-w2-fournier",
           "type": "spotter",
           "category": "Clinical Photo",
-          "prompt": "Diabetic male with fever, tachycardia & rapidly spreading necrotic perineal/scrotal infection. Cornerstone emergency therapy?",
+          "prompt": "[Graphic surgical photo] Diabetic male with fever, tachycardia & rapidly spreading necrotic perineal/scrotal infection. Cornerstone emergency therapy?",
           "media": {
             "src": "./images/clin_fournier_gangrene.webp",
             "alt": "Clinical surgical photograph of Fournier's gangrene / necrotizing soft-tissue infection",
@@ -735,7 +735,7 @@
           "id": "spot-w2-hemorrhoids",
           "type": "spotter",
           "category": "Diagrams",
-          "prompt": "Which anatomical line divides **painless visceral internal hemorrhoids** from **painful somatic external hemorrhoids**?",
+          "prompt": "Using this hemorrhoid anatomy reference, why are **uncomplicated internal hemorrhoids typically PAINLESS** while thrombosed external hemorrhoids hurt severely?",
           "media": {
             "src": "./images/diag_hemorrhoids.webp",
             "alt": "Diagram comparing internal vs external hemorrhoids relative to pectinate line",
@@ -745,10 +745,10 @@
             "preserveUncropped": true
           },
           "options": [
-            "Pectinate (dentate) line",
-            "Linea alba",
-            "White line of Toldt",
-            "Arcuate line"
+            "Above pectinate line = autonomic visceral innervation (endoderm); below = somatic pudendal pain",
+            "Internal hemorrhoids have no blood supply",
+            "External hemorrhoids are inside the peritoneal cavity",
+            "Above pectinate line is supplied by the sciatic nerve"
           ],
           "answerIndex": 0,
           "findingTitle": "Internal vs External Hemorrhoids",
