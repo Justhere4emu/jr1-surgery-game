@@ -12,7 +12,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
-      includeAssets: ['icons/*.png', 'images/*.webp'],
+      includeAssets: ['icons/*.png'],
       manifest: {
         name: 'JR1 Surgery Quest — Residency Game & Night Duty',
         short_name: 'JR1 Quest',
@@ -39,6 +39,7 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json}'],
         globIgnores: ['legacy/**'],
+        navigateFallbackDenylist: [/\/legacy\//],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         runtimeCaching: [
           {

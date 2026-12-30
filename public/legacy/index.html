@@ -2496,22 +2496,7 @@
       document.getElementById('nudgeBackBtn').onclick = closeDiscuss;
     }
 
-    async function registerSW() { /* Disabled inside embedded /legacy/ view to protect main PWA SW */ }, 0);
-        };
-        if (reg.waiting) promptReload(reg.waiting);
-        reg.addEventListener('updatefound', () => {
-          const nw = reg.installing;
-          if (!nw) return;
-          nw.addEventListener('statechange', () => {
-            if (nw.state === 'installed' && navigator.serviceWorker.controller) promptReload(nw);
-          });
-        });
-        let refreshed = false;
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-          if (!refreshed) { refreshed = true; window.location.reload(); }
-        });
-      } catch {}
-    }
+    async function registerSW() { /* Disabled inside embedded /legacy/ view to protect main PWA SW */ }
 
     async function boot() {
       bindShell();

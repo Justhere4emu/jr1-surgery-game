@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { BookOpen, Search, X } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 
@@ -8,6 +8,15 @@ export function LegendDrawer() {
   const setQuery = useGameStore((s) => s.setLegendQuery);
   const close = useGameStore((s) => s.closeLegend);
   const entries = useGameStore((s) => s.abbreviations);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, close]);
 
   const grouped = useMemo(() => {
     const q = query.trim().toLowerCase();

@@ -28,11 +28,14 @@ export function SpotterArena() {
   const pool = useMemo(() => {
     const base = cat === 'All' ? spotters : spotters.filter((s) => s.category === cat);
     if (shuffleSeed === 0) return base;
-    return [...base].sort((a, b) => {
-      const ha = (a.id.charCodeAt(a.id.length - 1) * shuffleSeed) % 97;
-      const hb = (b.id.charCodeAt(b.id.length - 1) * shuffleSeed) % 97;
-      return ha - hb;
-    });
+    const arr = [...base];
+    let seed = shuffleSeed * 2654435761 >>> 0;
+    for (let i = arr.length - 1; i > 0; i--) {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      const j = seed % (i + 1);
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
   }, [spotters, cat, shuffleSeed]);
 
   const current = pool[idx % Math.max(1, pool.length)];
@@ -116,6 +119,7 @@ export function SpotterArena() {
               </div>
               <DrillRenderer
                 drill={current}
+                keyPrefix={`spotter-${cat}-${shuffleSeed}-${idx}-`}
                 onAnswered={(ok) => recordDrillResult(current, ok, 20)}
                 onNext={() => setIdx((i) => (i + 1) % pool.length)}
                 nextLabel="Next Real Scan →"

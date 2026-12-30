@@ -62,6 +62,7 @@ export function VivaBooth() {
           </div>
           <DrillRenderer
             drill={current}
+            keyPrefix={`viva-${mode}-${idx}-`}
             onAnswered={(ok) => recordDrillResult(current, ok, 25)}
             onNext={() => setIdx((i) => (i + 1) % pool.length)}
             nextLabel={mode === 'viva' ? 'Next Viva Station →' : 'Next Lab Case →'}

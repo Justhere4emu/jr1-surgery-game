@@ -61,16 +61,7 @@
               "verified": false
             }
           ],
-          "media": [
-            {
-              "src": "./images/inst_ng_tube.webp",
-              "alt": "Nasogastric tube bedside placement reference",
-              "sourceName": "Wikimedia Commons (BruceBlaus)",
-              "license": "CC BY-SA 4.0",
-              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_Intubation.png",
-              "preserveUncropped": true
-            }
-          ]
+          "media": []
         }
       ],
       "cases": [
@@ -236,7 +227,7 @@
             },
             {
               "src": "./images/clin_renal_stone_ct.webp",
-              "alt": "Renal calculus / kidney stone specimen",
+              "alt": "Axial NCCT abdomen showing right proximal ureteric/UPJ calculus (arrow)",
               "sourceName": "Wikimedia Commons (James Heilman, MD)",
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:KidneyStone.JPG",

@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { CheckCircle2, Lock, Sparkles, Trophy, X, Zap } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import { RANKS, XP_RULES, getRankInfo } from '@/lib/format';
@@ -7,6 +8,15 @@ export function RankModal() {
   const close = useGameStore((s) => s.closeRankModal);
   const xp = useGameStore((s) => s.state.xp || 0);
   const rank = getRankInfo(xp);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, close]);
 
   if (!open) return null;
 

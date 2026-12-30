@@ -1,7 +1,7 @@
 import type { GameState, UserSettings } from '@/types/schema';
 import { computeLegacyXpEstimate } from './format';
 
-const STATE_KEY = 'jr1_quest_state_v1';
+export const STATE_KEY = 'jr1_quest_state_v1';
 export const API_KEY_STORAGE = 'jr1_local_api_key';
 
 export function defaultSettings(): UserSettings {
@@ -116,13 +116,19 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
       mergedProgress[id] = { ...rec };
       continue;
     }
+    const curTs = cur.lastAttemptAt ? Date.parse(cur.lastAttemptAt) : 0;
+    const recTs = rec.lastAttemptAt ? Date.parse(rec.lastAttemptAt) : 0;
+    const newest = recTs >= curTs ? rec : cur;
+    const older = recTs >= curTs ? cur : rec;
+    const combinedMastered = Boolean(newest.mastered || (!newest.redTagged && older.mastered));
     mergedProgress[id] = {
-      ...cur,
-      ...rec,
+      ...older,
+      ...newest,
       read: Boolean(cur.read || rec.read),
       completed: Boolean(cur.completed || rec.completed),
       cleared: Boolean(cur.cleared || rec.cleared),
-      mastered: Boolean(cur.mastered || rec.mastered),
+      mastered: combinedMastered,
+      redTagged: newest.redTagged ? !combinedMastered : false,
       attempts: Math.max(cur.attempts || 0, rec.attempts || 0),
       correctStreak: Math.max(cur.correctStreak || 0, rec.correctStreak || 0),
       bestStability: Math.max(cur.bestStability || 0, rec.bestStability || 0),
@@ -145,18 +151,34 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
     }
   }
 
+  const curDate = current.streak.lastActiveDate || '';
+  const incDate = safeIncoming.streak.lastActiveDate || '';
+  const mergedStreak =
+    incDate > curDate
+      ? safeIncoming.streak
+      : curDate > incDate
+      ? current.streak
+      : { days: Math.max(current.streak.days || 0, safeIncoming.streak.days || 0), lastActiveDate: curDate || null };
+
+  const shiftById = new Map<string, (typeof current.shiftHistory)[number]>();
+  [...current.shiftHistory, ...safeIncoming.shiftHistory].forEach((sh) => shiftById.set(sh.id, sh));
+  const mergedShifts = Array.from(shiftById.values())
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+    .slice(0, 50);
+
+  const noteById = new Map<string, (typeof current.parkingLot)[number]>();
+  [...current.parkingLot, ...safeIncoming.parkingLot].forEach((n) => noteById.set(n.id, n));
+
   return {
     ...current,
     progress: mergedProgress,
     dailyLog: mergedDailyLog,
     installedPacks: { ...current.installedPacks, ...safeIncoming.installedPacks },
-    streak:
-      (safeIncoming.streak.lastActiveDate || '') >= (current.streak.lastActiveDate || '')
-        ? safeIncoming.streak
-        : current.streak,
+    streak: mergedStreak,
     xp: Math.max(current.xp, importedXp),
     badges: Array.from(new Set([...current.badges, ...safeIncoming.badges])),
-    shiftHistory: [...current.shiftHistory, ...safeIncoming.shiftHistory].slice(-50),
+    shiftHistory: mergedShifts,
+    parkingLot: Array.from(noteById.values()),
     customVideos: [...current.customVideos, ...safeIncoming.customVideos].filter(
       (v, i, arr) => arr.findIndex((x) => x.id === v.id) === i
     ),
@@ -190,9 +212,10 @@ export async function cacheAllMediaOffline(imageUrls: string[], dataUrls: string
   await Promise.allSettled(
     imageUrls.map(async (u) => {
       try {
-        const res = await fetch(u);
+        const abs = new URL(u, window.location.href).href;
+        const res = await fetch(abs);
         if (res.ok) {
-          await imgCache.put(u, res);
+          await imgCache.put(abs, res);
           cached++;
         }
       } catch {
@@ -203,9 +226,10 @@ export async function cacheAllMediaOffline(imageUrls: string[], dataUrls: string
   await Promise.allSettled(
     dataUrls.map(async (u) => {
       try {
-        const res = await fetch(u);
+        const abs = new URL(u, window.location.href).href;
+        const res = await fetch(abs);
         if (res.ok) {
-          await dataCache.put(u, res);
+          await dataCache.put(abs, res);
           cached++;
         }
       } catch {

@@ -37,7 +37,7 @@ export function SyllabusView() {
 
   if (activeModuleId) {
     const mod = modules.find((m) => m.id === activeModuleId);
-    if (mod) return <ModuleView mod={mod} onBack={() => openModule(null)} />;
+    if (mod) return <ModuleView key={mod.id} mod={mod} onBack={() => openModule(null)} />;
   }
 
   const legacyCount = modules.filter((m) => m.origin === 'legacy').length;

@@ -55,16 +55,7 @@
               "verified": true
             }
           ],
-          "media": [
-            {
-              "src": "./images/mammogram_breast_cancer.webp",
-              "alt": "Diagnostic mammogram showing spiculated breast mass",
-              "sourceName": "Wikimedia Commons (libre)",
-              "license": "CC BY-SA 4.0",
-              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
-              "preserveUncropped": true
-            }
-          ]
+          "media": []
         }
       ],
       "drills": [

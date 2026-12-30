@@ -24,11 +24,11 @@ export function sanitizeSvg(raw: string): string {
     const parser = new DOMParser();
     const doc = parser.parseFromString(raw, 'image/svg+xml');
     if (doc.querySelector('parsererror')) return '';
-    doc.querySelectorAll('script, foreignObject, iframe, object, embed').forEach((el) => el.remove());
+    doc.querySelectorAll('script, foreignObject, iframe, object, embed, image').forEach((el) => el.remove());
     doc.querySelectorAll('*').forEach((el) => {
       for (const attr of Array.from(el.attributes)) {
         if (attr.name.toLowerCase().startsWith('on')) el.removeAttribute(attr.name);
-        if ((attr.name === 'href' || attr.name === 'xlink:href') && /^\s*javascript:/i.test(attr.value)) {
+        if ((attr.name === 'href' || attr.name === 'xlink:href') && /^\s*(javascript|data|vbscript):/i.test(attr.value)) {
           el.removeAttribute(attr.name);
         }
       }
@@ -47,6 +47,7 @@ export function formatInlineMarkdown(text?: string): string {
     .replace(/>/g, '&gt;');
   return escaped
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(?<!\*)\*([^*]+?)\*(?!\*)/g, '<em>$1</em>')
     .replace(/`([^`]+)`/g, '<code class="px-1 py-0.5 rounded bg-black/15 dark:bg-white/10 text-[0.9em]">$1</code>')
     .replace(/\n/g, '<br/>');
 }
@@ -216,7 +217,11 @@ export function getModuleStats(mod: ModuleDef, progress: GameState['progress']) 
 }
 
 export function todayIsoDate(): string {
-  return new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
 }
 
 export function findMatchingAbbreviations(

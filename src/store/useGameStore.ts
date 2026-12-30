@@ -12,6 +12,7 @@ import type {
   VideoEntry,
 } from '@/types/schema';
 import {
+  STATE_KEY,
   importSavePayload,
   loadGameState,
   saveGameState,
@@ -39,6 +40,7 @@ interface GameStore {
 
   activeTab: NavTab;
   activeModuleId: string | null;
+  selectedVideoId: string | null;
   legendOpen: boolean;
   legendQuery: string;
   rankModalOpen: boolean;
@@ -49,6 +51,9 @@ interface GameStore {
   boot: () => Promise<void>;
   setTab: (tab: NavTab) => void;
   openModule: (id: string | null) => void;
+  openVideoInTheater: (videoId: string) => void;
+  clearSelectedVideo: () => void;
+  markExported: () => void;
   openLegend: (initialQuery?: string) => void;
   closeLegend: () => void;
   setLegendQuery: (q: string) => void;
@@ -100,8 +105,11 @@ function evaluateNewBadges(state: GameState, modules: ModuleDef[], maxCombo: num
   if (state.streak.days >= 7) earned.add('streak_7');
   if (maxCombo >= 5) earned.add('combo_5');
 
+  const spotterIds = new Set(
+    modules.flatMap((m) => (m.drills || []).filter((d) => d.type === 'spotter').map((d) => d.id))
+  );
   const spotterMastered = Object.entries(state.progress).filter(
-    ([id, p]) => p?.mastered && id.startsWith('spot-')
+    ([id, p]) => p?.mastered && spotterIds.has(id)
   ).length;
   if (spotterMastered >= 10) earned.add('spotter_ace');
 
@@ -187,6 +195,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   activeTab: 'dashboard',
   activeModuleId: null,
+  selectedVideoId: null,
   legendOpen: false,
   legendQuery: '',
   rankModalOpen: false,
@@ -221,9 +230,16 @@ export const useGameStore = create<GameStore>((set, get) => ({
       for (const pack of loadedPacks) {
         for (const mod of pack.modules || []) {
           const origin = mod.origin || pack.origin || 'legacy';
+          const rawCheat = mod.cheatCard as unknown;
+          const normalizedCheat = Array.isArray(rawCheat)
+            ? rawCheat
+            : rawCheat && typeof rawCheat === 'object' && Array.isArray((rawCheat as { quickRefs?: unknown }).quickRefs)
+            ? (rawCheat as { quickRefs: string[] }).quickRefs
+            : [];
           const enrichedMod: ModuleDef = {
             ...mod,
             origin,
+            cheatCard: normalizedCheat,
             packId: pack.packId,
             packTitle: pack.title,
             svgLibrary: pack.svgLibrary || {},
@@ -266,6 +282,20 @@ export const useGameStore = create<GameStore>((set, get) => ({
     playSfx('tap', get().state.settings.soundEnabled, false);
     set({ activeTab: 'syllabus', activeModuleId: id });
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  },
+
+  openVideoInTheater: (videoId) => {
+    playSfx('tap', get().state.settings.soundEnabled, false);
+    set({ activeTab: 'videos', selectedVideoId: videoId });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  },
+
+  clearSelectedVideo: () => set({ selectedVideoId: null }),
+
+  markExported: () => {
+    const next = { ...get().state, lastBackupAt: new Date().toISOString() };
+    saveGameState(next);
+    set({ state: next });
   },
 
   openLegend: (initialQuery = '') => {
@@ -510,10 +540,10 @@ export const useGameStore = create<GameStore>((set, get) => ({
   resetCombo: () => set({ sessionCombo: 0 }),
 
   resetAllProgress: () => {
-    localStorage.removeItem('jr1_quest_state_v1');
+    localStorage.removeItem(STATE_KEY);
     const fresh = loadGameState();
     applyThemeClass(fresh.settings.theme);
-    set({ state: fresh, sessionCombo: 0, maxCombo: 0 });
+    set({ state: fresh, sessionCombo: 0, maxCombo: 0, activeModuleId: null });
     get().pushToast('Progress reset', 'warn');
   },
 }));

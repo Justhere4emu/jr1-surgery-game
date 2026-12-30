@@ -8,7 +8,7 @@
   "modules": [
     {
       "id": "spotter-atlas-core",
-      "title": "Real Medical Image Spotter Atlas (32 Classics)",
+      "title": "Real Medical Image Spotter Atlas (31 Classics)",
       "subject": "Radiology, ECG, USG, Derm, Eye & Instruments",
       "wing": "Spotters & OT",
       "priority": "P6",
@@ -51,11 +51,11 @@
           ],
           "answerIndex": 1,
           "findingTitle": "Free Air Under Right Hemidiaphragm (Pneumoperitoneum)",
-          "rationale": "Crescentic radiolucent gas below the right hemidiaphragm on erect CXR = perforated hollow viscus (most commonly PPU) until proven otherwise. Resuscitate, IV broad-spectrum antibiotics, PPI, NPO/NG, and emergency surgical repair.",
+          "rationale": "Radiolucent subdiaphragmatic free gas (here with a horizontal air-fluid level under the right hemidiaphragm, marked by arrow) = perforated hollow viscus (most commonly PPU) until proven otherwise. Resuscitate, IV broad-spectrum antibiotics, PPI, NPO/NG, and emergency repair.",
           "annotations": [
             {
               "label": "Subdiaphragmatic Free Air",
-              "detail": "Thin curvilinear gas pocket under the right dome of diaphragm (not gastric bubble — that sits on the left)."
+              "detail": "Subdiaphragmatic free gas with horizontal air-fluid level beneath the right dome of diaphragm (note arrow)."
             }
           ],
           "sources": [
@@ -421,7 +421,7 @@
           "id": "spot-17-button-battery",
           "type": "spotter",
           "category": "Radiology",
-          "prompt": "Toddler swallowed a shiny disc object 1 hour ago. Which finding signals a surgical emergency?",
+          "prompt": "Teaching comparison radiograph of an ingested coin vs button battery. Which finding demands **emergent (<2 hour)** endoscopic removal?",
           "media": {
             "src": "./images/button_battery_vs_coin.webp",
             "alt": "AP CXR comparing coin vs button battery double-ring halo sign",
@@ -462,29 +462,6 @@
           "answerIndex": 1,
           "findingTitle": "Mayo-Hegar Needle Holder",
           "rationale": "Short, sturdy cross-serrated jaws with a central groove (vs smooth blades of scissors or long transverse serrations of hemostats) and a locking ratchet. Always load curved needles ~2/3 back from the tip."
-        },
-        {
-          "id": "spot-19-mammogram-cancer",
-          "type": "spotter",
-          "category": "Radiology",
-          "prompt": "Diagnostic mammogram in a 52F with a firm painless breast lump. Key finding?",
-          "media": {
-            "src": "./images/mammogram_breast_cancer.webp",
-            "alt": "Mammogram demonstrating spiculated malignant breast mass",
-            "sourceName": "Wikimedia Commons (libre)",
-            "license": "CC BY-SA 4.0",
-            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
-            "preserveUncropped": true
-          },
-          "options": [
-            "Simple benign cyst",
-            "Spiculated suspicious breast mass (BI-RADS 4/5)",
-            "Normal fatty breast",
-            "Calcified fibroadenoma only"
-          ],
-          "answerIndex": 1,
-          "findingTitle": "Spiculated Mass — Suspicious for Breast Carcinoma",
-          "rationale": "Irregular, spiculated margins on mammogram = high suspicion for malignancy (BI-RADS 5) → USG-guided **Core Needle Biopsy** with ER/PR/HER2/Ki-67 before any surgical excision!"
         },
         {
           "id": "spot-20-goiter",
@@ -536,7 +513,7 @@
           "id": "spot-22-varicose-veins",
           "type": "spotter",
           "category": "Diagrams",
-          "prompt": "Diagram contrasting a healthy lower-limb vein with a dilated varicose vein. Primary underlying mechanism?",
+          "prompt": "Before prescribing full 40 mmHg compression therapy for chronic venous disease shown in this valve diagram, which bedside test is **mandatory**?",
           "media": {
             "src": "./images/varicose_veins_diagram.webp",
             "alt": "Illustration comparing normal venous valve vs varicose vein",
@@ -546,14 +523,14 @@
             "preserveUncropped": true
           },
           "options": [
-            "Venous valve incompetence causing reflux & venous hypertension",
-            "Acute arterial embolism",
-            "Lymphatic filariasis only",
-            "Platelet plug formation"
+            "HbA1c",
+            "Ankle-Brachial Pressure Index (ABPI)",
+            "Serum uric acid",
+            "Serum amylase"
           ],
-          "answerIndex": 0,
+          "answerIndex": 1,
           "findingTitle": "Incompetent Venous Valves (Chronic Venous Disease)",
-          "rationale": "Incompetent valves → backward flow & ambulatory venous hypertension → C0–C6 CEAP spectrum (culminating in gaiter-area venous ulcer!). Always confirm **ABPI ≥0.8** before full compression."
+          "rationale": "Valve incompetence causes ambulatory venous hypertension (CEAP C0–C6). Always check **ABPI ≥0.8** before full compression to avoid ischemic necrosis from occult PAD!"
         },
         {
           "id": "spot-23-duodenal-ulcer",
@@ -640,7 +617,7 @@
           "options": [
             "Allis tissue forceps",
             "Mayo scissors",
-            "Deaver retractor",
+            "Balfour retractor",
             "Laparoscopic trocar"
           ],
           "answerIndex": 0,
@@ -651,7 +628,7 @@
           "id": "spot-27-sponge-forceps",
           "type": "spotter",
           "category": "Instruments",
-          "prompt": "Long slim instrument with oval ring-shaped fenestrated jaws used at the start of every operation:",
+          "prompt": "Identify these oval, ring-shaped fenestrated jaws used at the start of every operation for skin prep:",
           "media": {
             "src": "./images/inst_sponge_forceps.webp",
             "alt": "Rampley sponge-holding forceps",

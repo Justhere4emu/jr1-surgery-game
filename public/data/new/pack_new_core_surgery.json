@@ -54,16 +54,7 @@
             ]
           },
           "seniorTrap": "Never jump to open excisional biopsy as the first diagnostic test in a suspicious lump — it corrupts surgical margins and SLNB lymphatic drainage.",
-          "media": [
-            {
-              "src": "./images/mammogram_breast_cancer.webp",
-              "alt": "Mammogram demonstrating spiculated malignant breast mass",
-              "sourceName": "Wikimedia Commons (libre)",
-              "license": "CC BY-SA 4.0",
-              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
-              "preserveUncropped": true
-            }
-          ],
+          "media": [],
           "sources": [
             {
               "citation": "NCCN Breast Cancer Guideline / Bailey & Love 28e",
@@ -253,9 +244,9 @@
           ],
           "sources": [
             {
-              "citation": "ATA Thyroid Guidelines / TBSRTC 2023",
+              "citation": "ATA Differentiated Thyroid Cancer Guideline (2015) / TBSRTC 2023",
               "badge": "Guideline",
-              "verified": true
+              "verified": false
             }
           ]
         }
@@ -536,6 +527,11 @@
               "citation": "ESVS Chronic Venous Disease Guideline 2022",
               "badge": "Guideline",
               "verified": true
+            },
+            {
+              "citation": "Liver Abscess & Hydatid — confirm against hospital SOP",
+              "badge": "Textbook",
+              "verified": false
             }
           ]
         }

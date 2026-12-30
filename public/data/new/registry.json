@@ -18,7 +18,7 @@
       "path": "./data/new/pack_new_spotters.json",
       "origin": "new",
       "expectedModules": 1,
-      "summary": "18 real clinical X-ray, CT, USG, ECG, derm, eye & instrument spotters with reveal findings."
+      "summary": "Real clinical X-ray, CT, USG, ECG, clinical photo & instrument spotters with reveal findings."
     },
     {
       "packId": "pack_new_ward_and_specialties",

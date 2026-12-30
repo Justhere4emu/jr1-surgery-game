@@ -88,10 +88,10 @@ def copy_legacy_app_shell() -> None:
 
     html = (SRC / "index.html").read_text(encoding="utf-8")
 
-    # Disable serviceWorker registration so legacy app cannot hijack root PWA scope
+    # Disable async serviceWorker registration cleanly (match full function body through boot)
     html = re.sub(
-        r"function registerSW\(\)\s*\{[\s\S]*?\n\s*\}",
-        "function registerSW() { /* Disabled inside embedded /legacy/ view to protect main PWA SW */ }",
+        r"async function registerSW\(\)\s*\{[\s\S]*?(?=\n\s*async function boot\(\))",
+        "async function registerSW() { /* Disabled inside embedded /legacy/ view to protect main PWA SW */ }\n\n    ",
         html,
         count=1,
     )

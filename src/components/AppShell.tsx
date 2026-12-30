@@ -41,7 +41,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const dismissToast = useGameStore((s) => s.dismissToast);
 
   const rank = getRankInfo(state.xp || 0);
-  const redTagDueCount = Object.values(state.progress).filter((p) => p?.redTagged).length;
+  const nowMs = Date.now();
+  const redTagDueCount = Object.values(state.progress).filter(
+    (p) => p?.redTagged && (!p.nextReviewAt || Date.parse(p.nextReviewAt) <= nowMs)
+  ).length;
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -142,6 +145,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               title="Toggle Dark / Light theme"
             >
               {state.settings.theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-600" />}
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab('settings')}
+              className="md:hidden p-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-[var(--accent)]"
+              title="Settings, Backup & Offline Cache"
+              aria-label="Settings"
+            >
+              <Settings className="w-4 h-4" />
             </button>
           </div>
         </div>

@@ -169,9 +169,18 @@ export function DrillRenderer({
     playSfx('tap', soundEnabled, hapticsEnabled);
   };
 
+  const legendOpen = useGameStore((s) => s.legendOpen);
+  const rankModalOpen = useGameStore((s) => s.rankModalOpen);
+
   // Keyboard shortcuts for MCQ/Spotter (1-4 or A-D)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (legendOpen || rankModalOpen) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tgt = e.target as HTMLElement | null;
+      if (tgt && (tgt.tagName === 'INPUT' || tgt.tagName === 'TEXTAREA' || tgt.tagName === 'SELECT' || tgt.isContentEditable)) {
+        return;
+      }
       if (answered) {
         if (e.key === 'Enter' && onNext) onNext();
         return;
@@ -187,7 +196,7 @@ export function DrillRenderer({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [answered, drill, onNext]);
+  }, [answered, drill, onNext, legendOpen, rankModalOpen]);
 
   return (
     <div className="card-surface rounded-2xl p-4 sm:p-5 space-y-4 pop-in">
@@ -660,16 +669,18 @@ export function DrillRenderer({
           {!answered && (
             <button
               type="button"
+              disabled={Object.keys(vivaRevealed).length === 0}
               onClick={() => {
                 const totalPts = drill.stages.reduce((acc, s) => acc + s.keyPoints.length, 0);
                 const hitPts = Object.values(vivaChecks).filter(Boolean).length;
                 const ok = totalPts > 0 ? hitPts / totalPts >= 0.65 : true;
                 finish(ok);
               }}
-              className="w-full py-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-sm"
+              className="w-full py-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-sm disabled:opacity-40"
             >
-              Finish Viva Station &amp; Score ({Object.values(vivaChecks).filter(Boolean).length}/
-              {drill.stages.reduce((acc, s) => acc + s.keyPoints.length, 0)} Rubric Pts)
+              {Object.keys(vivaRevealed).length === 0
+                ? 'Reveal at least 1 stage before scoring'
+                : `Finish Viva Station & Score (${Object.values(vivaChecks).filter(Boolean).length}/${drill.stages.reduce((acc, s) => acc + s.keyPoints.length, 0)} Rubric Pts)`}
             </button>
           )}
           {answered && (

@@ -1,6 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
-  CheckCircle2,
   ExternalLink,
   Layers,
   PlayCircle,
@@ -11,12 +10,17 @@ import {
 import { useGameStore } from '@/store/useGameStore';
 import type { VideoEntry } from '@/types/schema';
 import { extractYouTubeId, safeUrl } from '@/lib/format';
+import { DrillRenderer } from './DrillRenderer';
 
 export function VideoTheater() {
   const baseVideos = useGameStore((s) => s.videos);
   const customVideos = useGameStore((s) => s.state.customVideos);
+  const selectedVideoId = useGameStore((s) => s.selectedVideoId);
+  const clearSelectedVideo = useGameStore((s) => s.clearSelectedVideo);
   const addCustomVideo = useGameStore((s) => s.addCustomVideo);
   const removeCustomVideo = useGameStore((s) => s.removeCustomVideo);
+  const recordDrillResult = useGameStore((s) => s.recordDrillResult);
+  const pushToast = useGameStore((s) => s.pushToast);
 
   const allVideos = useMemo(() => [...customVideos, ...baseVideos], [customVideos, baseVideos]);
   const categories = useMemo(() => ['All', ...Array.from(new Set(allVideos.map((v) => v.category)))], [allVideos]);
@@ -24,8 +28,18 @@ export function VideoTheater() {
   const [cat, setCat] = useState('All');
   const [selected, setSelected] = useState<VideoEntry | null>(null);
   const [frameIdx, setFrameIdx] = useState(0);
-  const [cpPicked, setCpPicked] = useState<number | null>(null);
   const [showAdd, setShowAdd] = useState(false);
+
+  useEffect(() => {
+    if (selectedVideoId) {
+      const target = allVideos.find((v) => v.id === selectedVideoId);
+      if (target) {
+        setSelected(target);
+        setFrameIdx(0);
+      }
+      clearSelectedVideo();
+    }
+  }, [selectedVideoId, allVideos, clearSelectedVideo]);
 
   // Custom video form
   const [vTitle, setVTitle] = useState('');
@@ -37,13 +51,17 @@ export function VideoTheater() {
   const openVideo = (v: VideoEntry) => {
     setSelected(v);
     setFrameIdx(0);
-    setCpPicked(null);
   };
 
   const handleAdd = () => {
     if (!vTitle.trim() || !vUrl.trim()) return;
     const ytId = extractYouTubeId(vUrl);
-    const isMp4 = /\.(mp4|webm|mov)(\?|$)/i.test(vUrl.trim());
+    const cleanedUrl = ytId ? `https://www.youtube.com/watch?v=${ytId}` : safeUrl(vUrl);
+    if (!cleanedUrl || (!cleanedUrl.startsWith('https://') && !cleanedUrl.startsWith('http://'))) {
+      pushToast('Please enter a valid http(s):// or YouTube URL', 'danger');
+      return;
+    }
+    const isMp4 = /\.(mp4|webm|mov)(\?|$)/i.test(cleanedUrl);
     const entry: VideoEntry = {
       id: `custom-vid-${Date.now()}`,
       title: vTitle.trim(),
@@ -53,8 +71,8 @@ export function VideoTheater() {
       licenseNote: 'User-added educational video',
       accessType: ytId ? 'youtube' : isMp4 ? 'mp4' : 'external-hub',
       youtubeId: ytId || undefined,
-      mp4Url: isMp4 ? vUrl.trim() : undefined,
-      url: vUrl.trim(),
+      mp4Url: isMp4 ? cleanedUrl : undefined,
+      url: cleanedUrl,
       durationLabel: 'Custom',
       moduleIds: [],
       chapters: [],
@@ -157,8 +175,21 @@ export function VideoTheater() {
             )}
 
             {/* Native MP4/WebM player */}
-            {selected.accessType === 'mp4' && selected.mp4Url && (
-              <video controls className="w-full rounded-xl bg-black max-h-[420px]" src={selected.mp4Url} />
+            {selected.accessType === 'mp4' && safeUrl(selected.mp4Url) && (
+              <video controls className="w-full rounded-xl bg-black max-h-[420px]" src={safeUrl(selected.mp4Url)!} />
+            )}
+
+            {/* Chapters */}
+            {selected.chapters && selected.chapters.length > 0 && (
+              <div className="rounded-xl p-3 bg-[var(--bg-subtle)] border border-[var(--border)] space-y-1.5">
+                <div className="text-[11px] font-bold uppercase tracking-wider text-orange-400">Key Chapters</div>
+                {selected.chapters.map((ch, i) => (
+                  <div key={i} className="text-xs flex gap-2">
+                    <span className="font-mono text-orange-300 shrink-0">{ch.time}</span>
+                    <span><strong>{ch.title}:</strong> {ch.note}</span>
+                  </div>
+                ))}
+              </div>
             )}
 
             {/* Verified External Hub / YouTube Search Launcher */}
@@ -203,9 +234,9 @@ export function VideoTheater() {
                   const frame = selected.storyboard[frameIdx];
                   return (
                     <div className="rounded-xl p-4 bg-[var(--bg-subtle)] border border-[var(--border)] space-y-3">
-                      {frame.image && (
+                      {safeUrl(frame.image) && (
                         <img
-                          src={frame.image}
+                          src={safeUrl(frame.image)!}
                           alt={frame.title}
                           className="w-full max-h-72 object-contain rounded-lg bg-black"
                         />
@@ -245,40 +276,40 @@ export function VideoTheater() {
               </div>
             )}
 
-            {/* Video Decision Checkpoint */}
+            {/* Video Decision Checkpoint via real DrillRenderer (earns XP + Red-Tag!) */}
             {selected.checkpoint && (
-              <div className="rounded-xl p-4 bg-sky-500/10 border border-sky-500/35 space-y-2.5">
-                <div className="text-xs font-black uppercase tracking-wider text-sky-400">
-                  Interactive Video Checkpoint
-                </div>
-                <div className="text-sm font-bold">{selected.checkpoint.prompt}</div>
-                <div className="space-y-1.5">
-                  {selected.checkpoint.options.map((op, i) => {
-                    const right = i === selected.checkpoint!.answerIndex;
-                    const picked = cpPicked === i;
-                    let cls = 'bg-[var(--bg-elevated)] border-[var(--border)]';
-                    if (cpPicked !== null) {
-                      if (right) cls = 'bg-emerald-500/15 border-emerald-500';
-                      else if (picked) cls = 'bg-rose-500/15 border-rose-500';
-                    }
-                    return (
-                      <button
-                        key={i}
-                        type="button"
-                        disabled={cpPicked !== null}
-                        onClick={() => setCpPicked(i)}
-                        className={`w-full text-left p-2.5 rounded-xl border text-xs sm:text-sm flex items-center gap-2 ${cls}`}
-                      >
-                        <span className="flex-1">{op}</span>
-                        {cpPicked !== null && right && <CheckCircle2 className="w-4 h-4 text-emerald-400" />}
-                      </button>
-                    );
-                  })}
-                </div>
-                {cpPicked !== null && (
-                  <p className="text-xs leading-relaxed pt-1">{selected.checkpoint.rationale}</p>
-                )}
-              </div>
+              <DrillRenderer
+                drill={{
+                  id: `${selected.id}-checkpoint`,
+                  type: 'video_checkpoint',
+                  title: selected.title,
+                  videoId: selected.id,
+                  pauseLabel: 'Key Decision Point',
+                  prompt: selected.checkpoint.prompt,
+                  options: selected.checkpoint.options,
+                  answerIndex: selected.checkpoint.answerIndex,
+                  rationale: selected.checkpoint.rationale,
+                  origin: 'new',
+                }}
+                keyPrefix={`vidcp-${selected.id}-`}
+                onAnswered={(ok) =>
+                  recordDrillResult(
+                    {
+                      id: `${selected.id}-checkpoint`,
+                      type: 'video_checkpoint',
+                      title: selected.title,
+                      pauseLabel: 'Key Decision Point',
+                      prompt: selected.checkpoint!.prompt,
+                      options: selected.checkpoint!.options,
+                      answerIndex: selected.checkpoint!.answerIndex,
+                      rationale: selected.checkpoint!.rationale,
+                      origin: 'new',
+                    },
+                    ok,
+                    20
+                  )
+                }
+              />
             )}
           </div>
         </div>

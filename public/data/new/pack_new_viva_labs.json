@@ -133,7 +133,7 @@
             {
               "label": "Classic Law",
               "prompt": "Name the bedside sign/law and its most common exceptions.",
-              "modelAnswer": "Courvoisier's Law: palpable non-tender gallbladder in a jaundiced patient is unlikely to be due to gallstones (think periampullary / pancreatic head carcinoma). Exceptions: double impaction, mucocele/empyema, oriental cholangiohepatitis.",
+              "modelAnswer": "Courvoisier's Law: palpable non-tender gallbladder in a jaundiced patient is unlikely to be due to gallstones (think periampullary / pancreatic head carcinoma). Classic exceptions: double stone impaction (CBD + cystic duct), Mirizzi syndrome / Oriental cholangiohepatitis (mucocele/empyema alone typically lacks jaundice!).",
               "keyPoints": [
                 "State Courvoisier's law clearly",
                 "Cite pancreatic head / periampullary malignancy",

@@ -49,6 +49,7 @@ export interface CaseChoice {
   label: string;
   nextNode?: string;
   feedback?: string;
+  hint?: string;
   delta?: {
     stability?: number;
     trust?: number;
@@ -75,6 +76,7 @@ export interface CaseNode {
   outcomeType?: 'win' | 'partial' | 'fail' | string;
   teachingPoint?: string;
   summary?: string;
+  debrief?: string;
 }
 
 export interface CaseDef {

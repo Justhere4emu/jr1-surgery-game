@@ -35,6 +35,8 @@ export function ShiftMode() {
   const combo = useGameStore((s) => s.sessionCombo);
 
   const [rounds, setRounds] = useState<ShiftRound[] | null>(null);
+  const [shiftLabel, setShiftLabel] = useState('Standard Duty Shift');
+  const [scoredRounds, setScoredRounds] = useState<Set<number>>(new Set());
   const [idx, setIdx] = useState(0);
   const [score, setScore] = useState(0);
   const [peakCombo, setPeakCombo] = useState(0);
@@ -100,6 +102,13 @@ export function ShiftMode() {
       }
     }
 
+    const labelMap = {
+      standard: 'Standard Duty Shift',
+      mixed_boss: 'Full Boss Night',
+      trauma_blitz: 'Rapid Pager Blitz',
+    };
+    setShiftLabel(labelMap[kind]);
+    setScoredRounds(new Set());
     setRounds(picked);
     setIdx(0);
     setScore(0);
@@ -115,7 +124,7 @@ export function ShiftMode() {
       const grade = pct >= 90 ? 'S' : pct >= 75 ? 'A' : pct >= 55 ? 'B' : 'C';
       const xpEarned = score * 30 + (grade === 'S' ? 100 : grade === 'A' ? 60 : 25);
       addShiftRecord({
-        mode: 'Night Shift',
+        mode: shiftLabel,
         score,
         maxScore: rounds.length,
         grade,
@@ -283,9 +292,10 @@ export function ShiftMode() {
           keyPrefix={`shift-${idx}-`}
           onAnswered={(ok) => {
             recordDrillResult(cur.item, ok, 25);
-            if (ok) {
+            if (ok && !scoredRounds.has(idx)) {
+              setScoredRounds((s) => new Set(s).add(idx));
               setScore((s) => s + 1);
-              setPeakCombo((c) => Math.max(c, combo + 1));
+              setPeakCombo((c) => Math.max(c, useGameStore.getState().sessionCombo));
             }
           }}
           onNext={advance}
@@ -294,10 +304,10 @@ export function ShiftMode() {
       ) : (
         <CasePlayer
           caseDef={cur.item}
-          onComplete={(stab) => {
-            if (stab >= 50) {
+          onComplete={(_stab, _trust, won) => {
+            if (won && !scoredRounds.has(idx)) {
+              setScoredRounds((s) => new Set(s).add(idx));
               setScore((s) => s + 1);
-              setPeakCombo((c) => Math.max(c, combo + 1));
             }
           }}
           onExit={advance}

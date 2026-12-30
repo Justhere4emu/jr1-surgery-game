@@ -73,10 +73,10 @@ export function Dashboard() {
         <div className="rounded-2xl p-4 bg-gradient-to-r from-amber-500/15 via-sky-500/15 to-emerald-500/15 border border-amber-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div className="font-extrabold text-sm flex items-center gap-2">
-              <Upload className="w-4 h-4 text-amber-400" /> Bring over your latest `jr1_save.json` progress!
+              <Upload className="w-4 h-4 text-amber-400" /> Bring over your latest <code>jr1_save.json</code> progress!
             </div>
             <p className="text-xs text-[var(--text-muted)] mt-0.5">
-              One tap imports all your cleared modules, streak, Red-Tags, and mastery records into this game with bonus XP.
+              One tap imports all your cleared modules, streak, Red-Tags, and mastery records into this game (keeps your higher XP).
             </p>
           </div>
           <div className="flex gap-2 shrink-0">

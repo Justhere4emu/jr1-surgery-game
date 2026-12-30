@@ -8,7 +8,7 @@ import { playSfx } from '@/lib/audio';
 
 interface CasePlayerProps {
   caseDef: CaseDef;
-  onComplete?: (stability: number, trust: number) => void;
+  onComplete?: (stability: number, trust: number, won: boolean) => void;
   onExit?: () => void;
 }
 
@@ -39,6 +39,11 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
 
   const node = caseDef.nodes[nodeId];
   const isEnd = Boolean(!node || node.isEnd || node.ending || !node.choices || node.choices.length === 0);
+  const isFailEnd =
+    node?.outcomeType === 'fail' ||
+    /bad|fail|error|disaster/i.test(nodeId) ||
+    /error|disaster|avoidable|worsening|fatal/i.test(node?.outcome || '');
+  const wonCase = isEnd && !isFailEnd && stability >= 45;
 
   useEffect(() => {
     if (isEnd && !logged) {
@@ -46,7 +51,7 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
       if (caseDef.moduleId) {
         recordCaseComplete(caseDef.id, caseDef.moduleId, stability, trust);
       }
-      onComplete?.(stability, trust);
+      onComplete?.(stability, trust, wonCase);
     }
   }, [isEnd, logged]);
 
@@ -69,8 +74,9 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
     setTrust((v) => Math.max(0, Math.min(100, v + dTrust)));
     setClockMin((v) => v + dClock);
 
-    const tone = dStab < -10 || choice.fatal ? 'bad' : dStab > 0 ? 'ok' : 'warn';
-    if (choice.feedback) setLastFeedback({ text: choice.feedback, tone });
+    const tone = dStab < 0 || choice.fatal ? 'bad' : choice.optimal || dStab > 0 || dTrust > 0 ? 'ok' : 'warn';
+    const fbText = choice.feedback || choice.hint;
+    if (fbText) setLastFeedback({ text: fbText, tone });
     else setLastFeedback(null);
 
     playSfx(tone === 'bad' ? 'wrong' : 'correct', soundEnabled, hapticsEnabled);
@@ -153,7 +159,7 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
                 : 'bg-amber-500/10 border-amber-500/35 text-amber-700 dark:text-amber-200'
             }`}
           >
-            {lastFeedback.text}
+            <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(lastFeedback.text) }} />
           </div>
         )}
 
@@ -192,12 +198,27 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl p-4 bg-emerald-500/10 border border-emerald-500/35 space-y-3">
-            <div className="flex items-center gap-2 font-extrabold text-base text-emerald-600 dark:text-emerald-300">
-              <Trophy className="w-5 h-5" /> Case Debrief Complete
+          <div
+            className={`rounded-2xl p-4 border space-y-3 ${
+              wonCase
+                ? 'bg-emerald-500/10 border-emerald-500/35'
+                : 'bg-rose-500/10 border-rose-500/35'
+            }`}
+          >
+            <div
+              className={`flex items-center gap-2 font-extrabold text-base ${
+                wonCase ? 'text-emerald-600 dark:text-emerald-300' : 'text-rose-600 dark:text-rose-300'
+              }`}
+            >
+              <Trophy className="w-5 h-5" /> {node.outcome || (wonCase ? 'Case Debrief Complete' : 'Suboptimal Outcome')}
             </div>
-            {(node.teachingPoint || node.summary) && (
-              <p className="text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(node.teachingPoint || node.summary) }} />
+            {(node.teachingPoint || node.summary || node.debrief) && (
+              <p
+                className="text-sm leading-relaxed"
+                dangerouslySetInnerHTML={{
+                  __html: formatInlineMarkdown(node.teachingPoint || node.summary || node.debrief),
+                }}
+              />
             )}
             <div className="flex flex-wrap gap-2 text-xs font-mono">
               <span className="px-2.5 py-1 rounded-full bg-black/10 dark:bg-white/10">Final Stability: {stability}%</span>

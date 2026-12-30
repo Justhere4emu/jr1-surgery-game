@@ -13,8 +13,10 @@ import { cacheAllMediaOffline, exportSaveDownload, getApiKey, setApiKey } from '
 export function SettingsView() {
   const state = useGameStore((s) => s.state);
   const modules = useGameStore((s) => s.modules);
+  const videos = useGameStore((s) => s.videos);
   const updateSettings = useGameStore((s) => s.updateSettings);
   const applySaveImport = useGameStore((s) => s.applySaveImport);
+  const markExported = useGameStore((s) => s.markExported);
   const resetAllProgress = useGameStore((s) => s.resetAllProgress);
   const pushToast = useGameStore((s) => s.pushToast);
 
@@ -46,13 +48,30 @@ export function SettingsView() {
         if ('media' in d && d.media?.src) imgSet.add(d.media.src);
       });
     });
+    videos.forEach((v) => v.storyboard.forEach((fr) => { if (fr.image) imgSet.add(fr.image); }));
     const dataUrls = [
       './data/legacy/registry.json',
       './data/new/registry.json',
       './data/new/videos.json',
+      './data/new/instruments.json',
       './data/abbreviations.json',
     ];
-    const res = await cacheAllMediaOffline(Array.from(imgSet), dataUrls);
+    try {
+      const [leg, nw, inst] = await Promise.all([
+        fetch('./data/legacy/registry.json').then((r) => (r.ok ? r.json() : { packs: [] })),
+        fetch('./data/new/registry.json').then((r) => (r.ok ? r.json() : { packs: [] })),
+        fetch('./data/new/instruments.json').then((r) => (r.ok ? r.json() : { instruments: [] })),
+      ]);
+      [...(leg.packs || []), ...(nw.packs || [])].forEach((p: { path?: string }) => {
+        if (p.path) dataUrls.push(p.path);
+      });
+      (inst.instruments || []).forEach((it: { media?: { src?: string } }) => {
+        if (it.media?.src) imgSet.add(it.media.src);
+      });
+    } catch {
+      // fallback to base list
+    }
+    const res = await cacheAllMediaOffline(Array.from(imgSet), Array.from(new Set(dataUrls)));
     setCaching(false);
     setCacheStatus(`Cached ${res.cached} / ${res.total} files locally for instant offline duty access.`);
     pushToast(`Offline cache ready (${res.cached}/${res.total})`, 'ok');
@@ -85,7 +104,7 @@ export function SettingsView() {
 
       {/* Save Import / Export */}
       <section className="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
-        <h2 className="font-extrabold text-sm">Save Backup (`jr1_save.json` compatible)</h2>
+        <h2 className="font-extrabold text-sm">Save Backup (<code>jr1_save.json</code> compatible)</h2>
         <div className="text-xs text-[var(--text-muted)]">
           Current: <strong>{Object.keys(state.progress).length}</strong> progress entries ·{' '}
           <strong>{state.xp} XP</strong> · <strong>{state.streak.days}d</strong> streak ·{' '}
@@ -112,7 +131,11 @@ export function SettingsView() {
           </button>
           <button
             type="button"
-            onClick={() => exportSaveDownload(state)}
+            onClick={() => {
+              exportSaveDownload(state);
+              markExported();
+              pushToast('Backup JSON downloaded!', 'ok');
+            }}
             className="px-4 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] font-bold text-xs inline-flex items-center gap-1.5"
           >
             <Download className="w-4 h-4" /> Export Save JSON

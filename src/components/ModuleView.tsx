@@ -28,7 +28,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
   const markBriefingRead = useGameStore((s) => s.markBriefingRead);
   const recordDrillResult = useGameStore((s) => s.recordDrillResult);
   const recordModuleCleared = useGameStore((s) => s.recordModuleCleared);
-  const setTab = useGameStore((s) => s.setTab);
+  const openVideoInTheater = useGameStore((s) => s.openVideoInTheater);
 
   const [tab, setModTab] = useState<ModTab>('briefing');
   const [drillFilter, setDrillFilter] = useState<string>('all');
@@ -48,9 +48,9 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
   );
 
   const practicePool = useMemo(() => {
-    const base = allModuleDrills.filter((d) => !d.testOnly || drillFilter !== 'all');
-    const source = base.length > 0 ? base : allModuleDrills;
-    return drillFilter === 'all' ? source : source.filter((d) => d.type === drillFilter);
+    const nonTest = allModuleDrills.filter((d) => !d.testOnly);
+    const base = nonTest.length > 0 ? nonTest : allModuleDrills;
+    return drillFilter === 'all' ? base : base.filter((d) => d.type === drillFilter);
   }, [allModuleDrills, drillFilter]);
 
   const drillTypes = useMemo(() => {
@@ -263,6 +263,21 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
                   </div>
                 )}
 
+                {bc.qualifiers && (
+                  <div className="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/25 text-xs leading-snug">
+                    <strong className="text-sky-400">Clinical Caveat / Qualifier: </strong>
+                    {Array.isArray(bc.qualifiers) ? (
+                      <ul className="list-disc pl-4 mt-1 space-y-0.5">
+                        {bc.qualifiers.map((q, qi) => (
+                          <li key={qi} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(q) }} />
+                        ))}
+                      </ul>
+                    ) : (
+                      <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(bc.qualifiers) }} />
+                    )}
+                  </div>
+                )}
+
                 {bc.seniorTrap && (
                   <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/35 text-xs sm:text-sm">
                     <strong className="text-amber-500 dark:text-amber-300">Senior Reg Trap: </strong>
@@ -383,6 +398,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
               </div>
               <DrillRenderer
                 drill={practicePool[drillIdx % practicePool.length]}
+                keyPrefix={`mod-${mod.id}-${drillFilter}-${drillIdx}-`}
                 onAnswered={(ok) => recordDrillResult(practicePool[drillIdx % practicePool.length], ok)}
                 onNext={() => setDrillIdx((i) => (i + 1) % practicePool.length)}
               />
@@ -433,7 +449,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
               <div className="text-2xl font-black">
                 {testCorrect} / {testPool.length} ({Math.round((testCorrect / testPool.length) * 100)}%)
               </div>
-              <div className="text-sm font-bold text-emerald-400">
+              <div className={`text-sm font-bold ${Math.round((testCorrect / testPool.length) * 100) >= 80 ? 'text-emerald-400' : 'text-rose-400'}`}>
                 {Math.round((testCorrect / testPool.length) * 100) >= 80
                   ? 'CLEARED! Module badge updated.'
                   : 'Below 80% — missed questions added to Red-Tag Queue.'}
@@ -483,7 +499,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
               </div>
               <button
                 type="button"
-                onClick={() => setTab('videos')}
+                onClick={() => openVideoInTheater(v.id)}
                 className="px-3 py-2 rounded-xl bg-orange-500 text-slate-950 font-bold text-xs inline-flex items-center gap-1 shrink-0"
               >
                 <PlayCircle className="w-4 h-4" /> Watch in Theater

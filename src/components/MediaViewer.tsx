@@ -21,8 +21,16 @@ export function MediaViewer({
   className = '',
 }: MediaViewerProps) {
   const [zoomed, setZoomed] = useState(false);
-  const src = safeUrl(media.src) || media.src;
+  const src = safeUrl(media.src);
   const attrUrl = safeUrl(media.attributionUrl);
+
+  if (!src) {
+    return (
+      <div className="rounded-xl p-4 border border-[var(--border)] bg-[var(--bg-subtle)] text-xs text-[var(--text-muted)] text-center">
+        Blocked unsafe or missing image URL ({media.alt})
+      </div>
+    );
+  }
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if (!onImageClickPct) {
@@ -55,7 +63,7 @@ export function MediaViewer({
 
         {/* Hotspot feedback overlay */}
         {hotspotResult && (
-          <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100">
             <circle
               cx={hotspotResult.targetX}
               cy={hotspotResult.targetY}
