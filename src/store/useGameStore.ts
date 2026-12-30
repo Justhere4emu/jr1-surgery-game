@@ -16,7 +16,7 @@ import {
   loadGameState,
   saveGameState,
 } from '@/lib/storage';
-import { todayIsoDate } from '@/lib/format';
+import { getRankInfo, todayIsoDate } from '@/lib/format';
 import { playSfx } from '@/lib/audio';
 
 export interface ToastItem {
@@ -41,6 +41,7 @@ interface GameStore {
   activeModuleId: string | null;
   legendOpen: boolean;
   legendQuery: string;
+  rankModalOpen: boolean;
   sessionCombo: number;
   maxCombo: number;
   toasts: ToastItem[];
@@ -51,6 +52,8 @@ interface GameStore {
   openLegend: (initialQuery?: string) => void;
   closeLegend: () => void;
   setLegendQuery: (q: string) => void;
+  openRankModal: () => void;
+  closeRankModal: () => void;
   pushToast: (message: string, tone?: ToastItem['tone']) => void;
   dismissToast: (id: number) => void;
 
@@ -186,6 +189,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
   activeModuleId: null,
   legendOpen: false,
   legendQuery: '',
+  rankModalOpen: false,
   sessionCombo: 0,
   maxCombo: 0,
   toasts: [],
@@ -270,6 +274,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   closeLegend: () => set({ legendOpen: false }),
   setLegendQuery: (q) => set({ legendQuery: q }),
+  openRankModal: () => set({ rankModalOpen: true }),
+  closeRankModal: () => set({ rankModalOpen: false }),
 
   pushToast: (message, tone = 'info') => {
     const id = toastSeq++;
@@ -417,12 +423,17 @@ export const useGameStore = create<GameStore>((set, get) => ({
         },
       },
     };
+    const oldLv = getRankInfo(cur.xp || 0).level;
     const oldBadgeCount = cur.badges.length;
     next.badges = evaluateNewBadges(next, get().modules, nextMaxCombo);
     saveGameState(next);
     set({ state: next, sessionCombo: nextCombo, maxCombo: nextMaxCombo });
     playSfx(ok ? 'correct' : 'wrong', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
-    if (next.badges.length > oldBadgeCount) {
+    const newRank = getRankInfo(next.xp || 0);
+    if (newRank.level > oldLv) {
+      playSfx('clear', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
+      get().pushToast(`PROMOTED! ${newRank.current.icon} ${newRank.current.tierLabel} · ${newRank.current.name} (Lv.${newRank.level})`, 'ok');
+    } else if (next.badges.length > oldBadgeCount) {
       get().pushToast('New Residency Badge Unlocked! 🏆', 'ok');
     } else if (ok && nextCombo === 5) {
       get().pushToast('5x Streak Combo! ⚡', 'ok');

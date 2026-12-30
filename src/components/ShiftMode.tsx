@@ -31,6 +31,7 @@ export function ShiftMode() {
   const recordDrillResult = useGameStore((s) => s.recordDrillResult);
   const addShiftRecord = useGameStore((s) => s.addShiftRecord);
   const resetCombo = useGameStore((s) => s.resetCombo);
+  const openRankModal = useGameStore((s) => s.openRankModal);
   const combo = useGameStore((s) => s.sessionCombo);
 
   const [rounds, setRounds] = useState<ShiftRound[] | null>(null);
@@ -231,13 +232,22 @@ export function ShiftMode() {
             ? 'Survived the night. Missed calls are now waiting on your Red-Tag board.'
             : 'Rough shift — hit Red-Tag Review before tomorrow night.'}
         </div>
-        <button
-          type="button"
-          onClick={() => setRounds(null)}
-          className="w-full py-3 rounded-xl bg-[var(--accent)] text-white dark:text-slate-950 font-extrabold text-sm inline-flex items-center justify-center gap-2"
-        >
-          <RotateCcw className="w-4 h-4" /> Take Another Shift
-        </button>
+        <div className="flex flex-col sm:flex-row gap-2">
+          <button
+            type="button"
+            onClick={openRankModal}
+            className="flex-1 py-3 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-amber-400 font-bold text-sm inline-flex items-center justify-center gap-2"
+          >
+            <Trophy className="w-4 h-4 text-amber-400" /> View Tier Ladder
+          </button>
+          <button
+            type="button"
+            onClick={() => setRounds(null)}
+            className="flex-1 py-3 rounded-xl bg-[var(--accent)] text-white dark:text-slate-950 font-extrabold text-sm inline-flex items-center justify-center gap-2"
+          >
+            <RotateCcw className="w-4 h-4" /> Take Another Shift
+          </button>
+        </div>
       </div>
     );
   }

@@ -10,6 +10,7 @@ import { VivaBooth } from '@/components/VivaBooth';
 import { RedTagQueue } from '@/components/RedTagQueue';
 import { SettingsView } from '@/components/SettingsView';
 import { LegendDrawer } from '@/components/LegendDrawer';
+import { RankModal } from '@/components/RankModal';
 
 export default function App() {
   const boot = useGameStore((s) => s.boot);
@@ -57,6 +58,7 @@ export default function App() {
       {activeTab === 'redtag' && <RedTagQueue />}
       {activeTab === 'settings' && <SettingsView />}
       <LegendDrawer />
+      <RankModal />
     </AppShell>
   );
 }

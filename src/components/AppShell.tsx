@@ -36,6 +36,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const combo = useGameStore((s) => s.sessionCombo);
   const updateSettings = useGameStore((s) => s.updateSettings);
   const openLegend = useGameStore((s) => s.openLegend);
+  const openRankModal = useGameStore((s) => s.openRankModal);
   const toasts = useGameStore((s) => s.toasts);
   const dismissToast = useGameStore((s) => s.dismissToast);
 
@@ -47,33 +48,42 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Sticky Monitor Header */}
       <header className="sticky top-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/90 border-b border-[var(--border)]">
         <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
-          {/* Brand + Rank */}
-          <button
-            type="button"
-            onClick={() => setTab('dashboard')}
-            className="flex items-center gap-2.5 text-left min-w-0"
-          >
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-slate-950 font-black flex items-center justify-center shadow shrink-0 text-sm">
+          {/* Brand + Clickable Rank/Level */}
+          <div className="flex items-center gap-2 min-w-0">
+            <button
+              type="button"
+              onClick={() => setTab('dashboard')}
+              className="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-slate-950 font-black flex items-center justify-center shadow shrink-0 text-sm hover:scale-105 transition-transform"
+              title="Home"
+            >
               JR1
-            </div>
-            <div className="min-w-0 hidden sm:block">
-              <div className="font-extrabold text-sm leading-tight truncate flex items-center gap-1.5">
-                JR1 Surgery Quest
-                <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--accent-soft)] text-[var(--accent)]">
+            </button>
+            <button
+              type="button"
+              onClick={openRankModal}
+              className="min-w-0 text-left group rounded-xl px-1.5 py-0.5 hover:bg-[var(--bg-subtle)] transition-colors"
+              title="Click to view all Rank Tiers (Bronze → Conqueror) & XP rules"
+            >
+              <div className="font-extrabold text-xs sm:text-sm leading-tight truncate flex items-center gap-1.5">
+                <span className="hidden sm:inline">JR1 Surgery Quest</span>
+                <span
+                  className="text-[10px] font-mono font-black px-1.5 py-0.5 rounded text-slate-950 group-hover:scale-105 transition-transform"
+                  style={{ backgroundColor: rank.current.color }}
+                >
                   Lv.{rank.level}
                 </span>
               </div>
-              <div className="flex items-center gap-2 mt-0.5">
-                <span className="text-[11px] font-semibold" style={{ color: rank.current.color }}>
+              <div className="flex items-center gap-1.5 mt-0.5">
+                <span className="text-[11px] font-bold truncate" style={{ color: rank.current.color }}>
                   {rank.current.icon} {rank.current.name}
                 </span>
-                <div className="w-20 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
+                <div className="hidden sm:block w-16 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
                   <div className="h-full transition-all" style={{ width: `${rank.pct}%`, backgroundColor: rank.current.color }} />
                 </div>
-                <span className="text-[10px] font-mono text-[var(--text-muted)]">{state.xp} XP</span>
+                <span className="hidden md:inline text-[10px] font-mono text-[var(--text-muted)]">{state.xp} XP</span>
               </div>
-            </div>
-          </button>
+            </button>
+          </div>
 
           {/* Center Origin Filter (All / Existing / New) */}
           <div className="flex items-center rounded-xl p-0.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-[11px] font-bold">

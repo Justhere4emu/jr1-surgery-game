@@ -51,14 +51,102 @@ export function formatInlineMarkdown(text?: string): string {
     .replace(/\n/g, '<br/>');
 }
 
-export const RANKS = [
-  { name: 'Intern', minXp: 0, color: '#94a3b8', icon: '🩺' },
-  { name: 'Casualty Rookie', minXp: 250, color: '#38bdf8', icon: '🚑' },
-  { name: 'Duty JR1', minXp: 700, color: '#22c55e', icon: '🩻' },
-  { name: 'Sharp JR1', minXp: 1400, color: '#eab308', icon: '⚡' },
-  { name: 'Senior Reg Ready', minXp: 2600, color: '#f97316', icon: '🔥' },
-  { name: 'Chief Resident', minXp: 4200, color: '#a855f7', icon: '🏆' },
-] as const;
+export interface RankTier {
+  name: string;
+  tierLabel: string;
+  minXp: number;
+  color: string;
+  glow: string;
+  icon: string;
+  tagline: string;
+}
+
+export const RANKS: RankTier[] = [
+  {
+    name: 'Intern',
+    tierLabel: 'BRONZE',
+    minXp: 0,
+    color: '#cd7f32',
+    glow: 'rgba(205, 127, 50, 0.35)',
+    icon: '🩺',
+    tagline: 'Day-1 scrubs, learning where the crash cart lives.',
+  },
+  {
+    name: 'Casualty Rookie',
+    tierLabel: 'SILVER',
+    minXp: 250,
+    color: '#cbd5e1',
+    glow: 'rgba(203, 213, 225, 0.35)',
+    icon: '🚑',
+    tagline: 'Handles PIVs, ABGs, and basic ER triage without panic.',
+  },
+  {
+    name: 'Duty JR1',
+    tierLabel: 'GOLD',
+    minXp: 700,
+    color: '#fbbf24',
+    glow: 'rgba(251, 191, 36, 0.35)',
+    icon: '🩻',
+    tagline: 'Reads acute AXRs/CXRs fast & survives 3 AM calls.',
+  },
+  {
+    name: 'Sharp JR1',
+    tierLabel: 'PLATINUM',
+    minXp: 1400,
+    color: '#38bdf8',
+    glow: 'rgba(56, 189, 248, 0.38)',
+    icon: '⚡',
+    tagline: 'Senior Reg trusts your assessments & bedside procedures.',
+  },
+  {
+    name: 'Senior Reg Ready',
+    tierLabel: 'DIAMOND',
+    minXp: 2400,
+    color: '#818cf8',
+    glow: 'rgba(129, 140, 248, 0.4)',
+    icon: '💎',
+    tagline: 'Commands trauma bays, ICUs & unstable acute abdomens.',
+  },
+  {
+    name: 'Chief Resident',
+    tierLabel: 'CROWN',
+    minXp: 3800,
+    color: '#f472b6',
+    glow: 'rgba(244, 114, 182, 0.4)',
+    icon: '👑',
+    tagline: 'Leads ward rounds, runs OT lists & nails viva traps.',
+  },
+  {
+    name: 'Attending Ace',
+    tierLabel: 'ACE',
+    minXp: 5600,
+    color: '#fb7185',
+    glow: 'rgba(251, 113, 133, 0.42)',
+    icon: '🔥',
+    tagline: 'Rare instinct, calm under crisis, textbook precision.',
+  },
+  {
+    name: 'Surgical Conqueror',
+    tierLabel: 'CONQUEROR',
+    minXp: 8000,
+    color: '#facc15',
+    glow: 'rgba(250, 204, 21, 0.5)',
+    icon: '🏆',
+    tagline: 'Apex tier — General Surgery & Night Duty fully mastered.',
+  },
+];
+
+export const XP_RULES = [
+  { action: 'Read a Briefing Card', xp: '+15 XP' },
+  { action: 'Correct MCQ / Flashcard / Sequence / Loadout', xp: '+15 XP' },
+  { action: 'Correct Image Spotter', xp: '+20 XP' },
+  { action: 'Red-Tag Boss Item Hit', xp: '+22 XP' },
+  { action: 'Pass Viva / OSCE or Lab Interpreter', xp: '+25 XP' },
+  { action: 'Combo Streak Bonus (3x+)', xp: '+5 to +20 XP' },
+  { action: 'Complete Branching Clinical Case', xp: '+25 / +50 XP' },
+  { action: 'Clear Module Test (≥80%)', xp: '+75 XP' },
+  { action: 'Finish Night Shift (Grade S)', xp: 'Score×30 + 100 XP' },
+];
 
 export function getRankInfo(xp: number) {
   let idx = 0;

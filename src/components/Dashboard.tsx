@@ -26,6 +26,7 @@ export function Dashboard() {
   const setTab = useGameStore((s) => s.setTab);
   const openModule = useGameStore((s) => s.openModule);
   const openLegend = useGameStore((s) => s.openLegend);
+  const openRankModal = useGameStore((s) => s.openRankModal);
   const applySaveImport = useGameStore((s) => s.applySaveImport);
   const pushToast = useGameStore((s) => s.pushToast);
 
@@ -96,12 +97,23 @@ export function Dashboard() {
         <div className="absolute -right-16 -top-16 w-56 h-56 rounded-full bg-sky-500/10 blur-3xl pointer-events-none" />
         <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-5">
           <div className="space-y-2 max-w-xl">
-            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold">
-              <span>{rank.current.icon}</span>
-              <span>{rank.current.name}</span>
+            <button
+              type="button"
+              onClick={openRankModal}
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-[11px] font-bold transition-all cursor-pointer"
+              title="Tap to see all Tiers (Bronze → Conqueror) & XP requirements"
+            >
+              <span
+                className="px-1.5 py-0.5 rounded text-[9px] font-black text-slate-950"
+                style={{ backgroundColor: rank.current.color }}
+              >
+                {rank.current.tierLabel}
+              </span>
+              <span>{rank.current.icon} {rank.current.name}</span>
               <span className="text-sky-300">· Lv.{rank.level}</span>
-              <span className="text-emerald-300">· {state.xp} XP</span>
-            </div>
+              <span className="text-emerald-300">· {state.xp.toLocaleString()} XP</span>
+              <span className="text-white/60">▸</span>
+            </button>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight">
               General Surgery &amp; JR1 Night Duty Game
             </h1>
@@ -109,14 +121,25 @@ export function Dashboard() {
               Full residency RPG simulator with <strong className="text-white">{modules.length} modules</strong>,{' '}
               <strong className="text-white">{allDrills.length} interactive drills</strong> (true MCQs, step ordering, tray loadouts, image spotters, viva OSCE, lab interpreters), and real medical scans.
             </p>
-            <div className="pt-1 flex items-center gap-2.5">
-              <div className="flex-1 max-w-xs h-2 rounded-full bg-white/15 overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-sky-400 to-emerald-400" style={{ width: `${rank.pct}%` }} />
+            <button
+              type="button"
+              onClick={openRankModal}
+              className="pt-1 flex items-center gap-2.5 w-full max-w-md group text-left"
+              title="View full Tier Ladder"
+            >
+              <div className="flex-1 h-2 rounded-full bg-white/15 overflow-hidden">
+                <div
+                  className="h-full transition-all"
+                  style={{
+                    width: `${rank.pct}%`,
+                    background: `linear-gradient(90deg, ${rank.current.color}, ${rank.next?.color || '#facc15'})`,
+                  }}
+                />
               </div>
-              <span className="text-[11px] font-mono text-sky-200">
-                {rank.next ? `${rank.next.minXp - state.xp} XP to ${rank.next.name}` : 'MAX RANK'}
+              <span className="text-[11px] font-mono text-sky-200 group-hover:text-white underline-offset-2 group-hover:underline">
+                {rank.next ? `${(rank.next.minXp - state.xp).toLocaleString()} XP to ${rank.next.tierLabel}` : 'CONQUEROR MAX'}
               </span>
-            </div>
+            </button>
           </div>
 
           <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
