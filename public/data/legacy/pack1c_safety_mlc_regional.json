@@ -71,6 +71,16 @@
               "badge": "Guideline / Law",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_biohazard_sharps.webp",
+              "alt": "Rigid puncture-proof biohazard sharps container (White bin rule)",
+              "sourceName": "Wikimedia Commons (Stefan Bellini)",
+              "license": "CC0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Container_for_medical_sharp_and_infectious_waste.jpg",
+              "preserveUncropped": true
+            }
           ]
         },
         {
@@ -2379,6 +2389,16 @@
               "citation": "PMC4510747 (Tribal SCD & Malaria Heterozygote Selection)",
               "badge": "Peer-Reviewed Study",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_sickle_cell_smear.webp",
+              "alt": "Peripheral blood smear showing sickled RBCs in sickle cell disease",
+              "sourceName": "Wikimedia Commons (SpicyMilkBoy)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sickle_cell_anemia_smear.jpg",
+              "preserveUncropped": true
             }
           ]
         },

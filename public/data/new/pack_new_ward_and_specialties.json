@@ -20,17 +20,57 @@
           "title": "The 5 Most Common Night-Duty Pager Calls (Fast Triage)",
           "body": "Always **go see the patient at the bedside** with vitals & chart before ordering anything over the phone. Use the classic 5-W post-op fever screen: **Wind** (atelectasis/pneumonia, POD 1–2), **Water** (UTI, POD 3–5), **Wound** (SSI, POD 5–7), **Walking** (DVT/PE, POD 5+), **Wonder drugs** (drug fever / lines).",
           "table": {
-            "headers": ["3 AM Call", "First Bedside Move", "Never Miss Trap"],
+            "headers": [
+              "3 AM Call",
+              "First Bedside Move",
+              "Never Miss Trap"
+            ],
             "rows": [
-              ["Oliguria (<0.5 mL/kg/h)", "Flush/check Foley patency FIRST → assess volume status", "Blocked catheter mimics AKI!"],
-              ["Sudden Desaturation", "Sit up, O2, check vitals/lungs/trachea/calves", "PE, tension PTX, aspiration, mucus plug"],
-              ["Post-op Fever", "Full vitals + wound/chest/calf/lines exam", "Anastomotic leak (tachycardia + subtle tachypnea!)"],
-              ["Acute Chest Pain", "12-lead ECG + vitals + O2 within 10 min", "ACS, PE, dissection, Boerhaave"],
-              ["Serosanguinous Wound Leak (POD 5–7)", "Inspect fascia — 'salmon-pink' fluid = impending dehiscence!", "Cover with warm sterile saline gauze, call senior (Burst abdomen!)"]
+              [
+                "Oliguria (<0.5 mL/kg/h)",
+                "Flush/check Foley patency FIRST → assess volume status",
+                "Blocked catheter mimics AKI!"
+              ],
+              [
+                "Sudden Desaturation",
+                "Sit up, O2, check vitals/lungs/trachea/calves",
+                "PE, tension PTX, aspiration, mucus plug"
+              ],
+              [
+                "Post-op Fever",
+                "Full vitals + wound/chest/calf/lines exam",
+                "Anastomotic leak (tachycardia + subtle tachypnea!)"
+              ],
+              [
+                "Acute Chest Pain",
+                "12-lead ECG + vitals + O2 within 10 min",
+                "ACS, PE, dissection, Boerhaave"
+              ],
+              [
+                "Serosanguinous Wound Leak (POD 5–7)",
+                "Inspect fascia — 'salmon-pink' fluid = impending dehiscence!",
+                "Cover with warm sterile saline gauze, call senior (Burst abdomen!)"
+              ]
             ]
           },
           "seniorTrap": "Tachycardia >100/min with mild tachypnea on **POD 4–7** after GI anastomosis is an **anastomotic leak until proven otherwise** — do NOT just give antipyretics and go back to sleep!",
-          "sources": [{ "citation": "Bailey & Love 28e — Post-Op Ward Care", "badge": "Textbook", "verified": false }]
+          "sources": [
+            {
+              "citation": "Bailey & Love 28e — Post-Op Ward Care",
+              "badge": "Textbook",
+              "verified": false
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/inst_ng_tube.webp",
+              "alt": "Nasogastric tube bedside placement reference",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_Intubation.png",
+              "preserveUncropped": true
+            }
+          ]
         }
       ],
       "cases": [
@@ -42,22 +82,70 @@
             "n1": {
               "vitals": "HR 106 | BP 98/64 | SpO2 97% | Foley bag: 20 mL total past 4h",
               "prompt": "62M post-op day 1 after emergency laparotomy has made only 20 mL urine in 4 hours. What is your FIRST bedside action?",
-              "meters": { "stability": 75, "trust": 65, "clockMin": 0 },
+              "meters": {
+                "stability": 75,
+                "trust": 65,
+                "clockMin": 0
+              },
               "choices": [
-                { "label": "Examine patient, inspect tubing for kinks, and gently flush the Foley with sterile saline", "nextNode": "n2", "delta": { "stability": 10, "trust": 20, "clockMin": 5 }, "feedback": "Always rule out mechanical catheter obstruction BEFORE pushing diuretics or boluses!" },
-                { "label": "Order IV Furosemide 40 mg stat over the phone", "nextNode": "n_bad", "delta": { "stability": -20, "trust": -25, "clockMin": 15 }, "feedback": "Dangerous! Giving Lasix to a hypovolemic or obstructed post-op patient worsens AKI and hypotension." }
+                {
+                  "label": "Examine patient, inspect tubing for kinks, and gently flush the Foley with sterile saline",
+                  "nextNode": "n2",
+                  "delta": {
+                    "stability": 10,
+                    "trust": 20,
+                    "clockMin": 5
+                  },
+                  "feedback": "Always rule out mechanical catheter obstruction BEFORE pushing diuretics or boluses!"
+                },
+                {
+                  "label": "Order IV Furosemide 40 mg stat over the phone",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -20,
+                    "trust": -25,
+                    "clockMin": 15
+                  },
+                  "feedback": "Dangerous! Giving Lasix to a hypovolemic or obstructed post-op patient worsens AKI and hypotension."
+                }
               ]
             },
             "n2": {
               "vitals": "HR 108 | BP 96/62 | Foley flushes freely, bladder empty on POCUS, dry mucous membranes, flat JVP",
               "prompt": "Catheter is patent and bladder is empty. Dry mouth, low JVP, borderline BP. Next best move?",
               "choices": [
-                { "label": "Give a 250–500 mL balanced crystalloid challenge & reassess HR/BP/urine output in 30 min", "nextNode": "n_good", "delta": { "stability": 15, "trust": 15, "clockMin": 30 }, "feedback": "Textbook fluid challenge for pre-renal hypovolemia — and reassess response!" },
-                { "label": "Ignore overnight and recheck at 8 AM rounds", "nextNode": "n_bad", "delta": { "stability": -25, "trust": -30, "clockMin": 120 }, "feedback": "Persistent oliguria + tachycardia may signal occult hemorrhage or sepsis!" }
+                {
+                  "label": "Give a 250–500 mL balanced crystalloid challenge & reassess HR/BP/urine output in 30 min",
+                  "nextNode": "n_good",
+                  "delta": {
+                    "stability": 15,
+                    "trust": 15,
+                    "clockMin": 30
+                  },
+                  "feedback": "Textbook fluid challenge for pre-renal hypovolemia — and reassess response!"
+                },
+                {
+                  "label": "Ignore overnight and recheck at 8 AM rounds",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -25,
+                    "trust": -30,
+                    "clockMin": 120
+                  },
+                  "feedback": "Persistent oliguria + tachycardia may signal occult hemorrhage or sepsis!"
+                }
               ]
             },
-            "n_good": { "isEnd": true, "outcome": "Urine output picks up to 60 mL/h!", "teachingPoint": "Approach to oliguria: 1) Check/flush Foley, 2) Assess volume & occult bleed/sepsis, 3) Balanced fluid challenge & reassess — never blindly give Lasix!" },
-            "n_bad": { "isEnd": true, "outcome": "Worsening AKI / delayed resuscitation.", "teachingPoint": "Never prescribe furosemide over the phone without assessing the Foley and volume status at the bedside." }
+            "n_good": {
+              "isEnd": true,
+              "outcome": "Urine output picks up to 60 mL/h!",
+              "teachingPoint": "Approach to oliguria: 1) Check/flush Foley, 2) Assess volume & occult bleed/sepsis, 3) Balanced fluid challenge & reassess — never blindly give Lasix!"
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcome": "Worsening AKI / delayed resuscitation.",
+              "teachingPoint": "Never prescribe furosemide over the phone without assessing the Foley and volume status at the bedside."
+            }
           }
         }
       ],
@@ -66,7 +154,12 @@
           "id": "new-ward-q01",
           "type": "mcq",
           "prompt": "On POD 6 after midline laparotomy, a patient coughs and suddenly develops copious **salmon-pink serosanguinous fluid** soaking the dressing. Most likely diagnosis?",
-          "options": ["Normal healing serous ooze", "Impending abdominal wound dehiscence (burst abdomen)", "Simple stitch abscess", "Keloid formation"],
+          "options": [
+            "Normal healing serous ooze",
+            "Impending abdominal wound dehiscence (burst abdomen)",
+            "Simple stitch abscess",
+            "Keloid formation"
+          ],
           "answerIndex": 1,
           "rationale": "Salmon-pink drainage = peritoneal fluid leaking through separated fascia. Immediately lay flat, cover with warm sterile saline-soaked gauze, give analgesia, call senior surgeon for urgent OT re-closure."
         },
@@ -97,15 +190,59 @@
           "title": "Grafts vs Flaps, Skin Cancers, Necrotizing Fasciitis & Urology Red Flags",
           "body": "**Skin Grafts** have **no intrinsic blood supply** (rely on recipient bed: imbibition → inosculation → neovascularization). **Flaps** bring their **own blood supply** (needed over bare bone, tendon without paratenon, cartilage without perichondrium, or irradiated beds!). **Necrotizing Fasciitis**: pain **out of proportion**, rapid spread, systemic toxicity → **immediate surgical debridement** + broad-spectrum antibiotics (do NOT delay for CT!).",
           "table": {
-            "headers": ["Condition", "Key Classic Feature", "Core Management"],
+            "headers": [
+              "Condition",
+              "Key Classic Feature",
+              "Core Management"
+            ],
             "rows": [
-              ["BCC (Basal Cell Ca)", "Pearly rolled edge, telangiectasia; rarely metastasizes", "Surgical excision (4 mm margin low-risk)"],
-              ["SCC (Squamous Cell Ca)", "Hyperkeratotic/ulcerated; Marjolin ulcer in chronic burn scar", "Excision + nodal assessment if high-risk"],
-              ["Melanoma", "ABCDE rule; **Breslow thickness** = single best prognostic factor", "Excisional biopsy (1–2 mm margin) → WLE by depth ± SLNB"],
-              ["Acute Urinary Retention", "Suprapubic fullness, pain, inability to void", "Foley (if trauma/blood at meatus → **NO blind Foley!** Use suprapubic)"]
+              [
+                "BCC (Basal Cell Ca)",
+                "Pearly rolled edge, telangiectasia; rarely metastasizes",
+                "Surgical excision (4 mm margin low-risk)"
+              ],
+              [
+                "SCC (Squamous Cell Ca)",
+                "Hyperkeratotic/ulcerated; Marjolin ulcer in chronic burn scar",
+                "Excision + nodal assessment if high-risk"
+              ],
+              [
+                "Melanoma",
+                "ABCDE rule; **Breslow thickness** = single best prognostic factor",
+                "Excisional biopsy (1–2 mm margin) → WLE by depth ± SLNB"
+              ],
+              [
+                "Acute Urinary Retention",
+                "Suprapubic fullness, pain, inability to void",
+                "Foley (if trauma/blood at meatus → **NO blind Foley!** Use suprapubic)"
+              ]
             ]
           },
-          "sources": [{ "citation": "AJCC 8e / Bailey & Love 28e", "badge": "Textbook", "verified": false }]
+          "sources": [
+            {
+              "citation": "AJCC 8e / Bailey & Love 28e",
+              "badge": "Textbook",
+              "verified": false
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_basal_cell_ca.webp",
+              "alt": "Basal cell carcinoma (BCC) clinical photo",
+              "sourceName": "Wikimedia Commons (OpenStax College)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:517_Basal_Cell_Carcinoma.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/clin_renal_stone_ct.webp",
+              "alt": "Renal calculus / kidney stone specimen",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:KidneyStone.JPG",
+              "preserveUncropped": true
+            }
+          ]
         }
       ],
       "cases": [],
@@ -114,7 +251,12 @@
           "id": "new-opu-q01",
           "type": "mcq",
           "prompt": "Which tumor feature is the **single most important prognostic factor** guiding wide local excision margins in localized cutaneous melanoma?",
-          "options": ["Patient's eye color", "Breslow depth (vertical thickness in mm)", "Diameter in cm alone", "Presence of mild pruritus"],
+          "options": [
+            "Patient's eye color",
+            "Breslow depth (vertical thickness in mm)",
+            "Diameter in cm alone",
+            "Presence of mild pruritus"
+          ],
           "answerIndex": 1,
           "rationale": "Breslow thickness (mm from granular layer to deepest melanoma cell) drives prognosis, WLE margin (0.5–2 cm), and indication for SLNB."
         },
@@ -122,7 +264,12 @@
           "id": "new-opu-q02",
           "type": "mcq",
           "prompt": "A pelvic fracture trauma patient has **blood at the urethral meatus** and a distended bladder. What MUST you avoid?",
-          "options": ["Calling Urology", "Inserting a blind urethral Foley catheter", "Ordering retrograde urethrogram (RUG)", "Preparing for suprapubic catheterization"],
+          "options": [
+            "Calling Urology",
+            "Inserting a blind urethral Foley catheter",
+            "Ordering retrograde urethrogram (RUG)",
+            "Preparing for suprapubic catheterization"
+          ],
           "answerIndex": 1,
           "rationale": "Blood at meatus / high-riding prostate / perineal hematoma = suspected urethral injury → blind Foley can turn a partial tear into a complete transection!"
         },

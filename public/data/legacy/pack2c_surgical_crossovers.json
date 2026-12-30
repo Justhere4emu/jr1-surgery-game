@@ -1210,6 +1210,16 @@
               "badge": "Peer-Reviewed Study",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_open_fracture.webp",
+              "alt": "Open (compound) fracture illustration",
+              "sourceName": "Wikimedia Commons (Laboratoires Servier)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kind_of_fractures_-_Open_fracture_--_Smart-Servier.png",
+              "preserveUncropped": true
+            }
           ]
         },
         {

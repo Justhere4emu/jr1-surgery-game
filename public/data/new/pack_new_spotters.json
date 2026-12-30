@@ -8,7 +8,7 @@
   "modules": [
     {
       "id": "spotter-atlas-core",
-      "title": "Real Medical Image Spotter Atlas (24 Classics)",
+      "title": "Real Medical Image Spotter Atlas (32 Classics)",
       "subject": "Radiology, ECG, USG, Derm, Eye & Instruments",
       "wing": "Spotters & OT",
       "priority": "P6",
@@ -20,7 +20,11 @@
           "title": "How to Approach Any Surgical Spotter",
           "body": "Follow a strict 3-line framework every time: **1. Modality & View** (e.g., erect CXR, axial NCCT head, color Doppler USG), **2. Primary Sign** (free air, coffee-bean loop, biconvex bleed, target sign), **3. Immediate Safe Action** (decompress, resuscitate, operate, or consult).",
           "sources": [
-            { "citation": "ATLS 11e / Bailey & Love 28e", "badge": "Textbook", "verified": false }
+            {
+              "citation": "ATLS 11e / Bailey & Love 28e",
+              "badge": "Textbook",
+              "verified": false
+            }
           ]
         }
       ],
@@ -31,28 +35,64 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Erect chest radiograph in a 48M with sudden severe epigastric pain and board-like rigidity. What is the diagnosis?",
-          "media": { "src": "./images/pneumoperitoneum_cxr.webp", "alt": "Upright CXR showing free air under the right hemidiaphragm", "sourceName": "Wikimedia Commons (Clinical_Cases)", "license": "CC BY-SA 2.5", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pneumoperitoneum_modification.jpg", "preserveUncropped": true },
-          "options": ["Right pleural effusion", "Pneumoperitoneum (perforated hollow viscus)", "Right middle lobe pneumonia", "Tension pneumothorax"],
+          "media": {
+            "src": "./images/pneumoperitoneum_cxr.webp",
+            "alt": "Upright CXR showing free air under the right hemidiaphragm",
+            "sourceName": "Wikimedia Commons (Clinical_Cases)",
+            "license": "CC BY-SA 2.5",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pneumoperitoneum_modification.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Right pleural effusion",
+            "Pneumoperitoneum (perforated hollow viscus)",
+            "Right middle lobe pneumonia",
+            "Tension pneumothorax"
+          ],
           "answerIndex": 1,
           "findingTitle": "Free Air Under Right Hemidiaphragm (Pneumoperitoneum)",
           "rationale": "Crescentic radiolucent gas below the right hemidiaphragm on erect CXR = perforated hollow viscus (most commonly PPU) until proven otherwise. Resuscitate, IV broad-spectrum antibiotics, PPI, NPO/NG, and emergency surgical repair.",
           "annotations": [
-            { "label": "Subdiaphragmatic Free Air", "detail": "Thin curvilinear gas pocket under the right dome of diaphragm (not gastric bubble — that sits on the left)." }
+            {
+              "label": "Subdiaphragmatic Free Air",
+              "detail": "Thin curvilinear gas pocket under the right dome of diaphragm (not gastric bubble — that sits on the left)."
+            }
           ],
-          "sources": [{ "citation": "WSES Perforated Peptic Ulcer Guideline", "badge": "Guideline", "verified": true }]
+          "sources": [
+            {
+              "citation": "WSES Perforated Peptic Ulcer Guideline",
+              "badge": "Guideline",
+              "verified": true
+            }
+          ]
         },
         {
           "id": "spot-02-sigmoid-volvulus",
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Elderly constipated male presents with gross abdominal distension and obstipation. Identify this classic AXR sign.",
-          "media": { "src": "./images/sigmoid_volvulus_axr.webp", "alt": "AXR showing sigmoid volvulus coffee bean sign", "sourceName": "Wikimedia Commons (Mont4nha)", "license": "CC0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sigmoidvolvulus.jpg", "preserveUncropped": true },
-          "options": ["Small bowel obstruction", "Sigmoid volvulus (coffee-bean sign)", "Toxic megacolon", "Pneumatosis intestinalis"],
+          "media": {
+            "src": "./images/sigmoid_volvulus_axr.webp",
+            "alt": "AXR showing sigmoid volvulus coffee bean sign",
+            "sourceName": "Wikimedia Commons (Mont4nha)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sigmoidvolvulus.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Small bowel obstruction",
+            "Sigmoid volvulus (coffee-bean sign)",
+            "Toxic megacolon",
+            "Pneumatosis intestinalis"
+          ],
           "answerIndex": 1,
           "findingTitle": "Coffee-Bean / Inverted-U Sign (Sigmoid Volvulus)",
           "rationale": "Massively dilated, ahaustral inverted-U loop arising from the pelvis toward the RUQ with a central double-wall cleft. No peritonitis/ischemia → endoscopic decompression + rectal tube; peritonitis/necrosis → emergency Hartmann's procedure.",
           "annotations": [
-            { "label": "Central Cleft", "detail": "Two apposed inner bowel walls converge toward the pelvic twist point (RUQ pointing = sigmoid)." }
+            {
+              "label": "Central Cleft",
+              "detail": "Two apposed inner bowel walls converge toward the pelvic twist point (RUQ pointing = sigmoid)."
+            }
           ]
         },
         {
@@ -60,8 +100,20 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Patient with prior laparotomy presents with bilious vomiting and colicky pain. Upright AXR shows:",
-          "media": { "src": "./images/sbo_upright_axr.webp", "alt": "Upright AXR demonstrating dilated small bowel loops with air-fluid levels", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Upright_X-ray_demonstrating_small_bowel_obstruction.jpg", "preserveUncropped": true },
-          "options": ["Sigmoid volvulus", "Mechanical small bowel obstruction (SBO)", "Normal gas pattern", "Renal staghorn calculus"],
+          "media": {
+            "src": "./images/sbo_upright_axr.webp",
+            "alt": "Upright AXR demonstrating dilated small bowel loops with air-fluid levels",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Upright_X-ray_demonstrating_small_bowel_obstruction.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Sigmoid volvulus",
+            "Mechanical small bowel obstruction (SBO)",
+            "Normal gas pattern",
+            "Renal staghorn calculus"
+          ],
           "answerIndex": 1,
           "findingTitle": "Dilated Central Loops >3 cm + Multiple Air-Fluid Levels (SBO)",
           "rationale": "Valvulae conniventes traverse the FULL width of central dilated loops (vs haustra in colon, partial width). In stable ASBO without strangulation, WSES supports NPO, NG decompression, IV fluids, and a WSC (Gastrografin) challenge."
@@ -71,8 +123,20 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Identify the primary abnormality on this chest radiograph (never delay decompression if hemodynamically unstable!):",
-          "media": { "src": "./images/pneumothorax_cxr.webp", "alt": "CXR showing large left pneumothorax", "sourceName": "Wikimedia Commons (Clinical_Cases)", "license": "CC BY-SA 2.5", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pneumothorax_CXR.jpg", "preserveUncropped": true },
-          "options": ["Left-sided pneumothorax", "Left massive pleural effusion", "Cardiomegaly", "Left diaphragmatic hernia"],
+          "media": {
+            "src": "./images/pneumothorax_cxr.webp",
+            "alt": "CXR showing large left pneumothorax",
+            "sourceName": "Wikimedia Commons (Clinical_Cases)",
+            "license": "CC BY-SA 2.5",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pneumothorax_CXR.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Left-sided pneumothorax",
+            "Left massive pleural effusion",
+            "Cardiomegaly",
+            "Left diaphragmatic hernia"
+          ],
           "answerIndex": 0,
           "findingTitle": "Large Left Pneumothorax",
           "rationale": "Visible visceral pleural line with absent peripheral lung markings laterally. Treat clinical tension pneumothorax immediately with needle/finger thoracostomy followed by ICD — never wait for CXR."
@@ -82,8 +146,20 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Post-sepsis ICU patient with acute worsening hypoxemia (PaO2/FiO2 <150). Most likely chest X-ray diagnosis:",
-          "media": { "src": "./images/ards_cxr.webp", "alt": "CXR showing diffuse bilateral infiltrates of ARDS", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:ARDS.png", "preserveUncropped": true },
-          "options": ["Simple pulmonary edema from left heart failure only", "Acute Respiratory Distress Syndrome (ARDS)", "Apical TB cavity", "Isolated lobar pneumonia"],
+          "media": {
+            "src": "./images/ards_cxr.webp",
+            "alt": "CXR showing diffuse bilateral infiltrates of ARDS",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:ARDS.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Simple pulmonary edema from left heart failure only",
+            "Acute Respiratory Distress Syndrome (ARDS)",
+            "Apical TB cavity",
+            "Isolated lobar pneumonia"
+          ],
           "answerIndex": 1,
           "findingTitle": "Diffuse Bilateral Fluffy Opacities (ARDS)",
           "rationale": "Lung-protective ventilation: low tidal volume (6 mL/kg predicted body weight), plateau pressure <30 cmH2O, titrated PEEP, and early prone positioning for severe ARDS."
@@ -93,8 +169,20 @@
           "type": "spotter",
           "category": "CT",
           "prompt": "Coronal abdominal CT in a 22M with migrating RIF pain. What is circled?",
-          "media": { "src": "./images/appendicitis_ct.webp", "alt": "Coronal CT scan demonstrating acute appendicitis with an appendicolith", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 4.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:AppendicolithPlainCT.png", "preserveUncropped": true },
-          "options": ["Gallstone", "Appendicolith in acute appendicitis", "Phlebolith", "Ureteric calculus"],
+          "media": {
+            "src": "./images/appendicitis_ct.webp",
+            "alt": "Coronal CT scan demonstrating acute appendicitis with an appendicolith",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:AppendicolithPlainCT.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Gallstone",
+            "Appendicolith in acute appendicitis",
+            "Phlebolith",
+            "Ureteric calculus"
+          ],
           "answerIndex": 1,
           "findingTitle": "Calcified Appendicolith",
           "rationale": "Presence of an appendicolith increases risk of perforation and failure of non-operative antibiotic therapy — strongly favors laparoscopic appendectomy."
@@ -104,8 +192,20 @@
           "type": "spotter",
           "category": "CT",
           "prompt": "Axial CECT in a patient with epigastric pain radiating to the back and lipase >1,800 U/L. Diagnosis?",
-          "media": { "src": "./images/pancreatitis_ct.webp", "alt": "Axial CT showing acute exudative pancreatitis", "sourceName": "Wikimedia Commons (Hellerhoff)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pankreatitis_exsudativ_CT_axial.jpg", "preserveUncropped": true },
-          "options": ["Acute exudative pancreatitis with peripancreatic fluid", "Hepatic hydatid cyst", "Abdominal aortic aneurysm rupture", "Colorectal liver metastases"],
+          "media": {
+            "src": "./images/pancreatitis_ct.webp",
+            "alt": "Axial CT showing acute exudative pancreatitis",
+            "sourceName": "Wikimedia Commons (Hellerhoff)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pankreatitis_exsudativ_CT_axial.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Acute exudative pancreatitis with peripancreatic fluid",
+            "Hepatic hydatid cyst",
+            "Abdominal aortic aneurysm rupture",
+            "Colorectal liver metastases"
+          ],
           "answerIndex": 0,
           "findingTitle": "Acute Exudative Pancreatitis",
           "rationale": "ACG 2024: moderate (not aggressive) LR resuscitation, early oral feeding as tolerated, avoid routine prophylactic antibiotics unless infected necrosis is suspected."
@@ -115,8 +215,20 @@
           "type": "spotter",
           "category": "CT",
           "prompt": "RTA head injury with brief lucid interval followed by rapid drop in GCS and blown pupil. Read this NCCT head:",
-          "media": { "src": "./images/edh_biconvex_ct_sharp.webp", "alt": "NCCT head showing acute lentiform epidural hematoma and skull fracture", "sourceName": "Wikimedia Commons (Hellerhoff)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Epidurale_Blutung_-_CT_-_WT-KF.jpg", "preserveUncropped": true },
-          "options": ["Subdural hematoma (SDH)", "Epidural hematoma (EDH) + skull fracture", "Subarachnoid hemorrhage", "Diffuse axonal injury"],
+          "media": {
+            "src": "./images/edh_biconvex_ct_sharp.webp",
+            "alt": "NCCT head showing acute lentiform epidural hematoma and skull fracture",
+            "sourceName": "Wikimedia Commons (Hellerhoff)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Epidurale_Blutung_-_CT_-_WT-KF.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Subdural hematoma (SDH)",
+            "Epidural hematoma (EDH) + skull fracture",
+            "Subarachnoid hemorrhage",
+            "Diffuse axonal injury"
+          ],
           "answerIndex": 1,
           "findingTitle": "Lentiform / Biconvex EDH (Middle Meningeal Artery)",
           "rationale": "Classic biconvex lens shape bounded by cranial suture lines! Associated with temporal bone fracture tearing the middle meningeal artery. Urgent neurosurgical craniotomy saves lives."
@@ -126,8 +238,20 @@
           "type": "spotter",
           "category": "CT",
           "prompt": "Elderly patient on warfarin after a minor fall with drowsiness and hemiparesis. Identify the bleed:",
-          "media": { "src": "./images/sdh_crescent_ct.webp", "alt": "NCCT head showing crescentic subdural hematoma with midline shift", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Intracranial_bleed_with_significant_midline_shift.png", "preserveUncropped": true },
-          "options": ["Epidural hematoma", "Crescentic acute subdural hematoma with midline shift", "Pituitary apoplexy", "Normal aging scan"],
+          "media": {
+            "src": "./images/sdh_crescent_ct.webp",
+            "alt": "NCCT head showing crescentic subdural hematoma with midline shift",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Intracranial_bleed_with_significant_midline_shift.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Epidural hematoma",
+            "Crescentic acute subdural hematoma with midline shift",
+            "Pituitary apoplexy",
+            "Normal aging scan"
+          ],
           "answerIndex": 1,
           "findingTitle": "Acute Crescentic Subdural Hematoma (SDH)",
           "rationale": "Torn bridging veins; crescent-shaped, crosses sutures (limited by falx/tentorium). Immediately reverse anticoagulation + urgent neurosurgery consult for significant midline shift (>5 mm) or thickness (>10 mm)."
@@ -137,8 +261,20 @@
           "type": "spotter",
           "category": "CT",
           "prompt": "POD-5 orthopedic patient with sudden dyspnea, tachycardia, and SpO2 84%. Read this CTPA:",
-          "media": { "src": "./images/saddle_pe_ctpa.webp", "alt": "CTPA showing large saddle pulmonary embolism", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:SaddlePE.PNG", "preserveUncropped": true },
-          "options": ["Aortic dissection", "Large saddle pulmonary embolism", "Tension pneumothorax", "Hiatus hernia"],
+          "media": {
+            "src": "./images/saddle_pe_ctpa.webp",
+            "alt": "CTPA showing large saddle pulmonary embolism",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:SaddlePE.PNG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Aortic dissection",
+            "Large saddle pulmonary embolism",
+            "Tension pneumothorax",
+            "Hiatus hernia"
+          ],
           "answerIndex": 1,
           "findingTitle": "Saddle Pulmonary Embolism (CTPA)",
           "rationale": "Large filling defect straddling the main pulmonary artery bifurcation. Risk-stratify immediately: unstable/shock → systemic thrombolysis/embolectomy; stable → therapeutic anticoagulation."
@@ -148,8 +284,20 @@
           "type": "spotter",
           "category": "USG",
           "prompt": "RUQ ultrasound in a 42F with fever, positive Murphy's sign, and leukocytosis. Key diagnosis?",
-          "media": { "src": "./images/cholecystitis_usg.webp", "alt": "USG of acute calculous cholecystitis", "sourceName": "Wikimedia Commons (Mikael Häggström, M.D.)", "license": "CC0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_cholecystitis.jpg", "preserveUncropped": true },
-          "options": ["Simple hepatic cyst", "Acute calculous cholecystitis", "Pancreatic pseudocyst", "Hydronephrosis"],
+          "media": {
+            "src": "./images/cholecystitis_usg.webp",
+            "alt": "USG of acute calculous cholecystitis",
+            "sourceName": "Wikimedia Commons (Mikael Häggström, M.D.)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_cholecystitis.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Simple hepatic cyst",
+            "Acute calculous cholecystitis",
+            "Pancreatic pseudocyst",
+            "Hydronephrosis"
+          ],
           "answerIndex": 1,
           "findingTitle": "Acute Calculous Cholecystitis (TG18)",
           "rationale": "Gallstone with posterior acoustic shadowing + wall thickening (>3 mm) + pericholecystic fluid. Grade using Tokyo Guidelines 2018 (I–III); early laparoscopic cholecystectomy is gold standard in fit patients."
@@ -159,8 +307,20 @@
           "type": "spotter",
           "category": "USG",
           "prompt": "RUQ FAST scan in a pale, tachycardic 26F with missed periods and sudden abdominal pain. What does the black stripe indicate?",
-          "media": { "src": "./images/fast_morison_fluid.webp", "alt": "Free fluid in Morison's pouch on ultrasound", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:FluidMorisonsPouchEctop.PNG", "preserveUncropped": true },
-          "options": ["Normal pleural effusion", "Free intraperitoneal fluid in Morison's pouch (likely hemoperitoneum)", "Polycystic kidney", "Pneumoperitoneum"],
+          "media": {
+            "src": "./images/fast_morison_fluid.webp",
+            "alt": "Free fluid in Morison's pouch on ultrasound",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:FluidMorisonsPouchEctop.PNG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Normal pleural effusion",
+            "Free intraperitoneal fluid in Morison's pouch (likely hemoperitoneum)",
+            "Polycystic kidney",
+            "Pneumoperitoneum"
+          ],
           "answerIndex": 1,
           "findingTitle": "Positive FAST — Free Fluid in Morison's Pouch",
           "rationale": "Anechoic stripe between liver and right kidney = hemoperitoneum from ruptured ectopic pregnancy (until proven otherwise in a reproductive-age female!). Resuscitate + urgent OBG/surgical control."
@@ -170,8 +330,20 @@
           "type": "spotter",
           "category": "USG",
           "prompt": "10-month-old infant with episodic inconsolable crying, drawing up knees, and red-currant jelly stools. Classic USG sign?",
-          "media": { "src": "./images/intussusception_target_usg.webp", "alt": "USG showing target sign of intussusception", "sourceName": "Wikimedia Commons (Frank Gaillard)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Intussusception_on_ultrasound.jpg", "preserveUncropped": true },
-          "options": ["Target / doughnut sign — intussusception", "Pyloric stenosis", "Wilms tumor", "Meckel's diverticulitis"],
+          "media": {
+            "src": "./images/intussusception_target_usg.webp",
+            "alt": "USG showing target sign of intussusception",
+            "sourceName": "Wikimedia Commons (Frank Gaillard)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Intussusception_on_ultrasound.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Target / doughnut sign — intussusception",
+            "Pyloric stenosis",
+            "Wilms tumor",
+            "Meckel's diverticulitis"
+          ],
           "answerIndex": 0,
           "findingTitle": "Target Sign (Ileocolic Intussusception)",
           "rationale": "Concentric alternating echogenic/hypoechoic rings. Stable with no peritonitis/perforation → pneumatic or hydrostatic enema reduction; peritonitis/shock → immediate laparotomy."
@@ -181,8 +353,20 @@
           "type": "spotter",
           "category": "USG",
           "prompt": "16M with sudden severe unilateral scrotal pain for 3 hours, nausea, and absent cremasteric reflex. Scrotal Doppler shows:",
-          "media": { "src": "./images/testicular_torsion_usg.webp", "alt": "Color Doppler USG showing absent flow in testicular torsion", "sourceName": "Wikimedia Commons (Chee-Wai Mak and Wen-Sheng Tzeng)", "license": "CC BY 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Scrotal_ultrasonography_of_testicular_torsion.jpg", "preserveUncropped": true },
-          "options": ["Acute epididymo-orchitis", "Testicular torsion (absent/reduced flow)", "Hydrocele", "Varicocele"],
+          "media": {
+            "src": "./images/testicular_torsion_usg.webp",
+            "alt": "Color Doppler USG showing absent flow in testicular torsion",
+            "sourceName": "Wikimedia Commons (Chee-Wai Mak and Wen-Sheng Tzeng)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Scrotal_ultrasonography_of_testicular_torsion.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Acute epididymo-orchitis",
+            "Testicular torsion (absent/reduced flow)",
+            "Hydrocele",
+            "Varicocele"
+          ],
           "answerIndex": 1,
           "findingTitle": "Testicular Torsion — 6-Hour Salvage Window",
           "rationale": "High clinical suspicion (high TWIST score) → straight to OT for emergent detorsion + bilateral orchidopexy. NEVER delay surgery just to wait for Doppler!"
@@ -192,8 +376,20 @@
           "type": "spotter",
           "category": "ECG",
           "prompt": "AKI patient with K+ 7.4 mEq/L. What is your FIRST immediate IV medication based on this ECG?",
-          "media": { "src": "./images/hyperkalemia_ecg.webp", "alt": "12-lead ECG demonstrating hyperkalemia with peaked T waves", "sourceName": "Wikimedia Commons (Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales)", "license": "CC BY 4.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hyperkalemia_ECG.jpg", "preserveUncropped": true },
-          "options": ["IV Calcium gluconate / chloride (myocardial membrane stabilization)", "Oral sodium polystyrene alone", "IV potassium chloride", "IV magnesium sulfate only"],
+          "media": {
+            "src": "./images/hyperkalemia_ecg.webp",
+            "alt": "12-lead ECG demonstrating hyperkalemia with peaked T waves",
+            "sourceName": "Wikimedia Commons (Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales)",
+            "license": "CC BY 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hyperkalemia_ECG.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "IV Calcium gluconate / chloride (myocardial membrane stabilization)",
+            "Oral sodium polystyrene alone",
+            "IV potassium chloride",
+            "IV magnesium sulfate only"
+          ],
           "answerIndex": 0,
           "findingTitle": "Hyperkalemia — Tall Peaked T Waves",
           "rationale": "ECG changes demand IMMEDIATE IV calcium first (protects myocardium in 1–3 min, does NOT lower K+), followed by shifting (IV insulin + dextrose, nebulized salbutamol) and elimination (loop diuretic / binders / dialysis)."
@@ -203,8 +399,20 @@
           "type": "spotter",
           "category": "ECG",
           "prompt": "Post-op patient with prolonged NG suctioning shows these flattened T waves and prominent U waves. Likely electrolyte derangement?",
-          "media": { "src": "./images/hypokalemia_ecg.webp", "alt": "ECG demonstrating hypokalemia with U waves", "sourceName": "Wikimedia Commons (James Heilman, MD)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:LowKECG.JPG", "preserveUncropped": true },
-          "options": ["Hyperkalemia", "Hypokalemia", "Hypercalcemia", "Hypermagnesemia"],
+          "media": {
+            "src": "./images/hypokalemia_ecg.webp",
+            "alt": "ECG demonstrating hypokalemia with U waves",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:LowKECG.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Hyperkalemia",
+            "Hypokalemia",
+            "Hypercalcemia",
+            "Hypermagnesemia"
+          ],
           "answerIndex": 1,
           "findingTitle": "Hypokalemia — Flat T Waves + U Waves + ST Depression",
           "rationale": "Always check & replete serum MAGNESIUM alongside potassium — refractory hypokalemia will not correct if Mg2+ is low!"
@@ -214,8 +422,20 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Toddler swallowed a shiny disc object 1 hour ago. Which finding signals a surgical emergency?",
-          "media": { "src": "./images/button_battery_vs_coin.webp", "alt": "AP CXR comparing coin vs button battery double-ring halo sign", "sourceName": "Radiopaedia.org (verify original case contributor)", "license": "CC BY-NC-SA 3.0", "attributionUrl": "https://radiopaedia.org/articles/button-battery-ingestion", "preserveUncropped": true },
-          "options": ["Double-ring / halo sign → esophageal button battery", "Smooth homogeneous disc → safe to discharge for 2 weeks", "Pneumomediastinum", "Hiatal hernia"],
+          "media": {
+            "src": "./images/button_battery_vs_coin.webp",
+            "alt": "AP CXR comparing coin vs button battery double-ring halo sign",
+            "sourceName": "Radiopaedia.org (verify original case contributor)",
+            "license": "CC BY-NC-SA 3.0",
+            "attributionUrl": "https://radiopaedia.org/articles/button-battery-ingestion",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Double-ring / halo sign → esophageal button battery",
+            "Smooth homogeneous disc → safe to discharge for 2 weeks",
+            "Pneumomediastinum",
+            "Hiatal hernia"
+          ],
           "answerIndex": 0,
           "findingTitle": "Button Battery 'Double-Ring / Halo' Sign",
           "rationale": "Esophageal button batteries cause catastrophic liquefactive necrosis within **2 hours** (aortoesophageal fistula risk)! Emergent endoscopic removal NOW (honey may be given bridge-only in >12 mo children if ≤12h, NPO otherwise)."
@@ -225,8 +445,20 @@
           "type": "spotter",
           "category": "Instruments",
           "prompt": "Identify this classic OT/ER instrument seen on your suturing tray:",
-          "media": { "src": "./images/needle_holder.webp", "alt": "Surgical needle holder with cross-serrated jaws and ratchet", "sourceName": "Wikimedia Commons", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Needle_Holder.jpg", "preserveUncropped": true },
-          "options": ["Mayo scissors", "Surgical needle holder (Mayo-Hegar)", "Sponge-holding forceps", "Allis tissue forceps"],
+          "media": {
+            "src": "./images/needle_holder.webp",
+            "alt": "Surgical needle holder with cross-serrated jaws and ratchet",
+            "sourceName": "Wikimedia Commons",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Needle_Holder.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Mayo scissors",
+            "Surgical needle holder (Mayo-Hegar)",
+            "Sponge-holding forceps",
+            "Allis tissue forceps"
+          ],
           "answerIndex": 1,
           "findingTitle": "Mayo-Hegar Needle Holder",
           "rationale": "Short, sturdy cross-serrated jaws with a central groove (vs smooth blades of scissors or long transverse serrations of hemostats) and a locking ratchet. Always load curved needles ~2/3 back from the tip."
@@ -236,8 +468,20 @@
           "type": "spotter",
           "category": "Radiology",
           "prompt": "Diagnostic mammogram in a 52F with a firm painless breast lump. Key finding?",
-          "media": { "src": "./images/mammogram_breast_cancer.webp", "alt": "Mammogram demonstrating spiculated malignant breast mass", "sourceName": "Wikimedia Commons (libre)", "license": "CC BY-SA 4.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg", "preserveUncropped": true },
-          "options": ["Simple benign cyst", "Spiculated suspicious breast mass (BI-RADS 4/5)", "Normal fatty breast", "Calcified fibroadenoma only"],
+          "media": {
+            "src": "./images/mammogram_breast_cancer.webp",
+            "alt": "Mammogram demonstrating spiculated malignant breast mass",
+            "sourceName": "Wikimedia Commons (libre)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Simple benign cyst",
+            "Spiculated suspicious breast mass (BI-RADS 4/5)",
+            "Normal fatty breast",
+            "Calcified fibroadenoma only"
+          ],
           "answerIndex": 1,
           "findingTitle": "Spiculated Mass — Suspicious for Breast Carcinoma",
           "rationale": "Irregular, spiculated margins on mammogram = high suspicion for malignancy (BI-RADS 5) → USG-guided **Core Needle Biopsy** with ER/PR/HER2/Ki-67 before any surgical excision!"
@@ -247,8 +491,20 @@
           "type": "spotter",
           "category": "Clinical Photo",
           "prompt": "Patient presents with this midline/anterior neck swelling that moves with deglutition. What are the FIRST 2 investigations?",
-          "media": { "src": "./images/goiter_thyroid.webp", "alt": "Clinical photograph of diffuse thyroid enlargement (goiter)", "sourceName": "Wikimedia Commons (Dr. J.S.Bhandari, India)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Goiter.JPG", "preserveUncropped": true },
-          "options": ["Serum TSH + high-resolution neck ultrasound", "Immediate total thyroidectomy", "CT head", "Colonoscopy"],
+          "media": {
+            "src": "./images/goiter_thyroid.webp",
+            "alt": "Clinical photograph of diffuse thyroid enlargement (goiter)",
+            "sourceName": "Wikimedia Commons (Dr. J.S.Bhandari, India)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Goiter.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Serum TSH + high-resolution neck ultrasound",
+            "Immediate total thyroidectomy",
+            "CT head",
+            "Colonoscopy"
+          ],
           "answerIndex": 0,
           "findingTitle": "Anterior Neck Thyroid Enlargement (Goiter)",
           "rationale": "Always check **serum TSH** first (if suppressed → radionuclide uptake scan) AND **high-resolution neck USG** (TI-RADS + cervical nodes) before planning FNAC."
@@ -258,8 +514,20 @@
           "type": "spotter",
           "category": "Diagrams",
           "prompt": "Anatomical diagram showing abdominal wall herniation. What separates an indirect from a direct inguinal hernia?",
-          "media": { "src": "./images/inguinal_hernia_diagram.webp", "alt": "Medical illustration of inguinal hernia anatomy", "sourceName": "Wikimedia Commons (BruceBlaus)", "license": "CC BY 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0560_InguinalHernia.png", "preserveUncropped": true },
-          "options": ["Inferior epigastric vessels", "Femoral artery", "Sciatic nerve", "Umbilical ligament"],
+          "media": {
+            "src": "./images/inguinal_hernia_diagram.webp",
+            "alt": "Medical illustration of inguinal hernia anatomy",
+            "sourceName": "Wikimedia Commons (BruceBlaus)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0560_InguinalHernia.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Inferior epigastric vessels",
+            "Femoral artery",
+            "Sciatic nerve",
+            "Umbilical ligament"
+          ],
           "answerIndex": 0,
           "findingTitle": "Inguinal Hernia — Inferior Epigastric Vessels Landmark",
           "rationale": "**Indirect**: lateral to inferior epigastric vessels (through deep ring). **Direct**: medial to inferior epigastric vessels (Hesselbach's triangle)."
@@ -269,8 +537,20 @@
           "type": "spotter",
           "category": "Diagrams",
           "prompt": "Diagram contrasting a healthy lower-limb vein with a dilated varicose vein. Primary underlying mechanism?",
-          "media": { "src": "./images/varicose_veins_diagram.webp", "alt": "Illustration comparing normal venous valve vs varicose vein", "sourceName": "Wikimedia Commons (NHLBI)", "license": "Public domain", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Varicose_veins.jpg", "preserveUncropped": true },
-          "options": ["Venous valve incompetence causing reflux & venous hypertension", "Acute arterial embolism", "Lymphatic filariasis only", "Platelet plug formation"],
+          "media": {
+            "src": "./images/varicose_veins_diagram.webp",
+            "alt": "Illustration comparing normal venous valve vs varicose vein",
+            "sourceName": "Wikimedia Commons (NHLBI)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Varicose_veins.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Venous valve incompetence causing reflux & venous hypertension",
+            "Acute arterial embolism",
+            "Lymphatic filariasis only",
+            "Platelet plug formation"
+          ],
           "answerIndex": 0,
           "findingTitle": "Incompetent Venous Valves (Chronic Venous Disease)",
           "rationale": "Incompetent valves → backward flow & ambulatory venous hypertension → C0–C6 CEAP spectrum (culminating in gaiter-area venous ulcer!). Always confirm **ABPI ≥0.8** before full compression."
@@ -280,8 +560,20 @@
           "type": "spotter",
           "category": "Clinical Photo",
           "prompt": "Upper GI endoscopy in a patient with epigastric burning & prior NSAID use. Most common artery eroded by a **posterior** duodenal ulcer?",
-          "media": { "src": "./images/peptic_ulcer_endoscopy.webp", "alt": "Endoscopic view of duodenal peptic ulcer", "sourceName": "Wikimedia Commons (Jmarchn)", "license": "CC BY-SA 3.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_ulcer.jpg", "preserveUncropped": true },
-          "options": ["Gastroduodenal artery (bleeding)", "Left gastric artery", "Splenic vein", "Renal artery"],
+          "media": {
+            "src": "./images/peptic_ulcer_endoscopy.webp",
+            "alt": "Endoscopic view of duodenal peptic ulcer",
+            "sourceName": "Wikimedia Commons (Jmarchn)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_ulcer.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Gastroduodenal artery (bleeding)",
+            "Left gastric artery",
+            "Splenic vein",
+            "Renal artery"
+          ],
           "answerIndex": 0,
           "findingTitle": "Duodenal Ulcer — Posterior Bleeds vs Anterior Perforates",
           "rationale": "High-yield classic: **Posterior** duodenal ulcers erode the **gastroduodenal artery (GDA)** → massive UGIB; **Anterior** duodenal ulcers **perforate** → free air on erect CXR!"
@@ -291,11 +583,207 @@
           "type": "spotter",
           "category": "Clinical Photo",
           "prompt": "Skin wound closed with metallic surgical staples. Key patient counseling point vs sutures for scalp/limb wounds?",
-          "media": { "src": "./images/surgical_staples_elbow.webp", "alt": "Surgical staples on elbow wound", "sourceName": "Wikimedia Commons (Tim Sheerman-Chase)", "license": "CC BY 4.0", "attributionUrl": "https://commons.wikimedia.org/wiki/File:Surgical_staples_on_elbow_injury.jpg", "preserveUncropped": true },
-          "options": ["Staples are never removed", "Fast closure; remove with dedicated staple remover (typically ~7–14 days by site)", "Always leave staples in for 6 months", "Unsafe to clean wound gently"],
+          "media": {
+            "src": "./images/surgical_staples_elbow.webp",
+            "alt": "Surgical staples on elbow wound",
+            "sourceName": "Wikimedia Commons (Tim Sheerman-Chase)",
+            "license": "CC BY 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Surgical_staples_on_elbow_injury.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Staples are never removed",
+            "Fast closure; remove with dedicated staple remover (typically ~7–14 days by site)",
+            "Always leave staples in for 6 months",
+            "Unsafe to clean wound gently"
+          ],
           "answerIndex": 1,
           "findingTitle": "Skin Staples — Rapid Closure, Dedicated Remover",
           "rationale": "Great for scalp & linear trunk/limb wounds (avoid cosmetically sensitive face). Remove with a dedicated staple remover typically around 7–10 days (scalp/arms) or 10–14 days (joints/back/legs) to prevent cross-hatching."
+        },
+        {
+          "id": "spot-25-kocher",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this heavy toothed hemostatic forceps seen on a laparotomy tray:",
+          "media": {
+            "src": "./images/inst_kocher_forceps.webp",
+            "alt": "Kocher heavy toothed hemostatic forceps",
+            "sourceName": "Wikimedia Commons (Slashatdot at German Wikipedia)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kocher_grossklein_totale.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Babcock forceps",
+            "Kocher's forceps",
+            "Sponge-holding forceps",
+            "Adson forceps"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Kocher's Forceps (Transverse Serrations + 1×2 Teeth)",
+          "rationale": "Memory trick: 'KOCHER = KILLER TEETH.' Great for holding tough rectus sheath/aponeurosis — NEVER clamp viable bowel or vessels directly!"
+        },
+        {
+          "id": "spot-26-allis",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this tissue-holding forceps with fine interlocking teeth at the curved jaws:",
+          "media": {
+            "src": "./images/inst_allis_forceps.webp",
+            "alt": "Allis tissue-holding forceps",
+            "sourceName": "Wikimedia Commons (Storz)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Allis-Coakley_Tonsil_Forceps_of_Dr._John_Hersel_Gladney_-_DPLA_-_a4261f0460f3b9818d9c53cdbf9b647d_(page_2).jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Allis tissue forceps",
+            "Mayo scissors",
+            "Deaver retractor",
+            "Laparoscopic trocar"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Allis Tissue Forceps (Traumatic Toothed Grip)",
+          "rationale": "Row of interlocking teeth grips fascia/aponeurosis/skin edges or tissue being removed. Do NOT use on viable bowel — use atraumatic Babcock instead!"
+        },
+        {
+          "id": "spot-27-sponge-forceps",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Long slim instrument with oval ring-shaped fenestrated jaws used at the start of every operation:",
+          "media": {
+            "src": "./images/inst_sponge_forceps.webp",
+            "alt": "Rampley sponge-holding forceps",
+            "sourceName": "Wikimedia Commons (Saltanat ebli)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sponge_Rampley_Forceps_Clamp_02.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Needle holder",
+            "Sponge-holding (Rampley's / Foerster) forceps",
+            "Metzenbaum scissors",
+            "Bone rongeur"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Sponge-Holding Forceps ('Oval Ring = Swab King')",
+          "rationale": "Used for surgical skin painting (povidone-iodine/chlorhexidine), mopping cavities, holding the cervix, or gentle traction on the gallbladder fundus."
+        },
+        {
+          "id": "spot-28-metzenbaum",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Long slender shanks with short delicate blunt blades — identify these OT scissors:",
+          "media": {
+            "src": "./images/inst_metzenbaum_scissors.webp",
+            "alt": "Metzenbaum dissecting scissors",
+            "sourceName": "Wikimedia Commons (Uwe Gille)",
+            "license": "CC BY 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Metzenbaum_Scissor.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Straight Mayo suture scissors",
+            "Metzenbaum dissecting scissors",
+            "Wire cutter",
+            "Bandage scissors"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Metzenbaum Scissors ('Mini, Slim, Soft Tissue')",
+          "rationale": "Designed solely for delicate soft-tissue dissection (mesentery, peritoneum, vessels). Never cut silk/nylon sutures with Metzenbaum!"
+        },
+        {
+          "id": "spot-29-adson",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Wide thumb grip tapering to fine needle-thin tips, NO ratchet lock. Identify:",
+          "media": {
+            "src": "./images/inst_adson_forceps.webp",
+            "alt": "Adson thumb dissecting forceps",
+            "sourceName": "Wikimedia Commons (SnowBink)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adson_00.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Adson dissecting forceps",
+            "Kocher's forceps",
+            "Backhaus towel clip",
+            "Sponge holder"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Adson Thumb Forceps",
+          "rationale": "Held like a pencil for delicate skin edge eversion (toothed) during suturing or gentle tissue handling (non-toothed)."
+        },
+        {
+          "id": "spot-30-lap-trocar",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this essential laparoscopic access device:",
+          "media": {
+            "src": "./images/inst_lap_trocar.webp",
+            "alt": "Disposable laparoscopic trocars",
+            "sourceName": "Wikimedia Commons (Alguém)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Disposable_Trocars.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Chest tube",
+            "Laparoscopic trocar & cannula (port)",
+            "Endotracheal tube",
+            "Central venous line"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Laparoscopic Trocar & Cannula",
+          "rationale": "5 mm ports pass graspers/scissors; 10–12 mm ports accept the camera, clip applier, staplers, and specimen retrieval bags."
+        },
+        {
+          "id": "spot-31-rongeur",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Double-hinged spring handle with sharp cupped jaws used in open fractures/amputations:",
+          "media": {
+            "src": "./images/clin_chest_retractor_bone.webp",
+            "alt": "Surgical bone rongeur",
+            "sourceName": "Wikimedia Commons (Saltanat ebli)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rongeur.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Bone rongeur",
+            "Allis forceps",
+            "Foley catheter",
+            "Mayo scissors"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Bone Rongeur ('Chomp Bone')",
+          "rationale": "Used to nibble and smooth sharp or devitalized cortical bone fragments."
+        },
+        {
+          "id": "spot-32-laryngoscope",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Airway rescue tool with curved blade placed in the vallecula to expose vocal cords:",
+          "media": {
+            "src": "./images/inst_laryngoscope.webp",
+            "alt": "Video laryngoscope",
+            "sourceName": "Wikimedia Commons (KARL STORZ Endoskope)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:1st_generation_Video_Laryngoscope.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Otoscope",
+            "Video laryngoscope",
+            "Proctoscope",
+            "Trocar"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Video / Curved Laryngoscope",
+          "rationale": "Improves first-pass intubation success in trauma/difficult airways. Always confirm tube placement with continuous waveform capnography (EtCO2)!"
         }
       ],
       "phrases": [],

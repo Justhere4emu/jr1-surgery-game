@@ -7,3 +7,6 @@ Thumbs.db
 .env.*
 jr1_save*.json
 scripts/fetched_commons_meta.json
+scripts/fetched_batch2_meta.json
+scripts/fetched_batch3_meta.json
+scripts/fetched_cat_meta.json

@@ -1,0 +1,327 @@
+{
+  "version": "1.0.0",
+  "instruments": [
+    {
+      "id": "inst-scalpel",
+      "name": "Scalpel (Bard-Parker Handle & Blade)",
+      "aka": "BP Knife (#3 handle → 10, 11, 15 blades; #4 → 20–24)",
+      "category": "Cutting & Dissecting",
+      "howToIdentify": "Flat ribbed metallic handle with a slotted notched tip where disposable steel blades snap on. Blade #10 = curved belly; #11 = sharp triangular stab; #15 = tiny curved fine work.",
+      "howToRemember": "'11 stabs the abscess, 15 does delicate face/peds, 10 cuts big skin.' Handle #3 fits 1x blades (10/11/15); #4 fits 2x blades (20–24)!",
+      "primaryUse": "Skin incisions, abscess stab incision (#11 for I&D / chest tube), fine dissection (#15).",
+      "vivaTrap": "NEVER mount/unmount a blade with bare fingers — always use a needle holder or artery forceps and pass in a kidney tray ('neutral zone').",
+      "media": {
+        "src": "./images/inst_scalpel.webp",
+        "alt": "Surgical scalpel with stainless blade on #3 Bard-Parker handle",
+        "sourceName": "Wikimedia Commons (R. Henrik Nilsson)",
+        "license": "CC BY 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:1990s_stainless_scalpel_31728_blade_size_3_by_Swedish_company_Esselte.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-mayo-scissors",
+      "name": "Mayo Scissors (Straight / Curved)",
+      "aka": "Heavy / Suture Scissors",
+      "category": "Cutting & Dissecting",
+      "howToIdentify": "Thick, sturdy blades with blunt/rounded tips and short jaw-to-handle ratio. Straight = suture cutting; Curved = tough fascia/tissue cutting.",
+      "howToRemember": "'MAYO = MUSCLE & MAYBE SUTURES' — thick, heavy, blunt workhorse. Straight for Suture ('S' = 'S')!",
+      "primaryUse": "Cutting heavy fascia (rectus sheath), tough scar tissue, and cutting suture tails (straight Mayo).",
+      "vivaTrap": "Never use straight suture scissors to dissect delicate bowel or vessels — ask for Metzenbaum instead!",
+      "media": {
+        "src": "./images/mayo_scissors.webp",
+        "alt": "Mayo surgical scissors",
+        "sourceName": "Wikimedia Commons (Saltanat ebli)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mayo_scissors.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-metzenbaum",
+      "name": "Metzenbaum Scissors",
+      "aka": "Metz / Delicate Dissecting Scissors",
+      "category": "Cutting & Dissecting",
+      "howToIdentify": "Long slender shanks with short, thin, delicate blades (high handle-to-blade ratio) and blunt rounded tips.",
+      "howToRemember": "'METZ = MINI, SLIM, SOFT TISSUE' — long legs, tiny waist, gentle on bowel & vessels.",
+      "primaryUse": "Fine dissection of delicate tissue planes (peritoneum, mesentery, subcutaneous planes, vascular sheaths).",
+      "vivaTrap": "Exam classic: cutting thick silk or nylon sutures with Metzenbaum ruins the delicate blades!",
+      "media": {
+        "src": "./images/inst_metzenbaum_scissors.webp",
+        "alt": "Metzenbaum delicate dissecting scissors",
+        "sourceName": "Wikimedia Commons (Uwe Gille)",
+        "license": "CC BY 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Metzenbaum_Scissor.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-needle-holder",
+      "name": "Needle Holder (Mayo-Hegar)",
+      "aka": "Needle Driver",
+      "category": "Suturing & Closure",
+      "howToIdentify": "Short, thick stubby jaws with fine cross-hatched (diamond) serrations + a central groove and a locking ratchet handle.",
+      "howToRemember": "'Cross-hatch grips the curve' — looks like a short heavy hemostat with criss-cross teeth (often gold-ringed handles = tungsten carbide!).",
+      "primaryUse": "Grasping curved surgical needles firmly to suture skin, fascia, bowel, and vessels.",
+      "vivaTrap": "Mount the needle at 90°, about **two-thirds back from the tip** (never on the swage — it bends/breaks!).",
+      "media": {
+        "src": "./images/needle_holder.webp",
+        "alt": "Surgical needle holder showing cross-serrated jaws and ratchet",
+        "sourceName": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Needle_Holder.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-suture-packet",
+      "name": "Swaged Surgical Suture Packet",
+      "aka": "Atraumatic Needle + Thread",
+      "category": "Suturing & Closure",
+      "howToIdentify": "Foil/paper card showing USP gauge (e.g. 2-0, 3-0), absorbable vs non-absorbable, length, needle curvature (3/8 vs 1/2 circle), and tip icon (triangle = cutting, dot = round body).",
+      "howToRemember": "More zeros = thinner! (5-0 face, 3-0 limbs, 1/0-loop mass closure). Triangle icon cuts tough skin; circle dot spares soft bowel/vessels.",
+      "primaryUse": "Skin closure (nylon/prolene cutting), fascia (PDS/nylon loop), bowel/vessels (vicryl/prolene round-body).",
+      "vivaTrap": "Never use plain cutting needle on delicate bowel — use round-body tapered needle to avoid tearing!",
+      "media": {
+        "src": "./images/suture_packet.webp",
+        "alt": "Opened surgical suture card showing swaged curved needle",
+        "sourceName": "Wikimedia Commons (Saltanat ebli)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sterilized_surgical_suture.PLAIN_01.JPG",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-kocher",
+      "name": "Kocher's Forceps",
+      "aka": "Toothed Artery Forceps",
+      "category": "Clamping & Holding",
+      "howToIdentify": "Heavy hemostat with **transverse serrations** along the blade PLUS a sharp **1-into-2 interlocking tooth** at the very tip and a ratchet lock.",
+      "howToRemember": "'KOCHER = KILLER TEETH' — looks like a hemostat wearing fangs! Holds tough structures that slip.",
+      "primaryUse": "Clamping tough fibrous tissue (rectus sheath/linea alba, thyroid capsule, palmar fascia, bone-edge bleeders) or ARM (artificial rupture of membranes in OBG).",
+      "vivaTrap": "NEVER clamp bowel, nerves, or major vessels directly with toothed Kocher forceps!",
+      "media": {
+        "src": "./images/inst_kocher_forceps.webp",
+        "alt": "Kocher heavy toothed hemostatic forceps",
+        "sourceName": "Wikimedia Commons (Slashatdot at German Wikipedia)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kocher_grossklein_totale.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-allis",
+      "name": "Allis Tissue Forceps",
+      "aka": "Allis Clamp",
+      "category": "Clamping & Holding",
+      "howToIdentify": "Long slim shanks that widen at the tip into inward-curving jaws with a **row of small interlocking teeth** (4×5 or 5×6 teeth) and a gap between the shanks (fenestrated bow).",
+      "howToRemember": "'ALLIS = ALL-IN TEETH (traumatic!)' — holds fascia, skin edges, aponeurosis, or tissue you plan to REMOVE.",
+      "primaryUse": "Grasping rectus sheath during closure, skin/flap edges, gallbladder/appendix (tissue being resected), abscess cavity walls.",
+      "vivaTrap": "Classic viva: **Don't hold viable bowel** with Allis — use Babcock instead!",
+      "media": {
+        "src": "./images/inst_allis_forceps.webp",
+        "alt": "Allis toothed tissue-holding forceps",
+        "sourceName": "Wikimedia Commons (Storz)",
+        "license": "Public domain",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Allis-Coakley_Tonsil_Forceps_of_Dr._John_Hersel_Gladney_-_DPLA_-_a4261f0460f3b9818d9c53cdbf9b647d_(page_2).jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-sponge",
+      "name": "Sponge-Holding Forceps (Rampley's / Foerster)",
+      "aka": "Swab Holder / Painting Forceps",
+      "category": "Clamping & Holding",
+      "howToIdentify": "Very long (~9.5 in) slim handles ending in **oval/ring-shaped fenestrated jaws** with transverse serrations inside the rings + ratchet lock.",
+      "howToRemember": "'OVAL RING = SWAB KING' — largest ring-tipped forceps on the tray for betadine painting & mopping deep cavities.",
+      "primaryUse": "Skin prep/painting with povidone-iodine/chlorhexidine, blunt dissection in deep pelvis, holding cervix in OBG, gallbladder fundus retraction.",
+      "vivaTrap": "Can also grab a rolling gauze peanut ('Kittner') to sweep fat cleanly off vessels.",
+      "media": {
+        "src": "./images/inst_sponge_forceps.webp",
+        "alt": "Rampley / Foerster sponge-holding forceps",
+        "sourceName": "Wikimedia Commons (Saltanat ebli)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sponge_Rampley_Forceps_Clamp_02.JPG",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-adson",
+      "name": "Adson Dissecting Forceps (Toothed / Non-Toothed)",
+      "aka": "Thumb Forceps / Skin Forceps",
+      "category": "Clamping & Holding",
+      "howToIdentify": "Short, wide ergonomic thumb grip tapering sharply to very fine narrow tips (spring-loaded, NO ratchet, NO finger rings). Toothed version has 1×2 micro-teeth.",
+      "howToRemember": "'ADSON = A-FINE SKIN GRIP' — wide belly to hold like a pencil, needle-thin tip for crisp skin eversion.",
+      "primaryUse": "Holding skin edges during suturing (toothed) and handling delicate dressings/subcutaneous tissue (non-toothed).",
+      "vivaTrap": "Hold like a pencil (never squeeze with whole fist) and minimize crushing the dermis!",
+      "media": {
+        "src": "./images/inst_adson_forceps.webp",
+        "alt": "Adson thumb dissecting forceps",
+        "sourceName": "Wikimedia Commons (SnowBink)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adson_00.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-deaver",
+      "name": "Deaver / Curved Deep Abdominal Retractor",
+      "aka": "Deep Ribbon / Handheld Retractor",
+      "category": "Retractors",
+      "howToIdentify": "Smooth, flat, S-shaped or curved metal blade with no sharp teeth — designed to curve deep around organs without lacerating liver/spleen.",
+      "howToRemember": "'DEAVER GOES DEEP' — broad curved spoon-blade keeps liver, stomach, and bowel safely out of the way.",
+      "primaryUse": "Retracting liver, stomach, spleen, or deep abdominal wall during open hepatobiliary, gastric, and pelvic surgery.",
+      "vivaTrap": "Always wrap a **moist laparotomy pad** between the metal blade and solid organs (liver/spleen) to prevent iatrogenic tearing!",
+      "media": {
+        "src": "./images/inst_deaver_retractor.webp",
+        "alt": "Curved surgical abdominal retractor",
+        "sourceName": "Wikimedia Commons (Saltanat ebli)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Surgical_retractor.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-bladder-retractor",
+      "name": "Bladder / Handheld Right-Angle Retractor",
+      "aka": "Doyen / Langenbeck Family",
+      "category": "Retractors",
+      "howToIdentify": "Curved L-shaped smooth flat blade attached to a rigid handle; shields anterior pelvic/abdominal structures downward.",
+      "howToRemember": "'L-shape = Lift & Look' — handheld retractors free the surgeon's hands for deep pelvic/suprapubic exposure.",
+      "primaryUse": "Retracting urinary bladder, anterior abdominal wall, or soft tissues in hernia, pelvic, and laparotomy procedures.",
+      "media": {
+        "src": "./images/inst_langenbeck_retractor.webp",
+        "alt": "Handheld curved bladder/surgical retractor",
+        "sourceName": "Wikimedia Commons (SnowBink)",
+        "license": "CC0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bladder_Retractor.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-rongeur",
+      "name": "Bone Rongeur",
+      "aka": "Bone-Nibbling Forceps",
+      "category": "Cutting & Dissecting",
+      "howToIdentify": "Heavy double-hinged spring handle ending in sharp, scoop-shaped cupped jaws built to bite small chips of bone.",
+      "howToRemember": "'RONGEUR = CHOMP BONE' (French *ronger* = to gnaw/nibble) — looks like heavy pliers with ice-cream-scoop jaws.",
+      "primaryUse": "Debriding dead/sharp cortical bone fragments in open fractures, amputations, laminectomy, and skull work.",
+      "media": {
+        "src": "./images/clin_chest_retractor_bone.webp",
+        "alt": "Surgical bone rongeur forceps",
+        "sourceName": "Wikimedia Commons (Saltanat ebli)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rongeur.JPG",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-lap-trocar",
+      "name": "Laparoscopic Trocar & Cannula",
+      "aka": "Laparoscopic Port (5 mm / 10–12 mm)",
+      "category": "Laparoscopic & Hernia",
+      "howToIdentify": "Hollow outer sleeve (cannula) with a CO2 insufflation side-port valve and one-way rubber seal, paired with a removable inner obturator/trocar.",
+      "howToRemember": "'Trocar goes IN, Cannula stays IN' — 5 mm for graspers, 10–12 mm for camera/clip applier/specimen bag.",
+      "primaryUse": "Creating sealed working ports for pneumoperitoneum and camera/instruments in laparoscopic cholecystectomy, appendectomy, TEP/TAPP.",
+      "vivaTrap": "Remember **Hasson open entry** reduces vascular injury risk in patients with prior midline laparotomy scars!",
+      "media": {
+        "src": "./images/inst_lap_trocar.webp",
+        "alt": "Disposable laparoscopic trocars and cannulas",
+        "sourceName": "Wikimedia Commons (Alguém)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Disposable_Trocars.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-laryngoscope",
+      "name": "Video / Curved Laryngoscope",
+      "aka": "Macintosh / VL Airway Scope",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Rigid L-shaped handle + curved blade with light source/camera near tip to lift the epiglottis via the vallecula.",
+      "howToRemember": "'Curved Mac = Vallecula!' — lifts the hypoepiglottic ligament indirectly so vocal cords pop into view.",
+      "primaryUse": "Direct/video endotracheal intubation in trauma, airway compromise, RSI, and general anesthesia.",
+      "vivaTrap": "Confirm placement with **waveform capnography (EtCO2)** — NOT auscultation alone!",
+      "media": {
+        "src": "./images/inst_laryngoscope.webp",
+        "alt": "Video laryngoscope for endotracheal intubation",
+        "sourceName": "Wikimedia Commons (KARL STORZ Endoskope)",
+        "license": "CC BY-SA 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:1st_generation_Video_Laryngoscope.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-ng-tube",
+      "name": "Nasogastric (Ryle's) Tube",
+      "aka": "NG Tube (14–16 Fr adults)",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Flexible transparent tube with radiopaque stripe, centimeter depth markings, weighted/rounded distal fenestrated tip, and universal funnel port.",
+      "howToRemember": "'NEX measurement' = Nose → Ear → Xiphoid (typically ~50–60 cm in adults) + confirm tip below diaphragm on CXR before feeding!",
+      "primaryUse": "Decompression in bowel obstruction/ileus/PPU/pancreatitis, gastric lavage, or enteral feeding.",
+      "vivaTrap": "**Contraindicated** via nose in suspected **base-of-skull fracture** (cribriform plate breach → intracranial tube!). Place orogastric instead.",
+      "media": {
+        "src": "./images/inst_ng_tube.webp",
+        "alt": "Nasogastric (NG) tube placement diagram",
+        "sourceName": "Wikimedia Commons (BruceBlaus)",
+        "license": "CC BY-SA 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_Intubation.png",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-foley",
+      "name": "Foley Indwelling Urinary Catheter",
+      "aka": "2-Way / 3-Way Balloon Catheter",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Soft silicone/latex tube with a distal side-eyelet, inflatable retention balloon (5–10 mL sterile water), drainage port, and color-coded valve (3-way adds an irrigation port).",
+      "howToRemember": "'HUB FIRST, THEN BALLOON' — always advance to the Y-junction and see urine before inflating!",
+      "primaryUse": "Hourly UOP monitoring in shock/post-op, acute urinary retention, continuous bladder irrigation (3-way for clot retention/hematuria).",
+      "vivaTrap": "Never inflate balloon with normal saline (crystals can jam valve!) and **never insert blindly** with blood at urethral meatus!",
+      "media": {
+        "src": "./images/foley_catheter_diagram.webp",
+        "alt": "3-way Foley catheter diagram showing balloon inside bladder",
+        "sourceName": "Wikimedia Commons (NIDDK)",
+        "license": "Public domain",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_catheter_in_place.png",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-icd-uws",
+      "name": "Intercostal Drain (ICD) & Underwater Seal",
+      "aka": "Chest Tube (28–32 Fr trauma; 12–16 Fr simple PTX)",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Clear large-bore flexible tube with radiopaque sentinel line interrupting at the **last side hole**, connected below chest level to a water-seal bottle.",
+      "howToRemember": "'Sentinel line inside ribcage, bottle below chest, NEVER clamp a bubbling tube!'",
+      "primaryUse": "Evacuating pneumothorax, hemothorax, empyema, or malignant pleural effusion via the Triangle of Safety.",
+      "vivaTrap": "Hug the **SUPERIOR border of the lower rib** (avoids the subcostal VAN neurovascular bundle!).",
+      "media": {
+        "src": "./images/chest_tube_uws_diagram.webp",
+        "alt": "Labelled chest tube underwater seal drainage diagram",
+        "sourceName": "Wikimedia Commons (BCIT)",
+        "license": "CC BY-SA 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Labelled_chest_tube_drainage_system.png",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-iv-cannula",
+      "name": "Peripheral IV Cannula (ISO 10555-5)",
+      "aka": "Venflon / Jelco (14G–26G)",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Color-coded winged catheter over a steel introducer needle. Lower gauge number = wider bore & exponentially faster Poiseuille flow.",
+      "howToRemember": "'Oh Grey, Green Pink Blue Yellow' → **14G Orange, 16G Grey, 18G Green, 20G Pink, 22G Blue, 24G Yellow**.",
+      "primaryUse": "Resuscitation/trauma (2× 16G Grey or 18G Green), blood transfusion (18G Green preferred), routine fluids/IV meds (20G Pink).",
+      "vivaTrap": "Never insert on an arm with an **AV dialysis fistula**, ipsilateral **axillary lymph node dissection**, or severe lymphedema!",
+      "media": {
+        "src": "./images/iv_cannula_colors.webp",
+        "alt": "ISO color-coding chart for peripheral IV cannulas",
+        "sourceName": "Wikimedia Commons (Dr.Vijaya chandar)",
+        "license": "CC BY-SA 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Color-coding_of_IV_cannulas.jpg",
+        "preserveUncropped": true
+      }
+    }
+  ]
+}

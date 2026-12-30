@@ -255,8 +255,8 @@ export function Dashboard() {
             <div className="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center">
               <Crosshair className="w-5 h-5" />
             </div>
-            <div className="font-extrabold text-sm">Image Spotter Blitz</div>
-            <p className="text-xs text-[var(--text-muted)]">{spotterCount} real X-rays, CTs, USGs, ECGs, derm &amp; instruments.</p>
+            <div className="font-extrabold text-sm">Spotters &amp; Instruments</div>
+            <p className="text-xs text-[var(--text-muted)]">{spotterCount} real scans + 18-instrument Identify &amp; Remember Atlas.</p>
           </button>
 
           <button

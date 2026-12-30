@@ -1941,6 +1941,16 @@
               "badge": "Textbook",
               "verified": false
             }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_abscess_skin.webp",
+              "alt": "Cutaneous abscess cross-section diagram for I&D planning",
+              "sourceName": "Wikimedia Commons (BruceBlaus. When using this image in external sources it can be c)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0007_Abscess.png",
+              "preserveUncropped": true
+            }
           ]
         },
         {
@@ -2514,6 +2524,24 @@
               "citation": "StatPearls: Lidocaine (NBK539881, updated June 2026)",
               "badge": "Peer-Reviewed Study",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_surgical_knot.webp",
+              "alt": "Square (reef) knot tying diagram",
+              "sourceName": "Wikimedia Commons (Jim.belk)",
+              "license": "Public domain",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blue_Square_Knot.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/surgical_staples_elbow.webp",
+              "alt": "Surgical skin staples closure",
+              "sourceName": "Wikimedia Commons (Tim Sheerman-Chase)",
+              "license": "CC BY 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Surgical_staples_on_elbow_injury.jpg",
+              "preserveUncropped": true
             }
           ]
         },

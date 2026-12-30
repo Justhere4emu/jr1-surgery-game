@@ -730,6 +730,16 @@
               "badge": "Textbook",
               "verified": false
             }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_pleural_effusion_cxr.webp",
+              "alt": "Pleural effusion diagram (key respiratory differential in critically ill)",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0993_PleuralEffusion.png",
+              "preserveUncropped": true
+            }
           ]
         },
         {

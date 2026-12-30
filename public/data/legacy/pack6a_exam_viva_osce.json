@@ -54,6 +54,16 @@
               "badge": "Guideline / Law",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/mammogram_breast_cancer.webp",
+              "alt": "Diagnostic mammogram showing spiculated breast mass",
+              "sourceName": "Wikimedia Commons (libre)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
+              "preserveUncropped": true
+            }
           ]
         }
       ],
@@ -182,6 +192,16 @@
               "badge": "Guideline / Law",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/goiter_thyroid.webp",
+              "alt": "Clinical photo of thyroid enlargement (goiter)",
+              "sourceName": "Wikimedia Commons (Dr. J.S.Bhandari, India)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Goiter.JPG",
+              "preserveUncropped": true
+            }
           ]
         }
       ],
@@ -305,6 +325,16 @@
               "citation": "Standard Hepatobiliary Viva Teaching (Courvoisier / Charcot / Reynolds)",
               "badge": "Textbook",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/inguinal_hernia_diagram.webp",
+              "alt": "Inguinal hernia anatomical diagram",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0560_InguinalHernia.png",
+              "preserveUncropped": true
             }
           ]
         }

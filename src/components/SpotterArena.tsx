@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
-import { Crosshair, Shuffle } from 'lucide-react';
+import { Crosshair, Shuffle, Wrench } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import { DrillRenderer } from './DrillRenderer';
+import { InstrumentsAtlas } from './InstrumentsAtlas';
 import type { SpotterDrill } from '@/types/schema';
 
 export function SpotterArena() {
+  const [subTab, setSubTab] = useState<'quiz' | 'instruments'>('quiz');
   const allDrills = useGameStore((s) => s.allDrills);
   const recordDrillResult = useGameStore((s) => s.recordDrillResult);
   const progress = useGameStore((s) => s.state.progress);
@@ -47,54 +49,84 @@ export function SpotterArena() {
             Real uncropped X-rays, CTs, USGs, ECGs, clinical photos &amp; instruments · {masteredCount}/{spotters.length} mastered
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => {
-            setShuffleSeed((s) => s + 13);
-            setIdx(0);
-          }}
-          className="px-3 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-bold inline-flex items-center gap-1.5"
-        >
-          <Shuffle className="w-3.5 h-3.5" /> Shuffle
-        </button>
-      </div>
-
-      <div className="flex flex-wrap gap-1.5">
-        {categories.map((c) => (
-          <button
-            key={c}
-            type="button"
-            onClick={() => {
-              setCat(c);
-              setIdx(0);
-            }}
-            className={`px-3 py-1 rounded-full text-xs font-bold border ${
-              cat === c
-                ? 'bg-rose-500 text-white border-rose-500'
-                : 'bg-[var(--bg-elevated)] border-[var(--border)] text-[var(--text-muted)]'
-            }`}
-          >
-            {c}
-          </button>
-        ))}
-      </div>
-
-      {current ? (
-        <div className="space-y-2">
-          <div className="text-xs font-mono text-[var(--text-muted)] px-1">
-            Spotter {(idx % pool.length) + 1} of {pool.length}
+        <div className="flex items-center gap-2 flex-wrap">
+          <div className="flex rounded-xl p-0.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-bold">
+            <button
+              type="button"
+              onClick={() => setSubTab('quiz')}
+              className={`px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 ${
+                subTab === 'quiz' ? 'bg-rose-500 text-white' : 'text-[var(--text-muted)]'
+              }`}
+            >
+              <Crosshair className="w-3.5 h-3.5" /> Spotter Blitz ({spotters.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setSubTab('instruments')}
+              className={`px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 ${
+                subTab === 'instruments' ? 'bg-emerald-500 text-slate-950' : 'text-[var(--text-muted)]'
+              }`}
+            >
+              <Wrench className="w-3.5 h-3.5" /> Instruments Atlas
+            </button>
           </div>
-          <DrillRenderer
-            drill={current}
-            onAnswered={(ok) => recordDrillResult(current, ok, 20)}
-            onNext={() => setIdx((i) => (i + 1) % pool.length)}
-            nextLabel="Next Real Scan →"
-          />
+          {subTab === 'quiz' && (
+            <button
+              type="button"
+              onClick={() => {
+                setShuffleSeed((s) => s + 13);
+                setIdx(0);
+              }}
+              className="px-3 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-bold inline-flex items-center gap-1.5"
+            >
+              <Shuffle className="w-3.5 h-3.5" /> Shuffle
+            </button>
+          )}
         </div>
+      </div>
+
+      {subTab === 'instruments' ? (
+        <InstrumentsAtlas />
       ) : (
-        <div className="card-surface rounded-2xl p-6 text-center text-sm text-[var(--text-muted)]">
-          No spotters in this category yet.
-        </div>
+        <>
+          <div className="flex flex-wrap gap-1.5">
+            {categories.map((c) => (
+              <button
+                key={c}
+                type="button"
+                onClick={() => {
+                  setCat(c);
+                  setIdx(0);
+                }}
+                className={`px-3 py-1 rounded-full text-xs font-bold border ${
+                  cat === c
+                    ? 'bg-rose-500 text-white border-rose-500'
+                    : 'bg-[var(--bg-elevated)] border-[var(--border)] text-[var(--text-muted)]'
+                }`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+
+          {current ? (
+            <div className="space-y-2">
+              <div className="text-xs font-mono text-[var(--text-muted)] px-1">
+                Spotter {(idx % pool.length) + 1} of {pool.length}
+              </div>
+              <DrillRenderer
+                drill={current}
+                onAnswered={(ok) => recordDrillResult(current, ok, 20)}
+                onNext={() => setIdx((i) => (i + 1) % pool.length)}
+                nextLabel="Next Real Scan →"
+              />
+            </div>
+          ) : (
+            <div className="card-surface rounded-2xl p-6 text-center text-sm text-[var(--text-muted)]">
+              No spotters in this category yet.
+            </div>
+          )}
+        </>
       )}
     </div>
   );

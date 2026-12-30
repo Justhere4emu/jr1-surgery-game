@@ -256,6 +256,16 @@
               "badge": "Guideline / Law",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_dry_gangrene.webp",
+              "alt": "Severe ischemic/gas gangrene clinical presentation",
+              "sourceName": "Wikimedia Commons (Engelbert Schröpfer, Stephan Rauthe and Thomas Meyer.)",
+              "license": "CC BY 2.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Clostridium_perfringens_gas_gangrene.jpg",
+              "preserveUncropped": true
+            }
           ]
         }
       ],

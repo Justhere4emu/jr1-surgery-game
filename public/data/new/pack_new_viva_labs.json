@@ -19,7 +19,31 @@
           "id": "viva-labs-b01",
           "title": "Passing Any General Surgery Long/Short Case Viva",
           "body": "Lead with the **most likely diagnosis + 2 key differentials** before jumping to rare zebras. Never jump straight to surgery before stating **resuscitation, staging/imaging, consent, and optimization**.",
-          "sources": [{ "citation": "MS/DNB General Surgery OSCE Format", "badge": "Exam Rubric", "verified": false }]
+          "sources": [
+            {
+              "citation": "MS/DNB General Surgery OSCE Format",
+              "badge": "Exam Rubric",
+              "verified": false
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/hyperkalemia_ecg.webp",
+              "alt": "Hyperkalemia 12-lead ECG with peaked T waves",
+              "sourceName": "Wikimedia Commons",
+              "license": "CC BY 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hyperkalemia_ECG.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/pneumoperitoneum_cxr.webp",
+              "alt": "Upright CXR showing pneumoperitoneum (free air)",
+              "sourceName": "Wikimedia Commons (Clinical_Cases)",
+              "license": "CC BY-SA 2.5",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pneumoperitoneum_modification.jpg",
+              "preserveUncropped": true
+            }
+          ]
         }
       ],
       "cases": [],
@@ -216,17 +240,71 @@
           "title": "Long-Standing Gastric Outlet Obstruction (GOO)",
           "vignette": "52M with chronic duodenal ulcer history presents with 3 weeks of projectile non-bilious vomiting, succussion splash, and lethargy.",
           "values": [
-            { "label": "pH", "value": "7.54", "flag": "high" },
-            { "label": "PaCO2", "value": "49 mmHg", "flag": "high" },
-            { "label": "HCO3-", "value": "41 mEq/L", "flag": "critical" },
-            { "label": "K+", "value": "2.6 mEq/L", "flag": "critical" },
-            { "label": "Cl-", "value": "79 mEq/L", "flag": "low" },
-            { "label": "Urine pH", "value": "5.2", "flag": "low" }
+            {
+              "label": "pH",
+              "value": "7.54",
+              "flag": "high"
+            },
+            {
+              "label": "PaCO2",
+              "value": "49 mmHg",
+              "flag": "high"
+            },
+            {
+              "label": "HCO3-",
+              "value": "41 mEq/L",
+              "flag": "critical"
+            },
+            {
+              "label": "K+",
+              "value": "2.6 mEq/L",
+              "flag": "critical"
+            },
+            {
+              "label": "Cl-",
+              "value": "79 mEq/L",
+              "flag": "low"
+            },
+            {
+              "label": "Urine pH",
+              "value": "5.2",
+              "flag": "low"
+            }
           ],
           "fields": [
-            { "key": "primary", "label": "Primary Acid-Base Disorder", "options": ["Metabolic Alkalosis", "Metabolic Acidosis", "Respiratory Alkalosis", "Respiratory Acidosis"], "correct": "Metabolic Alkalosis" },
-            { "key": "urine", "label": "Why is Urine Acidic?", "options": ["Paradoxical aciduria (RAAS + K+ depletion)", "Renal tubular acidosis", "Diabetic ketoacidosis", "Normal finding"], "correct": "Paradoxical aciduria (RAAS + K+ depletion)" },
-            { "key": "tx", "label": "First Resuscitation Fluid", "options": ["0.9% Normal Saline + KCl replacement", "5% Dextrose alone", "IV Sodium bicarbonate", "Oral water only"], "correct": "0.9% Normal Saline + KCl replacement" }
+            {
+              "key": "primary",
+              "label": "Primary Acid-Base Disorder",
+              "options": [
+                "Metabolic Alkalosis",
+                "Metabolic Acidosis",
+                "Respiratory Alkalosis",
+                "Respiratory Acidosis"
+              ],
+              "correct": "Metabolic Alkalosis"
+            },
+            {
+              "key": "urine",
+              "label": "Why is Urine Acidic?",
+              "options": [
+                "Paradoxical aciduria (RAAS + K+ depletion)",
+                "Renal tubular acidosis",
+                "Diabetic ketoacidosis",
+                "Normal finding"
+              ],
+              "correct": "Paradoxical aciduria (RAAS + K+ depletion)"
+            },
+            {
+              "key": "tx",
+              "label": "First Resuscitation Fluid",
+              "options": [
+                "0.9% Normal Saline + KCl replacement",
+                "5% Dextrose alone",
+                "IV Sodium bicarbonate",
+                "Oral water only"
+              ],
+              "correct": "0.9% Normal Saline + KCl replacement"
+            }
           ],
           "rationale": "Classic GOO triad: **hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria**. Fix volume & chloride first with 0.9% NS + KCl (once urine output confirmed) BEFORE any surgery or endoscopy!"
         },
@@ -236,17 +314,71 @@
           "title": "Perforated Hollow Viscus — Septic Shock ABG",
           "vignette": "61F presents 36 hours after onset of severe abdominal pain. BP 78/46, HR 136, Temp 39.2°C, mottled extremities.",
           "values": [
-            { "label": "pH", "value": "7.22", "flag": "critical" },
-            { "label": "PaCO2", "value": "28 mmHg", "flag": "low" },
-            { "label": "HCO3-", "value": "11 mEq/L", "flag": "critical" },
-            { "label": "Na+", "value": "138 mEq/L", "flag": "normal" },
-            { "label": "Cl-", "value": "99 mEq/L", "flag": "normal" },
-            { "label": "Lactate", "value": "6.8 mmol/L", "flag": "critical" }
+            {
+              "label": "pH",
+              "value": "7.22",
+              "flag": "critical"
+            },
+            {
+              "label": "PaCO2",
+              "value": "28 mmHg",
+              "flag": "low"
+            },
+            {
+              "label": "HCO3-",
+              "value": "11 mEq/L",
+              "flag": "critical"
+            },
+            {
+              "label": "Na+",
+              "value": "138 mEq/L",
+              "flag": "normal"
+            },
+            {
+              "label": "Cl-",
+              "value": "99 mEq/L",
+              "flag": "normal"
+            },
+            {
+              "label": "Lactate",
+              "value": "6.8 mmol/L",
+              "flag": "critical"
+            }
           ],
           "fields": [
-            { "key": "primary", "label": "Primary Disorder", "options": ["High Anion Gap Metabolic Acidosis", "Normal Anion Gap Metabolic Acidosis", "Metabolic Alkalosis", "Primary Respiratory Acidosis"], "correct": "High Anion Gap Metabolic Acidosis" },
-            { "key": "ag", "label": "Calculated Anion Gap", "options": ["28 mEq/L (High)", "12 mEq/L (Normal)", "8 mEq/L (Low)", "4 mEq/L"], "correct": "28 mEq/L (High)" },
-            { "key": "action", "label": "Core Treatment", "options": ["Source control + balanced crystalloid + antibiotics + vasopressor", "Oral antacids", "High-dose bicarbonate alone", "Watch overnight"], "correct": "Source control + balanced crystalloid + antibiotics + vasopressor" }
+            {
+              "key": "primary",
+              "label": "Primary Disorder",
+              "options": [
+                "High Anion Gap Metabolic Acidosis",
+                "Normal Anion Gap Metabolic Acidosis",
+                "Metabolic Alkalosis",
+                "Primary Respiratory Acidosis"
+              ],
+              "correct": "High Anion Gap Metabolic Acidosis"
+            },
+            {
+              "key": "ag",
+              "label": "Calculated Anion Gap",
+              "options": [
+                "28 mEq/L (High)",
+                "12 mEq/L (Normal)",
+                "8 mEq/L (Low)",
+                "4 mEq/L"
+              ],
+              "correct": "28 mEq/L (High)"
+            },
+            {
+              "key": "action",
+              "label": "Core Treatment",
+              "options": [
+                "Source control + balanced crystalloid + antibiotics + vasopressor",
+                "Oral antacids",
+                "High-dose bicarbonate alone",
+                "Watch overnight"
+              ],
+              "correct": "Source control + balanced crystalloid + antibiotics + vasopressor"
+            }
           ],
           "rationale": "AG = 138 − (99 + 11) = **28 mEq/L**. Winter's formula expected PaCO2 = 1.5(11)+8 ±2 = **22.5–26.5** (actual 28 → slight early respiratory fatigue!). Lactic acidosis from septic shock demands immediate resuscitation + urgent source control!"
         },
@@ -256,17 +388,71 @@
           "title": "High-Output Enterocutaneous / Biliary Fistula",
           "vignette": "44M post-op day 9 has 1.4 L/day small-bowel fistula output.",
           "values": [
-            { "label": "pH", "value": "7.28", "flag": "low" },
-            { "label": "PaCO2", "value": "30 mmHg", "flag": "low" },
-            { "label": "HCO3-", "value": "14 mEq/L", "flag": "low" },
-            { "label": "Na+", "value": "136 mEq/L", "flag": "normal" },
-            { "label": "Cl-", "value": "112 mEq/L", "flag": "high" },
-            { "label": "Lactate", "value": "1.1 mmol/L", "flag": "normal" }
+            {
+              "label": "pH",
+              "value": "7.28",
+              "flag": "low"
+            },
+            {
+              "label": "PaCO2",
+              "value": "30 mmHg",
+              "flag": "low"
+            },
+            {
+              "label": "HCO3-",
+              "value": "14 mEq/L",
+              "flag": "low"
+            },
+            {
+              "label": "Na+",
+              "value": "136 mEq/L",
+              "flag": "normal"
+            },
+            {
+              "label": "Cl-",
+              "value": "112 mEq/L",
+              "flag": "high"
+            },
+            {
+              "label": "Lactate",
+              "value": "1.1 mmol/L",
+              "flag": "normal"
+            }
           ],
           "fields": [
-            { "key": "primary", "label": "Acid-Base Pattern", "options": ["Normal AG (Hyperchloremic) Metabolic Acidosis", "High AG Metabolic Acidosis", "Metabolic Alkalosis", "Respiratory Acidosis"], "correct": "Normal AG (Hyperchloremic) Metabolic Acidosis" },
-            { "key": "ag", "label": "Calculated Anion Gap", "options": ["10 mEq/L (Normal)", "24 mEq/L (High)", "30 mEq/L (High)", "2 mEq/L"], "correct": "10 mEq/L (Normal)" },
-            { "key": "cause", "label": "Most Likely Mechanism", "options": ["GI bicarbonate loss distal to pylorus", "Lactate surge", "Vomiting HCl", "Opioid hypoventilation"], "correct": "GI bicarbonate loss distal to pylorus" }
+            {
+              "key": "primary",
+              "label": "Acid-Base Pattern",
+              "options": [
+                "Normal AG (Hyperchloremic) Metabolic Acidosis",
+                "High AG Metabolic Acidosis",
+                "Metabolic Alkalosis",
+                "Respiratory Acidosis"
+              ],
+              "correct": "Normal AG (Hyperchloremic) Metabolic Acidosis"
+            },
+            {
+              "key": "ag",
+              "label": "Calculated Anion Gap",
+              "options": [
+                "10 mEq/L (Normal)",
+                "24 mEq/L (High)",
+                "30 mEq/L (High)",
+                "2 mEq/L"
+              ],
+              "correct": "10 mEq/L (Normal)"
+            },
+            {
+              "key": "cause",
+              "label": "Most Likely Mechanism",
+              "options": [
+                "GI bicarbonate loss distal to pylorus",
+                "Lactate surge",
+                "Vomiting HCl",
+                "Opioid hypoventilation"
+              ],
+              "correct": "GI bicarbonate loss distal to pylorus"
+            }
           ],
           "rationale": "AG = 136 − (112 + 14) = **10 mEq/L** → classic hyperchloremic NAGMA from pancreatic/small-bowel bicarbonate loss (remember **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea/Fistula, Ureterosigmoidostomy, Pancreatic fistula)."
         },
@@ -276,14 +462,50 @@
           "title": "Recurrent Renal Stones & Bone Pain",
           "vignette": "49F referred for recurrent bilateral nephrolithiasis and proximal muscle weakness.",
           "values": [
-            { "label": "Corrected Ca2+", "value": "11.9 mg/dL", "flag": "high" },
-            { "label": "Phosphate", "value": "2.1 mg/dL", "flag": "low" },
-            { "label": "Intact PTH", "value": "148 pg/mL", "flag": "high" },
-            { "label": "ALP", "value": "210 U/L", "flag": "high" }
+            {
+              "label": "Corrected Ca2+",
+              "value": "11.9 mg/dL",
+              "flag": "high"
+            },
+            {
+              "label": "Phosphate",
+              "value": "2.1 mg/dL",
+              "flag": "low"
+            },
+            {
+              "label": "Intact PTH",
+              "value": "148 pg/mL",
+              "flag": "high"
+            },
+            {
+              "label": "ALP",
+              "value": "210 U/L",
+              "flag": "high"
+            }
           ],
           "fields": [
-            { "key": "dx", "label": "Most Likely Diagnosis", "options": ["Primary Hyperparathyroidism", "Malignancy-associated hypercalcemia (PTHrP)", "Vitamin D intoxication", "Hypoparathyroidism"], "correct": "Primary Hyperparathyroidism" },
-            { "key": "loc", "label": "Best Pre-Op Localization Studies", "options": ["Neck USG + Tc-99m Sestamibi (or 4D-CT)", "ERCP", "Colonoscopy", "Lumbar X-ray"], "correct": "Neck USG + Tc-99m Sestamibi (or 4D-CT)" }
+            {
+              "key": "dx",
+              "label": "Most Likely Diagnosis",
+              "options": [
+                "Primary Hyperparathyroidism",
+                "Malignancy-associated hypercalcemia (PTHrP)",
+                "Vitamin D intoxication",
+                "Hypoparathyroidism"
+              ],
+              "correct": "Primary Hyperparathyroidism"
+            },
+            {
+              "key": "loc",
+              "label": "Best Pre-Op Localization Studies",
+              "options": [
+                "Neck USG + Tc-99m Sestamibi (or 4D-CT)",
+                "ERCP",
+                "Colonoscopy",
+                "Lumbar X-ray"
+              ],
+              "correct": "Neck USG + Tc-99m Sestamibi (or 4D-CT)"
+            }
           ],
           "rationale": "High Ca2+ + low PO4 + unsuppressed/elevated PTH = **Primary Hyperparathyroidism** (~85% single parathyroid adenoma). Remember: localization does NOT make the diagnosis — biochemistry does!"
         }
