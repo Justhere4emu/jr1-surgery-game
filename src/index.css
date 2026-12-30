@@ -3,6 +3,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  color-scheme: light;
   --bg: #f3f6fa;
   --bg-elevated: #ffffff;
   --bg-subtle: #e8eef5;
@@ -22,6 +23,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --bg: #070d14;
   --bg-elevated: #0e1722;
   --bg-subtle: #142030;

@@ -123,6 +123,7 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
     const newest = recTs > curTs ? rec : cur;
     const older = recTs > curTs ? cur : rec;
     const combinedMastered = Boolean(newest.mastered || (!newest.redTagged && older.mastered));
+    const newerReopenedRedTag = recTs !== curTs && Boolean(newest.redTagged && !newest.mastered);
     mergedProgress[id] = {
       ...older,
       ...newest,
@@ -132,7 +133,9 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
       mastered: combinedMastered,
       redTagged: newest.redTagged ? !combinedMastered : false,
       attempts: Math.max(cur.attempts || 0, rec.attempts || 0),
-      correctStreak: Math.max(cur.correctStreak || 0, rec.correctStreak || 0),
+      correctStreak: newerReopenedRedTag
+        ? newest.correctStreak || 0
+        : Math.max(cur.correctStreak || 0, rec.correctStreak || 0),
       bestStability: Math.max(cur.bestStability || 0, rec.bestStability || 0),
       bestTrust: Math.max(cur.bestTrust || 0, rec.bestTrust || 0),
     };

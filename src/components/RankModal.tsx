@@ -1,13 +1,28 @@
 import { useEffect } from 'react';
-import { CheckCircle2, Lock, Sparkles, Trophy, X, Zap } from 'lucide-react';
+import { Award, CheckCircle2, Lock, Sparkles, Trophy, X, Zap } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
-import { RANKS, XP_RULES, getRankInfo } from '@/lib/format';
+import { BADGES, RANKS, XP_RULES, getRankInfo } from '@/lib/format';
 
 export function RankModal() {
   const open = useGameStore((s) => s.rankModalOpen);
   const close = useGameStore((s) => s.closeRankModal);
-  const xp = useGameStore((s) => s.state.xp || 0);
+  const state = useGameStore((s) => s.state);
+  const modules = useGameStore((s) => s.modules);
+  const day1Skills = useGameStore((s) => s.day1Skills);
+  const xp = state.xp || 0;
   const rank = getRankInfo(xp);
+
+  const briefRead = Object.values(state.progress).filter((p) => p?.read).length;
+  const casesDone = Object.values(state.progress).filter((p) => p?.completed).length;
+  const mastered = Object.values(state.progress).filter((p) => p?.mastered).length;
+  const clearedSet = new Set<string>();
+  Object.values(state.dailyLog).forEach((d) => (d.modulesCleared || []).forEach((m) => clearedSet.add(m)));
+  Object.entries(state.progress).forEach(([k, v]) => { if (v?.cleared) clearedSet.add(k); });
+  const day1Started = day1Skills.filter((sk) => {
+    const l = state.day1Log?.[sk.id];
+    return l && l.observed + l.supervised + l.independent > 0;
+  }).length;
+  const earnedSet = new Set(state.badges || []);
 
   useEffect(() => {
     if (!open) return;
@@ -96,6 +111,26 @@ export function RankModal() {
 
         {/* Scrollable Body */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-5">
+          {/* Live Progress Snapshot (learned from Classic Rank Ladder) */}
+          <section className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-center">
+              <div className="text-base font-black font-mono text-emerald-400">{clearedSet.size}/{modules.length}</div>
+              <div className="text-[10px] font-bold text-[var(--text-muted)]">Modules Cleared</div>
+            </div>
+            <div className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-center">
+              <div className="text-base font-black font-mono text-sky-400">{mastered}</div>
+              <div className="text-[10px] font-bold text-[var(--text-muted)]">Drills Mastered</div>
+            </div>
+            <div className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-center">
+              <div className="text-base font-black font-mono text-amber-400">{casesDone} · {briefRead}</div>
+              <div className="text-[10px] font-bold text-[var(--text-muted)]">Cases · Briefings</div>
+            </div>
+            <div className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-center">
+              <div className="text-base font-black font-mono text-teal-400">{day1Started}/{day1Skills.length}</div>
+              <div className="text-[10px] font-bold text-[var(--text-muted)]">Day-1 Skills</div>
+            </div>
+          </section>
+
           {/* PUBG-style Tier Ladder */}
           <section className="space-y-2">
             <div className="text-xs font-extrabold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5 px-1">
@@ -168,6 +203,36 @@ export function RankModal() {
                           <Lock className="w-3 h-3" /> +{needXp.toLocaleString()} XP
                         </div>
                       )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Badges Showcase */}
+          <section className="space-y-2">
+            <div className="text-xs font-extrabold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5 px-1">
+              <Award className="w-4 h-4 text-amber-400" /> Badges ({earnedSet.size} / {BADGES.length} Earned)
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              {BADGES.map((b) => {
+                const earned = earnedSet.has(b.id);
+                return (
+                  <div
+                    key={b.id}
+                    className={`rounded-xl px-3 py-2 border flex items-center gap-2.5 text-xs ${
+                      earned
+                        ? 'bg-amber-500/10 border-amber-500/40'
+                        : 'bg-[var(--bg-subtle)] border-[var(--border)] opacity-60'
+                    }`}
+                  >
+                    <span className="text-lg shrink-0">{b.icon}</span>
+                    <div className="min-w-0">
+                      <div className={`font-extrabold leading-tight ${earned ? 'text-amber-500 dark:text-amber-300' : ''}`}>
+                        {b.title}
+                      </div>
+                      <div className="text-[10.5px] text-[var(--text-muted)] leading-snug">{b.desc}</div>
                     </div>
                   </div>
                 );
