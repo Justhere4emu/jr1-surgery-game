@@ -6,9 +6,9 @@
       "title": "Intercostal Chest Tube (ICD) Insertion & UWS Setup",
       "category": "Bedside Skills",
       "wing": "Night Duty Skills",
-      "sourceName": "NEJM Videos in Clinical Medicine / YouTube Hub",
-      "licenseNote": "Opens verified educational source page or YouTube search. Includes complete offline storyboard below!",
-      "accessType": "external-hub",
+      "sourceName": "DrFRADZI (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
       "url": "https://www.nejm.org/browse/nejm-article-category/videos-in-clinical-medicine",
       "searchQuery": "NEJM chest tube insertion tube thoracostomy",
       "durationLabel": "10–14 min",
@@ -65,16 +65,17 @@
         ],
         "answerIndex": 1,
         "rationale": "Clamping a bubbling chest tube traps escaping air inside the pleural space and rapidly converts a simple air leak into a fatal tension pneumothorax."
-      }
+      },
+      "youtubeId": "cDGmYXsY95s"
     },
     {
       "id": "vid-efast-trauma",
       "title": "eFAST Trauma Ultrasound — 4 Abdominal + Thoracic Views",
       "category": "Ultrasound",
       "wing": "Trauma & Emergency",
-      "sourceName": "Open Trauma Sono / YouTube Search",
-      "licenseNote": "Online demo link + full offline ultrasound storyboard using real Morison's pouch scan.",
-      "accessType": "external-hub",
+      "sourceName": "POCUS 101 (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + full offline storyboard below.",
+      "accessType": "youtube",
       "searchQuery": "eFAST trauma ultrasound exam Morison pouch 5 Minute Sono",
       "durationLabel": "6–10 min",
       "moduleIds": [
@@ -123,16 +124,17 @@
         ],
         "answerIndex": 2,
         "rationale": "Hemodynamically unstable + positive FAST = immediate operative control ('Don't die in the CT scanner')."
-      }
+      },
+      "youtubeId": "F88B5-w0qAY"
     },
     {
       "id": "vid-lap-chole-cvs",
       "title": "Safe Laparoscopic Cholecystectomy — Critical View of Safety (CVS)",
       "category": "Laparoscopic & OT",
       "wing": "HPB & OT",
-      "sourceName": "SAGES Safe Cholecystectomy Program",
-      "licenseNote": "Official SAGES educational program hub (free registration/open videos).",
-      "accessType": "external-hub",
+      "sourceName": "SAGES — Minimally Invasive Surgery Videos",
+      "licenseNote": "Official SAGES lecture embedded directly + CVS checkpoint quiz.",
+      "accessType": "youtube",
       "url": "https://www.sages.org/safe-cholecystectomy-program/",
       "searchQuery": "SAGES critical view of safety laparoscopic cholecystectomy Strasberg",
       "durationLabel": "8–15 min",
@@ -176,16 +178,17 @@
         ],
         "answerIndex": 3,
         "rationale": "You do NOT need to dissect out the CBD itself — over-dissecting toward the CBD increases injury risk. Only the hepatocystic triangle + lower 1/3 cystic plate + 2 structures entering GB."
-      }
+      },
+      "youtubeId": "wd8NnqnMS68"
     },
     {
       "id": "vid-suturing-osce",
       "title": "Simple Interrupted, Mattress Suturing & Instrument Handling",
       "category": "Bedside Skills",
       "wing": "Night Duty Skills",
-      "sourceName": "Geeky Medics OSCE Guides",
-      "licenseNote": "Free written + linked OSCE video skill library on Geeky Medics.",
-      "accessType": "external-hub",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — Simple interrupted suture OSCE guide.",
+      "accessType": "youtube",
       "url": "https://geekymedics.com/category/osce/clinical-procedures/",
       "searchQuery": "Geeky Medics simple interrupted suture OSCE guide",
       "durationLabel": "7–12 min",
@@ -218,16 +221,17 @@
           "caption": "Check material (absorbable vs non-absorbable), USP gauge, needle curvature (3/8 circle for skin, 1/2 circle for deep cavities), and tip (cutting vs round-body).",
           "image": "./images/suture_packet.webp"
         }
-      ]
+      ],
+      "youtubeId": "z8oWv-nVO6g"
     },
     {
       "id": "vid-piv-abg-foley",
       "title": "Peripheral IV Cannulation, ABG Sampling & Male/Female Foley",
       "category": "Bedside Skills",
       "wing": "Night Duty Skills",
-      "sourceName": "Geeky Medics OSCE Guides",
-      "licenseNote": "Verified official clinical procedures hub.",
-      "accessType": "external-hub",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — How to take an ABG OSCE guide.",
+      "accessType": "youtube",
       "url": "https://geekymedics.com/",
       "searchQuery": "Geeky Medics arterial blood gas ABG cannulation catheterisation",
       "durationLabel": "8–12 min",
@@ -260,16 +264,17 @@
           "caption": "Always insert up to the Y-junction/bifurcation and confirm free urine return before slowly inflating the balloon with sterile water.",
           "image": "./images/foley_catheter_diagram.webp"
         }
-      ]
+      ],
+      "youtubeId": "0BSv4iN8T2E"
     },
     {
       "id": "vid-airway-mallampati",
       "title": "Pre-Op Airway Assessment (Mallampati) & Rapid Sequence Intubation",
       "category": "Exam & OSCE",
       "wing": "Peri-Op & OT",
-      "sourceName": "YouTube Medical Education Search",
-      "licenseNote": "Online video search + offline Mallampati visual diagram.",
-      "accessType": "external-hub",
+      "sourceName": "YouTube Embedded (Airway Assessment)",
+      "licenseNote": "Verified oEmbed — Mallampati classification guide.",
+      "accessType": "youtube",
       "searchQuery": "modified Mallampati classification rapid sequence intubation",
       "durationLabel": "5–9 min",
       "moduleIds": [
@@ -288,6 +293,80 @@
           "title": "Modified Mallampati Classes I–IV",
           "caption": "Assess seated, neutral head, mouth wide open, tongue protruded, NO phonation. Class I: soft palate, fauces, uvula, pillars visible. Class IV: only hard palate.",
           "image": "./images/mallampati_classes.webp"
+        }
+      ],
+      "youtubeId": "0e8etMhOLOY"
+    },
+    {
+      "id": "vid-central-line-btk",
+      "title": "Central Venous Catheter (CVC) Placement — Bedside Procedure",
+      "category": "Trauma & ER",
+      "wing": "Critical Care & Resus",
+      "sourceName": "Behind The Knife: The Surgery Podcast",
+      "licenseNote": "Verified oEmbed — Surgeon-led bedside procedure walkthrough.",
+      "accessType": "youtube",
+      "youtubeId": "DgQbQSBYeQU",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "gs-shock-resus",
+        "skill-piv-abg"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Positioning & Ultrasound Setup",
+          "note": "Trendelenburg + sterile full-barrier drape."
+        },
+        {
+          "time": "05:00",
+          "title": "Seldinger Technique",
+          "note": "Never let go of the guidewire!"
+        }
+      ],
+      "storyboard": [],
+      "checkpoint": {
+        "prompt": "What is the single most critical manual safety rule while inserting a central line via the Seldinger technique?",
+        "options": [
+          "Always keep one hand on the guidewire at all times",
+          "Push the dilator as far as possible past the guidewire",
+          "Skip ultrasound to save 2 minutes",
+          "Advance without checking venous return"
+        ],
+        "answerIndex": 0,
+        "rationale": "Losing grip of the guidewire causes intravascular guidewire embolization — keep constant visual & physical control of the wire until removed!"
+      }
+    },
+    {
+      "id": "vid-male-foley-osce",
+      "title": "Male Urethral Catheterisation (Foley) — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — Step-by-step sterile technique.",
+      "accessType": "youtube",
+      "youtubeId": "hKiakPX6AdQ",
+      "durationLabel": "Embedded",
+      "moduleIds": [
+        "skill-ryles-foley"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Aseptic Prep & Lignocaine Gel",
+          "note": "Wait 3–5 min for lubrication/analgesia."
+        },
+        {
+          "time": "04:00",
+          "title": "Advance to Y-Junction",
+          "note": "Confirm urine flow BEFORE inflating balloon."
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Confirm Foley Balloon Inside Bladder",
+          "caption": "Advance to the hub/bifurcation and see urine return BEFORE inflating with sterile water.",
+          "image": "./images/foley_catheter_diagram.webp"
         }
       ]
     }

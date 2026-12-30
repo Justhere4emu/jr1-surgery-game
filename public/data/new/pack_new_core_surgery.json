@@ -322,6 +322,14 @@
               "license": "CC BY-SA 2.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Children_with_umbilical_hernias,_Sierra_Leone_(West_Africa),_1967.jpg",
               "preserveUncropped": true
+            },
+            {
+              "src": "./images/inst_hernia_mesh.webp",
+              "alt": "Polypropylene surgical groin hernia mesh (15 cm) shaped for Lichtenstein tension-free repair",
+              "sourceName": "Wikimedia Commons (Anpol42)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Heavy_Mesh_for_Groin_hernia_repair.jpg",
+              "preserveUncropped": true
             }
           ],
           "sources": [

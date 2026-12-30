@@ -17,12 +17,15 @@ import {
   Stethoscope,
   PlayCircle,
   HelpCircle,
+  Sparkles,
 } from 'lucide-react';
 import type { DrillItem, SourceRef } from '@/types/schema';
 import { formatInlineMarkdown, findMatchingAbbreviations } from '@/lib/format';
 import { useGameStore } from '@/store/useGameStore';
 import { MediaViewer } from './MediaViewer';
 import { playSfx } from '@/lib/audio';
+import { gradeVivaWithGemini, type VivaGradeResult } from '@/lib/gemini';
+import { getApiKey } from '@/lib/storage';
 
 interface DrillRendererProps {
   drill: DrillItem;
@@ -125,6 +128,12 @@ export function DrillRenderer({
   const [vivaStageIdx, setVivaStageIdx] = useState(0);
   const [vivaRevealed, setVivaRevealed] = useState<Record<number, boolean>>({});
   const [vivaChecks, setVivaChecks] = useState<Record<string, boolean>>({});
+  const [vivaDraft, setVivaDraft] = useState('');
+  const [vivaAiBusy, setVivaAiBusy] = useState(false);
+  const [vivaAiErr, setVivaAiErr] = useState<string | null>(null);
+  const [vivaAiRes, setVivaAiRes] = useState<VivaGradeResult | null>(null);
+  const setTab = useGameStore((s) => s.setTab);
+  const geminiModel = useGameStore((s) => s.state.settings.geminiModel);
 
   useEffect(() => {
     setAnswered(false);
@@ -137,6 +146,10 @@ export function DrillRenderer({
     setVivaStageIdx(0);
     setVivaRevealed({});
     setVivaChecks({});
+    setVivaDraft('');
+    setVivaAiBusy(false);
+    setVivaAiErr(null);
+    setVivaAiRes(null);
   }, [drill.id, drill.type, keyPrefix]);
 
   // Extract abbreviations present in this drill for one-tap Legend
@@ -665,6 +678,75 @@ export function DrillRenderer({
               {drill.examinerTrap}
             </div>
           )}
+
+          {/* Optional Local-Key Gemini AI Viva Examiner */}
+          <div className="rounded-xl p-3.5 bg-gradient-to-br from-sky-500/10 to-cyan-500/5 border border-cyan-500/30 space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-cyan-400 inline-flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5" /> AI Viva Examiner (Optional · Local Key)
+              </span>
+              {!getApiKey() && (
+                <button
+                  type="button"
+                  onClick={() => setTab('settings')}
+                  className="text-[10px] font-bold text-sky-400 hover:underline"
+                >
+                  Add Gemini Key in Settings →
+                </button>
+              )}
+            </div>
+            <textarea
+              value={vivaDraft}
+              onChange={(e) => setVivaDraft(e.target.value)}
+              rows={2}
+              placeholder="Type your spoken viva answer here (or use phone keyboard mic) to get graded 0–10 against the rubric..."
+              className="w-full px-3 py-2 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-cyan-400"
+            />
+            <button
+              type="button"
+              disabled={vivaAiBusy || !vivaDraft.trim()}
+              onClick={async () => {
+                setVivaAiBusy(true);
+                setVivaAiErr(null);
+                try {
+                  const res = await gradeVivaWithGemini({
+                    stationTitle: drill.title,
+                    stem: drill.openingStem,
+                    rubricPoints: drill.stages.flatMap((s) => s.keyPoints),
+                    userAnswer: vivaDraft.trim(),
+                    model: geminiModel || 'gemini-2.0-flash',
+                  });
+                  setVivaAiRes(res);
+                } catch (err) {
+                  setVivaAiErr(err instanceof Error ? err.message : 'AI grading failed');
+                }
+                setVivaAiBusy(false);
+              }}
+              className="px-3.5 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 font-bold text-xs disabled:opacity-40 inline-flex items-center gap-1.5"
+            >
+              <Sparkles className="w-3.5 h-3.5" /> {vivaAiBusy ? 'Grading your viva...' : 'Grade My Answer (AI)'}
+            </button>
+            {vivaAiErr && <div className="text-xs text-rose-400">{vivaAiErr}</div>}
+            {vivaAiRes && (
+              <div className="rounded-xl p-3 bg-black/25 border border-cyan-500/30 space-y-1.5 text-xs">
+                <div className="flex items-center justify-between font-black text-sm">
+                  <span className="text-cyan-300">{vivaAiRes.verdict}</span>
+                  <span className={`font-mono px-2 py-0.5 rounded-full ${vivaAiRes.score >= 7 ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}`}>
+                    {vivaAiRes.score}/{vivaAiRes.maxScore}
+                  </span>
+                </div>
+                {vivaAiRes.hitPoints.length > 0 && (
+                  <div className="text-emerald-300"><strong>Hit:</strong> {vivaAiRes.hitPoints.join(' · ')}</div>
+                )}
+                {vivaAiRes.missedPoints.length > 0 && (
+                  <div className="text-rose-300"><strong>Missed:</strong> {vivaAiRes.missedPoints.join(' · ')}</div>
+                )}
+                {vivaAiRes.followUpTrap && (
+                  <div className="text-amber-300"><strong>Follow-Up Question:</strong> {vivaAiRes.followUpTrap}</div>
+                )}
+              </div>
+            )}
+          </div>
 
           {!answered && (
             <button

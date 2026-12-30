@@ -30,6 +30,15 @@
       "summary": "3 AM ward calls (oliguria, fever, desat, dehiscence) + Surgical Oncology, Plastics/Flaps & Urology core."
     },
     {
+      "packId": "pack_new_p4_p6_deep",
+      "title": "Deep P4–P6 Clinical Mastery",
+      "priority": "P5",
+      "path": "./data/new/pack_new_p4_p6_deep.json",
+      "origin": "new",
+      "expectedModules": 3,
+      "summary": "Deep Burns (2/3/4 mL/kg/%TBSA), Rutherford ALI + Torsion + BTF TBI, and Samira Kohli / MCCD / Blood Checks / ISBAR."
+    },
+    {
       "packId": "pack_new_viva_labs",
       "title": "Viva/OSCE & Interactive Lab Booth",
       "priority": "P6",

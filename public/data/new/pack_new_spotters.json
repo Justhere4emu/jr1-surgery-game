@@ -8,7 +8,7 @@
   "modules": [
     {
       "id": "spotter-atlas-core",
-      "title": "Real Medical Image Spotter Atlas (31 Classics)",
+      "title": "Real Medical Image Spotter Atlas (36 Classics)",
       "subject": "Radiology, ECG, USG, Derm, Eye & Instruments",
       "wing": "Spotters & OT",
       "priority": "P6",
@@ -761,6 +761,121 @@
           "answerIndex": 1,
           "findingTitle": "Video / Curved Laryngoscope",
           "rationale": "Improves first-pass intubation success in trauma/difficult airways. Always confirm tube placement with continuous waveform capnography (EtCO2)!"
+        },
+        {
+          "id": "spot-33-babcock",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this classic atraumatic hollow-organ clamp with triangular fenestrated loop jaws and NO teeth:",
+          "media": {
+            "src": "./images/inst_babcock.webp",
+            "alt": "Babcock atraumatic tissue forceps with fenestrated triangular loop jaws",
+            "sourceName": "Wikimedia Commons (آرمین)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Babcock.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Kocher's forceps",
+            "Babcock tissue forceps",
+            "Allis forceps",
+            "Backhaus towel clip"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Babcock Tissue Forceps ('Bowel & Baby-Gentle')",
+          "rationale": "Zero sharp teeth! Ideal for gently holding viable bowel, appendix, ureter, and fallopian tube without crushing blood supply."
+        },
+        {
+          "id": "spot-34-hemostat",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Close-up shows **parallel transverse serrations ONLY** (no cross-hatch, no tip teeth). Identify:",
+          "media": {
+            "src": "./images/inst_hemostat.webp",
+            "alt": "Straight and curved hemostatic artery forceps showing transverse blade serrations",
+            "sourceName": "Wikimedia Commons (SnowBink)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hemostat.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Needle holder",
+            "Hemostatic / Artery forceps (Kelly / Mosquito family)",
+            "Kocher's forceps",
+            "Metzenbaum scissors"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Hemostatic / Artery Forceps",
+          "rationale": "Transverse serrations distinguish artery forceps from the cross-hatched jaws of a needle holder and the interlocking tip tooth of a Kocher!"
+        },
+        {
+          "id": "spot-35-ett",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "What does the **blue pilot balloon** on this cuffed endotracheal tube (ETT) let you monitor?",
+          "media": {
+            "src": "./images/inst_ett.webp",
+            "alt": "Cuffed 7.5 mm endotracheal tube (ETT) showing Murphy eye, pilot balloon, and cm depth markings",
+            "sourceName": "Wikimedia Commons (ICUnurses)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Endotracheal_Tube.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Blood pressure",
+            "Rough inflation state/pressure of the distal tracheal cuff",
+            "End-tidal CO2 level",
+            "Core temperature"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Endotracheal Tube (ETT) — Pilot Balloon & Murphy Eye",
+          "rationale": "Always check the pilot balloon & cuff integrity before intubation. The side hole at the tip (Murphy eye) prevents complete occlusion if the bevel abuts the tracheal wall."
+        },
+        {
+          "id": "spot-36-tracheostomy",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "A patient with this metallic double-lumen **Jackson tracheostomy tube** suddenly develops loud noisy breathing from a thick mucus plug. Immediate first move?",
+          "media": {
+            "src": "./images/inst_tracheostomy.webp",
+            "alt": "Metallic double-lumen Jackson tracheostomy tube showing outer cannula, inner cannula, and neck flange",
+            "sourceName": "Wikimedia Commons (A7N8X)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cannula_tracheostomica.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Push the tube deeper blindly",
+            "Remove & clean the **inner cannula** while delivering O2",
+            "Cut the neck ties",
+            "Order abdominal CT"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Metallic Double-Lumen Tracheostomy Tube",
+          "rationale": "The inner cannula can be unlocked and removed rapidly at bedside to clear obstructing mucus crusts immediately without losing the airway!"
+        },
+        {
+          "id": "spot-37-hernia-mesh",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "In open Lichtenstein groin hernia repair using this polypropylene mesh, covering which landmark by **1.5–2 cm** prevents the #1 cause of recurrence?",
+          "media": {
+            "src": "./images/inst_hernia_mesh.webp",
+            "alt": "Polypropylene surgical groin hernia mesh (15 cm) shaped for Lichtenstein tension-free repair",
+            "sourceName": "Wikimedia Commons (Anpol42)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Heavy_Mesh_for_Groin_hernia_repair.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Umbilicus",
+            "Pubic tubercle (medially)",
+            "Xiphoid process",
+            "Costal margin"
+          ],
+          "answerIndex": 1,
+          "findingTitle": "Lichtenstein Polypropylene Hernia Mesh",
+          "rationale": "Insufficient medial overlap over the **pubic tubercle** is the classic technical cause of direct medial recurrence after Lichtenstein repair!"
         }
       ],
       "phrases": [],

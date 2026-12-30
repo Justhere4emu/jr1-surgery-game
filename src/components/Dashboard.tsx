@@ -256,7 +256,7 @@ export function Dashboard() {
               <Crosshair className="w-5 h-5" />
             </div>
             <div className="font-extrabold text-sm">Spotters &amp; Instruments</div>
-            <p className="text-xs text-[var(--text-muted)]">{spotterCount} real scans + 18-instrument Identify &amp; Remember Atlas.</p>
+            <p className="text-xs text-[var(--text-muted)]">{spotterCount} real scans + 23-instrument Identify &amp; Remember Atlas.</p>
           </button>
 
           <button
