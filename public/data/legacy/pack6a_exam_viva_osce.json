@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "packId": "pack6a_exam_viva_osce",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "title": "P6a · Viva & OSCE Prep — Breast, Thyroid, Hernia & Jaundice",
   "priority": "P6",
   "modules": [
@@ -54,8 +54,7 @@
               "badge": "Guideline / Law",
               "verified": true
             }
-          ],
-          "media": []
+          ]
         }
       ],
       "drills": [
@@ -82,7 +81,7 @@
         {
           "id": "prep-breast-triple-q02",
           "type": "mcq",
-          "prompt": "A 52-year-old woman has a hard, tethered breast mass (**P5**), spiculated mammogram (**R5**), and a core biopsy showing benign fibroglandular tissue (**B1**). Best next step?",
+          "prompt": "A 52-year-old woman has a hard, tethered breast mass (**P5**), spiculated mammogram (**R5**), and a core biopsy showing normal fibroglandular tissue only (**B1 — normal/unsatisfactory**). Best next step?",
           "options": [
             "Reassure and discharge — pathology always overrides clinical exam",
             "Treat as discordant: MDT review and repeat core/excision biopsy",
@@ -109,8 +108,7 @@
           "Triple Assessment: Clinical (P1–P5) + Imaging (US <35 / Mammo ≥35–40, R1–R5) + CNB Pathology (B1–B5).",
           "Any discordance -> MDT review & repeat/surgical biopsy."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-thyroid-bethesda",
@@ -246,8 +244,7 @@
         "quickRefs": [
           "TBSRTC 2023 mean ROM: I 13% | II 4% | III (AUS) 22% | IV (FN) 30% | V 74% | VI 97%."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-hernia-jaundice-viva",
@@ -283,7 +280,7 @@
               ],
               [
                 "**1 / 2 / 3**",
-                "Small ≤1 finger (≤1.5–2 cm) / Medium 1–2 / Large ≥3",
+                "Small ≤1 finger (≤1.5 cm) / Medium 1–2 fingers (1.5–3 cm) / Large >2 fingers (>3 cm)",
                 "e.g. **P-L2** = primary medium indirect inguinal hernia"
               ],
               [
@@ -342,7 +339,7 @@
             "Recurrent medium lateral inguinal hernia"
           ],
           "answerIndex": 1,
-          "rationale": "R = Recurrent, M = Medial (direct, medial to inferior epigastric vessels), 3 = Large (≥3 finger breadths / >3 cm).",
+          "rationale": "R = Recurrent, M = Medial (direct, medial to inferior epigastric vessels), 3 = Large (>2 finger breadths / >3 cm).",
           "sources": [
             {
               "citation": "European Hernia Society (EHS) Groin Hernia Classification (HerniaSurge)",
@@ -381,9 +378,7 @@
           "EHS: P/R (primary/recurrent) + L/M/F (indirect/direct/femoral) + 1/2/3 (size).",
           "Reynolds' pentad = Charcot's triad + hypotension + altered mental status."
         ]
-      },
-      "origin": "legacy"
+      }
     }
-  ],
-  "origin": "legacy"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "packId": "pack1c_safety_mlc_regional",
-  "packVersion": "1.0.3",
+  "packVersion": "1.0.5",
   "title": "P1c · Safety, MLC & Regional Red Flags",
   "priority": "P1",
   "svgLibrary": {
@@ -41,7 +41,7 @@
               ],
               [
                 "Red",
-                "Contaminated recyclable plastics: tubing, IV sets/bottles, catheters, urine bags, **syringes WITHOUT needles** (and fixed-needle syringes after hub/needle separation where rules specify), vacutainers, gloves",
+                "Contaminated recyclable plastics: tubing, IV sets/bottles, catheters, urine bags, **syringes WITHOUT needles** (fixed-needle syringes go intact into White unless cut via approved needle-tip cutter/burner — never manually detach), vacutainers, gloves",
                 "Autoclave/microwave/hydroclave -> shred/mutilate -> recycle"
               ],
               [
@@ -581,8 +581,7 @@
           "Yellow: soiled/anat/drugs/cytotox | Red: plastics | White: metal sharps | Blue: non-cytotox glass/implants",
           "NSI: soap+water -> PEP <=2 hr (max 72 hr) x 28 d | Anti-HBs >=10 = safe | HCV = no PEP"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "fmt-mlc-bns-2023",
@@ -1089,7 +1088,8 @@
             {
               "citation": "FMT Evidence Handling Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1156,8 +1156,7 @@
           "106(1)<-304A (RMP 2yr+fine) | 30<-92 | 114/116<-319/320 | 200<-166B",
           "397 BNSS<-357C (+POCSO 4/6/8/10) | 184<-164A | 194<-174 | 26(a) BSA<-32(1) | 63 BSA<-65B"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "reg-up-br-wb-acute",
@@ -1225,7 +1224,8 @@
             {
               "citation": "Bailey & Love's Enteric Fever Perforation",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1253,7 +1253,8 @@
             {
               "citation": "NCVBDC Kala-azar / JE Supportive Care Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -1261,7 +1262,7 @@
       "cases": [
         {
           "id": "reg-up-br-wb-acute-c01",
-          "title": "Late-Night Casualty — Three Gangetic Belt Calls",
+          "title": "Late-Night Casualty — Two Gangetic Belt Calls",
           "startNode": "n1",
           "nodes": {
             "n1": {
@@ -1592,7 +1593,8 @@
             {
               "citation": "Bailey & Love's Enteric Perforation",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1676,7 +1678,8 @@
             {
               "citation": "Tropical Surgery / NCVBDC Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1720,8 +1723,8 @@
         {
           "intent": "Ask about yellow eyes / jaundice (WB)",
           "lang": "Bengali",
-          "native": "চোখ হলুদ হয়েছে বা প্রস্রাব লালচে হচ্ছে?",
-          "romanized": "Chokh holud hoyechhe ba prosrab lalche hochchhe?",
+          "native": "চোখ হলুদ হয়েছে বা প্রস্রাব গাঢ় হলুদ / চা-পাতার মতো হচ্ছে?",
+          "romanized": "Chokh holud hoyechhe ba prosrab garho holud / cha-patar moto hochchhe?",
           "en": "Have your eyes turned yellow or your urine dark?",
           "region": "WB"
         },
@@ -1748,8 +1751,7 @@
           "GBC belt (UP/BR/WB): ~70% F, >80% St 3-4 -> USG first for persistent RUQ/jaundice",
           "WB arsenicosis: raindrop (~71%), keratosis (~49%), Bowen's (~21%) | Bihar Chamki -> BG FIRST"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "reg-as-pitviper-je",
@@ -1860,7 +1862,7 @@
               },
               "choices": [
                 {
-                  "label": "Check pulses/coag first, loosen tight tourniquet safely, immobilize, run serial 20WBCT + INR/platelets & supportive care (call 15400 guidance)",
+                  "label": "Check pulses/coag first, secure IV access & resuscitation readiness before releasing tight tourniquet safely, immobilize, run serial 20WBCT + INR/platelets & supportive care (call 15400 guidance)",
                   "nextNode": "n2",
                   "delta": {
                     "stability": 20,
@@ -2177,7 +2179,8 @@
             {
               "citation": "Snakebite Clinical Care Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2332,8 +2335,7 @@
           "NE Pit vipers (T. popeiorum / T. erythrurus): Big Four ASV limited | IASST Bi-AV PRECLINICAL (Nov 2026)",
           "NAP-SE Helpline: 15400 | ASV stat: 10 vials IV | Anaphylaxis: Adrenaline 0.5 mg IM"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "reg-jh-cg-malaria-scd",
@@ -2737,7 +2739,8 @@
             {
               "citation": "SCD Surgical Complications",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2821,7 +2824,8 @@
             {
               "citation": "PMC5937979 / Surgical Hematology",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2842,7 +2846,8 @@
             {
               "citation": "Tropical Surgery / Malaria Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2908,9 +2913,7 @@
           "Peri-op SCD: Hydrate • O2 • Warm • Avoid acidosis • Incentive spirometry",
           "JH West Singhbhum: fever + LUQ shock -> malarial splenic rupture + platelets"
         ]
-      },
-      "origin": "legacy"
+      }
     }
-  ],
-  "origin": "legacy"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "packId": "pack4a_ward_orders_notes",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "title": "P4a · Ward Orders, Handover, Consent, MCCD & Blood Checks",
   "priority": "P4",
   "modules": [
@@ -122,12 +122,12 @@
                     "clockMin": 8
                   },
                   "hint": "Missing Situation, Background, Assessment, and vitals delays help.",
-                  "nextNode": "n2"
+                  "nextNode": "end_fail"
                 }
               ]
             },
             "n2": {
-              "prompt": "Senior Reg orders high-flow O2 to target SpO2 per COPD status and requests an ABG and portable CXR while walking down.",
+              "prompt": "Senior Reg orders high-flow O2 (target SpO2 94–98%, or 88–92% if known COPD) and requests an ABG and portable CXR while walking down.",
               "vitals": "SpO2 94% on O2 | HR 112 | BP 98/64",
               "choices": [
                 {
@@ -148,7 +148,7 @@
                     "clockMin": 12
                   },
                   "hint": "Skipping read-back risks errors and delays urgent blood gas assessment.",
-                  "nextNode": "end_ok"
+                  "nextNode": "end_fail"
                 }
               ]
             },
@@ -156,6 +156,11 @@
               "endState": "cleared",
               "prompt": "Senior Reg arrives, reviews the ABG/CXR, and takes over escalation.",
               "debrief": "Strong ISBAR + read-back shaves critical minutes off acute ward escalations."
+            },
+            "end_fail": {
+              "endState": "failed",
+              "prompt": "Escalation delayed: missing vitals, skipped read-back, or delayed ABG put a deteriorating POD 2 patient at risk.",
+              "debrief": "Always open with ISBAR (full vitals + context) and read back urgent orders before executing."
             }
           }
         }
@@ -244,8 +249,7 @@
           "ISBAR: Identify -> Situation -> Background -> Assessment -> Recommendation + Read-back.",
           "Never hang up without confirming the next action and exact review timeframe."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-consent-mccd",
@@ -326,7 +330,7 @@
           ],
           "sources": [
             {
-              "citation": "RBD Act 1969 Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
+              "citation": "RBD Act 1969 (amended 2023) Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
               "badge": "Guideline / Law",
               "verified": true
             }
@@ -341,7 +345,7 @@
           "back": "**Form 4:** Institutional deaths (hospital/nursing home).\n**Form 4A:** Non-institutional / domiciliary deaths (home), given to the family to submit with Form 2.",
           "sources": [
             {
-              "citation": "RBD Act 1969 Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
+              "citation": "RBD Act 1969 (amended 2023) Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
               "badge": "Guideline / Law",
               "verified": true
             }
@@ -381,7 +385,7 @@
           "rationale": "Institutional deaths use Form 4. Part I ends with the underlying cause that initiated the fatal chain; cardiac/cardiorespiratory arrest is only a mode of dying.",
           "sources": [
             {
-              "citation": "RBD Act 1969 Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
+              "citation": "RBD Act 1969 (amended 2023) Sec 10 / ORGI MCCD Guidelines (Form 4 & 4A)",
               "badge": "Guideline / Law",
               "verified": true
             }
@@ -418,8 +422,7 @@
           "Samira Kohli: Capacity + Voluntariness + Adequate Info (nature, alternatives, material risks, refusal risk).",
           "MCCD: Form 4 = hospital | Form 4A = home | Never write 'cardiac arrest' alone as underlying cause."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-blood-transfusion-orders",
@@ -446,14 +449,14 @@
             "rows": [
               [
                 "**Red Blood Cells (RBCs)**",
-                "**O Negative (O−)** (O+ emergency for Rh+)",
+                "**O Negative (O−)** (O+ acceptable in extreme emergency for adult males / post-menopausal females >50 yr per SOP; females ≤50 yr & children strictly O−)",
                 "**AB Positive (AB+)**",
                 "RBCs carry **antigens** (A, B, RhD); O− carries none"
               ],
               [
                 "**Plasma (FFP)**",
                 "**AB Plasma**",
-                "**Group O** (safe with A/B/AB/O plasma rules — AB plasma fits all!)",
+                "**Group O** (RBCs lack A/B antigens, so donor anti-A/anti-B in A, B, AB, or O plasma cannot hemolyze them)",
                 "Plasma carries **antibodies** (anti-A, anti-B); AB plasma carries none"
               ]
             ]
@@ -626,9 +629,7 @@
           "Universal RBC = O− | Universal Plasma = AB.",
           "Two-person check: Wristband + Compatibility Form + Bag Label (stop on ANY mismatch)."
         ]
-      },
-      "origin": "legacy"
+      }
     }
-  ],
-  "origin": "legacy"
+  ]
 }

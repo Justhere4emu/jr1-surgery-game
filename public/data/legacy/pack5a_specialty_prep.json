@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "packId": "pack5a_specialty_prep",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "title": "P5a · Specialty Prep — Burns, Vascular, Urology & Neuro TBI",
   "priority": "P5",
   "modules": [
@@ -28,12 +28,12 @@
             ],
             "rows": [
               [
-                "**Adult thermal** (≥14 yr / >30 kg, ≥20% TBSA)",
+                "**Adult thermal** (≥14 yr, ≥20% TBSA; UOP 0.5–1 mL/kg/hr if ≥30 kg)",
                 "**2 mL × kg × %TBSA**",
                 "0.5–1.0 mL/kg/hr"
               ],
               [
-                "**Pediatric thermal** (<14 yr / ≤30 kg, ≥10–15% TBSA)",
+                "**Pediatric thermal** (<14 yr, ≥10–15% TBSA; add D5 maint & UOP 1 mL/kg/hr if <30 kg)",
                 "**3 mL × kg × %TBSA** (+ separate D5 maintenance)",
                 "1.0 mL/kg/hr (confirm local SOP)"
               ],
@@ -108,7 +108,7 @@
                     "clockMin": 5
                   },
                   "hint": "Clock starts at time of burn — delaying catch-up worsens shock.",
-                  "nextNode": "end_ok"
+                  "nextNode": "end_fail"
                 }
               ]
             },
@@ -116,6 +116,11 @@
               "endState": "cleared",
               "prompt": "Foley is in place and hourly LR rate is titrated cleanly to urine output.",
               "debrief": "Always calculate the first 8 hr FROM INJURY TIME and adjust to urine output."
+            },
+            "end_fail": {
+              "endState": "failed",
+              "prompt": "Under-resuscitation: running the first 2,100 mL over 8 hr from ED arrival misses 3 hr of ongoing burn shock.",
+              "debrief": "Always calculate the first 8-hour half FROM TIME OF INJURY (remaining 5 hr → 420 mL/hr), then titrate hourly to urine output."
             }
           }
         }
@@ -188,8 +193,7 @@
           "Adult thermal: 2 mL/kg/%TBSA | Peds thermal: 3 mL/kg/%TBSA (+ dextrose maint) | Electrical: 4 mL/kg/%TBSA.",
           "Half in first 8 hr FROM INJURY TIME; titrate to urine output."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-ali-rutherford",
@@ -320,8 +324,7 @@
           "6 Ps: Pain, Pallor, Pulselessness, Polar, Paresthesia, Paralysis.",
           "IV UFH immediately unless contraindicated; IIb = immediate revascularization; III = both Dopplers absent."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-urology-emergencies",
@@ -447,8 +450,7 @@
           "TWIST: Swelling (2), Hard (2), Absent cremasteric (1), N/V (1), High-riding (1).",
           "Score 5–7 -> straight to OT (<6 hr golden window) + bilateral orchidopexy."
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "prep-neuro-tbi-gcs",
@@ -572,9 +574,7 @@
           "Severe TBI = GCS 3–8 | BTF 4e treat ICP >22 mmHg | CPP 60–70 mmHg.",
           "EDH = lentiform, stops at sutures | SDH = crescent, crosses sutures."
         ]
-      },
-      "origin": "legacy"
+      }
     }
-  ],
-  "origin": "legacy"
+  ]
 }

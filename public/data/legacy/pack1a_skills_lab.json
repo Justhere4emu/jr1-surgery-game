@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "packId": "pack1a_skills_lab",
-  "packVersion": "1.0.5",
+  "packVersion": "1.0.7",
   "title": "P1a · Day-1 Skills Lab",
   "priority": "P1",
   "svgLibrary": {
@@ -119,7 +119,8 @@
             {
               "citation": "Bailey & Love's 28e / ATLS Resuscitation Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ],
           "media": [
@@ -159,7 +160,7 @@
               "Enter bevel-up at 30-45° directed proximally against blood flow",
               "Allow pulsatile self-fill (~1-2 mL); avoid hard plunger suction",
               "Withdraw, apply firm direct pressure >= 5 min (10-15 min if coagulopathic/anticoagulated)",
-              "Expel air bubbles immediately, cap, analyze promptly (typically within 15-30 min at room temp per lab SOP)"
+              "Expel air bubbles immediately & cap syringe (one-handed or via assistant) while applying direct pressure; analyze promptly (typically within 15-30 min at room temp per lab SOP)"
             ],
             "complications": [
               "Hematoma",
@@ -181,7 +182,8 @@
             {
               "citation": "Harrison's 22e / ICU Bedside Procedure Standards",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -278,7 +280,8 @@
             {
               "citation": "ATLS Resuscitation & Bedside Line Safety",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -318,14 +321,15 @@
             "Confirm non-fistula limb & bedside perfusion screen",
             "Palpate radial artery lateral to FCR tendon",
             "Enter bevel-up at 30-45° with dry-heparin syringe",
-            "Hold firm direct pressure >= 5 min post-withdrawal",
-            "Expel air bubbles immediately, cap, analyze promptly"
+            "Expel air bubbles immediately & cap syringe (one-handed or via assistant) while holding firm direct pressure >= 5 min post-withdrawal",
+            "Maintain firm direct pressure >= 5 min post-withdrawal, label, and analyze promptly"
           ],
           "sources": [
             {
               "citation": "Bedside Procedure Standard",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -394,7 +398,8 @@
             {
               "citation": "ATLS Resuscitation Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -457,7 +462,8 @@
             {
               "citation": "Bailey & Love's Short Practice of Surgery",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -667,8 +673,7 @@
           "ISO 10555-5: 14O / 16G / 17W / 18Gr / 20P / 22B / 24Y / 26V",
           "Confirm lab SOP for ABG heparin & transport delay"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "skill-ryles-foley",
@@ -705,7 +710,7 @@
               "Lubricate with 2% lignocaine jelly; advance gently straight posteriorly along nasal floor (not upward!)",
               "At nasopharynx (~12-15 cm), flex chin slightly to chest and ask patient to swallow water if alert",
               "Stop immediately if coughing, choking, voice change, or desaturation",
-              "Confirm position before ANY feed/flush/drug: **1st line = CE-marked pH strip (`1 to 5.5` / `< 5.5` per NHS)**; **2nd line = X-ray** if aspirate cannot be obtained, pH is elevated, or exact gastric position must be confirmed (radio-opaque tube along full length: check midline below diaphragm & not bisecting carina/bronchi)",
+              "Confirm position before ANY feed/flush/drug: **1st line = CE-marked pH strip (`1 to 5.5` / `≤ 5.5` per NHS)**; **2nd line = X-ray** if aspirate cannot be obtained, pH is elevated, or exact gastric position must be confirmed (radio-opaque tube along full length: check midline below diaphragm & not bisecting carina/bronchi)",
               "Tape securely without pressure necrosis on ala nasi; document cm mark at nostril every shift"
             ],
             "complications": [
@@ -728,7 +733,8 @@
             {
               "citation": "SRB's / Bailey & Love's Surgical Ward Care",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -876,7 +882,8 @@
             {
               "citation": "ATLS / Urology Trauma Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -891,7 +898,8 @@
             {
               "citation": "ATLS Trauma Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -923,7 +931,8 @@
             {
               "citation": "Standard Urologic Procedure",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -970,7 +979,8 @@
             {
               "citation": "Urologic Ward Standard",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1025,10 +1035,10 @@
             "Epigastric air-insufflation auscultation",
             "Absence of coughing",
             "Visual check of tube curl",
-            "Aspirate pH test using CE-marked strips (safe range 1 to 5.5 / < 5.5)"
+            "Aspirate pH test using CE-marked strips (safe range 1 to 5.5 / ≤ 5.5)"
           ],
           "answerIndex": 3,
-          "rationale": "NHS guidance designates aspirate pH in the safe range (1 to 5.5 / < 5.5) first-line to exclude respiratory placement; X-ray is required when safe-range aspirate cannot be obtained or optimum gastric position must be confirmed.",
+          "rationale": "NHS guidance designates aspirate pH in the safe range (1 to 5.5 / ≤ 5.5) first-line to exclude respiratory placement; X-ray is required when safe-range aspirate cannot be obtained or optimum gastric position must be confirmed.",
           "sources": [
             {
               "citation": "NHS England / NPSA NG Placement Resource Set",
@@ -1271,11 +1281,10 @@
       "cheatCard": {
         "quickRefs": [
           "Fr ÷ 3 = outer diameter (mm)",
-          "NG feeding check: pH 1-5.5 / < 5.5 first-line; X-ray if no/high pH",
+          "NG feeding check: pH 1-5.5 (≤ 5.5) first-line; X-ray if no/high pH",
           "Confirm hospital SOP for TWOC & post-Foley alpha-blocker"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "skill-icd-insertion",
@@ -1342,7 +1351,8 @@
             {
               "citation": "ATLS Trauma Thoracic Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1390,7 +1400,8 @@
             {
               "citation": "BTS Pleural Procedures / ATLS Thoracic Trauma Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ],
           "media": [
@@ -1497,7 +1508,8 @@
             {
               "citation": "ATLS Thoracic Trauma Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -1544,7 +1556,8 @@
             {
               "citation": "BTS / ATLS",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1591,7 +1604,8 @@
             {
               "citation": "ATLS / Trauma Practice",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1654,7 +1668,8 @@
             {
               "citation": "BTS Pleural Guidelines",
               "badge": "Guideline / Law",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -1886,8 +1901,7 @@
           "BTS 2023: pleural infection <= 14 Fr; plain + blood culture tubes",
           "Confirm hospital SOP for re-expansion edema & chest tube removal"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "skill-id-debride",
@@ -1940,7 +1954,8 @@
             {
               "citation": "Bailey & Love's 28e Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ],
           "media": [
@@ -1988,7 +2003,7 @@
             ]
           },
           "qualifiers": [
-            "Animal bites (IDSA 2014): primary closure NOT recommended except facial wounds (copious irrigation, cautious debridement, preemptive antibiotics). Give tetanus toxoid if none within 10 yr (Tdap preferred over Td if not previously given); verify rabies/TIG against current MoHFW & hospital SOP."
+            "Animal bites (IDSA 2014): primary closure NOT recommended except facial wounds (copious irrigation, cautious debridement, preemptive antibiotics). Clean minor wounds: booster if ≥10 yr; dirty/contaminated/animal-bite wounds (CDC/ACIP wound rule): booster if ≥5 yr since last dose (Tdap/Td per MoHFW SOP) plus TIG if <3 primary doses or unknown history; verify rabies/TIG against current MoHFW & hospital SOP."
           ],
           "seniorTrap": "Primary suturing of a non-facial dog bite, crush injury, or stool/soil-contaminated leg wound converts it into a closed abscess or necrotizing infection.",
           "sources": [
@@ -2000,7 +2015,8 @@
             {
               "citation": "Bailey & Love's / Trauma Wound Management",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -2087,7 +2103,8 @@
             {
               "citation": "Emergency General Surgery Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -2134,7 +2151,8 @@
             {
               "citation": "Minor Surgical Procedure Standard",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2181,7 +2199,8 @@
             {
               "citation": "Trauma Wound Care",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2307,7 +2326,8 @@
             {
               "citation": "Trauma Debridement Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2433,7 +2453,8 @@
             {
               "citation": "Orthopedic/General Trauma Care",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -2476,8 +2497,7 @@
           "Pain >> skin findings -> NSTI until disproven",
           "Animal bites: leave open except face; check rabies/tetanus SOP"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "skill-suturing-knots",
@@ -2600,7 +2620,8 @@
             {
               "citation": "Bailey & Love's / Basic Surgical Skills",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -2734,7 +2755,8 @@
             {
               "citation": "Basic Surgical Skills",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2781,7 +2803,8 @@
             {
               "citation": "Plastic/General Surgery Principles",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -2928,7 +2951,8 @@
             {
               "citation": "Minor Surgery Textbook",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         },
@@ -3076,8 +3100,7 @@
           "Plain 4.5 mg/kg (max 300 mg) | +Epi 7 mg/kg (max 500 mg)",
           "Confirm hospital SOP for LAST lipid emulsion & digital block policy"
         ]
-      },
-      "origin": "legacy"
+      }
     },
     {
       "id": "skill-instruments-sutures",
@@ -3333,7 +3356,8 @@
             {
               "citation": "Operative General Surgery Standards",
               "badge": "Textbook",
-              "verified": false
+              "verified": false,
+              "qualifier": "confirm against hospital SOP"
             }
           ]
         }
@@ -3704,9 +3728,7 @@
           "Vicryl = Polyglactin 910 (56-70 d) | Monocryl = Poliglecaprone 25 (91-119 d) | PDS II = Polydioxanone (182-238 d)",
           "Always read foil label for exact USP & needle symbol (● taper, ▼ reverse cutting)"
         ]
-      },
-      "origin": "legacy"
+      }
     }
-  ],
-  "origin": "legacy"
+  ]
 }
