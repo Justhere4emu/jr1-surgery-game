@@ -99,7 +99,7 @@ def copy_legacy_app_shell() -> None:
     # Inject a subtle floating 'Back to JR1 Quest' button
     back_btn = """
 <a href="../" id="jr1BackToNew" style="
-  position:fixed;right:12px;bottom:76px;z-index:99999;
+  position:fixed;left:12px;bottom:14px;z-index:99999;
   background:#0ea5e9;color:#04101a;font:700 12px/1 system-ui,sans-serif;
   padding:9px 12px;border-radius:999px;text-decoration:none;
   box-shadow:0 6px 20px rgba(0,0,0,.45);display:flex;align-items:center;gap:6px;

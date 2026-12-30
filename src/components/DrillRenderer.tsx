@@ -676,7 +676,7 @@ export function DrillRenderer({
                 const ok = totalPts > 0 ? hitPts / totalPts >= 0.65 : true;
                 finish(ok);
               }}
-              className="w-full py-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-sm disabled:opacity-40"
+              className="w-full py-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-sm disabled:bg-[var(--bg-subtle)] disabled:text-[var(--text-muted)] disabled:border disabled:border-[var(--border)] disabled:cursor-not-allowed"
             >
               {Object.keys(vivaRevealed).length === 0
                 ? 'Reveal at least 1 stage before scoring'

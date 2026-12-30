@@ -52,11 +52,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <header className="sticky top-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/90 border-b border-[var(--border)]">
         <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
           {/* Brand + Clickable Rank/Level */}
-          <div className="flex items-center gap-2 min-w-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
             <button
               type="button"
               onClick={() => setTab('dashboard')}
-              className="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-slate-950 font-black flex items-center justify-center shadow shrink-0 text-sm hover:scale-105 transition-transform"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-slate-950 font-black flex items-center justify-center shadow shrink-0 text-xs sm:text-sm hover:scale-105 transition-transform"
               title="Home"
             >
               JR1
@@ -64,10 +64,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <button
               type="button"
               onClick={openRankModal}
-              className="min-w-0 text-left group rounded-xl px-1.5 py-0.5 hover:bg-[var(--bg-subtle)] transition-colors"
+              className="min-w-0 text-left group rounded-xl px-1 sm:px-1.5 py-0.5 hover:bg-[var(--bg-subtle)] transition-colors shrink-0"
               title="Click to view all Rank Tiers (Bronze → Conqueror) & XP rules"
             >
-              <div className="font-extrabold text-xs sm:text-sm leading-tight truncate flex items-center gap-1.5">
+              <div className="font-extrabold text-xs sm:text-sm leading-tight flex items-center gap-1.5 whitespace-nowrap">
                 <span className="hidden sm:inline">JR1 Surgery Quest</span>
                 <span
                   className="text-[10px] font-mono font-black px-1.5 py-0.5 rounded text-slate-950 group-hover:scale-105 transition-transform"
@@ -76,9 +76,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   Lv.{rank.level}
                 </span>
               </div>
-              <div className="flex items-center gap-1.5 mt-0.5">
-                <span className="text-[11px] font-bold truncate" style={{ color: rank.current.color }}>
-                  {rank.current.icon} {rank.current.name}
+              <div className="flex items-center gap-1.5 mt-0.5 whitespace-nowrap">
+                <span className="text-[10px] sm:text-[11px] font-bold" style={{ color: rank.current.color }}>
+                  {rank.current.icon} <span className="hidden sm:inline">{rank.current.name}</span>
+                  <span className="sm:hidden">{rank.current.tierLabel}</span>
                 </span>
                 <div className="hidden sm:block w-16 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
                   <div className="h-full transition-all" style={{ width: `${rank.pct}%`, backgroundColor: rank.current.color }} />
@@ -192,15 +193,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      {/* Mobile Bottom Nav */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/95 border-t border-[var(--border)] px-1 pb-[env(safe-area-inset-bottom)]">
-        <div className="grid grid-cols-6 gap-0.5 py-1.5">
+      {/* Mobile Bottom Nav (7 tabs incl. Viva!) */}
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/95 border-t border-[var(--border)] px-0.5 pb-[env(safe-area-inset-bottom)]">
+        <div className="grid grid-cols-7 gap-0 py-1.5">
           {([
             NAV_ITEMS[0],
             NAV_ITEMS[1],
             NAV_ITEMS[2],
             NAV_ITEMS[3],
             NAV_ITEMS[4],
+            NAV_ITEMS[5],
             NAV_ITEMS[6],
           ]).map((item) => {
             const active = activeTab === item.id;
@@ -209,14 +211,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 key={item.id}
                 type="button"
                 onClick={() => setTab(item.id)}
-                className={`relative flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-bold ${
+                className={`relative flex flex-col items-center justify-center py-1 rounded-xl text-[9.5px] font-bold ${
                   active ? 'text-[var(--accent)] bg-[var(--accent-soft)]' : 'text-[var(--text-muted)]'
                 }`}
               >
                 {item.icon}
-                <span className="mt-0.5">{item.label}</span>
+                <span className="mt-0.5 leading-none">{item.label}</span>
                 {item.id === 'redtag' && redTagDueCount > 0 && (
-                  <span className="absolute top-0.5 right-2 w-4 h-4 rounded-full bg-rose-500 text-white text-[9px] font-black flex items-center justify-center">
+                  <span className="absolute top-0 right-1 w-3.5 h-3.5 rounded-full bg-rose-500 text-white text-[8px] font-black flex items-center justify-center">
                     {redTagDueCount > 9 ? '9+' : redTagDueCount}
                   </span>
                 )}
@@ -226,8 +228,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </nav>
 
-      {/* Toasts */}
-      <div className="fixed top-16 right-3 z-[80] space-y-2 pointer-events-none max-w-xs w-full">
+      {/* Toasts (bottom-right so they NEVER cover nav tabs!) */}
+      <div className="fixed bottom-20 md:bottom-5 right-3 z-[80] space-y-2 pointer-events-none max-w-xs w-[calc(100vw-24px)]">
         {toasts.map((t) => (
           <button
             key={t.id}

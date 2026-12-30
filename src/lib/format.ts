@@ -41,7 +41,13 @@ export function sanitizeSvg(raw: string): string {
 
 export function formatInlineMarkdown(text?: string): string {
   if (!text) return '';
-  const escaped = text
+  // Normalize pre-encoded HTML entities from legacy JSON so they don't double-escape (&lt; -> &amp;lt;)
+  const decoded = text
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"');
+  const escaped = decoded
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');

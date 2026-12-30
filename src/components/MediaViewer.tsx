@@ -114,12 +114,6 @@ export function MediaViewer({
         >
           <ZoomIn className="w-4 h-4" />
         </button>
-
-        {media.preserveUncropped !== false && (
-          <span className="absolute top-2 left-2 px-2 py-0.5 rounded text-[10px] font-semibold bg-black/65 text-sky-200 border border-white/15">
-            Uncropped Diagnostic
-          </span>
-        )}
       </div>
 
       {/* Teaching annotation list after reveal */}
@@ -138,7 +132,14 @@ export function MediaViewer({
 
       {/* Attribution footer */}
       <div className="px-3 py-2 bg-[#0a111a] text-[11px] text-slate-300 flex flex-wrap items-center justify-between gap-2 border-t border-white/10">
-        <span className="leading-snug">{media.caption || media.alt}</span>
+        <span className="leading-snug flex flex-wrap items-center gap-1.5">
+          {media.preserveUncropped !== false && (
+            <span className="px-1.5 py-0.5 rounded text-[9.5px] font-bold bg-sky-500/20 text-sky-200 border border-sky-400/25 shrink-0">
+              Uncropped
+            </span>
+          )}
+          <span>{media.caption || media.alt}</span>
+        </span>
         {(media.sourceName || attrUrl) && (
           <div className="flex items-center gap-2 text-slate-400 shrink-0">
             {media.sourceName && <span>{media.sourceName}</span>}
