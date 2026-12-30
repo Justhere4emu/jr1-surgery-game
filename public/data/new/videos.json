@@ -436,7 +436,7 @@
     },
     {
       "id": "vid-abscess-id",
-      "title": "Incision and Drainage (I&D) of Skin Abscess",
+      "title": "Perianal Abscess Drainage — Senior/OT Reference (NOT simple skin I&D)",
       "category": "Bedside Skills",
       "wing": "Night Duty Skills",
       "sourceName": "Dr Chintan B Patel - Best Bariatric / Laparoscopic & General Surgeon in Surat, Gujarat, India (YouTube Embedded)",
@@ -549,7 +549,7 @@
     },
     {
       "id": "vid-trauma-xabcde",
-      "title": "Trauma Primary Survey (ATLS xABCDE) Demo",
+      "title": "ATLS ABCDE Approach — 60-Second Overview (see briefing for 11e xABCDE)",
       "category": "Trauma & ER",
       "wing": "Trauma & Resus",
       "sourceName": " Sachin Dohar  (YouTube Embedded)",
@@ -816,7 +816,7 @@
     },
     {
       "id": "vid-burn-resus",
-      "title": "Burn %TBSA Assessment & Fluid Resuscitation",
+      "title": "Burn Fluid Calculation Short (Parkland 4 mL/kg — compare w/ ATLS 2/3/4 mL/kg)",
       "category": "Trauma & ER",
       "wing": "Core Surgery",
       "sourceName": "Easy Nursing Lectures (YouTube Embedded)",
@@ -866,7 +866,7 @@
     },
     {
       "id": "vid-mastectomy-slnb",
-      "title": "Sentinel Lymph Node Biopsy & Breast Cancer Surgery",
+      "title": "Omitting Sentinel Node Biopsy in Small Breast Cancer (INSEMA Commentary)",
       "category": "Laparoscopic & OT",
       "wing": "Core Surgery",
       "sourceName": "NEJM Group (YouTube Embedded)",
@@ -932,7 +932,7 @@
     },
     {
       "id": "vid-lump-exam",
-      "title": "Lump & Swelling Examination OSCE",
+      "title": "Neck Lump Examination — OSCE Guide",
       "category": "Exam & OSCE",
       "wing": "Viva & OSCE",
       "sourceName": "Geeky Medics (YouTube Embedded)",

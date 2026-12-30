@@ -101,6 +101,8 @@ interface GameStore {
 
 let toastSeq = 1;
 let autoPushTimer: ReturnType<typeof setTimeout> | null = null;
+let syncInFlight = false;
+let syncQueued = false;
 
 function scheduleCloudPush(syncFn: (silent?: boolean) => Promise<void>) {
   const cfg = getCloudConfig();
@@ -369,6 +371,11 @@ export const useGameStore = create<GameStore>((set, get) => ({
       set({ cloudStatus: 'offline', cloudMessage: 'Offline — will sync when online' });
       return;
     }
+    if (syncInFlight) {
+      syncQueued = true;
+      return;
+    }
+    syncInFlight = true;
     set({ cloudStatus: 'syncing', cloudMessage: 'Syncing with private cloud...' });
     try {
       const remote = await pullFromGist(cfg.token, cfg.gistId);
@@ -392,6 +399,12 @@ export const useGameStore = create<GameStore>((set, get) => ({
       const msg = err instanceof Error ? err.message : 'Cloud sync error';
       set({ cloudStatus: 'error', cloudMessage: msg });
       if (!silent) get().pushToast(msg, 'danger');
+    } finally {
+      syncInFlight = false;
+      if (syncQueued) {
+        syncQueued = false;
+        void get().syncCloudNow(true);
+      }
     }
   },
 
@@ -411,9 +424,15 @@ export const useGameStore = create<GameStore>((set, get) => ({
   },
 
   pushToClassicApp: async () => {
-    const ok = await writeClassicAppState(get().state);
+    const existing = await readClassicAppState();
+    const mergedForClassic = existing ? importSavePayload(get().state, existing, 'merge') : get().state;
+    const ok = await writeClassicAppState(mergedForClassic);
     if (ok) {
-      get().pushToast('Synced progress → Classic JR1 App! Open Classic to see it.', 'ok');
+      if (existing) {
+        saveGameState(mergedForClassic);
+        set({ state: mergedForClassic });
+      }
+      get().pushToast('Merged & synced progress → Classic JR1 App!', 'ok');
     } else {
       get().pushToast('Could not write to Classic App storage.', 'danger');
     }
@@ -645,6 +664,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const next = { ...cur, customVideos: cur.customVideos.filter((v) => v.id !== id) };
     saveGameState(next);
     set({ state: next });
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   addParkingNote: (text, moduleId) => {
@@ -661,6 +681,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     saveGameState(next);
     set({ state: next });
     get().pushToast('Parked for later review', 'info');
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   removeParkingNote: (id) => {
@@ -668,6 +689,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const next = { ...cur, parkingLot: cur.parkingLot.filter((n) => n.id !== id) };
     saveGameState(next);
     set({ state: next });
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   applySaveImport: (payload, mode) => {
@@ -692,8 +714,11 @@ export const useGameStore = create<GameStore>((set, get) => ({
     };
     const nextVal = Math.max(0, (prevLog[field] || 0) + delta);
     if (nextVal === prevLog[field]) return;
-    const xpGain = delta > 0 ? (field === 'independent' ? 20 : field === 'supervised' ? 15 : 10) : 0;
-    let next = xpGain > 0 ? touchDailyAndStreak(cur, undefined, undefined, xpGain) : { ...cur };
+    const unitXp = field === 'independent' ? 20 : field === 'supervised' ? 15 : 10;
+    let next =
+      delta > 0
+        ? touchDailyAndStreak(cur, undefined, undefined, unitXp)
+        : { ...cur, xp: Math.max(0, (cur.xp || 0) - unitXp) };
     next = {
       ...next,
       day1Log: {
@@ -709,10 +734,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
     set({ state: next });
     if (delta > 0) {
       playSfx('correct', next.settings.soundEnabled, next.settings.hapticsEnabled);
-      get().pushToast(
-        `Logged +1 ${field} (+${xpGain} XP)`,
-        'ok'
-      );
+      get().pushToast(`Logged +1 ${field} (+${unitXp} XP)`, 'ok');
+    } else {
+      get().pushToast(`Removed 1 ${field} (−${unitXp} XP)`, 'info');
     }
     scheduleCloudPush(get().syncCloudNow);
   },
@@ -737,6 +761,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     };
     saveGameState(next);
     set({ state: next });
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   resetDay1Tray: (skillId) => {
@@ -752,6 +777,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     };
     saveGameState(next);
     set({ state: next });
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   resetCombo: () => set({ sessionCombo: 0 }),

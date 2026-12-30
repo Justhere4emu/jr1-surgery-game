@@ -152,7 +152,8 @@ export const XP_RULES = [
   { action: 'Combo Streak Bonus (3x+)', xp: '+5 to +20 XP' },
   { action: 'Complete Branching Clinical Case', xp: '+25 / +50 XP' },
   { action: 'Clear Module Test (≥80%)', xp: '+75 XP' },
-  { action: 'Finish Night Shift (Grade S)', xp: 'Score×30 + 100 XP' },
+  { action: 'Day 1 Logbook (Observed / Supervised / Independent)', xp: '+10 / +15 / +20 XP' },
+  { action: 'Finish Night Shift (Grade S)', xp: '+25/drill + Grade Bonus' },
 ];
 
 export function getRankInfo(xp: number) {

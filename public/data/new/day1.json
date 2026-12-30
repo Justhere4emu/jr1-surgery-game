@@ -25,12 +25,12 @@
       "media": [
         {
           "src": "./images/iv_cannula_colors.webp",
-          "alt": "ISO color-coded peripheral IV cannula chart (14G–26G)",
-          "sourceName": "Wikimedia Commons (ISO 10555-5 Chart)",
+          "alt": "ISO color-coding and gauge chart for peripheral IV cannulas (flow rates vary by manufacturer and length)",
+          "sourceName": "Wikimedia Commons (Dr.Vijaya chandar)",
           "license": "CC BY-SA 4.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Intravenous_cannula_sizes.jpg",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Color-coding_of_IV_cannulas.jpg",
           "preserveUncropped": true,
-          "caption": "14G Orange / 16G Grey = trauma/MTP · 18G Green = blood/resus · 20G Pink = routine adult · 22G Blue = fragile/elderly"
+          "caption": "14G Orange / 16G Grey = trauma/MTP · 18G Green = blood/resus · 20G Pink = routine adult · 22G Blue = fragile/elderly (exact mL/min varies by manufacturer/length)."
         }
       ],
       "beforeYouTouch": [
@@ -161,7 +161,7 @@
         "22G/23G needle + sterile rubber cap",
         "Small rolled towel (under wrist)",
         "Alcohol/chlorhexidine swabs + dry sterile gauze",
-        "Gloves + ice bag (if transport >15 min)"
+        "Gloves + biohazard transport bag (room temp ≤30 min for plastic syringe; ice slurry ONLY for glass syringes per CLSI C46-A2!)"
       ],
       "steps": [
         "Position wrist dorsiflexed (20–30°) over a rolled towel. Palpate radial pulse just proximal to wrist crease, lateral to FCR tendon.",
@@ -173,8 +173,9 @@
         "Label with FiO2, temperature, time, and patient ID; analyze within 15 minutes (CLSI C46-A2)."
       ],
       "indianWardPitfalls": [
-        "Liquid heparin left inside syringe artificially drops pH/PaCO2 and dilutes HCO3 — expel excess completely!",
+        "Excess liquid heparin lowers PaCO2 and HCO3- proportionally by dilution (pH usually changes minimally) — expel all excess completely!",
         "Air bubbles trapped inside syringe falsely RAISE PaO2 and LOWER PaCO2 — tap out immediately.",
+        "Per CLSI C46-A2, do NOT ice plastic ABG syringes (O2 diffuses through cold plastic → falsely high PaO2). Run within 30 min at room temp!",
         "Never leave a junior/attendant holding a bleeding wrist without re-checking for hematoma & radial pulse after 5 min."
       ]
     },
@@ -200,12 +201,12 @@
       "media": [
         {
           "src": "./images/inst_ng_tube.webp",
-          "alt": "Ryle's nasogastric tube showing radiopaque line and centimeter markings",
-          "sourceName": "Wikimedia Commons",
+          "alt": "Nasogastric (NG / Ryle's) tube anatomical placement diagram showing path from nostril to stomach",
+          "sourceName": "Wikimedia Commons (BruceBlaus)",
           "license": "CC BY-SA 4.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_tube.jpg",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_Intubation.png",
           "preserveUncropped": true,
-          "caption": "Note the centimeter depth markings and radiopaque stripe — tip must sit below the diaphragm inside the stomach on CXR before feeding!"
+          "caption": "Tube follows the nasal floor straight back into the esophagus and stomach — confirm tip below the diaphragm on CXR before feeding!"
         }
       ],
       "beforeYouTouch": [
@@ -242,7 +243,7 @@
       "category": "Tubes & Lines",
       "title": "Male Foley Catheterization",
       "subtitle": "2% lignocaine jelly dwell, hub-first rule & urine before balloon!",
-      "gaugePill": "14–16 Fr · BPH/Clot: 18 Fr (3-way) · 10 mL Sterile Water",
+      "gaugePill": "14–16 Fr · Clot retention: 20–24 Fr (3-way) · 10 mL Sterile Water",
       "bmwBin": "red-yellow",
       "bmwNote": "Catheter/urobag/gloves/syringes → Red · Swabs/gauze → Yellow",
       "linkedModuleId": "skill-ryles-foley",
@@ -258,10 +259,10 @@
       "media": [
         {
           "src": "./images/foley_catheter_diagram.webp",
-          "alt": "Labeled diagram of indwelling Foley urinary catheter inside bladder",
-          "sourceName": "Wikimedia Commons (BruceBlaus)",
-          "license": "CC BY 3.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_Catheter.png",
+          "alt": "3-way Foley catheter diagram showing retention balloon inflated inside the bladder",
+          "sourceName": "Wikimedia Commons (NIDDK)",
+          "license": "Public domain",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_catheter_in_place.png",
           "preserveUncropped": true,
           "caption": "HUB FIRST, THEN BALLOON: advance fully to the Y-junction and confirm urine return BEFORE inflating with sterile water!"
         }
@@ -316,10 +317,10 @@
       "media": [
         {
           "src": "./images/foley_catheter_diagram.webp",
-          "alt": "Indwelling Foley urinary catheter diagram showing inflated retention balloon",
-          "sourceName": "Wikimedia Commons (BruceBlaus)",
-          "license": "CC BY 3.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_Catheter.png",
+          "alt": "3-way Foley catheter diagram showing retention balloon inflated inside the bladder",
+          "sourceName": "Wikimedia Commons (NIDDK)",
+          "license": "Public domain",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_catheter_in_place.png",
           "preserveUncropped": true,
           "caption": "Female urethra is short (~4 cm): still confirm free urine flow before inflating balloon with 10 mL sterile water."
         }
@@ -438,12 +439,12 @@
       "media": [
         {
           "src": "./images/clin_surgical_knot.webp",
-          "alt": "Surgeon demonstrating proper square knot tension on surgical model",
-          "sourceName": "Wikimedia Commons",
-          "license": "CC BY-SA 4.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Surgical_knot.jpg",
+          "alt": "Square (reef) knot geometry diagram showing flat opposed throws",
+          "sourceName": "Wikimedia Commons (Jim.belk)",
+          "license": "Public domain",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blue_Square_Knot.png",
           "preserveUncropped": true,
-          "caption": "Cross hands squarely so throws lie flat (square knot > granny slip knot). Never strangulate wound edges!"
+          "caption": "Cross hands squarely so throws lie flat (square/reef knot > granny slip knot). Never strangulate wound edges!"
         },
         {
           "src": "./images/needle_holder.webp",
@@ -499,18 +500,17 @@
         "independent": 3
       },
       "videoIds": [
-        "vid-abscess-id",
         "vid-scrub-gown"
       ],
       "media": [
         {
           "src": "./images/clin_abscess_skin.webp",
-          "alt": "Fluctuant erythematous cutaneous abscess requiring incision and drainage",
-          "sourceName": "Wikimedia Commons",
-          "license": "CC BY-SA 4.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Abscess_arm.jpg",
+          "alt": "Cutaneous abscess cross-section diagram for I&D planning",
+          "sourceName": "Wikimedia Commons (BruceBlaus)",
+          "license": "CC BY 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0007_Abscess.png",
           "preserveUncropped": true,
-          "caption": "Check fluctuance AND rule out pulsation/bruit (pseudoaneurysm!) before putting a blade on any swelling."
+          "caption": "Check fluctuance AND rule out pulsation/bruit (pseudoaneurysm!) before putting a blade on any swelling. (Perianal/deep abscesses → Senior/OT drainage.)"
         }
       ],
       "beforeYouTouch": [
@@ -739,7 +739,8 @@
         }
       ],
       "beforeYouTouch": [
-        "INDIAN LAW — BNS Sec 30 / Supreme Court mandate: NEVER delay life-saving resuscitation for police FIR, payment, or MLC paperwork!",
+        "INDIAN LAW — Parmanand Katara (SC 1989): NEVER delay life-saving emergency resuscitation for police FIR, payment, or MLC paperwork!",
+        "BNS Sec 30 (ex-IPC Sec 92): Protects good-faith emergency life-saving treatment performed without consent when the patient cannot consent.",
         "Samira Kohli Consent Standard: informed, specific, written consent by patient (risks/alternatives/benefits) — NOT blanket signatures.",
         "POCSO Act (2012): mandatory reporting for suspected sexual offenses involving minors (<18 yr)."
       ],
@@ -778,17 +779,7 @@
       "videoIds": [
         "vid-scrub-gown"
       ],
-      "media": [
-        {
-          "src": "./images/rule_of_nines_burns.webp",
-          "alt": "Adult Burns Rule of Nines bedside quick reference diagram",
-          "sourceName": "Wikimedia Commons",
-          "license": "CC BY-SA 4.0",
-          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rule_of_nines_burns.png",
-          "preserveUncropped": true,
-          "caption": "Bonus Day-1 ER pocket check: Adult Rule of Nines (Head 9%, Arms 9% each, Ant/Post Trunk 18% each, Legs 18% each, Perineum 1%)."
-        }
-      ],
+      "media": [],
       "beforeYouTouch": [
         "India BMW Colors: YELLOW (anatomical/soiled cotton/blood bags/expired drugs) · RED (contaminated plastics: IV sets, tubing, syringes w/o needle, gloves, catheters, urobags) · WHITE Translucent (puncture-proof metal sharps: needles, scalpels, blades) · BLUE (glassware: broken ampoules, vials, metallic implants).",
         "Locate your hospital's NSI / HIV PEP Emergency Kit (TLD) on Day 1!"

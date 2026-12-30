@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ZoomIn, X, ExternalLink, Info } from 'lucide-react';
 import type { MediaRef, SpotterAnnotation } from '@/types/schema';
 import { safeUrl } from '@/lib/format';
@@ -23,6 +23,15 @@ export function MediaViewer({
   const [zoomed, setZoomed] = useState(false);
   const src = safeUrl(media.src);
   const attrUrl = safeUrl(media.attributionUrl);
+
+  useEffect(() => {
+    if (!zoomed) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setZoomed(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [zoomed]);
 
   if (!src) {
     return (

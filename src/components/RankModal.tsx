@@ -28,6 +28,9 @@ export function RankModal() {
       <div
         className="w-full max-w-2xl max-h-[90vh] card-surface rounded-3xl overflow-hidden flex flex-col border border-[var(--border)] pop-in"
         onClick={(e) => e.stopPropagation()}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Residency Rank Ladder and XP Guide"
       >
         {/* Top Hero Banner */}
         <div

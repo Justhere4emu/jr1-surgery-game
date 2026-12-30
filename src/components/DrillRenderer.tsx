@@ -714,7 +714,7 @@ export function DrillRenderer({
                     stem: drill.openingStem,
                     rubricPoints: drill.stages.flatMap((s) => s.keyPoints),
                     userAnswer: vivaDraft.trim(),
-                    model: geminiModel || 'gemini-2.0-flash',
+                    model: geminiModel || 'gemini-flash-latest',
                   });
                   setVivaAiRes(res);
                 } catch (err) {

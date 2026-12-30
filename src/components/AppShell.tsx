@@ -81,10 +81,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   Lv.{rank.level}
                 </span>
               </div>
-              <div className="flex items-center gap-1.5 mt-0.5 whitespace-nowrap">
-                <span className="text-[10px] sm:text-[11px] font-bold" style={{ color: rank.current.color }}>
+              <div className="flex items-center gap-1 mt-0.5 whitespace-nowrap">
+                <span className="text-[9.5px] sm:text-[11px] font-bold" style={{ color: rank.current.color }}>
                   {rank.current.icon} <span className="hidden sm:inline">{rank.current.name}</span>
-                  <span className="sm:hidden">{rank.current.tierLabel}</span>
+                  <span className="sm:hidden">{rank.current.tierLabel.slice(0, 4)}</span>
                 </span>
                 <div className="hidden sm:block w-16 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
                   <div className="h-full transition-all" style={{ width: `${rank.pct}%`, backgroundColor: rank.current.color }} />
@@ -171,6 +171,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               onClick={() => updateSettings({ theme: state.settings.theme === 'dark' ? 'light' : 'dark' })}
               className="p-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-[var(--accent)]"
               title="Toggle Dark / Light theme"
+              aria-label="Toggle Dark or Light theme"
             >
               {state.settings.theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-600" />}
             </button>

@@ -120,8 +120,8 @@ export function importSavePayload(current: GameState, incoming: Record<string, u
     }
     const curTs = cur.lastAttemptAt ? Date.parse(cur.lastAttemptAt) : 0;
     const recTs = rec.lastAttemptAt ? Date.parse(rec.lastAttemptAt) : 0;
-    const newest = recTs >= curTs ? rec : cur;
-    const older = recTs >= curTs ? cur : rec;
+    const newest = recTs > curTs ? rec : cur;
+    const older = recTs > curTs ? cur : rec;
     const combinedMastered = Boolean(newest.mastered || (!newest.redTagged && older.mastered));
     mergedProgress[id] = {
       ...older,

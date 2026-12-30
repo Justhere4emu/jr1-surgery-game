@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Search, X } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 
@@ -11,6 +11,7 @@ export function LegendDrawer() {
   const close = useGameStore((s) => s.closeLegend);
   const entries = useGameStore((s) => s.abbreviations);
   const [cat, setCat] = useState<(typeof CATEGORIES)[number]>('All');
+  const prevOpenRef = useRef(false);
 
   // Escape key & mobile Back button (popstate) close drawer cleanly
   useEffect(() => {
@@ -29,9 +30,12 @@ export function LegendDrawer() {
     };
   }, [open, close]);
 
-  // Reset category filter when jumping to a specific abbreviation from a card
+  // Reset category filter ONLY when drawer opens with a pre-filled query (never while typing!)
   useEffect(() => {
-    if (open && query) setCat('All');
+    if (open && !prevOpenRef.current && query.trim()) {
+      setCat('All');
+    }
+    prevOpenRef.current = open;
   }, [open, query]);
 
   const filtered = useMemo(() => {

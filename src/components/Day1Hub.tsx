@@ -43,6 +43,13 @@ const BMW_DOTS: Record<string, string[]> = {
   none: [],
 };
 
+const BMW_DOT_LABELS: Record<string, string> = {
+  '#facc15': 'Yellow (infectious/soiled)',
+  '#ef4444': 'Red (contaminated plastic)',
+  '#e2e8f0': 'White (metal sharps)',
+  '#3b82f6': 'Blue (glassware/implants)',
+};
+
 const CANNULA_ROWS = [
   { g: '14G', color: '#f97316', label: 'Orange', flow: '~240 mL/min', use: 'Major trauma / MTP' },
   { g: '16G', color: '#94a3b8', label: 'Grey', flow: '~180 mL/min', use: 'Shock / Rapid resus' },
@@ -74,12 +81,42 @@ export function Day1Hub() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         if (zoomSrc) setZoomSrc(null);
-        else setSelected(null);
+        else closeSkill();
       }
     };
+    const onPop = () => {
+      setZoomSrc(null);
+      setSelected(null);
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('popstate', onPop);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('popstate', onPop);
+    };
   }, [selected, zoomSrc]);
+
+  const openSkill = (sk: Day1Skill) => {
+    if (!selected && typeof window !== 'undefined') {
+      try {
+        window.history.pushState({ jr1Day1Modal: true }, '');
+      } catch {
+        // ignore
+      }
+    }
+    setSelected(sk);
+  };
+
+  const closeSkill = () => {
+    setSelected(null);
+    if (typeof window !== 'undefined' && (window.history.state as { jr1Day1Modal?: boolean } | null)?.jr1Day1Modal) {
+      try {
+        window.history.back();
+      } catch {
+        // ignore
+      }
+    }
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -255,18 +292,23 @@ export function Day1Hub() {
         )}
 
         {survivalTab === 'cannula' && (
-          <div className="rounded-xl p-3 bg-[var(--bg-subtle)] border border-[var(--border)] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 pop-in">
-            {CANNULA_ROWS.map((r) => (
-              <div key={r.g} className="flex items-center gap-2.5 p-2 rounded-lg bg-[var(--bg-elevated)] border border-[var(--border)]">
-                <span className="w-8 h-8 rounded-lg flex items-center justify-center text-[11px] font-black text-slate-950 shrink-0" style={{ backgroundColor: r.color }}>
-                  {r.g}
-                </span>
-                <div className="min-w-0">
-                  <div className="text-xs font-extrabold leading-tight">{r.label} · <span className="font-mono text-[var(--text-muted)]">{r.flow}</span></div>
-                  <div className="text-[11px] text-[var(--text-muted)] truncate">{r.use}</div>
+          <div className="rounded-xl p-3 bg-[var(--bg-subtle)] border border-[var(--border)] space-y-2 pop-in">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {CANNULA_ROWS.map((r) => (
+                <div key={r.g} className="flex items-center gap-2.5 p-2 rounded-lg bg-[var(--bg-elevated)] border border-[var(--border)]">
+                  <span className="w-8 h-8 rounded-lg flex items-center justify-center text-[11px] font-black text-slate-950 shrink-0" style={{ backgroundColor: r.color }}>
+                    {r.g}
+                  </span>
+                  <div className="min-w-0">
+                    <div className="text-xs font-extrabold leading-tight">{r.label} · <span className="font-mono text-[var(--text-muted)]">{r.flow}</span></div>
+                    <div className="text-[11px] text-[var(--text-muted)] truncate">{r.use}</div>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
+            <p className="text-[10px] text-[var(--text-muted)]">
+              Approximate gravity flow rates — exact mL/min varies by manufacturer &amp; catheter length (check your ward packaging).
+            </p>
           </div>
         )}
 
@@ -356,6 +398,11 @@ export function Day1Hub() {
       </div>
 
       {/* 14 Skill Cards Grid */}
+      {filtered.length === 0 ? (
+        <div className="card-surface rounded-2xl p-8 text-center text-sm text-[var(--text-muted)]">
+          No Day-1 skills matching &ldquo;{query}&rdquo;{cat !== 'All' ? ` in ${cat}` : ''}.
+        </div>
+      ) : (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {filtered.map((sk) => {
           const log = day1Log[sk.id] || { observed: 0, supervised: 0, independent: 0, trayChecked: [] };
@@ -364,19 +411,20 @@ export function Day1Hub() {
           const pct = Math.min(100, Math.round((totalDone / Math.max(1, targetTotal)) * 100));
           const dots = BMW_DOTS[sk.bmwBin] || [];
           const cover = sk.media[0];
+          const safeCoverSrc = cover ? safeUrl(cover.src) : null;
           const doneIndependent = log.independent >= sk.targets.independent;
 
           return (
             <button
               key={sk.id}
               type="button"
-              onClick={() => setSelected(sk)}
+              onClick={() => openSkill(sk)}
               className="card-surface rounded-2xl overflow-hidden text-left hover:border-emerald-400/70 transition-all group flex flex-col"
             >
-              {cover && (
+              {cover && safeCoverSrc && (
                 <div className="relative h-36 bg-slate-900/90 overflow-hidden">
                   <img
-                    src={cover.src}
+                    src={safeCoverSrc}
                     alt={cover.alt}
                     loading="lazy"
                     className="w-full h-full object-contain p-1 group-hover:scale-[1.03] transition-transform"
@@ -411,7 +459,13 @@ export function Day1Hub() {
                     </span>
                     <span className="flex items-center gap-1" title="BMW disposal bins">
                       {dots.map((hex, i) => (
-                        <span key={i} className="w-2.5 h-2.5 rounded-full border border-black/30" style={{ backgroundColor: hex }} />
+                        <span
+                          key={i}
+                          className="w-2.5 h-2.5 rounded-full border border-black/30"
+                          style={{ backgroundColor: hex }}
+                          aria-label={BMW_DOT_LABELS[hex] || 'BMW bin'}
+                          title={BMW_DOT_LABELS[hex] || 'BMW bin'}
+                        />
                       ))}
                     </span>
                   </div>
@@ -424,6 +478,7 @@ export function Day1Hub() {
           );
         })}
       </div>
+      )}
 
       {/* Week 2+ / Advanced Skills Footer */}
       <section className="card-surface rounded-2xl p-4 space-y-2.5">
@@ -460,7 +515,7 @@ export function Day1Hub() {
       {selected && activeLog && (
         <div
           className="fixed inset-0 z-[85] bg-black/70 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4"
-          onClick={() => setSelected(null)}
+          onClick={closeSkill}
         >
           <div
             className="w-full max-w-3xl max-h-[92vh] card-surface rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden border border-[var(--border)] pop-in"
@@ -482,7 +537,7 @@ export function Day1Hub() {
               </div>
               <button
                 type="button"
-                onClick={() => setSelected(null)}
+                onClick={closeSkill}
                 className="p-2 rounded-xl hover:bg-[var(--bg-subtle)] shrink-0"
                 aria-label="Close skill guide"
               >
@@ -536,14 +591,17 @@ export function Day1Hub() {
               {/* Photo / Diagram Gallery */}
               {selected.media.length > 0 && (
                 <div className={`grid gap-2.5 ${selected.media.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'}`}>
-                  {selected.media.map((md) => (
+                  {selected.media.map((md) => {
+                    const imgHref = safeUrl(md.src);
+                    if (!imgHref) return null;
+                    return (
                     <figure key={md.src} className="rounded-2xl overflow-hidden bg-[var(--bg-subtle)] border border-[var(--border)]">
                       <button
                         type="button"
-                        onClick={() => setZoomSrc({ src: md.src, alt: md.alt, caption: md.caption })}
+                        onClick={() => setZoomSrc({ src: imgHref, alt: md.alt, caption: md.caption })}
                         className="w-full bg-slate-950/90 flex items-center justify-center cursor-zoom-in"
                       >
-                        <img src={md.src} alt={md.alt} className="max-h-64 w-full object-contain p-1.5" />
+                        <img src={imgHref} alt={md.alt} className="max-h-64 w-full object-contain p-1.5" />
                       </button>
                       <figcaption className="p-2.5 text-[11px] leading-snug space-y-1">
                         {md.caption && <div className="font-semibold">{md.caption}</div>}
@@ -558,7 +616,8 @@ export function Day1Hub() {
                         </div>
                       </figcaption>
                     </figure>
-                  ))}
+                    );
+                  })}
                 </div>
               )}
 
@@ -639,16 +698,25 @@ export function Day1Hub() {
                     {linkedVideos.map((vid) => (
                       <div key={vid.id} className="rounded-2xl overflow-hidden bg-[var(--bg-subtle)] border border-[var(--border)]">
                         {vid.youtubeId && (
+                          typeof navigator !== 'undefined' && !navigator.onLine ? (
+                            <div className="aspect-video bg-slate-950 flex flex-col items-center justify-center text-center p-4 text-xs text-slate-300">
+                              <PlayCircle className="w-8 h-8 text-orange-400/70 mb-1" />
+                              <div className="font-bold">Offline — video unavailable right now</div>
+                              <div className="text-[11px] text-slate-400 mt-0.5">Open in Theater to view the offline step-by-step storyboard!</div>
+                            </div>
+                          ) : (
                           <div className="aspect-video bg-black">
                             <iframe
                               src={`https://www.youtube-nocookie.com/embed/${vid.youtubeId}?rel=0`}
                               title={vid.title}
                               className="w-full h-full"
+                              referrerPolicy="strict-origin-when-cross-origin"
                               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                               allowFullScreen
                               loading="lazy"
                             />
                           </div>
+                          )
                         )}
                         <div className="p-2.5 flex items-center justify-between gap-2">
                           <div className="min-w-0">
@@ -684,9 +752,15 @@ export function Day1Hub() {
                   <div className="text-xs font-black uppercase flex items-center gap-1.5">
                     BMW Disposal (India 2016/2026)
                   </div>
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex items-center gap-1.5 flex-wrap">
                     {(BMW_DOTS[selected.bmwBin] || []).map((hex, i) => (
-                      <span key={i} className="w-4 h-4 rounded-full border border-black/30" style={{ backgroundColor: hex }} />
+                      <span
+                        key={i}
+                        className="w-4 h-4 rounded-full border border-black/30"
+                        style={{ backgroundColor: hex }}
+                        aria-label={BMW_DOT_LABELS[hex] || 'BMW bin'}
+                        title={BMW_DOT_LABELS[hex] || 'BMW bin'}
+                      />
                     ))}
                   </div>
                   <p className="text-xs leading-relaxed text-[var(--text-muted)]">{selected.bmwNote}</p>
@@ -698,7 +772,7 @@ export function Day1Hub() {
             <div className="p-3 border-t border-[var(--border)] flex items-center justify-between gap-2 bg-[var(--bg-elevated)]">
               <button
                 type="button"
-                onClick={() => setSelected(null)}
+                onClick={closeSkill}
                 className="px-4 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-bold"
               >
                 Close
@@ -734,7 +808,9 @@ export function Day1Hub() {
             <X className="w-5 h-5" />
           </button>
           <div className="max-w-4xl max-h-[90vh] flex flex-col items-center gap-2" onClick={(e) => e.stopPropagation()}>
-            <img src={zoomSrc.src} alt={zoomSrc.alt} className="max-h-[82vh] w-auto object-contain rounded-xl bg-white/5" />
+            {safeUrl(zoomSrc.src) && (
+              <img src={safeUrl(zoomSrc.src)!} alt={zoomSrc.alt} className="max-h-[82vh] w-auto object-contain rounded-xl bg-white/5" />
+            )}
             {zoomSrc.caption && <div className="text-xs text-slate-200 text-center max-w-2xl">{zoomSrc.caption}</div>}
           </div>
         </div>
