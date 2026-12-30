@@ -1,0 +1,151 @@
+import type { AbbreviationEntry, GameState, ModuleDef } from '@/types/schema';
+
+export function safeUrl(url?: string): string | null {
+  if (!url) return null;
+  const trimmed = url.trim();
+  if (trimmed.startsWith('./') || trimmed.startsWith('/') || trimmed.startsWith('https://') || trimmed.startsWith('http://')) {
+    return trimmed;
+  }
+  return null;
+}
+
+export function extractYouTubeId(url: string): string | null {
+  const s = url.trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+  const m =
+    s.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube-nocookie\.com\/embed\/)([a-zA-Z0-9_-]{11})/) ||
+    s.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]{11})/);
+  return m ? m[1] : null;
+}
+
+export function sanitizeSvg(raw: string): string {
+  if (!raw || typeof window === 'undefined') return '';
+  try {
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(raw, 'image/svg+xml');
+    if (doc.querySelector('parsererror')) return '';
+    doc.querySelectorAll('script, foreignObject, iframe, object, embed').forEach((el) => el.remove());
+    doc.querySelectorAll('*').forEach((el) => {
+      for (const attr of Array.from(el.attributes)) {
+        if (attr.name.toLowerCase().startsWith('on')) el.removeAttribute(attr.name);
+        if ((attr.name === 'href' || attr.name === 'xlink:href') && /^\s*javascript:/i.test(attr.value)) {
+          el.removeAttribute(attr.name);
+        }
+      }
+    });
+    return doc.documentElement.outerHTML;
+  } catch {
+    return '';
+  }
+}
+
+export function formatInlineMarkdown(text?: string): string {
+  if (!text) return '';
+  const escaped = text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  return escaped
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code class="px-1 py-0.5 rounded bg-black/15 dark:bg-white/10 text-[0.9em]">$1</code>')
+    .replace(/\n/g, '<br/>');
+}
+
+export const RANKS = [
+  { name: 'Intern', minXp: 0, color: '#94a3b8', icon: '🩺' },
+  { name: 'Casualty Rookie', minXp: 250, color: '#38bdf8', icon: '🚑' },
+  { name: 'Duty JR1', minXp: 700, color: '#22c55e', icon: '🩻' },
+  { name: 'Sharp JR1', minXp: 1400, color: '#eab308', icon: '⚡' },
+  { name: 'Senior Reg Ready', minXp: 2600, color: '#f97316', icon: '🔥' },
+  { name: 'Chief Resident', minXp: 4200, color: '#a855f7', icon: '🏆' },
+] as const;
+
+export function getRankInfo(xp: number) {
+  let idx = 0;
+  for (let i = 0; i < RANKS.length; i++) {
+    if (xp >= RANKS[i].minXp) idx = i;
+  }
+  const current = RANKS[idx];
+  const next = RANKS[idx + 1] || null;
+  const pct = next
+    ? Math.min(100, Math.max(0, Math.round(((xp - current.minXp) / (next.minXp - current.minXp)) * 100)))
+    : 100;
+  return { current, next, pct, level: idx + 1 };
+}
+
+export interface BadgeDef {
+  id: string;
+  title: string;
+  icon: string;
+  desc: string;
+}
+
+export const BADGES: BadgeDef[] = [
+  { id: 'first_blood', title: 'First Shift', icon: '🌙', desc: 'Complete your first Night Shift session' },
+  { id: 'skills_lab', title: 'Hands Ready', icon: '🧤', desc: 'Clear all 6 Day-1 Skills Lab modules' },
+  { id: 'trauma_bay', title: 'Trauma Bay Clear', icon: '🚨', desc: 'Master Trauma xABCDE & Shock Resuscitation' },
+  { id: 'master_25', title: '25 Mastered', icon: '🎯', desc: 'Master 25 drill items' },
+  { id: 'master_100', title: 'Century Club', icon: '💯', desc: 'Master 100 drill items' },
+  { id: 'streak_3', title: '3-Night Streak', icon: '🔥', desc: 'Study 3 consecutive days' },
+  { id: 'streak_7', title: 'Iron Resident', icon: '🛡️', desc: 'Study 7 consecutive days' },
+  { id: 'combo_5', title: 'Unstoppable', icon: '⚡', desc: 'Hit a 5x correct combo in a session' },
+  { id: 'spotter_ace', title: 'Radiology Eye', icon: '👁️', desc: 'Ace 10+ Image Spotters' },
+  { id: 'new_explorer', title: 'Core Explorer', icon: '🧭', desc: 'Complete a drill in a New Core Surgery module' },
+  { id: 'zero_redtag', title: 'Clean Board', icon: '✅', desc: 'Clear all due Red-Tag items' },
+];
+
+export function computeLegacyXpEstimate(state: GameState): number {
+  const mastered = Object.values(state.progress).filter((p) => p?.mastered).length;
+  const read = Object.values(state.progress).filter((p) => p?.read).length;
+  const cases = Object.values(state.progress).filter((p) => p?.completed).length;
+  const cleared = new Set<string>();
+  Object.values(state.dailyLog || {}).forEach((d) => (d.modulesCleared || []).forEach((m) => cleared.add(m)));
+  return mastered * 12 + read * 8 + cases * 35 + cleared.size * 60;
+}
+
+export function getModuleStats(mod: ModuleDef, progress: GameState['progress']) {
+  const briefings = mod.briefing || [];
+  const briefingsRead = briefings.filter((b) => progress[b.id]?.read).length;
+  const drills = (mod.drills || []).filter((d) => !d.deprecated);
+  const masteredCount = drills.filter((d) => progress[d.id]?.mastered).length;
+  const redTagCount = drills.filter((d) => progress[d.id]?.redTagged).length;
+  const casesCompleted = (mod.cases || []).filter((c) => progress[c.id]?.completed).length;
+  const modCleared = Boolean(progress[mod.id]?.cleared);
+  const totalParts = briefings.length + drills.length + (mod.cases?.length || 0);
+  const doneParts = briefingsRead + masteredCount + casesCompleted;
+  const pct = totalParts > 0 ? Math.round((doneParts / totalParts) * 100) : 0;
+  return {
+    briefingsTotal: briefings.length,
+    briefingsRead,
+    drillsTotal: drills.length,
+    masteredCount,
+    redTagCount,
+    casesTotal: mod.cases?.length || 0,
+    casesCompleted,
+    modCleared,
+    pct,
+  };
+}
+
+export function todayIsoDate(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
+export function findMatchingAbbreviations(
+  text: string,
+  allAbbrs: AbbreviationEntry[]
+): AbbreviationEntry[] {
+  if (!text || !allAbbrs.length) return [];
+  const found: AbbreviationEntry[] = [];
+  const seen = new Set<string>();
+  for (const entry of allAbbrs) {
+    if (seen.has(entry.term)) continue;
+    const escaped = entry.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`);
+    if (re.test(text)) {
+      found.push(entry);
+      seen.add(entry.term);
+    }
+  }
+  return found.slice(0, 14);
+}

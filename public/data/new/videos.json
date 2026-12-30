@@ -1,0 +1,163 @@
+{
+  "version": "1.0.0",
+  "videos": [
+    {
+      "id": "vid-icd-insertion",
+      "title": "Intercostal Chest Tube (ICD) Insertion & UWS Setup",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "NEJM Videos in Clinical Medicine / YouTube Hub",
+      "licenseNote": "Opens verified educational source page or YouTube search. Includes complete offline storyboard below!",
+      "accessType": "external-hub",
+      "url": "https://www.nejm.org/browse/nejm-article-category/videos-in-clinical-medicine",
+      "searchQuery": "NEJM chest tube insertion tube thoracostomy",
+      "durationLabel": "10–14 min",
+      "moduleIds": ["skill-icd-insertion", "gs-trauma-xabcde"],
+      "chapters": [
+        { "time": "00:00", "title": "Indications & Consent", "note": "Verify side twice against CXR/CT." },
+        { "time": "02:30", "title": "Triangle of Safety", "note": "Pec major, latissimus dorsi, 5th ICS (nipple level)." },
+        { "time": "06:00", "title": "Blunt Dissection & Finger Sweep", "note": "Hug SUPERIOR border of rib to avoid neurovascular bundle." }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "Confirm Diagnosis & Side", "caption": "In tension pneumothorax, perform immediate needle/finger decompression — do NOT delay for CXR.", "image": "./images/pneumothorax_cxr.webp", "tip": "Mark the correct side with skin marker before draping." },
+        { "step": 2, "title": "Locate Triangle of Safety & Dissect", "caption": "Abduct arm, infiltrate down to pleura over the superior border of the 5th rib (mid-axillary line). Bluntly dissect with Kelly clamp and perform a 360° finger sweep.", "tip": "Never force a trocar blindly through the chest wall." },
+        { "step": 3, "title": "Connect Underwater Seal (UWS)", "caption": "Keep bottle below patient chest level at all times. Confirm tidaling (swinging) with respiration and watch for bubbling in pneumothorax.", "image": "./images/chest_tube_uws_diagram.webp", "tip": "Clamping a bubbling chest tube risks lethal tension pneumothorax." }
+      ],
+      "checkpoint": {
+        "prompt": "Immediately after connecting the ICD to the UWS bottle, you see brisk continuous bubbling AND no lung re-expansion on CXR. What is the single most dangerous mistake?",
+        "options": [
+          "Check all connections for an air leak",
+          "Clamp the chest tube to stop the bubbling",
+          "Verify tube fenestrations are all inside the pleural cavity",
+          "Escalate to senior surgeon for possible large air leak/tracheobronchial injury"
+        ],
+        "answerIndex": 1,
+        "rationale": "Clamping a bubbling chest tube traps escaping air inside the pleural space and rapidly converts a simple air leak into a fatal tension pneumothorax."
+      }
+    },
+    {
+      "id": "vid-efast-trauma",
+      "title": "eFAST Trauma Ultrasound — 4 Abdominal + Thoracic Views",
+      "category": "Ultrasound",
+      "wing": "Trauma & Emergency",
+      "sourceName": "Open Trauma Sono / YouTube Search",
+      "licenseNote": "Online demo link + full offline ultrasound storyboard using real Morison's pouch scan.",
+      "accessType": "external-hub",
+      "searchQuery": "eFAST trauma ultrasound exam Morison pouch 5 Minute Sono",
+      "durationLabel": "6–10 min",
+      "moduleIds": ["gs-trauma-xabcde", "obg-surgical-abdomen"],
+      "chapters": [
+        { "time": "00:00", "title": "RUQ (Morison's Pouch)", "note": "Most sensitive single view for free intraperitoneal fluid." },
+        { "time": "02:00", "title": "LUQ & Pelvis", "note": "Check splenorenal recess and pouch of Douglas / rectovesical pouch." },
+        { "time": "04:00", "title": "Subxiphoid & Pleura", "note": "Rule out tamponade and absent lung sliding (pneumothorax)." }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "Hepatorenal Recess (Morison's Pouch)", "caption": "Place curvilinear probe in RUQ mid-axillary line. Look for anechoic (black) stripe between liver and right kidney.", "image": "./images/fast_morison_fluid.webp", "tip": "Always sweep down to the inferior liver tip — fluid pools there first!" },
+        { "step": 2, "title": "Check Ectopic / Pelvic Free Fluid", "caption": "In reproductive-age females with hypotension and RUQ fluid, ruptured ectopic pregnancy is the #1 surgical mimic to rule out.", "image": "./images/ectopic_left_mass_usg.webp" }
+      ],
+      "checkpoint": {
+        "prompt": "A hypotensive blunt trauma patient (BP 76/48) has a clearly positive FAST in Morison's pouch. Next immediate action?",
+        "options": [
+          "Transport to CT scanner for grading",
+          "Repeat FAST in 30 minutes",
+          "Activate massive transfusion & rush straight to OR for exploratory laparotomy",
+          "Give 3 L normal saline and observe in ward"
+        ],
+        "answerIndex": 2,
+        "rationale": "Hemodynamically unstable + positive FAST = immediate operative control ('Don't die in the CT scanner')."
+      }
+    },
+    {
+      "id": "vid-lap-chole-cvs",
+      "title": "Safe Laparoscopic Cholecystectomy — Critical View of Safety (CVS)",
+      "category": "Laparoscopic & OT",
+      "wing": "HPB & OT",
+      "sourceName": "SAGES Safe Cholecystectomy Program",
+      "licenseNote": "Official SAGES educational program hub (free registration/open videos).",
+      "accessType": "external-hub",
+      "url": "https://www.sages.org/safe-cholecystectomy-program/",
+      "searchQuery": "SAGES critical view of safety laparoscopic cholecystectomy Strasberg",
+      "durationLabel": "8–15 min",
+      "moduleIds": ["gs-biliary-pancreatitis", "mod-new-hpb-vascular"],
+      "chapters": [
+        { "time": "00:00", "title": "Calot's Triangle Dissection", "note": "Clear all fibrofatty tissue." },
+        { "time": "03:00", "title": "3 Criteria of CVS", "note": "1) Clear hepatocystic triangle, 2) Lower 1/3 GB off cystic plate, 3) Only 2 structures entering GB." }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "Confirm Acute Cholecystitis Pre-Op", "caption": "USG shows gallstone with posterior acoustic shadowing, thickened wall (>3 mm), and pericholecystic fluid.", "image": "./images/cholecystitis_usg.webp" },
+        { "step": 2, "title": "Achieve All 3 CVS Criteria Before Clipping", "caption": "Never rely on the 'infundibular technique' — it mimics the cystic duct and causes classic CBD transection injuries. If frozen Calot's, bail out to subtotal cholecystectomy!", "tip": "Time-out photo-document CVS (anterior + posterior view) before applying any clip." }
+      ],
+      "checkpoint": {
+        "prompt": "Which of the following is NOT one of Strasberg's 3 mandatory Critical View of Safety criteria?",
+        "options": [
+          "Hepatocystic triangle cleared of fat and fibrous tissue",
+          "Lower third of gallbladder separated from the liver bed (cystic plate)",
+          "Two and only two structures seen entering the gallbladder",
+          "Visualization of the common hepatic duct joining the common bile duct"
+        ],
+        "answerIndex": 3,
+        "rationale": "You do NOT need to dissect out the CBD itself — over-dissecting toward the CBD increases injury risk. Only the hepatocystic triangle + lower 1/3 cystic plate + 2 structures entering GB."
+      }
+    },
+    {
+      "id": "vid-suturing-osce",
+      "title": "Simple Interrupted, Mattress Suturing & Instrument Handling",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics OSCE Guides",
+      "licenseNote": "Free written + linked OSCE video skill library on Geeky Medics.",
+      "accessType": "external-hub",
+      "url": "https://geekymedics.com/category/osce/clinical-procedures/",
+      "searchQuery": "Geeky Medics simple interrupted suture OSCE guide",
+      "durationLabel": "7–12 min",
+      "moduleIds": ["skill-suturing-knots", "skill-instruments-sutures"],
+      "chapters": [
+        { "time": "00:00", "title": "Holding Needle Driver & Forceps", "note": "Mount needle at 90° two-thirds from tip." },
+        { "time": "03:00", "title": "Bite Symmetry & Eversion", "note": "Enter perpendicular, follow curve of needle, evert edges." }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "Identify Needle Holder vs Scissors", "caption": "Short, thick cross-serrated jaws with a ratchet lock = Needle Holder. Longer straight/curved blades = Mayo scissors (heavy tissue & sutures).", "image": "./images/needle_holder.webp" },
+        { "step": 2, "title": "Read the Suture Packet", "caption": "Check material (absorbable vs non-absorbable), USP gauge, needle curvature (3/8 circle for skin, 1/2 circle for deep cavities), and tip (cutting vs round-body).", "image": "./images/suture_packet.webp" }
+      ]
+    },
+    {
+      "id": "vid-piv-abg-foley",
+      "title": "Peripheral IV Cannulation, ABG Sampling & Male/Female Foley",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics OSCE Guides",
+      "licenseNote": "Verified official clinical procedures hub.",
+      "accessType": "external-hub",
+      "url": "https://geekymedics.com/",
+      "searchQuery": "Geeky Medics arterial blood gas ABG cannulation catheterisation",
+      "durationLabel": "8–12 min",
+      "moduleIds": ["skill-piv-abg", "skill-ryles-foley"],
+      "chapters": [
+        { "time": "00:00", "title": "PIV Selection", "note": "16G Grey / 18G Green for trauma & transfusion." },
+        { "time": "04:00", "title": "Foley Safety", "note": "Advance to the hub BEFORE inflating balloon — never inflate on resistance!" }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "ISO Cannula Gauge Color Coding", "caption": "Memorize: 14G Orange, 16G Grey, 18G Green, 20G Pink, 22G Blue, 24G Yellow.", "image": "./images/iv_cannula_colors.webp" },
+        { "step": 2, "title": "Confirm Foley Balloon Inside Bladder", "caption": "Always insert up to the Y-junction/bifurcation and confirm free urine return before slowly inflating the balloon with sterile water.", "image": "./images/foley_catheter_diagram.webp" }
+      ]
+    },
+    {
+      "id": "vid-airway-mallampati",
+      "title": "Pre-Op Airway Assessment (Mallampati) & Rapid Sequence Intubation",
+      "category": "Exam & OSCE",
+      "wing": "Peri-Op & OT",
+      "sourceName": "YouTube Medical Education Search",
+      "licenseNote": "Online video search + offline Mallampati visual diagram.",
+      "accessType": "external-hub",
+      "searchQuery": "modified Mallampati classification rapid sequence intubation",
+      "durationLabel": "5–9 min",
+      "moduleIds": ["anes-preop-airway"],
+      "chapters": [
+        { "time": "00:00", "title": "LEMON & Mallampati", "note": "Classes III–IV predict difficult view." }
+      ],
+      "storyboard": [
+        { "step": 1, "title": "Modified Mallampati Classes I–IV", "caption": "Assess seated, neutral head, mouth wide open, tongue protruded, NO phonation. Class I: soft palate, fauces, uvula, pillars visible. Class IV: only hard palate.", "image": "./images/mallampati_classes.webp" }
+      ]
+    }
+  ]
+}

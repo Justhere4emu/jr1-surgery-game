@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "origin": "new",
+  "packs": [
+    {
+      "packId": "pack_new_core_surgery",
+      "title": "Core General Surgery Organ Systems",
+      "priority": "P5",
+      "path": "./data/new/pack_new_core_surgery.json",
+      "origin": "new",
+      "expectedModules": 6,
+      "summary": "Breast, Thyroid/Parathyroid, Hernias, Upper GI, Colorectal/Anorectal & HPB/Vascular core surgery."
+    },
+    {
+      "packId": "pack_new_spotters",
+      "title": "Real-Image Spotter Atlas",
+      "priority": "P6",
+      "path": "./data/new/pack_new_spotters.json",
+      "origin": "new",
+      "expectedModules": 1,
+      "summary": "18 real clinical X-ray, CT, USG, ECG, derm, eye & instrument spotters with reveal findings."
+    },
+    {
+      "packId": "pack_new_ward_and_specialties",
+      "title": "Ward Calls, Oncology, Plastics & Urology Core",
+      "priority": "P4",
+      "path": "./data/new/pack_new_ward_and_specialties.json",
+      "origin": "new",
+      "expectedModules": 2,
+      "summary": "3 AM ward calls (oliguria, fever, desat, dehiscence) + Surgical Oncology, Plastics/Flaps & Urology core."
+    },
+    {
+      "packId": "pack_new_viva_labs",
+      "title": "Viva/OSCE & Interactive Lab Booth",
+      "priority": "P6",
+      "path": "./data/new/pack_new_viva_labs.json",
+      "origin": "new",
+      "expectedModules": 1,
+      "summary": "Structured oral exam rubrics & multi-field ABG / electrolyte / ECG interpretation labs."
+    }
+  ]
+}

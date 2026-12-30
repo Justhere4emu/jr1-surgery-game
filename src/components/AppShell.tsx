@@ -1,0 +1,230 @@
+import {
+  BookOpen,
+  Crosshair,
+  Flame,
+  History,
+  Home,
+  Layers,
+  Moon,
+  PlayCircle,
+  Settings,
+  ShieldAlert,
+  Siren,
+  Stethoscope,
+  Sun,
+  Zap,
+} from 'lucide-react';
+import { useGameStore } from '@/store/useGameStore';
+import { getRankInfo } from '@/lib/format';
+import type { NavTab } from '@/types/schema';
+
+const NAV_ITEMS: { id: NavTab; label: string; icon: React.ReactNode }[] = [
+  { id: 'dashboard', label: 'HQ', icon: <Home className="w-4 h-4" /> },
+  { id: 'shift', label: 'Shift', icon: <Siren className="w-4 h-4" /> },
+  { id: 'syllabus', label: 'Syllabus', icon: <Layers className="w-4 h-4" /> },
+  { id: 'spotters', label: 'Spotters', icon: <Crosshair className="w-4 h-4" /> },
+  { id: 'videos', label: 'Videos', icon: <PlayCircle className="w-4 h-4" /> },
+  { id: 'viva', label: 'Viva', icon: <Stethoscope className="w-4 h-4" /> },
+  { id: 'redtag', label: 'Red-Tag', icon: <ShieldAlert className="w-4 h-4" /> },
+  { id: 'settings', label: 'Settings', icon: <Settings className="w-4 h-4" /> },
+];
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  const activeTab = useGameStore((s) => s.activeTab);
+  const setTab = useGameStore((s) => s.setTab);
+  const state = useGameStore((s) => s.state);
+  const combo = useGameStore((s) => s.sessionCombo);
+  const updateSettings = useGameStore((s) => s.updateSettings);
+  const openLegend = useGameStore((s) => s.openLegend);
+  const toasts = useGameStore((s) => s.toasts);
+  const dismissToast = useGameStore((s) => s.dismissToast);
+
+  const rank = getRankInfo(state.xp || 0);
+  const redTagDueCount = Object.values(state.progress).filter((p) => p?.redTagged).length;
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      {/* Sticky Monitor Header */}
+      <header className="sticky top-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/90 border-b border-[var(--border)]">
+        <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+          {/* Brand + Rank */}
+          <button
+            type="button"
+            onClick={() => setTab('dashboard')}
+            className="flex items-center gap-2.5 text-left min-w-0"
+          >
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-slate-950 font-black flex items-center justify-center shadow shrink-0 text-sm">
+              JR1
+            </div>
+            <div className="min-w-0 hidden sm:block">
+              <div className="font-extrabold text-sm leading-tight truncate flex items-center gap-1.5">
+                JR1 Surgery Quest
+                <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--accent-soft)] text-[var(--accent)]">
+                  Lv.{rank.level}
+                </span>
+              </div>
+              <div className="flex items-center gap-2 mt-0.5">
+                <span className="text-[11px] font-semibold" style={{ color: rank.current.color }}>
+                  {rank.current.icon} {rank.current.name}
+                </span>
+                <div className="w-20 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
+                  <div className="h-full transition-all" style={{ width: `${rank.pct}%`, backgroundColor: rank.current.color }} />
+                </div>
+                <span className="text-[10px] font-mono text-[var(--text-muted)]">{state.xp} XP</span>
+              </div>
+            </div>
+          </button>
+
+          {/* Center Origin Filter (All / Existing / New) */}
+          <div className="flex items-center rounded-xl p-0.5 bg-[var(--bg-subtle)] border border-[var(--border)] text-[11px] font-bold">
+            {([
+              ['all', 'All'],
+              ['legacy', 'Old'],
+              ['new', 'New'],
+            ] as const).map(([val, label]) => (
+              <button
+                key={val}
+                type="button"
+                onClick={() => updateSettings({ originFilter: val })}
+                className={`px-2 sm:px-2.5 py-1 rounded-lg transition-all ${
+                  state.settings.originFilter === val
+                    ? 'bg-[var(--accent)] text-white dark:text-slate-950 shadow-sm'
+                    : 'text-[var(--text-muted)] hover:text-[var(--text)]'
+                }`}
+                title={val === 'legacy' ? 'Classic JR1 modules only' : val === 'new' ? 'New Surgery Quest modules only' : 'Show all content'}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          {/* Right Action Controls */}
+          <div className="flex items-center gap-1.5 shrink-0">
+            {combo >= 2 && (
+              <span className="hidden md:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-500/40 text-amber-400 text-xs font-extrabold">
+                <Zap className="w-3.5 h-3.5" /> {combo}x
+              </span>
+            )}
+            <span className="hidden sm:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-orange-500/10 border border-orange-500/30 text-orange-500 dark:text-orange-300 text-xs font-bold">
+              <Flame className="w-3.5 h-3.5" /> {state.streak.days}d
+            </span>
+            <button
+              type="button"
+              onClick={() => openLegend('')}
+              className="px-2.5 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-[var(--accent)] text-xs font-bold inline-flex items-center gap-1"
+              title="Open Abbreviations Legend"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-[var(--accent)]" />
+              <span className="hidden md:inline">Legend</span>
+            </button>
+            <a
+              href="./legacy/index.html"
+              className="px-2 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-amber-400 text-xs font-bold inline-flex items-center gap-1"
+              title="1-button switch to Classic JR1 Night Duty app"
+            >
+              <History className="w-3.5 h-3.5 text-amber-400" />
+              <span className="hidden lg:inline">Classic</span>
+            </a>
+            <button
+              type="button"
+              onClick={() => updateSettings({ theme: state.settings.theme === 'dark' ? 'light' : 'dark' })}
+              className="p-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-[var(--accent)]"
+              title="Toggle Dark / Light theme"
+            >
+              {state.settings.theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-600" />}
+            </button>
+          </div>
+        </div>
+
+        {/* Desktop Nav Tabs */}
+        <nav className="hidden md:block border-t border-[var(--border)]/60">
+          <div className="max-w-6xl mx-auto px-4 flex items-center gap-1 overflow-x-auto">
+            {NAV_ITEMS.map((item) => {
+              const active = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setTab(item.id)}
+                  className={`relative px-3.5 py-2 text-xs font-bold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                    active ? 'text-[var(--accent)]' : 'text-[var(--text-muted)] hover:text-[var(--text)]'
+                  }`}
+                >
+                  {item.icon}
+                  {item.label}
+                  {item.id === 'redtag' && redTagDueCount > 0 && (
+                    <span className="ml-0.5 px-1.5 py-0.2 rounded-full bg-rose-500 text-white text-[10px] font-black">
+                      {redTagDueCount}
+                    </span>
+                  )}
+                  {active && <span className="absolute bottom-0 left-2 right-2 h-0.5 rounded-full bg-[var(--accent)]" />}
+                </button>
+              );
+            })}
+          </div>
+        </nav>
+      </header>
+
+      {/* Main Content */}
+      <main className="flex-1 w-full max-w-6xl mx-auto px-3 sm:px-4 py-4 pb-24 md:pb-8">
+        {children}
+      </main>
+
+      {/* Mobile Bottom Nav */}
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-[var(--bg-elevated)]/95 border-t border-[var(--border)] px-1 pb-[env(safe-area-inset-bottom)]">
+        <div className="grid grid-cols-6 gap-0.5 py-1.5">
+          {([
+            NAV_ITEMS[0],
+            NAV_ITEMS[1],
+            NAV_ITEMS[2],
+            NAV_ITEMS[3],
+            NAV_ITEMS[4],
+            NAV_ITEMS[6],
+          ]).map((item) => {
+            const active = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setTab(item.id)}
+                className={`relative flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-bold ${
+                  active ? 'text-[var(--accent)] bg-[var(--accent-soft)]' : 'text-[var(--text-muted)]'
+                }`}
+              >
+                {item.icon}
+                <span className="mt-0.5">{item.label}</span>
+                {item.id === 'redtag' && redTagDueCount > 0 && (
+                  <span className="absolute top-0.5 right-2 w-4 h-4 rounded-full bg-rose-500 text-white text-[9px] font-black flex items-center justify-center">
+                    {redTagDueCount > 9 ? '9+' : redTagDueCount}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </nav>
+
+      {/* Toasts */}
+      <div className="fixed top-16 right-3 z-[80] space-y-2 pointer-events-none max-w-xs w-full">
+        {toasts.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            onClick={() => dismissToast(t.id)}
+            className={`pointer-events-auto w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold shadow-xl border backdrop-blur-md pop-in ${
+              t.tone === 'ok'
+                ? 'bg-emerald-950/90 text-emerald-200 border-emerald-500/50'
+                : t.tone === 'warn'
+                ? 'bg-amber-950/90 text-amber-200 border-amber-500/50'
+                : t.tone === 'danger'
+                ? 'bg-rose-950/90 text-rose-200 border-rose-500/50'
+                : 'bg-slate-900/90 text-sky-200 border-sky-500/40'
+            }`}
+          >
+            {t.message}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

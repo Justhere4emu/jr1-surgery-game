@@ -1,0 +1,508 @@
+import { create } from 'zustand';
+import type {
+  AbbreviationEntry,
+  ContentPack,
+  DrillItem,
+  GameState,
+  ModuleDef,
+  NavTab,
+  RegistryEntry,
+  ShiftRecord,
+  UserSettings,
+  VideoEntry,
+} from '@/types/schema';
+import {
+  importSavePayload,
+  loadGameState,
+  saveGameState,
+} from '@/lib/storage';
+import { todayIsoDate } from '@/lib/format';
+import { playSfx } from '@/lib/audio';
+
+export interface ToastItem {
+  id: number;
+  message: string;
+  tone: 'info' | 'ok' | 'warn' | 'danger';
+}
+
+interface GameStore {
+  ready: boolean;
+  loading: boolean;
+  error: string | null;
+
+  state: GameState;
+  packs: ContentPack[];
+  modules: ModuleDef[];
+  allDrills: DrillItem[];
+  videos: VideoEntry[];
+  abbreviations: AbbreviationEntry[];
+
+  activeTab: NavTab;
+  activeModuleId: string | null;
+  legendOpen: boolean;
+  legendQuery: string;
+  sessionCombo: number;
+  maxCombo: number;
+  toasts: ToastItem[];
+
+  boot: () => Promise<void>;
+  setTab: (tab: NavTab) => void;
+  openModule: (id: string | null) => void;
+  openLegend: (initialQuery?: string) => void;
+  closeLegend: () => void;
+  setLegendQuery: (q: string) => void;
+  pushToast: (message: string, tone?: ToastItem['tone']) => void;
+  dismissToast: (id: number) => void;
+
+  updateSettings: (patch: Partial<UserSettings>) => void;
+  markBriefingRead: (briefingId: string, moduleId: string) => void;
+  recordCaseComplete: (caseId: string, moduleId: string, stability: number, trust: number) => void;
+  recordModuleCleared: (moduleId: string, pct: number) => void;
+  recordDrillResult: (drill: DrillItem, ok: boolean, xpBase?: number) => void;
+  addShiftRecord: (record: Omit<ShiftRecord, 'id' | 'date'>) => void;
+  addCustomVideo: (video: VideoEntry) => void;
+  removeCustomVideo: (id: string) => void;
+  addParkingNote: (text: string, moduleId?: string) => void;
+  removeParkingNote: (id: string) => void;
+  applySaveImport: (payload: Record<string, unknown>, mode: 'merge' | 'replace') => void;
+  resetCombo: () => void;
+  resetAllProgress: () => void;
+}
+
+let toastSeq = 1;
+
+function evaluateNewBadges(state: GameState, modules: ModuleDef[], maxCombo: number): string[] {
+  const earned = new Set(state.badges);
+  const masteredCount = Object.values(state.progress).filter((p) => p?.mastered).length;
+  const clearedIds = new Set<string>();
+  Object.values(state.dailyLog).forEach((d) => (d.modulesCleared || []).forEach((m) => clearedIds.add(m)));
+  Object.entries(state.progress).forEach(([k, v]) => {
+    if (v?.cleared) clearedIds.add(k);
+  });
+
+  if (state.shiftHistory.length >= 1) earned.add('first_blood');
+  const p1a = [
+    'skill-piv-abg',
+    'skill-ryles-foley',
+    'skill-icd-insertion',
+    'skill-id-debride',
+    'skill-suturing-knots',
+    'skill-instruments-sutures',
+  ];
+  if (p1a.every((id) => clearedIds.has(id))) earned.add('skills_lab');
+  if (clearedIds.has('gs-trauma-xabcde') && clearedIds.has('gs-shock-resus')) earned.add('trauma_bay');
+  if (masteredCount >= 25) earned.add('master_25');
+  if (masteredCount >= 100) earned.add('master_100');
+  if (state.streak.days >= 3) earned.add('streak_3');
+  if (state.streak.days >= 7) earned.add('streak_7');
+  if (maxCombo >= 5) earned.add('combo_5');
+
+  const spotterMastered = Object.entries(state.progress).filter(
+    ([id, p]) => p?.mastered && id.startsWith('spot-')
+  ).length;
+  if (spotterMastered >= 10) earned.add('spotter_ace');
+
+  const newMods = new Set(modules.filter((m) => m.origin === 'new').map((m) => m.id));
+  const touchedNew = Object.values(state.dailyLog).some((d) =>
+    (d.modulesTouched || []).some((m) => newMods.has(m))
+  );
+  if (touchedNew) earned.add('new_explorer');
+
+  const anyRedTagged = Object.values(state.progress).some((p) => p?.redTagged);
+  if (!anyRedTagged && masteredCount >= 10) earned.add('zero_redtag');
+
+  return Array.from(earned);
+}
+
+function touchDailyAndStreak(state: GameState, moduleId?: string, clearedId?: string, xpGain = 0): GameState {
+  const nowIso = new Date().toISOString();
+  const today = todayIsoDate();
+  const prevLog = state.dailyLog[today] || { actions: 0, modulesTouched: [], modulesCleared: [], xpEarned: 0 };
+  const touched = new Set(prevLog.modulesTouched);
+  if (moduleId) touched.add(moduleId);
+  const cleared = new Set(prevLog.modulesCleared);
+  if (clearedId) cleared.add(clearedId);
+
+  let streakDays = state.streak.days || 0;
+  const lastDate = state.streak.lastActiveDate;
+  if (lastDate !== today) {
+    if (lastDate) {
+      const diffMs = new Date(today).getTime() - new Date(lastDate).getTime();
+      const diffDays = Math.round(diffMs / 86400000);
+      streakDays = diffDays === 1 ? streakDays + 1 : 1;
+    } else {
+      streakDays = 1;
+    }
+  }
+
+  return {
+    ...state,
+    firstActivityAt: state.firstActivityAt || nowIso,
+    lastActivityAt: nowIso,
+    xp: (state.xp || 0) + xpGain,
+    streak: { days: streakDays, lastActiveDate: today },
+    dailyLog: {
+      ...state.dailyLog,
+      [today]: {
+        actions: prevLog.actions + 1,
+        modulesTouched: Array.from(touched),
+        modulesCleared: Array.from(cleared),
+        xpEarned: (prevLog.xpEarned || 0) + xpGain,
+      },
+    },
+  };
+}
+
+function applyThemeClass(theme: 'dark' | 'light') {
+  if (typeof document === 'undefined') return;
+  document.documentElement.classList.toggle('dark', theme === 'dark');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c1520' : '#ffffff');
+}
+
+async function fetchJsonSafe<T>(url: string): Promise<T | null> {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return null;
+    return (await res.json()) as T;
+  } catch {
+    return null;
+  }
+}
+
+export const useGameStore = create<GameStore>((set, get) => ({
+  ready: false,
+  loading: true,
+  error: null,
+
+  state: loadGameState(),
+  packs: [],
+  modules: [],
+  allDrills: [],
+  videos: [],
+  abbreviations: [],
+
+  activeTab: 'dashboard',
+  activeModuleId: null,
+  legendOpen: false,
+  legendQuery: '',
+  sessionCombo: 0,
+  maxCombo: 0,
+  toasts: [],
+
+  boot: async () => {
+    const state = loadGameState();
+    applyThemeClass(state.settings.theme);
+
+    if (typeof navigator !== 'undefined' && navigator.storage?.persist) {
+      navigator.storage.persist().catch(() => {});
+    }
+
+    try {
+      const [legacyReg, newReg, videosData, abbrData] = await Promise.all([
+        fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/legacy/registry.json'),
+        fetchJsonSafe<{ packs: RegistryEntry[] }>('./data/new/registry.json'),
+        fetchJsonSafe<{ videos: VideoEntry[] }>('./data/new/videos.json'),
+        fetchJsonSafe<{ entries: AbbreviationEntry[] }>('./data/abbreviations.json'),
+      ]);
+
+      const regEntries = [...(legacyReg?.packs || []), ...(newReg?.packs || [])];
+      const loadedPacks = (
+        await Promise.all(regEntries.map((entry) => fetchJsonSafe<ContentPack>(entry.path)))
+      ).filter((p): p is ContentPack => Boolean(p));
+
+      const modules: ModuleDef[] = [];
+      const allDrills: DrillItem[] = [];
+
+      for (const pack of loadedPacks) {
+        for (const mod of pack.modules || []) {
+          const origin = mod.origin || pack.origin || 'legacy';
+          const enrichedMod: ModuleDef = {
+            ...mod,
+            origin,
+            packId: pack.packId,
+            packTitle: pack.title,
+            svgLibrary: pack.svgLibrary || {},
+            cases: (mod.cases || []).map((c) => ({ ...c, moduleId: mod.id, origin })),
+            drills: (mod.drills || []).map((d) => ({ ...d, moduleId: mod.id, origin })),
+          };
+          modules.push(enrichedMod);
+          for (const d of enrichedMod.drills) {
+            if (!d.deprecated) allDrills.push(d);
+          }
+        }
+      }
+
+      set({
+        ready: true,
+        loading: false,
+        state,
+        packs: loadedPacks,
+        modules,
+        allDrills,
+        videos: videosData?.videos || [],
+        abbreviations: abbrData?.entries || [],
+      });
+    } catch (err) {
+      set({
+        ready: true,
+        loading: false,
+        error: err instanceof Error ? err.message : 'Failed to load content packs',
+      });
+    }
+  },
+
+  setTab: (tab) => {
+    playSfx('tap', get().state.settings.soundEnabled, false);
+    set({ activeTab: tab, activeModuleId: tab === 'syllabus' ? get().activeModuleId : null });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  },
+
+  openModule: (id) => {
+    playSfx('tap', get().state.settings.soundEnabled, false);
+    set({ activeTab: 'syllabus', activeModuleId: id });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  },
+
+  openLegend: (initialQuery = '') => {
+    set({ legendOpen: true, legendQuery: initialQuery });
+  },
+
+  closeLegend: () => set({ legendOpen: false }),
+  setLegendQuery: (q) => set({ legendQuery: q }),
+
+  pushToast: (message, tone = 'info') => {
+    const id = toastSeq++;
+    set((s) => ({ toasts: [...s.toasts, { id, message, tone }].slice(-3) }));
+    setTimeout(() => {
+      set((s) => ({ toasts: s.toasts.filter((t) => t.id !== id) }));
+    }, 3400);
+  },
+
+  dismissToast: (id) => set((s) => ({ toasts: s.toasts.filter((t) => t.id !== id) })),
+
+  updateSettings: (patch) => {
+    const nextSettings = { ...get().state.settings, ...patch };
+    if (patch.theme) applyThemeClass(patch.theme);
+    const nextState = { ...get().state, settings: nextSettings };
+    saveGameState(nextState);
+    set({ state: nextState });
+  },
+
+  markBriefingRead: (briefingId, moduleId) => {
+    const cur = get().state;
+    if (cur.progress[briefingId]?.read) return;
+    let next = touchDailyAndStreak(cur, moduleId, undefined, 15);
+    next = {
+      ...next,
+      progress: {
+        ...next.progress,
+        [briefingId]: {
+          ...next.progress[briefingId],
+          read: true,
+          readAt: new Date().toISOString(),
+        },
+      },
+    };
+    saveGameState(next);
+    set({ state: next });
+    get().pushToast('+15 XP · Briefing logged', 'ok');
+  },
+
+  recordCaseComplete: (caseId, moduleId, stability, trust) => {
+    const cur = get().state;
+    const prev = cur.progress[caseId] || {};
+    const xpGain = stability >= 60 ? 50 : 25;
+    let next = touchDailyAndStreak(cur, moduleId, undefined, xpGain);
+    next = {
+      ...next,
+      progress: {
+        ...next.progress,
+        [caseId]: {
+          ...prev,
+          completed: true,
+          attempts: (prev.attempts || 0) + 1,
+          bestStability: Math.max(prev.bestStability || 0, Math.round(stability)),
+          bestTrust: Math.max(prev.bestTrust || 0, Math.round(trust)),
+          lastAttemptAt: new Date().toISOString(),
+        },
+      },
+    };
+    next.badges = evaluateNewBadges(next, get().modules, get().maxCombo);
+    saveGameState(next);
+    set({ state: next });
+    playSfx('clear', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
+    get().pushToast(`+${xpGain} XP · Case logged!`, 'ok');
+  },
+
+  recordModuleCleared: (moduleId, pct) => {
+    const cur = get().state;
+    const prev = cur.progress[moduleId] || {};
+    const xpGain = pct >= 80 ? 75 : 20;
+    let next = touchDailyAndStreak(cur, moduleId, pct >= 80 ? moduleId : undefined, xpGain);
+    next = {
+      ...next,
+      progress: {
+        ...next.progress,
+        [moduleId]: {
+          ...prev,
+          cleared: prev.cleared || pct >= 80,
+          bestPct: Math.max(prev.bestPct || 0, pct),
+          lastAttemptAt: new Date().toISOString(),
+        },
+      },
+    };
+    const oldBadgeCount = cur.badges.length;
+    next.badges = evaluateNewBadges(next, get().modules, get().maxCombo);
+    saveGameState(next);
+    set({ state: next });
+    if (pct >= 80) {
+      playSfx('clear', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
+      get().pushToast(
+        next.badges.length > oldBadgeCount ? `+${xpGain} XP · Module Cleared + New Badge! 🏆` : `+${xpGain} XP · Module Cleared!`,
+        'ok'
+      );
+    }
+  },
+
+  recordDrillResult: (drill, ok, xpBase = 15) => {
+    const cur = get().state;
+    const prev = cur.progress[drill.id] || {};
+    const now = Date.now();
+    const nextCombo = ok ? get().sessionCombo + 1 : 0;
+    const nextMaxCombo = Math.max(get().maxCombo, nextCombo);
+    const comboBonus = ok && nextCombo >= 3 ? Math.min(20, (nextCombo - 2) * 5) : 0;
+    const xpGain = ok ? xpBase + comboBonus : 3;
+
+    let redTagged = prev.redTagged || false;
+    let correctStreak = prev.correctStreak || 0;
+    let mastered = prev.mastered || false;
+    let nextReviewAt: string | null = prev.nextReviewAt ?? null;
+
+    if (ok) {
+      correctStreak += 1;
+      if (redTagged) {
+        if (correctStreak >= 2) {
+          redTagged = false;
+          mastered = true;
+          nextReviewAt = null;
+        } else {
+          // 1st due hit -> +3 days
+          nextReviewAt = new Date(now + 3 * 86400000).toISOString();
+        }
+      } else if (correctStreak >= 1) {
+        mastered = true;
+      }
+    } else {
+      // Missed -> Red-Tag queue due +1 day
+      correctStreak = 0;
+      redTagged = true;
+      mastered = false;
+      nextReviewAt = new Date(now + 86400000).toISOString();
+    }
+
+    let next = touchDailyAndStreak(cur, drill.moduleId, undefined, xpGain);
+    next = {
+      ...next,
+      progress: {
+        ...next.progress,
+        [drill.id]: {
+          ...prev,
+          attempts: (prev.attempts || 0) + 1,
+          correctStreak,
+          redTagged,
+          mastered,
+          nextReviewAt,
+          lastAttemptAt: new Date().toISOString(),
+        },
+      },
+    };
+    const oldBadgeCount = cur.badges.length;
+    next.badges = evaluateNewBadges(next, get().modules, nextMaxCombo);
+    saveGameState(next);
+    set({ state: next, sessionCombo: nextCombo, maxCombo: nextMaxCombo });
+    playSfx(ok ? 'correct' : 'wrong', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
+    if (next.badges.length > oldBadgeCount) {
+      get().pushToast('New Residency Badge Unlocked! 🏆', 'ok');
+    } else if (ok && nextCombo === 5) {
+      get().pushToast('5x Streak Combo! ⚡', 'ok');
+    }
+  },
+
+  addShiftRecord: (record) => {
+    const cur = get().state;
+    const entry: ShiftRecord = {
+      ...record,
+      id: `shift-${Date.now()}`,
+      date: new Date().toISOString(),
+    };
+    let next = touchDailyAndStreak(cur, undefined, undefined, record.xpEarned);
+    next = {
+      ...next,
+      shiftHistory: [entry, ...next.shiftHistory].slice(0, 50),
+    };
+    next.badges = evaluateNewBadges(next, get().modules, get().maxCombo);
+    saveGameState(next);
+    set({ state: next });
+  },
+
+  addCustomVideo: (video) => {
+    const cur = get().state;
+    const next = { ...cur, customVideos: [video, ...cur.customVideos] };
+    saveGameState(next);
+    set({ state: next });
+    get().pushToast('Video added to your library', 'ok');
+  },
+
+  removeCustomVideo: (id) => {
+    const cur = get().state;
+    const next = { ...cur, customVideos: cur.customVideos.filter((v) => v.id !== id) };
+    saveGameState(next);
+    set({ state: next });
+  },
+
+  addParkingNote: (text, moduleId) => {
+    const trimmed = text.trim();
+    if (!trimmed) return;
+    const cur = get().state;
+    const next = {
+      ...cur,
+      parkingLot: [
+        { id: `note-${Date.now()}`, text: trimmed, createdAt: new Date().toISOString(), moduleId },
+        ...cur.parkingLot,
+      ],
+    };
+    saveGameState(next);
+    set({ state: next });
+    get().pushToast('Parked for later review', 'info');
+  },
+
+  removeParkingNote: (id) => {
+    const cur = get().state;
+    const next = { ...cur, parkingLot: cur.parkingLot.filter((n) => n.id !== id) };
+    saveGameState(next);
+    set({ state: next });
+  },
+
+  applySaveImport: (payload, mode) => {
+    const next = importSavePayload(get().state, payload, mode);
+    next.badges = evaluateNewBadges(next, get().modules, get().maxCombo);
+    applyThemeClass(next.settings.theme);
+    saveGameState(next);
+    set({ state: next });
+    playSfx('clear', next.settings.soundEnabled, next.settings.hapticsEnabled);
+    const total = Object.keys(next.progress).length;
+    const mastered = Object.values(next.progress).filter((p) => p?.mastered).length;
+    get().pushToast(`Save imported (${mode}): ${total} records, ${mastered} mastered!`, 'ok');
+  },
+
+  resetCombo: () => set({ sessionCombo: 0 }),
+
+  resetAllProgress: () => {
+    localStorage.removeItem('jr1_quest_state_v1');
+    const fresh = loadGameState();
+    applyThemeClass(fresh.settings.theme);
+    set({ state: fresh, sessionCombo: 0, maxCombo: 0 });
+    get().pushToast('Progress reset', 'warn');
+  },
+}));

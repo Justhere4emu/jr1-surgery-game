@@ -1,0 +1,383 @@
+{
+  "schemaVersion": "1.0",
+  "packId": "pack_new_core_surgery",
+  "packVersion": "1.0.0",
+  "title": "Core General Surgery Organ Systems",
+  "priority": "P5",
+  "origin": "new",
+  "modules": [
+    {
+      "id": "mod-new-breast",
+      "title": "Breast Disorders & Carcinoma (Core Surgery)",
+      "subject": "General Surgery — Breast",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 20,
+      "briefing": [
+        {
+          "id": "new-breast-b01",
+          "title": "Triple Assessment, BI-RADS & Molecular Subtypes",
+          "body": "Every breast lump demands **Triple Assessment**: (1) Clinical exam (breast + bilateral axillae + supraclavicular), (2) Imaging (USG in <40y / dense; **bilateral mammogram ± USG in ≥40y**), (3) **Core Needle Biopsy** (preferred over FNAC so architecture, invasion, ER/PR/HER2 & Ki-67 are preserved).",
+          "table": {
+            "headers": ["Subtype", "ER / PR", "HER2", "Key Management Pearl"],
+            "rows": [
+              ["Luminal A", "+ / +", "−", "Best prognosis; endocrine therapy ± chemo"],
+              ["Luminal B", "+ / ±", "±", "Higher Ki-67; often needs chemo + endocrine"],
+              ["HER2-enriched", "− / −", "+", "Anti-HER2 (trastuzumab/pertuzumab) + chemo"],
+              ["Triple Negative (TNBC)", "− / −", "−", "Aggressive; neoadjuvant chemo if >2 cm or N+"]
+            ]
+          },
+          "seniorTrap": "Never jump to open excisional biopsy as the first diagnostic test in a suspicious lump — it corrupts surgical margins and SLNB lymphatic drainage.",
+          "media": [
+            {
+              "src": "./images/mammogram_breast_cancer.webp",
+              "alt": "Mammogram demonstrating spiculated malignant breast mass",
+              "sourceName": "Wikimedia Commons (libre)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mammographie-cancer.jpg",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [{ "citation": "NCCN Breast Cancer Guideline / Bailey & Love 28e", "badge": "Guideline", "verified": false }]
+        }
+      ],
+      "cases": [
+        {
+          "id": "new-breast-c01",
+          "title": "Suspicious Breast Lump Workup",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 76 | BP 118/74 | SpO2 99%",
+              "prompt": "A 48F presents with a firm, painless 2.6 cm upper-outer quadrant lump with subtle skin dimpling. Axilla feels clinically negative. What is your next best move?",
+              "meters": { "stability": 95, "trust": 65, "clockMin": 0 },
+              "choices": [
+                { "label": "Order bilateral mammogram + targeted USG, then USG-guided core needle biopsy", "nextNode": "n2", "delta": { "stability": 5, "trust": 20, "clockMin": 15 }, "feedback": "Textbook triple assessment! Preserves architecture and receptor panel." },
+                { "label": "Book straight for open lumpectomy in OT today", "nextNode": "n_end_bad", "delta": { "stability": -15, "trust": -30, "clockMin": 45 }, "feedback": "Never excise a suspicious lump without tissue diagnosis and imaging first!" }
+              ]
+            },
+            "n2": {
+              "vitals": "BI-RADS 5 | Core biopsy: Invasive ductal Ca, Grade 3, ER− PR− HER2− (TNBC)",
+              "prompt": "Imaging confirms a single 2.6 cm cT2N0 TNBC mass. How do you counsel the patient?",
+              "choices": [
+                { "label": "Discuss MDT plan: neoadjuvant chemotherapy first, then BCS + RT + SLNB (or mastectomy if preferred)", "nextNode": "n_end_good", "delta": { "stability": 0, "trust": 15, "clockMin": 20 }, "feedback": "Spot on! TNBC >2 cm gains major staging/response advantage from neoadjuvant therapy." },
+                { "label": "Start tamoxifen alone for 5 years", "nextNode": "n_end_bad", "delta": { "stability": -20, "trust": -25, "clockMin": 10 }, "feedback": "Tamoxifen has zero role in ER-negative/PR-negative triple-negative breast cancer." }
+              ]
+            },
+            "n_end_good": { "isEnd": true, "outcome": "Optimal care achieved!", "teachingPoint": "Triple assessment + MDT + neoadjuvant therapy for cT2+ TNBC/HER2+ defines modern breast oncology." },
+            "n_end_bad": { "isEnd": true, "outcome": "Avoidable oncology error.", "teachingPoint": "Always get imaging + core needle biopsy with ER/PR/HER2 before definitive therapy." }
+          }
+        }
+      ],
+      "drills": [
+        {
+          "id": "new-breast-q01",
+          "type": "mcq",
+          "prompt": "In breast-conserving surgery (BCS) for invasive breast cancer, what defines an adequate surgical margin?",
+          "options": ["No ink on tumor", "At least 2 cm macroscopically", "At least 5 cm from the nipple", "Only skin involvement matters"],
+          "answerIndex": 0,
+          "rationale": "SSO/ASTRO consensus defines negative margin for invasive cancer as 'no ink on tumor' (DCIS uses 2 mm)."
+        },
+        {
+          "id": "new-breast-s01",
+          "type": "sequence",
+          "prompt": "Order the safe triple-assessment sequence for a 48F with a suspicious breast lump.",
+          "orderedItems": [
+            "Focused history & bilateral breast + axillary clinical exam",
+            "Bilateral diagnostic mammogram + targeted ultrasound (BI-RADS)",
+            "USG-guided core needle biopsy (histology + ER/PR/HER2/Ki-67)",
+            "Multidisciplinary Team (MDT) staging & treatment plan"
+          ],
+          "rationale": "Image BEFORE biopsy whenever possible so post-biopsy hematoma doesn't blur BI-RADS features!"
+        },
+        {
+          "id": "new-breast-l01",
+          "type": "loadout",
+          "scenario": "A 52F with clinically node-negative 2 cm ER+ PR+ HER2− invasive ductal carcinoma elects BCS.",
+          "slots": [
+            { "key": "axilla", "label": "Axillary Procedure", "options": ["Sentinel Lymph Node Biopsy (SLNB)", "Routine Level III dissection", "No axillary staging"] },
+            { "key": "adj", "label": "Mandatory Local Adjuvant", "options": ["Whole-breast radiotherapy", "No radiation needed", "Single-dose steroid"] }
+          ],
+          "answerMap": { "axilla": "Sentinel Lymph Node Biopsy (SLNB)", "adj": "Whole-breast radiotherapy" },
+          "rationale": "BCS without radiotherapy carries high local recurrence; clinically N0 axilla gets SLNB."
+        },
+        {
+          "id": "new-breast-f01",
+          "type": "flashcard",
+          "front": "Which nerve injured during axillary dissection causes 'winged scapula'?",
+          "back": "**Long thoracic nerve (of Bell)** — supplies serratus anterior (C5, C6, C7). Injury to **thoracodorsal nerve** weakens latissimus dorsi."
+        }
+      ],
+      "cheatCard": [
+        "Triple assessment = Clinical + Imaging + Core Needle Biopsy.",
+        "Invasive margin: 'no ink on tumor'. DCIS margin: 2 mm.",
+        "BI-RADS 4/5 → biopsy mandatory."
+      ]
+    },
+    {
+      "id": "mod-new-thyroid",
+      "title": "Thyroid & Parathyroid Surgery (Core Surgery)",
+      "subject": "General Surgery — Endocrine",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 20,
+      "briefing": [
+        {
+          "id": "new-thyroid-b01",
+          "title": "Thyroid Malignancies, Nerves & Post-Op Disasters",
+          "body": "**Papillary (PTC)** spreads via **lymphatics** (Psammoma bodies, Orphan Annie nuclei). **Follicular (FTC)** spreads **hematogenously** (requires capsular/vascular invasion on histology — FNAC cannot distinguish adenoma vs carcinoma!). **Medullary (MTC)** arises from parafollicular C-cells → screen **RET** & pheochromocytoma (**MEN 2A/2B**), follow **calcitonin/CEA**.",
+          "checklist": {
+            "landmarks": [
+              "RLN runs in tracheoesophageal groove (careful near Ligament of Berry).",
+              "EBSLN runs near superior thyroid pedicle — ligate vessels individually close to gland."
+            ],
+            "complications": [
+              "Expanding neck hematoma → open sutures IMMEDIATELY at bedside!",
+              "Hypocalcemia (transient #1) → Chvostek/Trousseau → IV calcium gluconate if symptomatic."
+            ]
+          },
+          "media": [
+            {
+              "src": "./images/goiter_thyroid.webp",
+              "alt": "Clinical photograph of diffuse thyroid enlargement (goiter)",
+              "sourceName": "Wikimedia Commons (Dr. J.S.Bhandari, India)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Goiter.JPG",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [{ "citation": "ATA Thyroid Guidelines / TBSRTC 2023", "badge": "Guideline", "verified": true }]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "new-thyroid-q01",
+          "type": "mcq",
+          "prompt": "A patient 6 hours post-total thyroidectomy develops sudden neck swelling, stridor, and restlessness. FIRST immediate action?",
+          "options": ["Order urgent CT neck", "Open skin & strap-muscle sutures immediately at the bedside", "Give IV furosemide and observe", "Send serum calcium and wait for result"],
+          "answerIndex": 1,
+          "rationale": "Expanding post-thyroidectomy hematoma causes venous laryngeal edema and fatal airway loss — evacuate at the bedside immediately (SCOOP protocol), then take to OT!"
+        },
+        {
+          "id": "new-thyroid-q02",
+          "type": "mcq",
+          "prompt": "Before operating on a confirmed Medullary Thyroid Carcinoma (MTC), what MUST you rule out first to prevent fatal intraoperative crisis?",
+          "options": ["Celiac disease", "Pheochromocytoma (MEN 2)", "Gallstones", "Pituitary microadenoma"],
+          "answerIndex": 1,
+          "rationale": "Always screen plasma/urine metanephrines for pheochromocytoma in MTC — resect pheochromocytoma FIRST under alpha-blockade!"
+        },
+        {
+          "id": "new-thyroid-f01",
+          "type": "flashcard",
+          "front": "Why can FNAC NOT diagnose follicular thyroid carcinoma?",
+          "back": "Diagnosis requires demonstrating **capsular or vascular invasion**, which needs full **histopathology** (diagnostic hemithyroidectomy)."
+        }
+      ],
+      "cheatCard": [
+        "Suppressed TSH → radioiodine uptake scan. Normal/high TSH → USG + FNAC.",
+        "MTC → check RET + rule out pheochromocytoma first!",
+        "Post-op stridor + tense neck → OPEN THE WOUND AT BEDSIDE."
+      ]
+    },
+    {
+      "id": "mod-new-hernias",
+      "title": "Groin & Ventral Hernias (EHS & Mesh Principles)",
+      "subject": "General Surgery — Abdominal Wall",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 18,
+      "briefing": [
+        {
+          "id": "new-hernia-b01",
+          "title": "Hesselbach's Triangle, EHS & Laparoscopic Danger Zones",
+          "body": "**Hesselbach's Triangle** borders: Inferior epigastric vessels (lateral), lateral border of rectus abdominis (medial), inguinal ligament (inferior). **Direct** hernias exit medial to inferior epigastric vessels; **indirect** exit lateral via deep ring. **Femoral** hernias exit below & lateral to pubic tubercle → **highest strangulation risk**.",
+          "seniorTrap": "Never attempt forcible taxis (manual reduction) on a tense, tender, erythematous strangulated hernia — you can reduce necrotic bowel en masse!",
+          "media": [
+            {
+              "src": "./images/inguinal_hernia_diagram.webp",
+              "alt": "Medical illustration of inguinal hernia anatomy",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0560_InguinalHernia.png",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [{ "citation": "HerniaSurge / EHS Groin Hernia Guidelines", "badge": "Guideline", "verified": true }]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "new-hernia-q01",
+          "type": "mcq",
+          "prompt": "Which groin hernia has the highest risk of strangulation and should be repaired urgently once diagnosed?",
+          "options": ["Direct inguinal hernia", "Femoral hernia", "Epigastric hernia", "Sportsman's hernia"],
+          "answerIndex": 1,
+          "rationale": "Narrow, rigid femoral canal borders (lacunar ligament medially) predispose femoral hernias to early incarceration/strangulation (~30–40%)."
+        },
+        {
+          "id": "new-hernia-s01",
+          "type": "sequence",
+          "prompt": "Order the safe surgical steps for a suspected strangulated inguinal hernia with fever and peritonism.",
+          "orderedItems": [
+            "Resuscitate: NPO, NG tube, IV crystalloids, broad-spectrum antibiotics",
+            "Take straight to OT (avoid forceful taxis)",
+            "Inspect bowel viability carefully BEFORE releasing completely into abdomen",
+            "Resect non-viable bowel; perform tissue repair (e.g., Bassini/Shouldice) if gross contamination"
+          ]
+        },
+        {
+          "id": "new-hernia-f01",
+          "type": "flashcard",
+          "front": "What is a Richter's hernia?",
+          "back": "Strangulation of only the **antimesenteric wall** of the bowel — patient can still pass **flatus/stool** despite gangrenous bowel!"
+        }
+      ]
+    },
+    {
+      "id": "mod-new-upper-gi",
+      "title": "Upper GI — Esophagus & Stomach",
+      "subject": "General Surgery — Upper GI",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 20,
+      "briefing": [
+        {
+          "id": "new-ugi-b01",
+          "title": "Boerhaave vs Mallory-Weiss, Achalasia & Gastric Cancer",
+          "body": "**Boerhaave syndrome** = full-thickness distal esophageal rupture after forceful vomiting (**Mackler's triad**: vomiting + chest pain + subcutaneous emphysema; left pleural effusion). **Mallory-Weiss** = superficial mucosal tear (usually self-limiting). **Achalasia** = bird-beak barium swallow + failed LES relaxation on manometry (Heller myotomy + fundoplication or POEM).",
+          "media": [
+            {
+              "src": "./images/peptic_ulcer_endoscopy.webp",
+              "alt": "Endoscopic view of duodenal peptic ulcer",
+              "sourceName": "Wikimedia Commons (Jmarchn)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_ulcer.jpg",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [{ "citation": "WSES Esophageal Perforation Guideline", "badge": "Guideline", "verified": true }]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "new-ugi-q01",
+          "type": "mcq",
+          "prompt": "A 55M presents 6 hours after forceful retching with severe left pleuritic chest pain and neck crepitus. Best immediate diagnostic test?",
+          "options": ["Blind NG tube insertion", "Water-soluble contrast esophagogram / CT chest with oral contrast", "Rigid esophagoscopy first", "Discharge with PPI"],
+          "answerIndex": 1,
+          "rationale": "Suspected Boerhaave syndrome → CT chest with water-soluble oral contrast (NEVER barium — causes chemical mediastinitis!)."
+        },
+        {
+          "id": "new-ugi-f01",
+          "type": "flashcard",
+          "front": "What is the gold standard diagnostic test for Achalasia Cardia?",
+          "back": "**High-resolution esophageal manometry (HRM)** — shows elevated integrated relaxation pressure (IRP) and failed peristalsis. Rule out pseudoachalasia (GEJ cancer) via endoscopy!"
+        }
+      ]
+    },
+    {
+      "id": "mod-new-colorectal",
+      "title": "Colorectal & Anorectal Surgery",
+      "subject": "General Surgery — Lower GI",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 22,
+      "briefing": [
+        {
+          "id": "new-crc-b01",
+          "title": "Rectal Cancer TME, Diverticulitis (Hinchey) & Anal Fistula",
+          "body": "**Rectal Cancer**: MRI pelvis for T/N & CRM; **Total Mesorectal Excision (TME)** in Heald's 'holy plane' slashes local recurrence. **Hinchey Diverticulitis**: I pericolic abscess, II pelvic abscess, III purulent peritonitis, IV feculent peritonitis. **Goodsall's Rule**: anterior opening → straight radial tract; posterior opening → curved tract to **posterior midline**.",
+          "sources": [{ "citation": "ASCRS / ESMO Rectal Cancer Guidelines", "badge": "Guideline", "verified": false }]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "new-crc-q01",
+          "type": "mcq",
+          "prompt": "According to Goodsall's rule, an external fistula-in-ano opening located posteriorly (behind the transverse anal line) typically tracks to:",
+          "options": ["The anterior midline straight across", "The posterior midline along a curved tract", "Directly into the bladder", "The ischial tuberosity"],
+          "answerIndex": 1,
+          "rationale": "Posterior openings follow a curved horseshoe-like tract to the posterior midline crypt (exception: anterior openings >3 cm from verge may also curve posteriorly)."
+        },
+        {
+          "id": "new-crc-q02",
+          "type": "mcq",
+          "prompt": "Minimum number of lymph nodes generally recommended to harvest for adequate staging in colorectal cancer resection?",
+          "options": ["4 nodes", "6 nodes", "12 nodes", "30 nodes"],
+          "answerIndex": 2,
+          "rationale": "At least **12 lymph nodes** are required for accurate N-staging in colorectal carcinoma."
+        },
+        {
+          "id": "new-crc-f01",
+          "type": "flashcard",
+          "front": "What are the 4 grades of internal hemorrhoids (Goligher)?",
+          "back": "**I**: Bleed, no prolapse. **II**: Prolapse on straining, reduce spontaneously. **III**: Require manual reduction. **IV**: Permanently prolapsed / irreducible."
+        }
+      ]
+    },
+    {
+      "id": "mod-new-hpb-vascular",
+      "title": "HPB (Liver Abscess/Hydatid) & Vascular (CVI/DVT/PAD)",
+      "subject": "General Surgery — HPB & Vascular",
+      "wing": "Core Surgery",
+      "priority": "P5",
+      "origin": "new",
+      "estMinutes": 22,
+      "briefing": [
+        {
+          "id": "new-hpb-b01",
+          "title": "Liver Abscess, Hydatid Cyst & Venous Ulcers",
+          "body": "**Amoebic liver abscess** (*E. histolytica*): solitary right lobe, anchovy-sauce pus → **metronidazole** first (aspirate if left lobe, >5–10 cm, impending rupture, or no response in 72h). **Pyogenic**: often polymicrobial/biliary → IV antibiotics + drainage. **Hydatid** (*E. granulosus*): never blindly aspirate/spill (anaphylaxis!); albendazole + PAIR or pericystectomy. **Venous ulcer**: painless, shallow, irregular, **gaiter area** (medial malleolus) with hemosiderin & lipodermatosclerosis → compression (ONLY after checking ABPI ≥0.8!).",
+          "media": [
+            {
+              "src": "./images/venous_ulcer_leg.webp",
+              "alt": "Chronic venous leg ulcer",
+              "sourceName": "Wikimedia Commons (Jonathan Moore)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Venous_ulcer_dorsal_leg.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/varicose_veins_diagram.webp",
+              "alt": "Illustration comparing normal venous valve vs varicose vein",
+              "sourceName": "Wikimedia Commons (NHLBI)",
+              "license": "Public domain",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Varicose_veins.jpg",
+              "preserveUncropped": true
+            }
+          ],
+          "seniorTrap": "NEVER apply high-grade compression stockings to a leg ulcer before checking **ABPI** — if arterial disease is present (ABPI <0.5–0.6), compression causes limb necrosis!",
+          "sources": [{ "citation": "ESVS Chronic Venous Disease Guideline 2022", "badge": "Guideline", "verified": true }]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "new-hpb-q01",
+          "type": "mcq",
+          "prompt": "Before prescribing 40 mmHg four-layer compression bandaging for a venous gaiter ulcer, which bedside measurement is MANDATORY?",
+          "options": ["HbA1c", "Ankle-Brachial Pressure Index (ABPI)", "Serum albumin", "Serum uric acid"],
+          "answerIndex": 1,
+          "rationale": "ABPI rules out coexisting Peripheral Arterial Disease (avoid compression if ABPI <0.5–0.6; modified compression 0.6–0.8; full compression ≥0.8)."
+        },
+        {
+          "id": "new-hpb-q02",
+          "type": "mcq",
+          "prompt": "An amoebic liver abscess located in the **LEFT lobe** near the pericardium is best managed with:",
+          "options": ["Metronidazole alone at home", "Metronidazole + urgent image-guided aspiration/drainage", "High-dose steroids", "Routine liver transplantation"],
+          "answerIndex": 1,
+          "rationale": "Left-lobe amoebic abscesses carry high risk of rupture into the **pericardium** (fatal tamponade) → lower threshold for prompt drainage plus metronidazole!"
+        }
+      ]
+    }
+  ]
+}

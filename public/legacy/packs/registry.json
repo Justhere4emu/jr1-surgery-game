@@ -1,0 +1,101 @@
+{
+  "registryVersion": "1.4.0",
+  "packs": [
+    {
+      "packId": "pack1a_skills_lab",
+      "title": "P1a · Day-1 Skills Lab",
+      "priority": "P1",
+      "path": "./packs/pack1a_skills_lab.json",
+      "expectedModules": 6,
+      "summary": "PIV, ABG, Ryle's, Foley, ICD, I&D, debridement, suturing, ward instruments, sutures & needles."
+    },
+    {
+      "packId": "pack1b_trauma_critcare",
+      "title": "P1b · Trauma, Shock & ABG",
+      "priority": "P1",
+      "path": "./packs/pack1b_trauma_critcare.json",
+      "expectedModules": 4,
+      "summary": "ATLS 11e xABCDE survey, shock resuscitation, ABG interpretation, acute electrolytes."
+    },
+    {
+      "packId": "pack1c_safety_mlc_regional",
+      "title": "P1c · Safety, MLC & Regional Red Flags",
+      "priority": "P1",
+      "path": "./packs/pack1c_safety_mlc_regional.json",
+      "expectedModules": 5,
+      "summary": "BMW bins & PEP, MLC / BNS-BNSS-BSA 2023 + IPC pairs, 6-state acute red flags & language cues."
+    },
+    {
+      "packId": "pack2a_gs_emergencies",
+      "title": "P2a · Acute Abdomen & GI Emergencies",
+      "priority": "P2",
+      "path": "./packs/pack2a_gs_emergencies.json",
+      "expectedModules": 4,
+      "summary": "Appendicitis (AIR/Alvarado), ASBO/WSC & sigmoid volvulus (WSES 2023), PPU Boey & UGIB, TG18 biliary & ACG 2024 pancreatitis."
+    },
+    {
+      "packId": "pack2b_peri_op_ot_ward",
+      "title": "P2b · OT, Post-Op, Imaging & Infection",
+      "priority": "P2",
+      "path": "./packs/pack2b_peri_op_ot_ward.json",
+      "expectedModules": 4,
+      "summary": "Post-op complications/ERAS, anesthesia pre-op/airway, surgical antibiotic prophylaxis/SSI, acute abdomen radiology."
+    },
+    {
+      "packId": "pack2c_surgical_crossovers",
+      "title": "P2c · High-Yield Ward Crossovers",
+      "priority": "P2",
+      "path": "./packs/pack2c_surgical_crossovers.json",
+      "expectedModules": 4,
+      "summary": "OBG surgical abdomen, ENT airway/deep neck, Ortho compartment/open fractures, delirium/withdrawal/transfusion."
+    },
+    {
+      "packId": "pack3a_ophth_derm_peds_psm",
+      "title": "P3a · Ophth, Derm, Peds & IC/EBM",
+      "priority": "P3",
+      "path": "./packs/pack3a_ophth_derm_peds_psm.json",
+      "expectedModules": 4,
+      "summary": "Eye emergencies, leg ulcers/SJS-TEN/scars, pediatric surgical abdomen & 4-2-1 fluids, WHO 5 Moments, Spaulding, tetanus & EBM."
+    },
+    {
+      "packId": "pack3b_basic_sciences",
+      "title": "P3b · Basic Surgical Sciences",
+      "priority": "P3",
+      "path": "./packs/pack3b_basic_sciences.json",
+      "expectedModules": 4,
+      "summary": "Surgical physiology, biochemistry (refeeding/LFT/RFT/tumor markers), surgical anatomy triangles & surgical pathology."
+    },
+    {
+      "packId": "pack3c_pharma_med_crossovers",
+      "title": "P3c · Pharma, Medicine, Final Slices & 6-State Phrases",
+      "priority": "P3",
+      "path": "./packs/pack3c_pharma_med_crossovers.json",
+      "expectedModules": 4,
+      "summary": "Peri-op pharmacology, medicine mimics, remaining Psych/ENT/OBG/FMT slices & extended 6-state chronic surgery + phrasebook."
+    },
+    {
+      "packId": "pack4a_ward_orders_notes",
+      "title": "P4a · Ward Orders, Handover, Consent, MCCD & Blood Checks",
+      "priority": "P4",
+      "path": "./packs/pack4a_ward_orders_notes.json",
+      "expectedModules": 3,
+      "summary": "ISBAR escalation & read-back, Samira Kohli surgical consent, RBD Act Form 4/4A MCCD, and two-person blood transfusion checks."
+    },
+    {
+      "packId": "pack5a_specialty_prep",
+      "title": "P5a · Specialty Prep — Burns, Vascular, Urology & Neuro TBI",
+      "priority": "P5",
+      "path": "./packs/pack5a_specialty_prep.json",
+      "expectedModules": 4,
+      "summary": "ATLS/ABLS 2/3/4 mL/kg/%TBSA burns, ESVS 2020 acute limb ischemia, testicular torsion TWIST score, and BTF 4e TBI (ICP >22) / EDH vs SDH."
+    },
+    {
+      "packId": "pack6a_exam_viva_osce",
+      "title": "P6a · Viva & OSCE Prep — Breast, Thyroid, Hernia & Jaundice",
+      "priority": "P6",
+      "path": "./packs/pack6a_exam_viva_osce.json",
+      "expectedModules": 3,
+      "summary": "Breast triple assessment, TBSRTC 2023 Bethesda I–VI ROM, EHS groin hernia grid, and Courvoisier/Charcot/Reynolds."
+    }
+  ]
+}
