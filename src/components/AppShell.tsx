@@ -37,6 +37,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const combo = useGameStore((s) => s.sessionCombo);
   const updateSettings = useGameStore((s) => s.updateSettings);
   const openLegend = useGameStore((s) => s.openLegend);
+  const abbrCount = useGameStore((s) => s.abbreviations.length);
   const openRankModal = useGameStore((s) => s.openRankModal);
   const cloudStatus = useGameStore((s) => s.cloudStatus);
   const toasts = useGameStore((s) => s.toasts);
@@ -149,7 +150,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               type="button"
               onClick={() => openLegend('')}
               className="px-1.5 sm:px-2.5 py-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-teal-400 text-[11px] sm:text-xs font-bold inline-flex items-center gap-1"
-              title="Open Abbreviations & Full-Form Legend (517 short forms)"
+              title={`Open Abbreviations & Full-Form Legend (${abbrCount} short forms)`}
               aria-label="Open Abbreviations Legend"
             >
               <BookOpen className="hidden sm:inline w-3.5 h-3.5 text-teal-400" />

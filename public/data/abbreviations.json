@@ -90,6 +90,12 @@
     ""
   ],
   [
+    "ACLS",
+    "Advanced Cardiovascular Life Support",
+    "Guidelines",
+    "AHA cardiac arrest & arrhythmia algorithms"
+  ],
+  [
     "ACOG",
     "American College of Obstetricians & Gynecologists",
     "Guidelines",
@@ -414,6 +420,12 @@
     "bis in die"
   ],
   [
+    "BiPAP",
+    "Bilevel Positive Airway Pressure",
+    "Surgery",
+    "Non-invasive ventilation delivering IPAP/EPAP"
+  ],
+  [
     "BISAP",
     "Bedside Index for Severity in Acute Pancreatitis",
     "Guidelines",
@@ -558,6 +570,18 @@
     ""
   ],
   [
+    "CD15",
+    "Cluster of Differentiation 15",
+    "Labs/Rad",
+    "IHC marker positive on Hodgkin Reed-Sternberg cells"
+  ],
+  [
+    "CD30",
+    "Cluster of Differentiation 30",
+    "Labs/Rad",
+    "IHC marker positive on Hodgkin Reed-Sternberg cells"
+  ],
+  [
     "CDC",
     "Centers for Disease Control & Prevention",
     "Guidelines",
@@ -648,6 +672,12 @@
     "C46-A2 rules"
   ],
   [
+    "cmH2O",
+    "Centimeters of Water",
+    "Labs/Rad",
+    "Ventilator plateau pressure unit (ARDS target <30 cmH2O)"
+  ],
+  [
     "CNB",
     "Core Needle Biopsy",
     "Surgery",
@@ -664,6 +694,12 @@
     "Carbon Dioxide",
     "Labs/Rad",
     ""
+  ],
+  [
+    "COAG",
+    "Coagulation Mode (Electrosurgery)",
+    "Surgery",
+    "Blue Bovie button: interrupted high-voltage hemostasis"
   ],
   [
     "COPD",
@@ -700,6 +736,12 @@
     "Cardiopulmonary Resuscitation",
     "Clinical",
     ""
+  ],
+  [
+    "CPSA",
+    "Clinical and Professional Skills Assessment",
+    "Guidelines",
+    "UKMLA clinical OSCE exam component"
   ],
   [
     "CRC",
@@ -768,6 +810,12 @@
     "Gold standard for suspected PE"
   ],
   [
+    "CUT",
+    "Cutting Mode (Electrosurgery)",
+    "Surgery",
+    "Yellow Bovie button: continuous low-voltage cutting"
+  ],
+  [
     "CVC",
     "Central Venous Catheter",
     "Surgery",
@@ -784,6 +832,12 @@
     "Chronic Venous Insufficiency",
     "Clinical",
     "Check ABPI ≥0.8 before full 40 mmHg compression"
+  ],
+  [
+    "CVP",
+    "Central Venous Pressure",
+    "Labs/Rad",
+    "Right atrial pressure estimate via central venous catheter"
   ],
   [
     "CVS",
@@ -852,6 +906,12 @@
     "1-deamino-8-D-arginine vasopressin"
   ],
   [
+    "DEC",
+    "Diethylcarbamazine",
+    "Surgery",
+    "Antifilarial therapy for endemic lymphatic filariasis"
+  ],
+  [
     "DFU",
     "Diabetic Foot Ulcer",
     "Clinical",
@@ -868,6 +928,12 @@
     "Diabetic Ketoacidosis",
     "Clinical",
     ""
+  ],
+  [
+    "dL",
+    "Deciliter",
+    "Labs/Rad",
+    "100 mL; e.g., g/dL, mg/dL, SAAG ≥1.1 g/dL"
   ],
   [
     "DM",
@@ -916,6 +982,12 @@
     "Drug Reaction with Eosinophilia and Systemic Symptoms",
     "Clinical",
     "Severe drug rash"
+  ],
+  [
+    "DTC",
+    "Differentiated Thyroid Cancer",
+    "Clinical",
+    "Papillary & follicular thyroid carcinomas"
   ],
   [
     "DVT",
@@ -1074,6 +1146,12 @@
     "2020 ALI guideline"
   ],
   [
+    "EtCO2",
+    "End-Tidal Carbon Dioxide",
+    "Labs/Rad",
+    "Waveform capnography confirms endotracheal tube placement"
+  ],
+  [
     "ETT",
     "Endotracheal Tube",
     "Surgery",
@@ -1116,6 +1194,12 @@
     "4-view bedside free-fluid exam"
   ],
   [
+    "FBI",
+    "Fast, Broad, Irregular",
+    "Clinical",
+    "WPW + atrial fibrillation ECG pattern — avoid AV nodal blockers!"
+  ],
+  [
     "FCR",
     "Flexor Carpi Radialis",
     "Surgery",
@@ -1152,6 +1236,12 @@
     "Never delay resuscitation for FIR"
   ],
   [
+    "FISH",
+    "Fluorescence In Situ Hybridization",
+    "Labs/Rad",
+    "Confirms HER2 amplification when IHC is equivocal (2+)"
+  ],
+  [
     "FLUS",
     "Follicular Lesion of Undetermined Significance",
     "Guidelines",
@@ -1182,10 +1272,22 @@
     ""
   ],
   [
+    "FTC",
+    "Follicular Thyroid Carcinoma",
+    "Clinical",
+    "Hematogenous spread; cannot exclude from adenoma on FNAC alone"
+  ],
+  [
     "GA",
     "General Anesthesia",
     "Surgery",
     "or Gestational Age; context-dependent"
+  ],
+  [
+    "GB",
+    "Gallbladder",
+    "Clinical",
+    "Critical view of safety dissects lower 1/3 GB off cystic plate"
   ],
   [
     "GBC",
@@ -1204,6 +1306,18 @@
     "Glasgow Coma Scale",
     "Clinical",
     "Severe TBI = post-resus GCS 3–8"
+  ],
+  [
+    "GDA",
+    "Gastroduodenal Artery",
+    "Clinical",
+    "Posterior duodenal ulcer erosion → massive upper GI bleed"
+  ],
+  [
+    "GEJ",
+    "Gastroesophageal Junction",
+    "Clinical",
+    "Endoscopy rules out pseudoachalasia / GEJ malignancy"
   ],
   [
     "GERD",
@@ -1266,6 +1380,12 @@
     "α2β2"
   ],
   [
+    "HbA1c",
+    "Glycated Hemoglobin",
+    "Labs/Rad",
+    "3-month average glycemic control marker; pre-op optimization"
+  ],
+  [
     "HBeAg",
     "Hepatitis B e-Antigen",
     "Labs/Rad",
@@ -1308,6 +1428,12 @@
     ""
   ],
   [
+    "HCl",
+    "Hydrochloric Acid",
+    "Labs/Rad",
+    "Lost in GOO vomiting → hypochloremic metabolic alkalosis"
+  ],
+  [
     "HCO3",
     "Bicarbonate",
     "Labs/Rad",
@@ -1324,6 +1450,12 @@
     "Human Epidermal Growth Factor Receptor 2",
     "Labs/Rad",
     "Breast cancer receptor assay"
+  ],
+  [
+    "HF",
+    "Heart Failure",
+    "Clinical",
+    "Red flag in unstable bradycardia / fluid overload"
   ],
   [
     "HFNO",
@@ -1380,6 +1512,18 @@
     "hora somni"
   ],
   [
+    "HSV-1",
+    "Herpes Simplex Virus Type 1",
+    "Clinical",
+    "Common cause of painful mucocutaneous ulcers"
+  ],
+  [
+    "HTN",
+    "Hypertension",
+    "Clinical",
+    "Chronic elevated blood pressure"
+  ],
+  [
     "I&D",
     "Incision and Drainage",
     "Surgery",
@@ -1402,6 +1546,12 @@
     "Inflammatory Bowel Disease",
     "Clinical",
     "Ulcerative colitis vs Crohn's disease"
+  ],
+  [
+    "IC",
+    "Ileocecal",
+    "Clinical",
+    "Meckel's diverticulum sits ~2 ft proximal to the IC valve"
   ],
   [
     "ICD",
@@ -1452,6 +1602,24 @@
     "Anaphylaxis / type I hypersensitivity"
   ],
   [
+    "IGF-1R",
+    "Insulin-Like Growth Factor 1 Receptor",
+    "Labs/Rad",
+    "Co-activated orbital receptor in Graves' orbitopathy"
+  ],
+  [
+    "IHC",
+    "Immunohistochemistry",
+    "Labs/Rad",
+    "ER/PR/HER2 & lymphoma marker staining on biopsy"
+  ],
+  [
+    "IJV",
+    "Internal Jugular Vein",
+    "Clinical",
+    "Preferred USG-guided central venous catheterization site"
+  ],
+  [
     "IL-1",
     "Interleukin-1",
     "Labs/Rad",
@@ -1488,6 +1656,18 @@
     ""
   ],
   [
+    "INSEMA",
+    "Intergroup-Sentinel-Mamma Trial",
+    "Guidelines",
+    "Evaluated omitting SLNB in selected small cN0 breast cancers"
+  ],
+  [
+    "IO",
+    "Intraosseous",
+    "Surgery",
+    "Rapid rescue vascular access in shock when PIV access fails"
+  ],
+  [
     "IOP",
     "Intraocular Pressure",
     "Clinical",
@@ -1504,6 +1684,12 @@
     "Indian Penal Code",
     "Law/Regional",
     "legacy; replaced by BNS 2023; also Infection Prev & Control in PSM"
+  ],
+  [
+    "IRP",
+    "Integrated Relaxation Pressure",
+    "Labs/Rad",
+    "HRM metric; elevated in achalasia"
   ],
   [
     "ISBAR",
@@ -1632,6 +1818,18 @@
     ""
   ],
   [
+    "LH",
+    "Luteinizing Hormone",
+    "Labs/Rad",
+    "Pituitary gonadotropin; gynecomastia/endocrine workup"
+  ],
+  [
+    "LLQ",
+    "Left Lower Quadrant",
+    "Clinical",
+    "Classic sigmoid diverticulitis tenderness site"
+  ],
+  [
     "LMA",
     "Laryngeal Mask Airway",
     "Surgery",
@@ -1746,10 +1944,22 @@
     ""
   ],
   [
+    "MEN2",
+    "Multiple Endocrine Neoplasia Type 2",
+    "Clinical",
+    "RET mutation; exclude pheochromocytoma before MTC surgery"
+  ],
+  [
     "mEq/L",
     "Milliequivalents per Liter",
     "Labs/Rad",
     "Electrolyte concentration unit"
+  ],
+  [
+    "MgSO4",
+    "Magnesium Sulfate",
+    "Surgery",
+    "First-line for torsades de pointes (2 g IV) & eclampsia"
   ],
   [
     "MHRA",
@@ -1824,6 +2034,12 @@
     ""
   ],
   [
+    "MTC",
+    "Medullary Thyroid Carcinoma",
+    "Clinical",
+    "Parafollicular C-cells; calcitonin & RET mutation screening"
+  ],
+  [
     "MTP",
     "Massive Transfusion Protocol",
     "Surgery",
@@ -1840,6 +2056,12 @@
     "Nausea / Vomiting",
     "Clinical",
     ""
+  ],
+  [
+    "NAC",
+    "Nipple-Areola Complex",
+    "Surgery",
+    "Breast surgical landmark removed in MRM"
   ],
   [
     "NaCl",
@@ -1878,6 +2100,12 @@
     "10% histopathology fixative"
   ],
   [
+    "NCCN",
+    "National Comprehensive Cancer Network",
+    "Guidelines",
+    "Widely used oncology staging & treatment guidelines"
+  ],
+  [
     "NCCT",
     "Non-Contrast Computed Tomography",
     "Labs/Rad",
@@ -1900,6 +2128,12 @@
     "Necrotizing Enterocolitis",
     "Clinical",
     "Pediatric emergency; pneumoperitoneum = absolute OR indication"
+  ],
+  [
+    "NEJM",
+    "New England Journal of Medicine",
+    "Guidelines",
+    "Peer-reviewed medical journal & procedural video series"
   ],
   [
     "NEX",
@@ -1936,6 +2170,12 @@
     "Noninvasive Follicular Thyroid Neoplasm with Papillary-like Nuclear Features",
     "Clinical",
     "Bethesda 2023 ROM impact"
+  ],
+  [
+    "NIV",
+    "Non-Invasive Ventilation",
+    "Surgery",
+    "CPAP / BiPAP respiratory support without intubation"
   ],
   [
     "NJ",
@@ -2172,6 +2412,12 @@
     ""
   ],
   [
+    "PET-CT",
+    "Positron Emission Tomography–CT",
+    "Labs/Rad",
+    "Oncology staging, metabolic activity & occult metastasis check"
+  ],
+  [
     "pH",
     "Negative Log of Hydrogen Ion Concentration",
     "Labs/Rad",
@@ -2194,6 +2440,12 @@
     "Post-Kala-azar Dermal Leishmaniasis",
     "Clinical",
     "Eastern UP/Bihar endemic cue"
+  ],
+  [
+    "PLAB",
+    "Professional and Linguistic Assessments Board",
+    "Guidelines",
+    "UK GMC licensing clinical exam (OSCE = PLAB 2)"
   ],
   [
     "PMH",
@@ -2304,10 +2556,22 @@
     "Extrinsic pathway / warfarin"
   ],
   [
+    "PTC",
+    "Papillary Thyroid Carcinoma",
+    "Clinical",
+    "Most common thyroid cancer; lymphatic spread; psammoma bodies"
+  ],
+  [
     "PTH",
     "Parathyroid Hormone",
     "Labs/Rad",
     ""
+  ],
+  [
+    "PTHrP",
+    "Parathyroid Hormone-Related Peptide",
+    "Labs/Rad",
+    "Drives humoral hypercalcemia of malignancy"
   ],
   [
     "PTU",
@@ -2326,6 +2590,12 @@
     "Peptic Ulcer Disease",
     "Clinical",
     "Anterior duodenal ulcer perforates; posterior bleeds (GDA)"
+  ],
+  [
+    "PVC",
+    "Polyvinyl Chloride",
+    "Surgery",
+    "Standard flexible tubing material (e.g., ETT)"
   ],
   [
     "q4h",
@@ -2418,6 +2688,12 @@
     "e.g. malaria antigen strip"
   ],
   [
+    "RET",
+    "Rearranged During Transfection Proto-Oncogene",
+    "Labs/Rad",
+    "Germline mutation driving MEN2 & medullary thyroid cancer"
+  ],
+  [
     "RFT",
     "Renal Function Tests",
     "Labs/Rad",
@@ -2508,6 +2784,12 @@
     ""
   ],
   [
+    "RT",
+    "Radiotherapy",
+    "Surgery",
+    "Adjuvant radiation after BCS; verify oncology MDT plan"
+  ],
+  [
     "RTA",
     "Road Traffic Accident",
     "Law/Regional",
@@ -2542,6 +2824,18 @@
     "Serum-Ascites Albumin Gradient",
     "Labs/Rad",
     "≥1.1 g/dL indicates portal hypertension"
+  ],
+  [
+    "SAGES",
+    "Society of American Gastrointestinal and Endoscopic Surgeons",
+    "Guidelines",
+    "Minimally invasive surgery guidelines & video library"
+  ],
+  [
+    "SAH",
+    "Subarachnoid Hemorrhage",
+    "Clinical",
+    "Non-contrast CT ± LP; exclude ruptured aneurysm"
   ],
   [
     "SAP",
@@ -2598,16 +2892,40 @@
     ""
   ],
   [
+    "SCM",
+    "Sternocleidomastoid",
+    "Clinical",
+    "Neck triangle & branchial cyst/sinus landmark"
+  ],
+  [
+    "SCOOP",
+    "Skin, Cut, Open, Open, Pack",
+    "Surgery",
+    "Bedside post-thyroidectomy expanding hematoma evacuation steps"
+  ],
+  [
     "SCORTEN",
     "SCORe of Toxic Epidermal Necrosis",
     "Guidelines",
     "SJS/TEN mortality"
   ],
   [
+    "ScvO2",
+    "Central Venous Oxygen Saturation",
+    "Labs/Rad",
+    "Oxygen delivery/extraction surrogate in shock via CVC"
+  ],
+  [
     "SDH",
     "Subdural Hematoma",
     "Clinical",
     "Crescentic CT, crosses sutures"
+  ],
+  [
+    "SGA",
+    "Supraglottic Airway",
+    "Surgery",
+    "e.g., LMA / i-gel; rescue airway above the vocal cords"
   ],
   [
     "SGLT2i",
@@ -2736,6 +3054,12 @@
     ""
   ],
   [
+    "SVC",
+    "Superior Vena Cava",
+    "Clinical",
+    "Distal SVC / cavoatrial junction is target CVC tip position"
+  ],
+  [
     "SVR",
     "Systemic Vascular Resistance",
     "Clinical",
@@ -2776,6 +3100,12 @@
     "Transabdominal Preperitoneal",
     "Surgery",
     "Laparoscopic inguinal hernia repair"
+  ],
+  [
+    "taTME",
+    "Transanal Total Mesorectal Excision",
+    "Surgery",
+    "Minimally invasive approach for low rectal cancer"
   ],
   [
     "TB",
@@ -2844,6 +3174,12 @@
     "Cholecystitis & cholangitis"
   ],
   [
+    "TI-RADS",
+    "Thyroid Imaging Reporting and Data System",
+    "Guidelines",
+    "ACR ultrasound risk stratification for thyroid nodules"
+  ],
+  [
     "TIG",
     "Tetanus Immune Globulin",
     "Surgery",
@@ -2860,6 +3196,12 @@
     "Total Mesorectal Excision",
     "Surgery",
     "Sharp dissection in Heald's 'holy plane' for rectal cancer"
+  ],
+  [
+    "TNBC",
+    "Triple-Negative Breast Cancer",
+    "Clinical",
+    "ER− / PR− / HER2−; neoadjuvant chemo preferred for cT2+"
   ],
   [
     "TNM",
@@ -2902,6 +3244,12 @@
     "Thyroid-Stimulating Hormone",
     "Labs/Rad",
     ""
+  ],
+  [
+    "TSH-R",
+    "Thyroid-Stimulating Hormone Receptor",
+    "Labs/Rad",
+    "Autoantibody target in Graves' disease & orbitopathy"
   ],
   [
     "TVS",
@@ -2950,6 +3298,12 @@
     "UK Kidney Association",
     "Guidelines",
     "Hyperkalemia guideline"
+  ],
+  [
+    "UKMLA",
+    "UK Medical Licensing Assessment",
+    "Guidelines",
+    "UK national medical exam (includes CPSA OSCEs)"
   ],
   [
     "ULBT",
@@ -3006,6 +3360,12 @@
     "PE imaging option in pregnancy/CKD"
   ],
   [
+    "VAN",
+    "Vein, Artery, Nerve",
+    "Surgery",
+    "Subcostal groove order — hug superior border of lower rib"
+  ],
+  [
     "VBG",
     "Venous Blood Gas",
     "Labs/Rad",
@@ -3024,10 +3384,22 @@
     "Viper envenoming — screened via 20WBCT"
   ],
   [
+    "VL",
+    "Video Laryngoscopy",
+    "Surgery",
+    "Camera-assisted endotracheal intubation"
+  ],
+  [
     "VLU",
     "Venous Leg Ulcer",
     "Clinical",
     ""
+  ],
+  [
+    "VT",
+    "Ventricular Tachycardia",
+    "Clinical",
+    "Shockable if pulseless; torsades = polymorphic VT + long QT"
   ],
   [
     "VTE",
