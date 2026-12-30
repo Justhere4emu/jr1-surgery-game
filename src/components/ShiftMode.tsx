@@ -62,7 +62,7 @@ export function ShiftMode() {
     const mcqs = drills.filter((d) => d.type === 'mcq');
 
     let picked: ShiftRound[] = [];
-    const topUp = (current: ShiftRound['item'][], targetCount: number) => {
+    const topUp = (current: DrillItem[], targetCount: number): DrillItem[] => {
       const usedIds = new Set(current.map((d) => d.id));
       const extras = pickRandom(
         [...mcqs, ...seqs, ...loadouts, ...labs, ...spotters].filter((d) => !usedIds.has(d.id)),
