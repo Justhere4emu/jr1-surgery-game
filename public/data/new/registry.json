@@ -55,6 +55,15 @@
       "origin": "new",
       "expectedModules": 1,
       "summary": "30 visually verified CXR, AXR, Ortho XR, CT, USG, ECG, Derm & Gross Pathology spotters."
+    },
+    {
+      "packId": "pack_new_atlas_waves_bcd",
+      "title": "Waves B–D Clinical, Instrument & Pathology Atlas (47 Spotters)",
+      "priority": "P6",
+      "path": "./data/new/pack_new_atlas_waves_bcd.json",
+      "origin": "new",
+      "expectedModules": 1,
+      "summary": "47 visually verified clinical, derm, head/neck, anorectal, OT instrument, microbiology, endoscopy, pathology & ECG spotters."
     }
   ]
 }

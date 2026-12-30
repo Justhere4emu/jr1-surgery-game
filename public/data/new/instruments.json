@@ -412,6 +412,183 @@
         "attributionUrl": "https://commons.wikimedia.org/wiki/File:Heavy_Mesh_for_Groin_hernia_repair.jpg",
         "preserveUncropped": true
       }
+    },
+    {
+      "id": "inst-yankauer",
+      "name": "Yankauer Suction Tip",
+      "aka": "Rigid Tonsil / Oropharyngeal Suction",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Angled rigid plastic/metal tube with a **bulbous rounded tip** featuring multiple small side holes and a wide handle port.",
+      "howToRemember": "'YANKAUER = YANK OUT SECRETIONS' — bulbous head prevents sucking delicate throat mucosa flat against the opening!",
+      "primaryUse": "Rapid clearing of blood, vomit, and secretions from the oropharynx during airway rescue/RSI and pooling fluid during open surgery.",
+      "vivaTrap": "Always keep a **working Yankauer at the head of the bed** before inducing anesthesia or performing rapid sequence intubation!",
+      "media": {
+        "src": "./images/inst_yankauer_suction.webp",
+        "alt": "Rigid Yankauer surgical suction tip and tubing",
+        "sourceName": "Wikimedia Commons (Thomasrive)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Yankauer_Suction_Tip.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-jp-drain",
+      "name": "Jackson-Pratt (JP) Closed-Suction Drain",
+      "aka": "Grenade / Bulb Active Drain",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Squeezable soft translucent **grenade-shaped bulb** with a cap plug attached to a flat perforated silicone drainage tube.",
+      "howToRemember": "'SQUEEZE & CAP = ACTIVE NEGATIVE PRESSURE' — gently pulls fluid out via closed suction (low retrograde infection risk!).",
+      "primaryUse": "Draining post-op fluid/hematoma/seroma (mastectomy, thyroidectomy, laparotomy, hernia flaps).",
+      "vivaTrap": "Record exact **24-hour output & color** (milky = chyle leak! enteric/green = bowel/bile leak! bright red = active hemorrhage!). Remove once low serous output.",
+      "media": {
+        "src": "./images/inst_jp_drain.webp",
+        "alt": "Jackson-Pratt (JP) closed-suction surgical drain bulb & perforated tubing",
+        "sourceName": "Wikimedia Commons (Infiniti125)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jackson-Pratt_Drain.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-guedel",
+      "name": "Guedel Oropharyngeal Airway (OPA)",
+      "aka": "Color-Coded Bite-Block Airway",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Curved J-shaped rigid plastic airway with a **color-coded reinforced bite block** and flat flange that rests against the lips.",
+      "howToRemember": "Sizing = **corner of mouth to angle of mandible (or earlobe)**. Insert inverted 180° → rotate in adults; straight with tongue depressor in children!",
+      "primaryUse": "Preventing tongue fallback during bag-valve-mask ventilation in **unconscious patients lacking a gag reflex**.",
+      "vivaTrap": "**Contraindicated in conscious/semi-conscious patients with intact gag reflex** (triggers vomiting & aspiration!) — use NPA instead!",
+      "media": {
+        "src": "./images/inst_guedel_airways.webp",
+        "alt": "Color-coded Guedel oropharyngeal airways (multiple sizes)",
+        "sourceName": "Wikimedia Commons (Intersurgical Ltd)",
+        "license": "CC BY-SA 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:One-piece_Guedel_Airways.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-npa",
+      "name": "Nasopharyngeal Airway (NPA)",
+      "aka": "Nasal Trumpet",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Soft flexible curved rubber/PVC tube with a **beveled tip** and wide **flared flange** (preventing loss into the nostril).",
+      "howToRemember": "'NPA = NO GAG PROBLEM' — tolerated in drowsy/semi-conscious patients (size = tip of nose to earlobe; insert perpendicular along nasal floor!).",
+      "primaryUse": "Airway patency in semi-conscious patients with intact gag reflex, clenched jaw, or oral trauma.",
+      "vivaTrap": "**Contraindicated in suspected base-of-skull fracture** (cribriform plate breach → risk of intracranial placement!).",
+      "media": {
+        "src": "./images/inst_npa_airway.webp",
+        "alt": "Nasopharyngeal airway (NPA) with flared flange",
+        "sourceName": "Wikimedia Commons (Struppig taucher)",
+        "license": "CC BY 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:A_R%C3%BCsch_Wirupren_Nasopharyngeal_Airway_displayed_in_the_size_28_Ch.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-lma",
+      "name": "Laryngeal Mask Airway (LMA)",
+      "aka": "Supraglottic Airway Device (SGA)",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Wide curved breathing tube ending in an **inflatable oval spoon-shaped cuff** that seats above the glottis (NOT inside the trachea).",
+      "howToRemember": "'SITS ABOVE CORDS = RESCUE AIRWAY' — fastest blind bridge when intubation fails ('Can't Intubate, Can Oxygenate'!).",
+      "primaryUse": "Elective short anesthesia & emergency rescue ventilation in difficult airways.",
+      "vivaTrap": "Does **NOT fully protect against aspiration** like a cuffed endotracheal tube — avoid as definitive airway in full-stomach/severe trauma patients!",
+      "media": {
+        "src": "./images/inst_lma_airway.webp",
+        "alt": "Laryngeal mask airway (LMA) supraglottic device",
+        "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+        "license": "CC BY 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Laryngeal_mask_100.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-tourniquet",
+      "name": "Windlass Arterial Tourniquet (CAT)",
+      "aka": "Combat Application Tourniquet",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Heavy nylon strap with a **rigid twisting windlass rod**, retention clip, and white **time strap**.",
+      "howToRemember": "'ATLS 11e **x**ABCDE — STOP THE BLEED FIRST!' Place **5–8 cm (2–3 in) proximal** to bleeding (never over a joint!), tighten until bleeding stops, **WRITE THE TIME!**",
+      "primaryUse": "Life-threatening extremity arterial hemorrhage in trauma.",
+      "vivaTrap": "NEVER loosen a trauma tourniquet periodically in the field ('to let blood flow') — re-bleeding kills! Keep tight until surgical control in OT.",
+      "media": {
+        "src": "./images/inst_tourniquet_cat.webp",
+        "alt": "Windlass arterial tourniquet (CAT) demonstration on thigh",
+        "sourceName": "Wikimedia Commons (Fred W. Baker III)",
+        "license": "Public domain",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:US_Army_soldier_demonstrates_the_proper_way_to_use_a_combat_action_tourniquet,_Nov._6,_2008_(081106-D-1852B-012).jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-electrocautery",
+      "name": "Electrosurgical Pencil (Monopolar Bovie)",
+      "aka": "Diathermy Pencil",
+      "category": "Cutting & Dissecting",
+      "howToIdentify": "Hand-switched pen-shaped instrument with **yellow (CUT)** and **blue (COAG)** buttons and a flat blade tip.",
+      "howToRemember": "'YELLOW = YIELD/CUT (continuous low-V); BLUE = STOP BLEED/COAG (interrupted high-V).' Requires a **patient return pad** (grounding plate)!",
+      "primaryUse": "Cutting tissue planes and achieving pinpoint surgical hemostasis.",
+      "vivaTrap": "Never fire **monopolar** diathermy across an **end-artery** (penis/digits — use bipolar instead!) or near **alcohol prep pools** (OR fire hazard!).",
+      "media": {
+        "src": "./images/inst_electrocautery.webp",
+        "alt": "Intraoperative monopolar electrosurgery / cautery pencil in use",
+        "sourceName": "Wikimedia Commons (user:Jclemens)",
+        "license": "CC BY-SA 4.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Electrosurgery.jpg",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-anoscope",
+      "name": "Anoscope / Proctoscope / Rectoscope",
+      "aka": "Anorectal Examination Scopes",
+      "category": "Retractors",
+      "howToIdentify": "Short tapered hollow cylinder (shortest = **anoscope**, mid = **proctoscope**, longest = **rectoscope/rigid sigmoidoscope**) with a removable smooth rounded **obturator**.",
+      "howToRemember": "Always perform **DRE (digital rectal exam) FIRST**, insert well-lubricated with obturator in place, then withdraw obturator to inspect!",
+      "primaryUse": "Bedside inspection of internal hemorrhoids, anal fissures, low rectal tumors, polyps, and fistula internal openings.",
+      "media": {
+        "src": "./images/inst_anoscope_set.webp",
+        "alt": "Comparison diagram of anoscope, proctoscope, and rectoscope",
+        "sourceName": "Wikimedia Commons (Mikael Häggström)",
+        "license": "Public domain",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Anoscope,_proctoscope_and_rectoscope.png",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-cvc",
+      "name": "Central Venous Catheter (CVC)",
+      "aka": "Triple-Lumen Central Line",
+      "category": "Airway, Tubes & Access",
+      "howToIdentify": "Multi-lumen catheter inserted via Seldinger technique (IJV, subclavian, or femoral) with tip resting at the **cavoatrial junction**.",
+      "howToRemember": "'IJV + USG = SAFEST; NEVER let go of the guidewire!' Confirm tip position on post-procedure CXR (distal SVC / cavoatrial junction).",
+      "primaryUse": "Vasopressors, hyperosmolar TPN, prolonged multi-drug ICU access, CVP/ScvO2 monitoring.",
+      "media": {
+        "src": "./images/diag_cvc_diagram.webp",
+        "alt": "Diagram of non-tunneled central venous catheter (CVC) placement",
+        "sourceName": "Wikimedia Commons (BruceBlaus. When using this image in external sources it can be c)",
+        "license": "CC BY 3.0",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0181_Catheter_CentralVenousAccessDevice_NonTunneled.png",
+        "preserveUncropped": true
+      }
+    },
+    {
+      "id": "inst-speculum",
+      "name": "Bivalve Speculum (Cusco's Style)",
+      "aka": "Self-Retaining Vaginal Speculum",
+      "category": "Retractors",
+      "howToIdentify": "Hinged duck-bill clear/metal **two-bladed speculum** with a locking thumbscrew/ratchet to hold blades open hands-free.",
+      "howToRemember": "Insert closed with blades oriented vertically/obliquely, rotate 90° gently, then open to visualize the cervix (always with a **chaperone**!).",
+      "primaryUse": "Pelvic/cervical inspection in OBG surgical crossovers (ectopic, PID, trauma, bleeding).",
+      "media": {
+        "src": "./images/inst_bivalve_speculum.webp",
+        "alt": "Disposable bivalve speculum",
+        "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+        "license": "CC BY-SA 2.0 fr",
+        "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sp%C3%A9culum_en_plastique.jpg",
+        "preserveUncropped": true
+      }
     }
   ]
 }

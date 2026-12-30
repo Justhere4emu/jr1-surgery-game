@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": "1.0",
+  "packId": "pack_new_atlas_waves_bcd",
+  "packVersion": "1.0.0",
+  "title": "Waves B–D Master Clinical, Instrument & Pathology Atlas",
+  "priority": "P6",
+  "origin": "new",
+  "modules": [
+    {
+      "id": "mod-new-waves-bcd-atlas",
+      "title": "Waves B–D Clinical, Derm, OT & Pathology Atlas (47 Real Spotters)",
+      "subject": "Clinical Photos, Derm, Instruments, Micro, Endo & ECG",
+      "wing": "Spotters & OT",
+      "priority": "P6",
+      "origin": "new",
+      "estMinutes": 45,
+      "briefing": [
+        {
+          "id": "wbcd-b01",
+          "title": "Bonus Reference Plates — Peutz-Jeghers, Neck Lymph Nodes, Pleomorphic Adenoma & Craniotomy Staples",
+          "body": "Review these high-yield reference diagrams & pathology plates alongside the **47 real clinical, derm, instrument, microbiology, endoscopy, and ECG spotters** below.",
+          "media": [
+            {
+              "src": "./images/diag_peutz_jeghers.webp",
+              "alt": "Diagram of mucocutaneous macules and cancer risks in Peutz-Jeghers syndrome",
+              "sourceName": "Wikimedia Commons (Klimkowski S, Ibrahim M, Ibarra Rovira JJ, Elshikh M, Javadi S, K)",
+              "license": "CC BY 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Manifestations_of_Peutz-Jeghers_syndrome.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/diag_cervical_lymph_nodes.webp",
+              "alt": "Gray's Anatomy cervical and supraclavicular lymph node drainage diagram",
+              "sourceName": "Wikimedia Commons (Henry Vandyke Carter)",
+              "license": "Public domain",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gray602.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/path_pleomorphic_adenoma.webp",
+              "alt": "Cytopathology of pleomorphic adenoma (fibrillary stroma & myoepithelial cells)",
+              "sourceName": "Wikimedia Commons (Mikael Häggström, M.D. Author info - Reusing images- Conflicts of)",
+              "license": "CC0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cytopathology_of_pleomorphic_adenoma.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/clin_craniotomy_staples.webp",
+              "alt": "Linear row of surgical skin staples closing a scalp incision",
+              "sourceName": "Wikimedia Commons (Mathrock)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:34_surgical_staples,_craniotomy.jpg",
+              "preserveUncropped": true
+            }
+          ],
+          "sources": [
+            {
+              "citation": "Wikimedia Commons / CDC PHIL / NCI / Gray's Anatomy",
+              "badge": "Atlas",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "cases": [],
+      "drills": [
+        {
+          "id": "spot-wb-graves",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Patient with weight loss, heat intolerance, tremor & diffusely enlarged thyroid. Classic eye sign shown?",
+          "media": {
+            "src": "./images/clin_graves_orbitopathy.webp",
+            "alt": "Proptosis and upper lid retraction in Graves' orbitopathy",
+            "sourceName": "Wikimedia Commons (Jonathan Trobe, M.D. - University of Michigan Kellogg Eye Center)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Proptosis_and_lid_retraction_from_Graves%27_Disease.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Graves' orbitopathy (proptosis & lid retraction)",
+            "Horner's syndrome",
+            "Acute angle-closure glaucoma",
+            "Bell's palsy"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Graves' Orbitopathy (Thyroid Eye Disease)",
+          "rationale": "Autoantibodies activate orbital fibroblasts (TSH-R & IGF-1R). Remember: **radioactive iodine (RAI) can worsen ophthalmopathy** — prefer antithyroid drugs or surgery + steroids if moderate-severe!"
+        },
+        {
+          "id": "spot-wb-thyroglossal",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Painless **midline** anterior neck cyst in a child that **moves UP on tongue protrusion**. Diagnosis & surgery?",
+          "media": {
+            "src": "./images/clin_thyroglossal_cyst.webp",
+            "alt": "Midline neck swelling: thyroglossal duct cyst",
+            "sourceName": "Wikimedia Commons (Klaus D. Peter, Gummersbach, Germany)",
+            "license": "CC BY 3.0 de",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Thyreoglossal_duct_cyst.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Thyroglossal duct cyst → **Sistrunk procedure**",
+            "Branchial cyst → simple incision & drainage",
+            "Lipoma → steroids",
+            "Carotid body tumor → biopsy"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Thyroglossal Duct Cyst",
+          "rationale": "Pathognomonic movement with **tongue protrusion** (attached to foramen cecum!). Perform **Sistrunk procedure** (excise cyst + tract + central body of **hyoid bone**) to prevent recurrence!"
+        },
+        {
+          "id": "spot-wb-branchial",
+          "type": "spotter",
+          "category": "Radiology",
+          "prompt": "Fistulogram tracing a congenital lateral neck sinus anterior to the sternocleidomastoid (SCM). Likely remnant?",
+          "media": {
+            "src": "./images/rad_branchial_fistulogram.webp",
+            "alt": "Bilateral branchial cleft sinus fistulogram radiographs",
+            "sourceName": "Wikimedia Commons (Jojo, en:Jojo_1, pl:Jojo)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bilateral_Branchial_Cleft_Sinus_fistulography_right.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Branchial cleft sinus/cyst (usually 2nd arch)",
+            "Thyroglossal duct cyst",
+            "Plunging ranula",
+            "Parotid stone"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "2nd Branchial Cleft Sinus / Cyst",
+          "rationale": "Lies along the **anterior border of SCM** (vs midline thyroglossal cyst). Complete surgical excision prevents recurrent infection."
+        },
+        {
+          "id": "spot-wb-gynecomastia",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Adult male presenting with bilateral concentric subareolar breast enlargement. First essential distinction?",
+          "media": {
+            "src": "./images/clin_gynecomastia.webp",
+            "alt": "Clinical photograph of bilateral gynecomastia",
+            "sourceName": "Wikimedia Commons (ProloSozz (ProloSozz (talk)))",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gynaecomastia.jpeg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Differentiate true glandular gynecomastia vs lipomastia (and rule out testicular tumor, liver disease, drugs!)",
+            "Immediate bilateral radical mastectomy",
+            "Start chemotherapy",
+            "Ignore without history"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Gynecomastia",
+          "rationale": "Check drugs (**S**pironolactone, **D**igoxin, **C**imetidine, **K**etoconazole, **E**strogen, finasteride), liver/thyroid/renal labs, and **testicular exam + hCG/LH/testosterone**!"
+        },
+        {
+          "id": "spot-wb-lipoma",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Soft, lobulated, mobile, subcutaneous swelling with positive **'slippage sign'**. Diagnosis?",
+          "media": {
+            "src": "./images/clin_lipoma.webp",
+            "alt": "Benign subcutaneous lipoma",
+            "sourceName": "Wikimedia Commons (Sikander Iqbal)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Lipoma_02.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Lipoma (benign mature adipocytes)",
+            "Soft-tissue sarcoma",
+            "Keratoacanthoma",
+            "Basal cell carcinoma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Subcutaneous Lipoma",
+          "rationale": "Think **sarcoma** (MRI + core biopsy!) if **>5 cm, deep to fascia, rapidly growing, firm, or painful**!"
+        },
+        {
+          "id": "spot-wb-ganglion",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Smooth cystic dorsal wrist swelling arising from joint capsule/tendon sheath, brilliantly transilluminant:",
+          "media": {
+            "src": "./images/clin_ganglion_cyst.webp",
+            "alt": "Dorsal wrist ganglion cyst (arrow)",
+            "sourceName": "Wikimedia Commons (Esturcke at English Wikipedia)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ganglion-cyst.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Ganglion cyst",
+            "Scaphoid fracture",
+            "Gouty tophus",
+            "Melanoma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Dorsal Wrist Ganglion Cyst",
+          "rationale": "Contains gelatinous mucin. Asymptomatic → **reassurance** (many resolve spontaneously!); symptomatic → aspiration/excision."
+        },
+        {
+          "id": "spot-wb-dupuytren",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Thickened palmar fascia cords pulling the ring & little fingers into flexion (**tabletop test positive**). Diagnosis?",
+          "media": {
+            "src": "./images/clin_dupuytren.webp",
+            "alt": "Dupuytren's contracture affecting palmar fascia and digits",
+            "sourceName": "Wikimedia Commons (Photograph: Frank C. Müller, Baden-Baden)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Morbus_dupuytren_1_(fcm).jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Dupuytren's contracture",
+            "Trigger finger",
+            "Carpal tunnel syndrome",
+            "Radial nerve palsy"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Dupuytren's Contracture",
+          "rationale": "Associated with northern European ancestry, alcohol/liver disease, diabetes, epilepsy (phenytoin). Affects **ring (4th) & little (5th) fingers** most!"
+        },
+        {
+          "id": "spot-wb-pilonidal",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Young hairy male with acute tender fluctuating swelling in the **natal cleft** midline. Immediate management of acute **abscess**?",
+          "media": {
+            "src": "./images/clin_pilonidal_abscess.webp",
+            "alt": "Sacrococcygeal pilonidal abscess/sinus",
+            "sourceName": "Wikimedia Commons (Jonathanlund)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pilonidal_abscess.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Emergency **I&D** (lateral off-midline incision) + wound care",
+            "Primary midline closure today",
+            "Oral steroid only",
+            "Irradiation"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Acute Pilonidal Abscess",
+          "rationale": "Acute abscess → I&D first! Definitive elective excision (off-midline flap e.g., Karydakis / Limberg) once acute infection resolves."
+        },
+        {
+          "id": "spot-wb-hydrocele",
+          "type": "spotter",
+          "category": "USG",
+          "prompt": "Painless scrotal swelling where you can **get ABOVE the swelling** and it **transilluminates brilliantly**. USG confirms:",
+          "media": {
+            "src": "./images/usg_hydrocele.webp",
+            "alt": "Scrotal ultrasound demonstrating large anechoic hydrocele surrounding testis",
+            "sourceName": "Wikimedia Commons (Mikael Häggström, M.D. Author info - Reusing images- Conflicts of)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_hydrocele.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Simple hydrocele (anechoic fluid around testis)",
+            "Testicular torsion",
+            "Inguinoscrotal hernia",
+            "Varicocele"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Scrotal Hydrocele (USG)",
+          "rationale": "Fluid inside **tunica vaginalis**. In young men with **rapid-onset** hydrocele, always examine/USG the testis closely to rule out underlying **testicular tumor**!"
+        },
+        {
+          "id": "spot-wb-paraphimosis",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "[Graphic clinical photo] Retracted tight foreskin trapped **behind the glans penis** with severe distal edema. Emergency treatment?",
+          "media": {
+            "src": "./images/clin_paraphimosis.webp",
+            "alt": "Paraphimosis: trapped edematous foreskin proximal to glans (arrow)",
+            "sourceName": "Wikimedia Commons (Drvgaikwad)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Paraphimosis.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Immediate gentle **manual reduction** (squeeze glans + pull foreskin forward ± dorsal slit under block)",
+            "Send home with warm bath for 1 week",
+            "Apply tight tourniquet",
+            "Circumcise only next year"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Paraphimosis (Urologic Emergency)",
+          "rationale": "Constriction ring causes venous engorgement → ischemia/necrosis of glans! Reduce urgently (osmotic sugar/ice + steady compression → dorsal slit if irreducible)."
+        },
+        {
+          "id": "spot-wb-arterial-ulcer",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Deep, **punched-out**, pale-based painful ulcer over lateral malleolus/toes with **cool limb & absent pulses**. Diagnosis?",
+          "media": {
+            "src": "./images/derm_arterial_ulcer.webp",
+            "alt": "Punched-out arterial ischemic leg ulcer",
+            "sourceName": "Wikimedia Commons (Jonathan Moore)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Arterial_ulcer_peripheral_vascular_disease.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Arterial ischemic ulcer (DO NOT compress!)",
+            "Venous gaiter ulcer",
+            "Neuropathic heel ulcer",
+            "Herpes simplex"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Arterial Insufficiency Ulcer",
+          "rationale": "Severe pain relieved by hanging leg over bed! **Never apply compression** (ABPI <0.5–0.6 = critical limb ischemia → vascular surgery revasc!)."
+        },
+        {
+          "id": "spot-wb-cellulitis",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Warm, tender, **ill-defined** spreading erythema of the lower leg. Most common bacterial causes?",
+          "media": {
+            "src": "./images/derm_cellulitis.webp",
+            "alt": "Acute ill-defined erythematous lower-limb cellulitis",
+            "sourceName": "Wikimedia Commons (RafaelLopez)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cellulitis3.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Beta-hemolytic *Streptococcus* & *S. aureus*",
+            "*Mycobacterium leprae*",
+            "*Clostridium difficile*",
+            "*Candida albicans*"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Acute Cellulitis",
+          "rationale": "Always draw a skin marker border to track spread/response, elevate limb, and **rule out necrotizing fasciitis** if pain out of proportion or systemic toxicity!"
+        },
+        {
+          "id": "spot-wb-erysipelas",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Bright fiery-red, **sharply demarcated, raised** facial plaque with fever. Classic organism?",
+          "media": {
+            "src": "./images/derm_erysipelas.webp",
+            "alt": "Well-demarcated raised facial erythema of erysipelas",
+            "sourceName": "Wikimedia Commons (CDC/Dr. Thomas F. Sellers/Emory University)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Facial_erysipelas.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "*Streptococcus pyogenes* (Group A Strep)",
+            "*Pseudomonas aeruginosa*",
+            "*Tinea corporis*",
+            "*HSV-1*"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Facial Erysipelas",
+          "rationale": "More superficial (upper dermis + lymphatics) than cellulitis → classic **sharp raised step-off edge**! Treat promptly with penicillin/beta-lactam."
+        },
+        {
+          "id": "spot-wb-shingles",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Grouped vesicles on an erythematous base respecting the **midline** in a single dermatome. Key antiviral window?",
+          "media": {
+            "src": "./images/derm_herpes_zoster.webp",
+            "alt": "Dermatomal vesicular eruption of herpes zoster (shingles) on neck",
+            "sourceName": "Wikimedia Commons (No machine-readable author provided. Gentgeen assumed (based on c)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Herpes_zoster_neck.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Start oral acyclovir/valacyclovir ideally within **72 hours**",
+            "No treatment ever exists",
+            "Topical steroid alone",
+            "Immediate incision & drainage"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Herpes Zoster (Shingles)",
+          "rationale": "Classic **dermatomal midline cutoff**. Early antiviral therapy (<72h) cuts duration & post-herpetic neuralgia!"
+        },
+        {
+          "id": "spot-wb-pressure-ulcer",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Full-thickness sacral tissue loss exposing **muscle/tendon/bone** (yellow box). Staging?",
+          "media": {
+            "src": "./images/derm_pressure_ulcer_s4.webp",
+            "alt": "Stage 4 sacral pressure (decubitus) ulcer",
+            "sourceName": "Wikimedia Commons (Noles1984 (talk) 15:45, 7 May 2008 (UTC))",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Stage 4 pressure (decubitus) ulcer",
+            "Stage 1 non-blanchable erythema",
+            "Stage 2 partial thickness",
+            "Keloid scar"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Stage 4 Pressure Ulcer",
+          "rationale": "Prevent with 2-hourly turning, pressure-relieving mattress, protein/nutrition optimization, and treat/rule out underlying **osteomyelitis**!"
+        },
+        {
+          "id": "spot-wb-paronychia",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Tender lateral nail-fold swelling with **visible pus collection**. Management?",
+          "media": {
+            "src": "./images/derm_paronychia.webp",
+            "alt": "Acute suppurative paronychia with periungual abscess",
+            "sourceName": "Wikimedia Commons (Glen)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Acute_paronychia_with_pus-filled_abscess_on_finger,_photographed_by_Glen_Humble_-_3_September_2011.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Elevate/incise & drain pus along nail fold + warm soaks",
+            "Wait for bone necrosis",
+            "Oral antifungal for 6 months",
+            "Amputate distal phalanx"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Acute Suppurative Paronychia",
+          "rationale": "Once a frank abscess forms, antibiotics alone fail — **drain the pus** under digital ring block (avoid injuring nail matrix!)."
+        },
+        {
+          "id": "spot-wb-spider",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Central red arteriole with radiating fine vessels that **blanches from the center outward** on pressure. Associated with?",
+          "media": {
+            "src": "./images/derm_spider_angioma.webp",
+            "alt": "Spider angioma (stigmata of chronic liver disease)",
+            "sourceName": "Wikimedia Commons (Herbert L. Fred, MD and Hendrik A. van Dijk)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Spider_nevus_(cropped).jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Chronic liver disease / hyperestrogenism",
+            "Acute appendicitis",
+            "Pyloric stenosis",
+            "Renal stone"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Spider Angioma (Nevus)",
+          "rationale": "Distributed in **SVC territory** (face, neck, upper chest, arms). >5 spider angiomas strongly suggests cirrhosis / estrogen excess."
+        },
+        {
+          "id": "spot-wb-caput",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "Axial CT showing enlarged tortuous veins radiating from the umbilicus (top of image) in cirrhosis. Classic sign?",
+          "media": {
+            "src": "./images/ct_caput_medusae.webp",
+            "alt": "Axial CT demonstrating recanalized paraumbilical vein / caput medusae (portal HTN)",
+            "sourceName": "Wikimedia Commons (Hellerhoff)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Caput_medusae_CT_ax_002.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Caput medusae (recanalized paraumbilical vein)",
+            "Appendicolith",
+            "Pneumoperitoneum",
+            "Volvulus"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Caput Medusae (Portal Hypertension)",
+          "rationale": "Portosystemic anastomosis between **paraumbilical vein** and superficial epigastric veins! Flow radiates **away** from umbilicus."
+        },
+        {
+          "id": "spot-wb-grey-turner",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Bluish-purple ecchymosis on the **FLANK** in a patient with severe epigastric pain radiating to back. Name this sign:",
+          "media": {
+            "src": "./images/clin_grey_turner.webp",
+            "alt": "Grey Turner's flank ecchymosis in acute hemorrhagic pancreatitis",
+            "sourceName": "Wikimedia Commons (Herbert L. Fred, MD and Hendrik A. van Dijk)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hemorrhagic_pancreatitis_-_Grey_Turner%27s_sign.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Grey Turner's sign (retroperitoneal / hemorrhagic pancreatitis)",
+            "Cullen's sign (periumbilical)",
+            "Murphy's sign",
+            "Rovsing's sign"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Grey Turner's Sign",
+          "rationale": "Retroperitoneal blood tracks to the flanks (**T**urner = **T**o the side/flank; **C**ullen = **C**enter/umbilicus!). Indicates severe hemorrhagic pancreatitis or ruptured AAA."
+        },
+        {
+          "id": "spot-wb-cullen",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Periumbilical bluish bruising seen in severe pancreatitis or ruptured ectopic pregnancy. Eponym?",
+          "media": {
+            "src": "./images/clin_cullen_sign.webp",
+            "alt": "Cullen's periumbilical ecchymosis in retroperitoneal hemorrhage",
+            "sourceName": "Wikimedia Commons (Herbert L. Fred, MD and Hendrik A. van Dijk)",
+            "license": "CC BY 2.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cullen%27s_sign.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Cullen's sign",
+            "Grey Turner's sign",
+            "Courvoisier's sign",
+            "Chvostek's sign"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Cullen's Sign (Periumbilical Ecchymosis)",
+          "rationale": "Blood tracks along the **falciform ligament** to the umbilicus (**C**ullen = **C**enter!)."
+        },
+        {
+          "id": "spot-wb-jaundice",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Yellowish discoloration of sclera & skin. Total bilirubin typically becomes clinically visible in sclera above:",
+          "media": {
+            "src": "./images/clin_jaundice_icterus.webp",
+            "alt": "Clinical scleral icterus and facial jaundice",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jaundice08.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "~2.5–3.0 mg/dL",
+            "0.2 mg/dL",
+            "15 mg/dL only",
+            "30 mg/dL only"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Clinical Jaundice / Scleral Icterus",
+          "rationale": "Elastin in the sclera binds bilirubin tightly — always examine sclera in natural daylight! Differentiate **painful (stones/cholangitis)** vs **painless (malignancy)**."
+        },
+        {
+          "id": "spot-wb-lymphedema",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Chronic asymmetric swelling of the dorsum of the foot & toes (**positive Stemmer's sign**). Diagnosis?",
+          "media": {
+            "src": "./images/clin_lymphedema.webp",
+            "alt": "Asymmetric lower-limb chronic lymphedema",
+            "sourceName": "Wikimedia Commons (Abdullah Sarhan)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Lymph%C3%B6dem.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Lymphedema",
+            "Simple ankle sprain",
+            "Acute gout",
+            "Venous spider veins"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Lower-Limb Lymphedema",
+          "rationale": "**Stemmer's sign** = inability to pinch a fold of skin at the base of the 2nd toe! Managed with complex decongestive therapy & compression (check ABPI first)."
+        },
+        {
+          "id": "spot-wb-ingrown",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Painful inflamed lateral hallux nail fold with granulation tissue from nail spike penetration. Definitive recurrent treatment?",
+          "media": {
+            "src": "./images/derm_ingrown_toenail.webp",
+            "alt": "Ingrown hallux toenail (onychocryptosis)",
+            "sourceName": "Wikimedia Commons (Julan Shirwod Nueva)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ingrown_nail_in_hallux_toe.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Partial nail avulsion + **matricectomy** (phenol/excision)",
+            "Whole-foot cast",
+            "Oral PPI",
+            "Watch until gangrene"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Ingrown Toenail (Onychocryptosis)",
+          "rationale": "Mild: warm soaks & cotton wick; recurrent/granulating: partial nail avulsion + chemical (phenol) or surgical **lateral matrix ablation**."
+        },
+        {
+          "id": "spot-wb-sebaceous",
+          "type": "spotter",
+          "category": "Derm",
+          "prompt": "Subcutaneous neck lump with a tiny **central punctum** tethered to the dermis. Best definitive cure (once uninflamed)?",
+          "media": {
+            "src": "./images/derm_epidermoid_cyst.webp",
+            "alt": "Inflamed epidermoid (sebaceous) inclusion cyst on neck",
+            "sourceName": "Wikimedia Commons (Steven Fruitsmaak)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Inflamed_epidermal_inclusion_cyst.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Complete excision **including the intact cyst wall & punctum**",
+            "Simple needle prick alone",
+            "Incision while acutely infected & close tightly",
+            "Topical antifungal"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Epidermoid (Sebaceous) Cyst",
+          "rationale": "Leaving even a tiny piece of cyst wall behind causes recurrence! If acutely **infected/abscess** → I&D first, excise capsule later!"
+        },
+        {
+          "id": "spot-wc-yankauer",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this rigid bulbous-tipped airway/OT tool kept at the head of the bed during every RSI:",
+          "media": {
+            "src": "./images/inst_yankauer_suction.webp",
+            "alt": "Rigid Yankauer surgical suction tip and tubing",
+            "sourceName": "Wikimedia Commons (Thomasrive)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Yankauer_Suction_Tip.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Yankauer suction tip",
+            "Ryle's tube",
+            "Veress needle",
+            "Foley catheter"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Yankauer Suction Tip",
+          "rationale": "Side-hole bulbous tip clears blood/vomit rapidly without collapsing onto throat mucosa."
+        },
+        {
+          "id": "spot-wc-jp-drain",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Identify this closed-suction post-op surgical drain:",
+          "media": {
+            "src": "./images/inst_jp_drain.webp",
+            "alt": "Jackson-Pratt (JP) closed-suction surgical drain bulb & perforated tubing",
+            "sourceName": "Wikimedia Commons (Infiniti125)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jackson-Pratt_Drain.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Jackson-Pratt (JP) drain",
+            "Corrugated Penrose passive drain",
+            "Chest tube underwater seal",
+            "Nephrostomy stent"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Jackson-Pratt (JP) Closed-Suction Drain",
+          "rationale": "Compress bulb before capping to maintain gentle continuous negative pressure. Always trend 24h volume **and character**!"
+        },
+        {
+          "id": "spot-wc-guedel",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "What is the correct **sizing landmark** for this Guedel oropharyngeal airway (OPA)?",
+          "media": {
+            "src": "./images/inst_guedel_airways.webp",
+            "alt": "Color-coded Guedel oropharyngeal airways (multiple sizes)",
+            "sourceName": "Wikimedia Commons (Intersurgical Ltd)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:One-piece_Guedel_Airways.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Corner of mouth to angle of mandible (or earlobe)",
+            "Tip of nose to umbilicus",
+            "Chin to sternal notch",
+            "One finger width"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Guedel Oropharyngeal Airway (OPA)",
+          "rationale": "Use **only in unconscious patients without a gag reflex**! Insert inverted & rotate 180° in adults (straight in children)."
+        },
+        {
+          "id": "spot-wc-npa",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Absolute **contraindication** to inserting this soft nasopharyngeal airway (NPA)?",
+          "media": {
+            "src": "./images/inst_npa_airway.webp",
+            "alt": "Nasopharyngeal airway (NPA) with flared flange",
+            "sourceName": "Wikimedia Commons (Struppig taucher)",
+            "license": "CC BY 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:A_R%C3%BCsch_Wirupren_Nasopharyngeal_Airway_displayed_in_the_size_28_Ch.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Suspected base-of-skull fracture",
+            "Conscious patient with intact gag reflex",
+            "Clenched jaw / trismus",
+            "Minor oral bleeding"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Nasopharyngeal Airway (NPA)",
+          "rationale": "Tolerated even WITH a gag reflex — but **NEVER use in suspected cribriform plate / base-of-skull fracture**!"
+        },
+        {
+          "id": "spot-wc-lma",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Which airway limitation applies to this Laryngeal Mask Airway (LMA)?",
+          "media": {
+            "src": "./images/inst_lma_airway.webp",
+            "alt": "Laryngeal mask airway (LMA) supraglottic device",
+            "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+            "license": "CC BY 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Laryngeal_mask_100.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Does NOT fully protect against gastric aspiration",
+            "Cannot be placed without video laryngoscope",
+            "Must enter below the vocal cords",
+            "Only fits neonates"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Laryngeal Mask Airway (LMA)",
+          "rationale": "Life-saving supraglottic rescue device — seats *above* the glottis, so still swap to cuffed ETT for definitive aspiration protection in trauma/full stomach."
+        },
+        {
+          "id": "spot-wc-tourniquet",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "ATLS 11e **xABCDE** catastrophic limb hemorrhage: where should you place this windlass tourniquet?",
+          "media": {
+            "src": "./images/inst_tourniquet_cat.webp",
+            "alt": "Windlass arterial tourniquet (CAT) demonstration on thigh",
+            "sourceName": "Wikimedia Commons (Fred W. Baker III)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:US_Army_soldier_demonstrates_the_proper_way_to_use_a_combat_action_tourniquet,_Nov._6,_2008_(081106-D-1852B-012).jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "5–8 cm (2–3 inches) **proximal** to the bleed (never over a joint) & record the time",
+            "Directly over the knee joint",
+            "Distal to the wound",
+            "Loosen every 10 minutes in the field"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Windlass Arterial Tourniquet",
+          "rationale": "Tighten until bright arterial bleeding STOPS, clip the rod, **mark exact application time**!"
+        },
+        {
+          "id": "spot-wc-electrocautery",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Which two energy settings correspond to the **yellow** vs **blue** buttons on a monopolar diathermy pencil?",
+          "media": {
+            "src": "./images/inst_electrocautery.webp",
+            "alt": "Intraoperative monopolar electrosurgery / cautery pencil in use",
+            "sourceName": "Wikimedia Commons (user:Jclemens)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Electrosurgery.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Yellow = CUT (continuous); Blue = COAG (interrupted)",
+            "Yellow = Suction; Blue = Irrigation",
+            "Yellow = Bipolar; Blue = Laser",
+            "Yellow = OFF; Blue = MAX"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Monopolar Electrosurgery (Bovie)",
+          "rationale": "Remember: **yellow = cut, blue = coag**; avoid monopolar on digits/penis (use **bipolar**!) and keep away from pooled alcohol prep!"
+        },
+        {
+          "id": "spot-wc-kocher-pair",
+          "type": "spotter",
+          "category": "Instruments",
+          "prompt": "Notice the heavy transverse serrations **PLUS sharp 1-into-2 teeth** at the tips. Identify:",
+          "media": {
+            "src": "./images/inst_kocher_pair.webp",
+            "alt": "Pair of toothed Kocher hemostatic clamps",
+            "sourceName": "Wikimedia Commons (A7N8X)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pinza_kocher.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Kocher's toothed forceps",
+            "Babcock atraumatic forceps",
+            "Adson non-toothed forceps",
+            "Mayo scissors"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Kocher's Toothed Forceps",
+          "rationale": "Holds tough fascia/aponeurosis securely — **never clamp viable bowel or major vessels**!"
+        },
+        {
+          "id": "spot-wd-malaria",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "High fever, chills, altered sensorium in endemic India (Jharkhand/Assam). Peripheral smear shows **banana-shaped gametocytes** + rings:",
+          "media": {
+            "src": "./images/micro_falciparum_smear.webp",
+            "alt": "Peripheral blood smear showing Plasmodium falciparum gametocytes and rings",
+            "sourceName": "Wikimedia Commons (Photo Credit: Content Providers(s): CDC/Dr. Mae Melvin Transwiki )",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "*Plasmodium falciparum* malaria",
+            "*Plasmodium vivax* benign tertian only",
+            "Dengue virus",
+            "Typhoid fever"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "*Plasmodium falciparum* (Severe Malaria)",
+          "rationale": "Severe malaria = **IV Artesunate** immediately (check hypoglycemia, AKI, ARDS, Hb, parasitemia!)."
+        },
+        {
+          "id": "spot-wd-filariasis",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Blood smear in a patient with chronic asymmetric scrotal hydrocele & lower-limb lymphedema shows sheathed microfilaria:",
+          "media": {
+            "src": "./images/micro_filariasis_smear.webp",
+            "alt": "CDC blood smear demonstrating Wuchereria bancrofti microfilaria",
+            "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Wuchereria_bancrofti_1_DPDX.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "*Wuchereria bancrofti* (lymphatic filariasis)",
+            "*E. histolytica*",
+            "*Taenia solium*",
+            "*Plasmodium malariae*"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Lymphatic Filariasis (*W. bancrofti*)",
+          "rationale": "Major endemic cause of hydrocele & elephantiasis in UP/Bihar/Assam/coastal India — treat active infection with **DEC** (avoid acute flare in co-endemic areas)!"
+        },
+        {
+          "id": "spot-wd-hydatid",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Microscopy of fluid from a calcified right-lobe hepatic cyst shows this hooklet-bearing **protoscolex**. Organism & spill hazard?",
+          "media": {
+            "src": "./images/micro_hydatid_scolex.webp",
+            "alt": "Microscopy of Echinococcus granulosus protoscolex (hydatid disease)",
+            "sourceName": "Wikimedia Commons (CDC/Dr. L.L.A. Moore, Jr)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Echinococcus_granulosus_scolex.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "*Echinococcus granulosus* → **anaphylaxis + peritoneal seeding!**",
+            "*Ascaris lumbricoides*",
+            "*E. coli*",
+            "*H. pylori*"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Hydatid Cyst Protoscolex (*E. granulosus*)",
+          "rationale": "NEVER blindly aspirate/rupture a hydatid cyst! Cover with **albendazole** and protect surgical field with hypertonic saline/scolicidal packs!"
+        },
+        {
+          "id": "spot-wd-amoebic-liver",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Solitary large right-lobe necrotic liver abscess containing reddish-brown **'anchovy-sauce' pus**. First-line drug?",
+          "media": {
+            "src": "./images/spec_amoebic_liver_abscess.webp",
+            "alt": "Gross liver pathology demonstrating large amoebic liver abscess",
+            "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Liver_containing_amebic_abscess,_gross_pathology_3MG0042_lores.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Metronidazole (followed by luminal agent e.g. paromomycin/diloxanide!)",
+            "Ciprofloxacin alone",
+            "Aspirin",
+            "Steroids alone"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Amoebic Liver Abscess (*E. histolytica*)",
+          "rationale": "Always add a **luminal amebicide** after metronidazole to clear intestinal cysts and prevent relapse! Drain urgently if left lobe, >5–10 cm, or impending rupture."
+        },
+        {
+          "id": "spot-wd-uc",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Colonoscopy shows **continuous** mucosal erythema, granularity & friability starting from the rectum. Diagnosis?",
+          "media": {
+            "src": "./images/endo_ulcerative_colitis.webp",
+            "alt": "Endoscopic view of ulcerative colitis showing mucosal granularity and friability",
+            "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:UC_granularity.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Ulcerative colitis (continuous, mucosal-only)",
+            "Crohn's disease (skip lesions, transmural)",
+            "Simple lipoma",
+            "Hemorrhoids"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Ulcerative Colitis (Endoscopy)",
+          "rationale": "**UC = Continuous, starts at Rectum, superficial (cured by total proctocolectomy + IPAA!).** Crohn's = Skip lesions, mouth-to-anus, transmural, granulomas."
+        },
+        {
+          "id": "spot-wd-meckel",
+          "type": "spotter",
+          "category": "Diagrams",
+          "prompt": "True congenital ileal diverticulum shown on the **antimesenteric border** (~2 ft from ileocecal valve). Classic 'Rule of 2s'?",
+          "media": {
+            "src": "./images/diag_meckel_diverticulum.webp",
+            "alt": "Anatomical illustration of Meckel's diverticulum on antimesenteric ileum",
+            "sourceName": "Wikimedia Commons (The original uploader was Raziel at French Wikipedia.)",
+            "license": "CC SA 1.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Diverticule_de_Meckel.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "2% population, 2 inches long, 2 feet from IC valve, 2 ectopic tissues (gastric/pancreatic)",
+            "20% population, always on stomach",
+            "Always posterior to liver",
+            "Always painless in adults"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Meckel's Diverticulum (Vitelline Duct Remnant)",
+          "rationale": "Most common cause of painless lower GI bleed in children (**ectopic gastric mucosa** → diagnose with **Tc-99m pertechnetate Meckel scan**!)."
+        },
+        {
+          "id": "spot-wd-varices",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Cirrhotic patient with massive hematemesis & hypotension. Endoscopy shows tense bulging submucosal venous cords:",
+          "media": {
+            "src": "./images/endo_esophageal_varices.webp",
+            "alt": "Endoscopic view of dilated esophageal varices",
+            "sourceName": "Wikimedia Commons (The original uploader was Samir at English Wikipedia.)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Esophageal_varices_-_wale.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Esophageal varices → airway + resus + **IV octreotide + ceftriaxone + EVL banding**",
+            "Mallory-Weiss tear only",
+            "Gastric polyp",
+            "Achalasia"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Bleeding Esophageal Varices",
+          "rationale": "Remember **permissive resuscitation** (Hb target ~7–8 g/dL — over-transfusing raises portal pressure and re-bleeds!), **IV octreotide + prophylactic ceftriaxone**, urgent **EVL banding**!"
+        },
+        {
+          "id": "spot-wd-ptc",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "This teaching panel shows papillary thyroid carcinoma (*psammoma bodies, grooves, clearing*). Which **spread route** is classic for PTC?",
+          "media": {
+            "src": "./images/path_ptc_cytopathology.webp",
+            "alt": "Cytopathology panel of papillary thyroid carcinoma (grooves, clearing, psammoma bodies, pseudoinclusions)",
+            "sourceName": "Wikimedia Commons (Mikael Häggström, M.D. Author info - Reusing images- Conflicts of)",
+            "license": "CC0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cytopathology_of_papillary_thyroid_carcinoma.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "**Lymphatic spread** (cervical lymph nodes)",
+            "Hematogenous bone/lung spread primarily",
+            "Direct CSF spread",
+            "Never spreads"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Papillary Thyroid Carcinoma (PTC)",
+          "rationale": "Best prognosis thyroid cancer (~95%+ survival!). **PTC = Lymphatic; Follicular (FTC) = Hematogenous; Medullary (MTC) = Calcitonin / RET / MEN2!**"
+        },
+        {
+          "id": "spot-wd-reed-sternberg",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "This labeled cytology shows a classic binucleated **'owl-eye' Reed-Sternberg cell**. Classic **B symptoms** & malignancy?",
+          "media": {
+            "src": "./images/path_reed_sternberg.webp",
+            "alt": "Binucleated Reed-Sternberg cell in Hodgkin lymphoma",
+            "sourceName": "Wikimedia Commons (Unknown authorUnknown author)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Reed-Sternberg_lymphocyte_nci-vol-7172-300.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Hodgkin lymphoma (fever, drenching night sweats, >10% weight loss)",
+            "Basal cell carcinoma",
+            "Liposarcoma",
+            "Meningioma"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Reed-Sternberg Cell (Hodgkin Lymphoma)",
+          "rationale": "CD15+ / CD30+ classic binucleated giant cell; painless rubbery cervical lymphadenopathy with B symptoms!"
+        },
+        {
+          "id": "spot-wd-tb-granuloma",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Cervical lymph node biopsy shows epithelioid histiocytes, Langhans giant cells & **central pink caseous necrosis**. Diagnosis?",
+          "media": {
+            "src": "./images/path_tb_caseating_granuloma.webp",
+            "alt": "Histopathology of tuberculous lymph node showing caseating granuloma",
+            "sourceName": "Wikimedia Commons (Department of Pathology, Calicut Medical College)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tuberculous_lymph_node_with_caseating_granuloma_40X.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Tuberculous lymphadenitis (caseating granuloma)",
+            "Sarcoidosis (non-caseating)",
+            "Lipoma",
+            "Simple abscess"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Caseating Granuloma (Tuberculosis)",
+          "rationale": "In India, **TB lymphadenitis** is the #1 cause of chronic matted cervical lymphadenopathy — diagnose via **FNAC + CBNAAT/GeneXpert**, treat with **ATT**!"
+        },
+        {
+          "id": "spot-wd-torsades",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "Polymorphic VT whose QRS amplitude **twists around the baseline** in a patient with prolonged QT. First-line specific IV electrolyte?",
+          "media": {
+            "src": "./images/ecg_torsades.webp",
+            "alt": "12-lead ECG demonstrating Torsades de Pointes (polymorphic VT)",
+            "sourceName": "Wikimedia Commons (Jer5150)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Torsades_de_Pointes_TdP.png",
+            "preserveUncropped": true
+          },
+          "options": [
+            "**IV Magnesium sulfate (2 g)** (+ defibrillate if unstable!)",
+            "IV Amiodarone alone (can prolong QT!)",
+            "Oral calcium",
+            "IV beta-blocker alone"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Torsades de Pointes (Polymorphic VT)",
+          "rationale": "**Unstable → immediate shock!** Stable/recurrent → **IV MgSO4 2 g** even if serum Mg2+ looks normal, plus stop QT-prolonging drugs & replete K+!"
+        },
+        {
+          "id": "spot-wd-sinus-brady",
+          "type": "spotter",
+          "category": "ECG",
+          "prompt": "Regular rhythm with 1:1 P wave before every narrow QRS at **43 bpm**. Unstable (hypotension/syncope) FIRST-line drug?",
+          "media": {
+            "src": "./images/ecg_sinus_bradycardia.webp",
+            "alt": "12-lead ECG demonstrating marked sinus bradycardia (43 bpm)",
+            "sourceName": "Wikimedia Commons (Ewingdo)",
+            "license": "CC BY-SA 4.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:ECG_Sinus_Bradycardia_43_bpm.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "**IV Atropine 1 mg** (repeat q3–5 min up to 3 mg)",
+            "IV Adenosine",
+            "IV Metoprolol",
+            "Synchronized cardioversion at 200J"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Sinus Bradycardia (43 bpm)",
+          "rationale": "Asymptomatic athlete → observe! Symptomatic/unstable (**SHOCK, altered mental status, chest pain, HF**) → **IV Atropine** → pacing / epi/dopamine infusion."
+        },
+        {
+          "id": "spot-wd-ct-volvulus",
+          "type": "spotter",
+          "category": "CT",
+          "prompt": "Axial abdominal CT demonstrates twisted mesenteric vessels spinning into a central mass (**'whirl sign'**, arrow). Emergency implication?",
+          "media": {
+            "src": "./images/ct_bowel_volvulus.webp",
+            "alt": "Axial abdominal CT showing mesenteric whirl sign / volvulus (arrow)",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:VolvulusCT.PNG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Closed-loop / bowel **volvulus** → high strangulation risk, urgent surgical consult!",
+            "Benign renal cyst",
+            "Gallstones",
+            "Normal appendix"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "CT Mesenteric Whirl Sign (Volvulus)",
+          "rationale": "The classic twisting swirl of SMV/mesenteric vessels around the SMA axis = bowel volvulus until proven otherwise!"
+        },
+        {
+          "id": "spot-wd-paget",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Unilateral, chronic, crusted, eczematous **nipple-areola** lesion unresponsive to topical steroid cream. MUST rule out:",
+          "media": {
+            "src": "./images/clin_paget_breast.webp",
+            "alt": "Eczematous nipple-areola changes in Paget's disease of the breast",
+            "sourceName": "Wikimedia Commons (Lily Chu, National Naval Medical Center Bethesda)",
+            "license": "Public domain",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Paget_Disese_of_the_Nipple.jpg",
+            "preserveUncropped": true
+          },
+          "options": [
+            "Paget's disease of the breast (underlying DCIS / invasive breast carcinoma!)",
+            "Simple contact dermatitis forever",
+            "Benign fibroadenoma",
+            "Fungal tinea only"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Paget's Disease of the Breast",
+          "rationale": "Classic exam trap: **non-healing unilateral nipple eczema → ALWAYS mammogram + full-thickness punch/wedge biopsy**!"
+        },
+        {
+          "id": "spot-wd-cleft",
+          "type": "spotter",
+          "category": "Clinical Photo",
+          "prompt": "Congenital unilateral cleft lip. Classic surgical timing mnemonic (**Millard's Rule of 10s**)?",
+          "media": {
+            "src": "./images/clin_cleft_lip.webp",
+            "alt": "Clinical photograph of unilateral congenital cleft lip",
+            "sourceName": "Wikimedia Commons (James Heilman, MD)",
+            "license": "CC BY-SA 3.0",
+            "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cleftlipandpalate.JPG",
+            "preserveUncropped": true
+          },
+          "options": [
+            "~10 weeks old, **10 lb (~4.5 kg)**, **Hb ≥10 g/dL**",
+            "10 days old, 10 kg, Hb 20",
+            "10 years old only",
+            "Operate immediately at birth"
+          ],
+          "answerIndex": 0,
+          "findingTitle": "Unilateral Cleft Lip (Rule of 10s)",
+          "rationale": "Check airway/feeding support first; **cleft lip repair ~3 mo (Rule of 10s)**, **cleft palate repair ~9–12 mo** (before speech development!)."
+        }
+      ],
+      "cheatCard": [
+        "Grey Turner = Flank ecchymosis; Cullen = Periumbilical (hemorrhagic pancreatitis).",
+        "Thyroglossal cyst moves UP on **tongue protrusion** → **Sistrunk** (excise central hyoid!).",
+        "Yellow = CUT, Blue = COAG (monopolar Bovie); **NEVER** on digits/penis!",
+        "Torsades de Pointes → **IV MgSO4 2 g** (first-line stable) or **immediate shock** (unstable).",
+        "Cleft lip **Rule of 10s**: 10 weeks, 10 lb (~4.5 kg), Hb ≥10 g/dL."
+      ]
+    }
+  ]
+}

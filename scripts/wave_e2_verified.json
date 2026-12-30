@@ -1,0 +1,177 @@
+[
+  {
+    "id": "vid-scrub-gown",
+    "label": "Surgical Scrubbing, Gowning & Gloving (Closed)",
+    "category": "Bedside Skills",
+    "wing": "OT Prep",
+    "moduleIds": [
+      "micro-ssi-prophylaxis",
+      "skill-suturing-knots"
+    ],
+    "youtubeId": "wXJRBD_7Xvo",
+    "ytTitle": "Surgical Scrub Gowning & Gloving Technique",
+    "author": "Leeds School of Dentistry"
+  },
+  {
+    "id": "vid-horiz-mattress",
+    "label": "Horizontal Mattress Suture Technique",
+    "category": "Bedside Skills",
+    "wing": "Night Duty Skills",
+    "moduleIds": [
+      "skill-suturing-knots"
+    ],
+    "youtubeId": "Bih6cySiB74",
+    "ytTitle": "The Horizontal Mattress Stitch #surgeon #suture #medicine #medicaleducation",
+    "author": "Knife Skills"
+  },
+  {
+    "id": "vid-surgical-inst-tour",
+    "label": "Common Surgical Instruments Tour (OT/Ward)",
+    "category": "Bedside Skills",
+    "wing": "OT Prep",
+    "moduleIds": [
+      "skill-instruments-sutures"
+    ],
+    "youtubeId": "RrFqEaCnZKU",
+    "ytTitle": "Surgery Instruments | Names & Uses | For Osce viva",
+    "author": "Surgery Decoded - Dr Mujahid "
+  },
+  {
+    "id": "vid-local-anesthesia",
+    "label": "Local Anesthesia & Wound Infiltration",
+    "category": "Bedside Skills",
+    "wing": "Night Duty Skills",
+    "moduleIds": [
+      "skill-id-debride",
+      "skill-suturing-knots"
+    ],
+    "youtubeId": "ssLuaeo1VTk",
+    "ytTitle": "Infiltrating a Wound with Local Anesthetic before Suturing",
+    "author": "Apprentice Doctor MedSkills"
+  },
+  {
+    "id": "vid-burn-resus",
+    "label": "Burn %TBSA Assessment & Fluid Resuscitation",
+    "category": "Trauma & ER",
+    "wing": "Core Surgery",
+    "moduleIds": [
+      "mod-new-burns-deep",
+      "prep-burns-resus"
+    ],
+    "youtubeId": "asaIrdgheyg",
+    "ytTitle": "Burns fluid calculation made super simple 🔥 #burn #parkland #norcet #nursing #medical #shorts #like",
+    "author": "Easy Nursing Lectures"
+  },
+  {
+    "id": "vid-fasciotomy",
+    "label": "Lower Leg 4-Compartment Fasciotomy Overview",
+    "category": "Laparoscopic & OT",
+    "wing": "Trauma & Resus",
+    "moduleIds": [
+      "ortho-compartment-open-fx",
+      "mod-new-ali-uro-neuro-deep"
+    ],
+    "youtubeId": "AYlcxypkZ4w",
+    "ytTitle": "Leg Fasciotomy (Maham Rahimi, MD, PhD, Alejandro Gimenez, MD)",
+    "author": "Houston Methodist DeBakey CV Education"
+  },
+  {
+    "id": "vid-tourniquet-bleed",
+    "label": "Catastrophic Bleed & Arterial Tourniquet",
+    "category": "Trauma & ER",
+    "wing": "Trauma & Resus",
+    "moduleIds": [
+      "gs-trauma-xabcde"
+    ],
+    "youtubeId": "jeviYt1Eaow",
+    "ytTitle": "Emergency Bleeding Control | Manipal Hospitals India",
+    "author": "Manipal Hospitals"
+  },
+  {
+    "id": "vid-mastectomy-slnb",
+    "label": "Sentinel Lymph Node Biopsy & Breast Cancer Surgery",
+    "category": "Laparoscopic & OT",
+    "wing": "Core Surgery",
+    "moduleIds": [
+      "mod-new-breast",
+      "prep-breast-triple"
+    ],
+    "youtubeId": "iIHYq4PisLI",
+    "ytTitle": "Dr. Glaucomflecken Explains: Omitting Sentinel-Node Biopsy in Small Breast Cancers (INSEMA)",
+    "author": "NEJM Group"
+  },
+  {
+    "id": "vid-tapp-tep",
+    "label": "Laparoscopic Inguinal Hernia Repair (TEP / TAPP)",
+    "category": "Laparoscopic & OT",
+    "wing": "Core Surgery",
+    "moduleIds": [
+      "mod-new-hernias"
+    ],
+    "youtubeId": "wmjNkYX3qOM",
+    "ytTitle": "TAPP repair of a large incarcerated inguinal hernia",
+    "author": "SAGES - Minimally Invasive Surgery Videos"
+  },
+  {
+    "id": "vid-colorectal-tme",
+    "label": "Rectal Cancer — Total Mesorectal Excision (TME)",
+    "category": "Laparoscopic & OT",
+    "wing": "Core Surgery",
+    "moduleIds": [
+      "mod-new-colorectal"
+    ],
+    "youtubeId": "Wl2bNNpWI44",
+    "ytTitle": "Transanal total mesorectal excision (taTME) for rectal cancer in the US",
+    "author": "SAGES - Minimally Invasive Surgery Videos"
+  },
+  {
+    "id": "vid-scrotal-exam",
+    "label": "Testicular & Scrotal Examination OSCE",
+    "category": "Exam & OSCE",
+    "wing": "Viva & OSCE",
+    "moduleIds": [
+      "prep-urology-emergencies",
+      "mod-new-ali-uro-neuro-deep"
+    ],
+    "youtubeId": "KzOEc7X6RQw",
+    "ytTitle": "Testicular Examination - OSCE Guide | UKMLA | CPSA | PLAB 2",
+    "author": "Geeky Medics"
+  },
+  {
+    "id": "vid-lump-exam",
+    "label": "Lump & Swelling Examination OSCE",
+    "category": "Exam & OSCE",
+    "wing": "Viva & OSCE",
+    "moduleIds": [
+      "viva-labs-core",
+      "mod-new-onc-plastics-uro"
+    ],
+    "youtubeId": "TL5dnlefRnc",
+    "ytTitle": "Neck Lump Examination - OSCE Guide | UKMLA | CPSA | PLAB 2",
+    "author": "Geeky Medics"
+  },
+  {
+    "id": "vid-hand-hygiene-who",
+    "label": "WHO Hand Hygiene Technique (6 Steps)",
+    "category": "Bedside Skills",
+    "wing": "Ward Safety",
+    "moduleIds": [
+      "psm-ic-ebm-tetanus"
+    ],
+    "youtubeId": "B3eq5fLzAOo",
+    "ytTitle": "Hand Rubbing Steps Using the WHO Technique",
+    "author": "Johns Hopkins Medicine"
+  },
+  {
+    "id": "vid-ecg-interp",
+    "label": "Systematic 12-Lead ECG Interpretation OSCE",
+    "category": "Exam & OSCE",
+    "wing": "Diagnostics",
+    "moduleIds": [
+      "biochem-electrolytes-acute"
+    ],
+    "youtubeId": "4mYB_ooOgMY",
+    "ytTitle": "How to Read an ECG | ECG Interpretation | EKG | OSCE Guide | UKMLA | CPSA | PLAB 2",
+    "author": "Geeky Medics"
+  }
+]
