@@ -1,5 +1,6 @@
 import {
   BookOpen,
+  Cloud,
   Crosshair,
   Flame,
   History,
@@ -37,6 +38,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const updateSettings = useGameStore((s) => s.updateSettings);
   const openLegend = useGameStore((s) => s.openLegend);
   const openRankModal = useGameStore((s) => s.openRankModal);
+  const cloudStatus = useGameStore((s) => s.cloudStatus);
   const toasts = useGameStore((s) => s.toasts);
   const dismissToast = useGameStore((s) => s.dismissToast);
 
@@ -122,6 +124,27 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span className="hidden sm:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-orange-500/10 border border-orange-500/30 text-orange-500 dark:text-orange-300 text-xs font-bold">
               <Flame className="w-3.5 h-3.5" /> {state.streak.days}d
             </span>
+            {cloudStatus !== 'idle' && (
+              <button
+                type="button"
+                onClick={() => setTab('settings')}
+                className="p-1.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-sky-400"
+                title={`Cloud Sync: ${cloudStatus}`}
+                aria-label="Cloud Sync Status"
+              >
+                <Cloud
+                  className={`w-4 h-4 ${
+                    cloudStatus === 'synced'
+                      ? 'text-emerald-400'
+                      : cloudStatus === 'syncing'
+                      ? 'text-sky-400 animate-pulse'
+                      : cloudStatus === 'error'
+                      ? 'text-rose-400'
+                      : 'text-amber-400'
+                  }`}
+                />
+              </button>
+            )}
             <button
               type="button"
               onClick={() => openLegend('')}

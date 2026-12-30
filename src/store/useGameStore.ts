@@ -17,8 +17,17 @@ import {
   loadGameState,
   saveGameState,
 } from '@/lib/storage';
+import {
+  getCloudConfig,
+  pullFromGist,
+  pushToGist,
+  readClassicAppState,
+  writeClassicAppState,
+} from '@/lib/cloudSync';
 import { getRankInfo, todayIsoDate } from '@/lib/format';
 import { playSfx } from '@/lib/audio';
+
+export type CloudStatus = 'idle' | 'syncing' | 'synced' | 'offline' | 'error';
 
 export interface ToastItem {
   id: number;
@@ -47,6 +56,9 @@ interface GameStore {
   sessionCombo: number;
   maxCombo: number;
   toasts: ToastItem[];
+  cloudStatus: CloudStatus;
+  cloudLastSyncedAt: string | null;
+  cloudMessage: string | null;
 
   boot: () => Promise<void>;
   setTab: (tab: NavTab) => void;
@@ -54,6 +66,9 @@ interface GameStore {
   openVideoInTheater: (videoId: string) => void;
   clearSelectedVideo: () => void;
   markExported: () => void;
+  syncCloudNow: (silent?: boolean) => Promise<void>;
+  pullFromClassicApp: () => Promise<void>;
+  pushToClassicApp: () => Promise<void>;
   openLegend: (initialQuery?: string) => void;
   closeLegend: () => void;
   setLegendQuery: (q: string) => void;
@@ -78,6 +93,16 @@ interface GameStore {
 }
 
 let toastSeq = 1;
+let autoPushTimer: ReturnType<typeof setTimeout> | null = null;
+
+function scheduleCloudPush(syncFn: (silent?: boolean) => Promise<void>) {
+  const cfg = getCloudConfig();
+  if (!cfg.token || !cfg.gistId || !cfg.autoSync) return;
+  if (autoPushTimer) clearTimeout(autoPushTimer);
+  autoPushTimer = setTimeout(() => {
+    void syncFn(true);
+  }, 5000);
+}
 
 function evaluateNewBadges(state: GameState, modules: ModuleDef[], maxCombo: number): string[] {
   const earned = new Set(state.badges);
@@ -202,6 +227,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
   sessionCombo: 0,
   maxCombo: 0,
   toasts: [],
+  cloudStatus: 'idle',
+  cloudLastSyncedAt: null,
+  cloudMessage: null,
 
   boot: async () => {
     const state = loadGameState();
@@ -263,6 +291,12 @@ export const useGameStore = create<GameStore>((set, get) => ({
         videos: videosData?.videos || [],
         abbreviations: abbrData?.entries || [],
       });
+
+      // Auto-sync on start across every device when Secret Gist is configured
+      const cloud = getCloudConfig();
+      if (cloud.token && cloud.gistId && cloud.autoSync) {
+        void get().syncCloudNow(true);
+      }
     } catch (err) {
       set({
         ready: true,
@@ -296,6 +330,66 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const next = { ...get().state, lastBackupAt: new Date().toISOString() };
     saveGameState(next);
     set({ state: next });
+  },
+
+  syncCloudNow: async (silent = false) => {
+    const cfg = getCloudConfig();
+    if (!cfg.token || !cfg.gistId) {
+      set({ cloudStatus: 'idle', cloudMessage: 'Not configured' });
+      return;
+    }
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      set({ cloudStatus: 'offline', cloudMessage: 'Offline — will sync when online' });
+      return;
+    }
+    set({ cloudStatus: 'syncing', cloudMessage: 'Syncing with private cloud...' });
+    try {
+      const remote = await pullFromGist(cfg.token, cfg.gistId);
+      const merged = remote ? importSavePayload(get().state, remote, 'merge') : get().state;
+      merged.badges = evaluateNewBadges(merged, get().modules, get().maxCombo);
+      applyThemeClass(merged.settings.theme);
+      saveGameState(merged);
+      set({ state: merged });
+
+      await pushToGist(merged, cfg.token, cfg.gistId);
+      const nowIso = new Date().toISOString();
+      set({
+        cloudStatus: 'synced',
+        cloudLastSyncedAt: nowIso,
+        cloudMessage: `Synced ${new Date(nowIso).toLocaleTimeString()}`,
+      });
+      if (!silent) {
+        get().pushToast('Cloud sync complete! (Merged & pushed)', 'ok');
+      }
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : 'Cloud sync error';
+      set({ cloudStatus: 'error', cloudMessage: msg });
+      if (!silent) get().pushToast(msg, 'danger');
+    }
+  },
+
+  pullFromClassicApp: async () => {
+    const legacy = await readClassicAppState();
+    if (!legacy) {
+      get().pushToast('No Classic JR1 progress found in this browser yet.', 'warn');
+      return;
+    }
+    const count = legacy.progress && typeof legacy.progress === 'object' ? Object.keys(legacy.progress as object).length : 0;
+    if (count === 0) {
+      get().pushToast('Classic JR1 storage is empty on this browser.', 'warn');
+      return;
+    }
+    get().applySaveImport(legacy, 'merge');
+    scheduleCloudPush(get().syncCloudNow);
+  },
+
+  pushToClassicApp: async () => {
+    const ok = await writeClassicAppState(get().state);
+    if (ok) {
+      get().pushToast('Synced progress → Classic JR1 App! Open Classic to see it.', 'ok');
+    } else {
+      get().pushToast('Could not write to Classic App storage.', 'danger');
+    }
   },
 
   openLegend: (initialQuery = '') => {
@@ -343,6 +437,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     saveGameState(next);
     set({ state: next });
     get().pushToast('+15 XP · Briefing logged', 'ok');
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   recordCaseComplete: (caseId, moduleId, stability, trust) => {
@@ -369,6 +464,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     set({ state: next });
     playSfx('clear', cur.settings.soundEnabled, cur.settings.hapticsEnabled);
     get().pushToast(`+${xpGain} XP · Case logged!`, 'ok');
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   recordModuleCleared: (moduleId, pct) => {
@@ -399,6 +495,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
         'ok'
       );
     }
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   recordDrillResult: (drill, ok, xpBase = 15) => {
@@ -468,6 +565,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     } else if (ok && nextCombo === 5) {
       get().pushToast('5x Streak Combo! ⚡', 'ok');
     }
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   addShiftRecord: (record) => {
@@ -485,6 +583,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     next.badges = evaluateNewBadges(next, get().modules, get().maxCombo);
     saveGameState(next);
     set({ state: next });
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   addCustomVideo: (video) => {
@@ -493,6 +592,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     saveGameState(next);
     set({ state: next });
     get().pushToast('Video added to your library', 'ok');
+    scheduleCloudPush(get().syncCloudNow);
   },
 
   removeCustomVideo: (id) => {

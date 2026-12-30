@@ -1,14 +1,17 @@
 import { useRef, useState } from 'react';
 import {
+  Cloud,
   Download,
   HardDriveDownload,
   History,
   KeyRound,
+  RefreshCw,
   RotateCcw,
   Upload,
 } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import { cacheAllMediaOffline, exportSaveDownload, getApiKey, setApiKey } from '@/lib/storage';
+import { createSecretGist, getCloudConfig, setCloudConfig } from '@/lib/cloudSync';
 
 export function SettingsView() {
   const state = useGameStore((s) => s.state);
@@ -19,12 +22,48 @@ export function SettingsView() {
   const markExported = useGameStore((s) => s.markExported);
   const resetAllProgress = useGameStore((s) => s.resetAllProgress);
   const pushToast = useGameStore((s) => s.pushToast);
+  const pullFromClassicApp = useGameStore((s) => s.pullFromClassicApp);
+  const pushToClassicApp = useGameStore((s) => s.pushToClassicApp);
+  const syncCloudNow = useGameStore((s) => s.syncCloudNow);
+  const cloudStatus = useGameStore((s) => s.cloudStatus);
+  const cloudMessage = useGameStore((s) => s.cloudMessage);
 
   const fileRef = useRef<HTMLInputElement>(null);
   const [importMode, setImportMode] = useState<'merge' | 'replace'>('merge');
   const [apiKeyInput, setApiKeyInput] = useState(() => getApiKey());
   const [caching, setCaching] = useState(false);
   const [cacheStatus, setCacheStatus] = useState<string | null>(null);
+
+  const initCloud = getCloudConfig();
+  const [cloudToken, setCloudToken] = useState(initCloud.token);
+  const [cloudGistId, setCloudGistId] = useState(initCloud.gistId);
+  const [cloudAuto, setCloudAuto] = useState(initCloud.autoSync);
+  const [creatingGist, setCreatingGist] = useState(false);
+
+  const handleSaveCloud = () => {
+    setCloudConfig({ token: cloudToken, gistId: cloudGistId, autoSync: cloudAuto });
+    pushToast('Cloud sync settings saved locally!', 'ok');
+    if (cloudToken.trim() && cloudGistId.trim()) void syncCloudNow(false);
+  };
+
+  const handleCreateGist = async () => {
+    if (!cloudToken.trim()) {
+      pushToast('Paste your GitHub token (with Gists read/write) first!', 'warn');
+      return;
+    }
+    setCreatingGist(true);
+    try {
+      const id = await createSecretGist(state, cloudToken.trim());
+      setCloudGistId(id);
+      setCloudConfig({ token: cloudToken.trim(), gistId: id, autoSync: true });
+      setCloudAuto(true);
+      pushToast('Private Cloud Save created! Copy this Gist ID to your phone.', 'ok');
+      void syncCloudNow(true);
+    } catch (err) {
+      pushToast(err instanceof Error ? err.message : 'Failed to create cloud save', 'danger');
+    }
+    setCreatingGist(false);
+  };
 
   const handleFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -84,22 +123,129 @@ export function SettingsView() {
         <p className="text-xs text-[var(--text-muted)]">All progress &amp; API keys stay strictly on your device.</p>
       </div>
 
-      {/* Classic App 1-Button Switch */}
-      <section className="card-surface rounded-2xl p-4 sm:p-5 border-amber-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <h2 className="font-extrabold text-sm flex items-center gap-2">
-            <History className="w-4 h-4 text-amber-400" /> Switch to Classic JR1 Night Duty App
-          </h2>
-          <p className="text-xs text-[var(--text-muted)] mt-0.5">
-            Opens your untouched original app embedded at <code>./legacy/</code> with a floating button to jump right back here.
-          </p>
+      {/* Classic App 1-Button Switch + 1-Tap Sync */}
+      <section className="card-surface rounded-2xl p-4 sm:p-5 border-amber-500/35 space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 className="font-extrabold text-sm flex items-center gap-2">
+              <History className="w-4 h-4 text-amber-400" /> Classic JR1 Night Duty App — 1-Tap Sync
+            </h2>
+            <p className="text-xs text-[var(--text-muted)] mt-0.5">
+              Same-browser direct sync with <code>jr1_night_duty_db</code> / <code>jr1_fallback_state</code> — no JSON download needed!
+            </p>
+          </div>
+          <a
+            href="./legacy/index.html"
+            className="px-4 py-2 rounded-xl bg-amber-400 text-slate-950 font-black text-xs text-center shrink-0 hover:opacity-90"
+          >
+            Open Classic App →
+          </a>
         </div>
-        <a
-          href="./legacy/index.html"
-          className="px-4 py-2.5 rounded-xl bg-amber-400 text-slate-950 font-black text-xs text-center shrink-0 hover:opacity-90"
-        >
-          Open Classic App →
-        </a>
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => void pullFromClassicApp()}
+            className="px-3.5 py-2 rounded-xl bg-[var(--accent-soft)] text-[var(--accent)] border border-[var(--accent)]/40 font-bold text-xs inline-flex items-center gap-1.5 hover:opacity-90"
+          >
+            <Download className="w-3.5 h-3.5" /> 1-Tap Pull from Old App
+          </button>
+          <button
+            type="button"
+            onClick={() => void pushToClassicApp()}
+            className="px-3.5 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-amber-400 font-bold text-xs inline-flex items-center gap-1.5"
+          >
+            <Upload className="w-3.5 h-3.5" /> Push Progress → Old App
+          </button>
+        </div>
+      </section>
+
+      {/* Auto Cloud Sync on Start (Every Device via Secret GitHub Gist) */}
+      <section className="card-surface rounded-2xl p-4 sm:p-5 border-sky-500/35 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="font-extrabold text-sm flex items-center gap-2">
+              <Cloud className="w-4 h-4 text-sky-400" /> Auto Cloud Sync (PC ↔ Phone on Start)
+            </h2>
+            <p className="text-xs text-[var(--text-muted)] mt-0.5">
+              Uses your own <strong>secret GitHub Gist</strong> (free, private, app stays live on Pages). Auto-syncs on app start + 5s after any progress!
+            </p>
+          </div>
+          {cloudStatus !== 'idle' && (
+            <span
+              className={`px-2.5 py-1 rounded-full text-[10px] font-bold ${
+                cloudStatus === 'synced'
+                  ? 'bg-emerald-500/15 text-emerald-400'
+                  : cloudStatus === 'syncing'
+                  ? 'bg-sky-500/15 text-sky-400'
+                  : cloudStatus === 'offline'
+                  ? 'bg-amber-500/15 text-amber-400'
+                  : 'bg-rose-500/15 text-rose-400'
+              }`}
+            >
+              {cloudMessage || cloudStatus}
+            </span>
+          )}
+        </div>
+
+        <ol className="text-[11px] text-[var(--text-muted)] list-decimal pl-4 space-y-0.5">
+          <li>Create a GitHub Token (classic or fine-grained) with <strong>Gists (Read &amp; Write)</strong> only.</li>
+          <li>Paste it below → tap <strong>Create Private Cloud Save</strong> once (on your main device).</li>
+          <li>Paste the same Token + Gist ID once on your phone — every future start auto-syncs!</li>
+        </ol>
+
+        <div className="space-y-2">
+          <input
+            type="password"
+            value={cloudToken}
+            onChange={(e) => setCloudToken(e.target.value)}
+            placeholder="GitHub token (stored only in localStorage, never exported)"
+            className="w-full px-3 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-mono"
+          />
+          <div className="flex flex-col sm:flex-row gap-2">
+            <input
+              type="text"
+              value={cloudGistId}
+              onChange={(e) => setCloudGistId(e.target.value)}
+              placeholder="Secret Gist ID (auto-filled when created)"
+              className="flex-1 px-3 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] text-xs font-mono"
+            />
+            <label className="inline-flex items-center gap-2 text-xs font-semibold px-3 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] cursor-pointer shrink-0">
+              <input
+                type="checkbox"
+                checked={cloudAuto}
+                onChange={(e) => setCloudAuto(e.target.checked)}
+                className="accent-sky-400"
+              />
+              Auto-sync on start
+            </label>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            disabled={creatingGist}
+            onClick={() => void handleCreateGist()}
+            className="px-3.5 py-2 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs disabled:opacity-50"
+          >
+            {creatingGist ? 'Creating...' : 'Create Private Cloud Save'}
+          </button>
+          <button
+            type="button"
+            onClick={handleSaveCloud}
+            className="px-3.5 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs"
+          >
+            Save &amp; Connect
+          </button>
+          <button
+            type="button"
+            disabled={cloudStatus === 'syncing' || !cloudToken.trim() || !cloudGistId.trim()}
+            onClick={() => void syncCloudNow(false)}
+            className="px-3.5 py-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border)] hover:border-sky-400 font-bold text-xs inline-flex items-center gap-1.5 disabled:opacity-40"
+          >
+            <RefreshCw className={`w-3.5 h-3.5 ${cloudStatus === 'syncing' ? 'animate-spin' : ''}`} /> Sync Now
+          </button>
+        </div>
       </section>
 
       {/* Save Import / Export */}
