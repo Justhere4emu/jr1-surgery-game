@@ -208,6 +208,10 @@ describe('clinical & data regression invariants', () => {
     const pack3c = readPublicJson<{ modules: { drills: { id: string; answerIndex?: number }[] }[] }>('data/legacy/pack3c_pharma_med_crossovers.json');
     const q12 = pack3c.modules.flatMap((m) => m.drills).find((d) => d.id === 'reg-6state-chronic-phrases-q12');
     expect(q12?.answerIndex).toBe(0);
+
+    const genPack = readPublicJson<{ modules: { id: string; drills: unknown[] }[] }>('data/new/pack_new_general_principles.json');
+    expect(genPack.modules).toHaveLength(5);
+    expect(genPack.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(40);
   });
 });
 

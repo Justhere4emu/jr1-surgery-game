@@ -49,12 +49,12 @@
     },
     {
       "packId": "pack_new_atlas_wave_a",
-      "title": "Wave A Diagnostic Atlas (30 Real Scans)",
+      "title": "Wave A Diagnostic Atlas (31 Real Scans)",
       "priority": "P6",
       "path": "./data/new/pack_new_atlas_wave_a.json",
       "origin": "new",
       "expectedModules": 1,
-      "summary": "30 visually verified CXR, AXR, Ortho XR, CT, USG, ECG, Derm & Gross Pathology spotters."
+      "summary": "31 visually verified CXR, AXR, Ortho XR, CT, USG, ECG, Derm & Gross Pathology spotters."
     },
     {
       "packId": "pack_new_atlas_waves_bcd",
@@ -64,6 +64,15 @@
       "origin": "new",
       "expectedModules": 1,
       "summary": "47 visually verified clinical, derm, head/neck, anorectal, OT instrument, microbiology, endoscopy, pathology & ECG spotters."
+    },
+    {
+      "packId": "pack_new_general_principles",
+      "title": "General Principles of Surgery (A–Z Master Pack)",
+      "priority": "P5",
+      "path": "./data/new/pack_new_general_principles.json",
+      "origin": "new",
+      "expectedModules": 5,
+      "summary": "Complete Part I General Principles: Ebb & Flow, specific surgical infections, 5 ulcer edges, FRIEND/swelling exam, energy devices, drains/stomas, STSG/FTSG/flaps, transplantation, laparoscopy & oncology/WHO pain ladder."
     }
   ]
 }

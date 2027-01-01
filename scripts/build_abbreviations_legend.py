@@ -648,6 +648,21 @@ EXTRA_NEW_GAME: list[tuple[str, str, str, str]] = [
     ("TEF", "Tracheoesophageal Fistula", "Clinical", "Avoid hyperosmolar Gastrografin swallow if high aspiration/TEF risk"),
     ("TIF", "Tracheoinnominate Fistula", "Clinical", "Sentinel bleed post-tracheostomy; hyperinflate cuff & emergent OR"),
     ("WLE", "Wide Local Excision", "Surgery", "Definitive melanoma/sarcoma resection with Breslow-guided margins"),
+    # --- Additional abbreviations added for General Principles of Surgery (A–Z Master Pack) ---
+    ("ATG", "Antithymocyte Globulin", "Surgery", "Induction / steroid-resistant acute transplant rejection therapy"),
+    ("BMR", "Basal Metabolic Rate", "Labs/Rad", "Drops in Cuthbertson Ebb phase; spikes in Catabolic Flow phase"),
+    ("CNI", "Calcineurin Inhibitor", "Surgery", "Tacrolimus / cyclosporine — nephrotoxicity, tremor, HTN, ↑K+"),
+    ("FRIEND", "Foreign Body, Radiation, Infection, Epithelialization, Neoplasia, Distal Obstruction", "Guidelines", "Classic mnemonic for why a surgical fistula fails to heal"),
+    ("FTSG", "Full-Thickness Skin Graft (Wolfe)", "Surgery", "Entire dermis; more primary & less secondary contraction; best cosmesis"),
+    ("FUSE", "Fundamental Use of Surgical Energy", "Guidelines", "SAGES electrosurgery & energy-device safety program"),
+    ("HLA", "Human Leukocyte Antigen", "Labs/Rad", "MHC tissue-typing match key to preventing transplant rejection"),
+    ("MMF", "Mycophenolate Mofetil", "Surgery", "Transplant antimetabolite; GI upset, leukopenia, strongly teratogenic"),
+    ("PCM", "Paracetamol (Acetaminophen)", "Surgery", "WHO Step 1 non-opioid analgesic"),
+    ("QoL", "Quality of Life", "Clinical", "Core endpoint of palliative surgical & medical care"),
+    ("R0/R1/R2", "Resection Margin Classification", "Labs/Rad", "R0 = clear · R1 = microscopic residual · R2 = gross residual tumor"),
+    ("SNAP", "Sepsis, Nutrition, Anatomy, Procedure", "Guidelines", "Structured enterocutaneous fistula management sequence"),
+    ("STSG", "Split-Thickness Skin Graft (Thiersch)", "Surgery", "Partial dermis; donor re-epithelializes; MORE secondary contraction"),
+    ("TNF-α", "Tumor Necrosis Factor Alpha", "Labs/Rad", "Pro-inflammatory cytokine driving injury/sepsis response"),
 ]
 
 # Parse RAW_TEXT

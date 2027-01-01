@@ -336,6 +336,12 @@
     ""
   ],
   [
+    "ATG",
+    "Antithymocyte Globulin",
+    "Surgery",
+    "Induction / steroid-resistant acute transplant rejection therapy"
+  ],
+  [
     "ATLS",
     "Advanced Trauma Life Support",
     "Guidelines",
@@ -466,6 +472,12 @@
     "Body Mass Index",
     "Clinical",
     "kg/m²"
+  ],
+  [
+    "BMR",
+    "Basal Metabolic Rate",
+    "Labs/Rad",
+    "Drops in Cuthbertson Ebb phase; spikes in Catabolic Flow phase"
   ],
   [
     "BMW",
@@ -730,6 +742,12 @@
     "Core Needle Biopsy",
     "Surgery",
     "Preferred over FNAC for solid breast masses"
+  ],
+  [
+    "CNI",
+    "Calcineurin Inhibitor",
+    "Surgery",
+    "Tacrolimus / cyclosporine — nephrotoxicity, tremor, HTN, ↑K+"
   ],
   [
     "CNS",
@@ -1344,6 +1362,12 @@
     ""
   ],
   [
+    "FRIEND",
+    "Foreign Body, Radiation, Infection, Epithelialization, Neoplasia, Distal Obstruction",
+    "Guidelines",
+    "Classic mnemonic for why a surgical fistula fails to heal"
+  ],
+  [
     "FTC",
     "Follicular Thyroid Carcinoma",
     "Clinical",
@@ -1354,6 +1378,18 @@
     "Filariasis Test Strip",
     "Labs/Rad",
     "Rapid antigen test used with night blood smear (NCVBDC)"
+  ],
+  [
+    "FTSG",
+    "Full-Thickness Skin Graft (Wolfe)",
+    "Surgery",
+    "Entire dermis; more primary & less secondary contraction; best cosmesis"
+  ],
+  [
+    "FUSE",
+    "Fundamental Use of Surgical Energy",
+    "Guidelines",
+    "SAGES electrosurgery & energy-device safety program"
   ],
   [
     "GA",
@@ -1558,6 +1594,12 @@
     "Human Immunodeficiency Virus",
     "Clinical",
     "NSI PEP started ASAP within 72 hr"
+  ],
+  [
+    "HLA",
+    "Human Leukocyte Antigen",
+    "Labs/Rad",
+    "MHC tissue-typing match key to preventing transplant rejection"
   ],
   [
     "HPA",
@@ -2136,6 +2178,12 @@
     ""
   ],
   [
+    "MMF",
+    "Mycophenolate Mofetil",
+    "Surgery",
+    "Transplant antimetabolite; GI upset, leukopenia, strongly teratogenic"
+  ],
+  [
     "mmHg",
     "Millimeters of Mercury",
     "Labs/Rad",
@@ -2538,6 +2586,12 @@
     "Rapid clotting factor replacement for warfarin reversal (see 4F-PCC)"
   ],
   [
+    "PCM",
+    "Paracetamol (Acetaminophen)",
+    "Surgery",
+    "WHO Step 1 non-opioid analgesic"
+  ],
+  [
     "PCN",
     "Percutaneous Nephrostomy / Penicillin",
     "Surgery",
@@ -2784,6 +2838,12 @@
     ""
   ],
   [
+    "QoL",
+    "Quality of Life",
+    "Clinical",
+    "Core endpoint of palliative surgical & medical care"
+  ],
+  [
     "QRS",
     "QRS Complex",
     "Labs/Rad",
@@ -2800,6 +2860,12 @@
     "Corrected QT Interval",
     "Labs/Rad",
     "ECG; torsades risk if prolonged"
+  ],
+  [
+    "R0/R1/R2",
+    "Resection Margin Classification",
+    "Labs/Rad",
+    "R0 = clear · R1 = microscopic residual · R2 = gross residual tumor"
   ],
   [
     "RA",
@@ -3150,6 +3216,12 @@
     ""
   ],
   [
+    "SNAP",
+    "Sepsis, Nutrition, Anatomy, Procedure",
+    "Guidelines",
+    "Structured enterocutaneous fistula management sequence"
+  ],
+  [
     "SOAP",
     "Subjective, Objective, Assessment, Plan",
     "Surgery",
@@ -3226,6 +3298,12 @@
     "Standard Treatment Guidelines",
     "Law/Regional",
     ""
+  ],
+  [
+    "STSG",
+    "Split-Thickness Skin Graft (Thiersch)",
+    "Surgery",
+    "Partial dermis; donor re-epithelializes; MORE secondary contraction"
   ],
   [
     "SVC",
@@ -3394,6 +3472,12 @@
     "Triple-Negative Breast Cancer",
     "Clinical",
     "ER− / PR− / HER2−; neoadjuvant chemo preferred for cT2+"
+  ],
+  [
+    "TNF-α",
+    "Tumor Necrosis Factor Alpha",
+    "Labs/Rad",
+    "Pro-inflammatory cytokine driving injury/sepsis response"
   ],
   [
     "TNM",
