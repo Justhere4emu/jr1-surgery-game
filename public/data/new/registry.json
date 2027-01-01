@@ -73,6 +73,24 @@
       "origin": "new",
       "expectedModules": 5,
       "summary": "Complete Part I General Principles: Ebb & Flow, specific surgical infections, 5 ulcer edges, FRIEND/swelling exam, energy devices, drains/stomas, STSG/FTSG/flaps, transplantation, laparoscopy & oncology/WHO pain ladder."
+    },
+    {
+      "packId": "pack_new_organ_specialties_a",
+      "title": "Organ Specialties A — Head/Neck, Endocrine, Spleen & Urology (v1.2)",
+      "priority": "P5",
+      "path": "./data/new/pack_new_organ_specialties_a.json",
+      "origin": "new",
+      "expectedModules": 5,
+      "summary": "Salivary glands, non-thyroid neck swellings & neck dissections, adrenal/pheo/MEN, spleen/AAST/portal HTN/TIPSS & urologic oncology/andrology."
+    },
+    {
+      "packId": "pack_new_organ_specialties_b",
+      "title": "Organ Specialties B — H&N/Cleft, Thoracic, Sarcoma, Flaps & OT Steps (v1.2)",
+      "priority": "P5",
+      "path": "./data/new/pack_new_organ_specialties_b.json",
+      "origin": "new",
+      "expectedModules": 5,
+      "summary": "Oral cavity/OSMF/cleft lip & palate, thoracic beyond ICD (empyema, tamponade, dissection, TEF), sarcomas/GIST, flaps/Z-plasty & classic OT steps."
     }
   ]
 }

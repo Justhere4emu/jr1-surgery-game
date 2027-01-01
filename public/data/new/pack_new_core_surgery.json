@@ -251,7 +251,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-thyroid-c01",
+          "title": "Post-Thyroidectomy Tense Neck Hematoma at 1 AM",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 124 | BP 148/92 | RR 28 | SpO2 90% on 4 L O2 | 4 h post total thyroidectomy",
+              "prompt": "A 42F develops rapid **neck swelling, tight dressing, stridor, and agitation** 4 hours after total thyroidectomy. What is your **FIRST bedside action**?",
+              "meters": {
+                "stability": 55,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "SCOOP/open the bedside wound immediately (cut skin clips/sutures AND strap muscle sutures) to evacuate clot, give 100% O2, call senior + OT",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 25,
+                    "trust": 25,
+                    "clockMin": 2
+                  },
+                  "feedback": "Life-saving! **SCOOP** (Swelling, Clear wound, Open skin & **deep strap muscles**, O2, Prepare OT) relieves tracheal compression immediately — never wait for OT transfer if stridor is present!"
+                },
+                {
+                  "label": "Give IV hydrocortisone + nebulized adrenaline and send for urgent USG neck first",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 20
+                  },
+                  "feedback": "Fatal delay! Post-thyroidectomy arterial hematoma compresses the trachea/laryngeal veins rapidly; imaging or steroids waste the rescue window."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "HR 98 | BP 126/78 | SpO2 97% | Stridor relieved; dark clot evacuated at bedside",
+              "prompt": "Her airway opens immediately after releasing both skin and **deep strap sutures**. On POD 2 later, she develops **perioral tingling and Carpopedal spasm** (Trousseau+). Corrected Ca²⁺ = **6.8 mg/dL**. Next urgent treatment?",
+              "choices": [
+                {
+                  "label": "Slow IV 10% Calcium Gluconate (10 mL over 10 min on cardiac monitor) + check Mg²⁺ + start oral Ca/calcitriol",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 15,
+                    "clockMin": 10
+                  },
+                  "feedback": "Correct! Symptomatic post-thyroidectomy hypocalcemia requires **IV calcium gluconate** (less thrombophlebitic than CaCl₂ via peripheral line) plus **Mg²⁺ check** (hypomagnesemia blocks PTH & Ca correction)."
+                },
+                {
+                  "label": "Give rapid undiluted IV Calcium Chloride push via peripheral cannula and ignore Mg²⁺",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -20,
+                    "trust": -20,
+                    "clockMin": 10
+                  },
+                  "feedback": "High risk of arrhythmia and severe extravasation necrosis! Always use slow monitored **10% calcium gluconate** peripherally."
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Airway & Hypocalcemia Saved!",
+              "teachingPoint": "Post-thyroidectomy stridor = **open skin AND strap muscles at bedside (SCOOP)** before moving to OT. Symptomatic hypocalcemia = **slow IV 10% calcium gluconate on monitor + check Mg²⁺**."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Critical Post-Thyroidectomy Error.",
+              "teachingPoint": "Never delay bedside clot evacuation for imaging in stridor; never push rapid undiluted CaCl₂ peripherally."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-thyroid-q01",
@@ -341,7 +421,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-hernia-c01",
+          "title": "Strangulated Inguinal Hernia — Never Force Taxis!",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 118 | BP 96/62 | Temp 38.4°C | Lactate 4.6 mmol/L | Bilious vomiting × 12 h",
+              "prompt": "A 56M arrives with a **tense, exquisitely tender, erythematous, irreducible right inguinoscrotal swelling** and guarding. The nurse asks if you want to sedate him and try firm manual reduction (**taxis**). What do you do?",
+              "meters": {
+                "stability": 60,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "CONTRAINDICATE taxis! Resuscitate (LR, NG tube, Foley, IV broad-spectrum antibiotics) and book EMERGENT exploration",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 15
+                  },
+                  "feedback": "Textbook! **Overlying erythema, fever, peritonitis, or high lactate = strangulation** — taxis risks reducing gangrenous bowel into the abdomen ('reduction en masse' / perforation)."
+                },
+                {
+                  "label": "Give IV diazepam and attempt firm sustained manual taxis",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 30
+                  },
+                  "feedback": "Dangerous! Forcing taxis on a strangulated hernia pushes ischemic/perforated bowel back into the peritoneal cavity causing fatal fecal peritonitis."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Intra-op: 12 cm dusky gangrenous ileum resected; gross contamination in hernia sac",
+              "prompt": "You resect non-viable ileum with **gross enteric contamination**. Which hernia repair should you perform NOW?",
+              "choices": [
+                {
+                  "label": "Primary tissue repair (e.g., Modified Bassini / Shouldice / Desarda) — avoid permanent synthetic polypropylene mesh",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 20
+                  },
+                  "feedback": "Correct! In **frankly contaminated/perforated fields (CDC Class III/IV)**, perform a **native tissue repair** to prevent devastating chronic prosthetic mesh infection."
+                },
+                {
+                  "label": "Place a large heavyweight polypropylene mesh directly over the contaminated field",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -20,
+                    "trust": -25,
+                    "clockMin": 15
+                  },
+                  "feedback": "High risk of deep mesh sepsis, enterocutaneous fistula, and re-operation for mesh explantation!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Strangulated Hernia Managed Safely!",
+              "teachingPoint": "**Never attempt taxis** with signs of strangulation (erythema, fever, guarding, high lactate). Avoid permanent synthetic mesh in **grossly contaminated/perforated** fields — choose **tissue repair** (Bassini/Shouldice)."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Unsafe Hernia Decision.",
+              "teachingPoint": "Forced taxis risks reduction of gangrenous bowel; synthetic mesh in frank contamination causes refractory mesh infection."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-hernia-q01",
@@ -415,7 +575,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-ugi-c01",
+          "title": "Perforated Peptic Ulcer — Boey Score & Graham Patch",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 122 | BP 88/54 | RR 26 | Rigid board-like abdomen | Onset 28 h ago | Upright CXR: free air under diaphragm",
+              "prompt": "A 49M chronic NSAID user presents with **sudden epigastric pain 28 h ago**, **BP 88/54**, and free subdiaphragmatic air. What is his **Boey score** (shock + delay >24 h + severe comorbidity)?",
+              "meters": {
+                "stability": 55,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "Boey ≥2 (shock + >24 h delay) — high mortality; resuscitate STAT, IV PPI + broad-spectrum antibiotics, NG, Foley, emergent repair",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 10
+                  },
+                  "feedback": "Exact! Boey gives 1 point each for **shock (SBP <100)**, **delay >24 h**, and **major medical comorbidity** — score 2–3 predicts very high operative mortality and mandates rapid resuscitation + simple repair."
+                },
+                {
+                  "label": "Boey 0 — try non-operative conservative management with oral PPI for 48 hours",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 60
+                  },
+                  "feedback": "Never manage generalized peritonitis with hemodynamic instability non-operatively! Delayed laparotomy sharply raises mortality."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Intra-op: 1.2 cm anterior duodenal perforation, friable edematous edges, purulent peritonitis",
+              "prompt": "In OT you find a 1.2 cm **anterior duodenal ulcer perforation** with dirty peritonitis in a shocked patient. Best operative choice?",
+              "choices": [
+                {
+                  "label": "Modified Graham omental patch repair + thorough peritoneal lavage (no routine vagotomy/resection) + H. pylori eradication post-op",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 20,
+                    "trust": 20,
+                    "clockMin": 15
+                  },
+                  "feedback": "Textbook! Unstable/delayed duodenal perforations get a **fast, safe Graham omental patch** + warm saline lavage + **post-op PPI & *H. pylori* eradication**. *(Biopsy gastric ulcer perforations to exclude malignancy!)*"
+                },
+                {
+                  "label": "Perform a 3-hour formal distal gastrectomy + truncal vagotomy despite septic shock",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -25,
+                    "trust": -25,
+                    "clockMin": 60
+                  },
+                  "feedback": "Prolonged definitive acid-reducing surgery in a shocked Boey ≥2 patient dramatically increases intra-op mortality."
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Perforated Duodenal Ulcer Saved!",
+              "teachingPoint": "**Boey score** (shock, >24 h delay, severe comorbidity) stratifies PPU risk. Unstable duodenal perforations get **Graham omental patch** + lavage + post-op *H. pylori* eradication. **Always biopsy gastric ulcers** to rule out cancer!"
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Critical PPU Management Error.",
+              "teachingPoint": "Generalized peritonitis with shock needs prompt resuscitation and a quick Graham patch — never prolonged resection or oral conservative care."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-ugi-q01",
@@ -486,7 +726,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-crc-c01",
+          "title": "Obstructing Left-Sided Colon Cancer — Safe OT Choice",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 114 | BP 94/60 | Temp 38.2°C | Massive distension | CECT: apple-core sigmoid mass + cecal diameter 12.5 cm",
+              "prompt": "A 66M presents with **complete obstipation × 4 days**, septic tachycardia, and a **competent ileocecal valve** causing a **12.5 cm dilated cecum** (impending cecal perforation — Laplace's law!). Best initial step?",
+              "meters": {
+                "stability": 60,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "Resuscitate (IV LR, NG, Foley, IV antibiotics), mark stoma site, and prepare for EMERGENT laparotomy",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 15
+                  },
+                  "feedback": "Spot on! Cecum >10–12 cm with a competent IC valve carries high **imminent perforation risk** (largest diameter = highest wall tension by Laplace's law)."
+                },
+                {
+                  "label": "Give oral polyethylene glycol bowel prep overnight to clear the colon before tomorrow's scope",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 90
+                  },
+                  "feedback": "NEVER give oral laxatives or bowel prep in complete mechanical large bowel obstruction — triggers acute cecal blowout!"
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Intra-op: Perforated sigmoid tumor with feculent peritonitis, on low-dose norepinephrine",
+              "prompt": "You resect the obstructing perforated sigmoid segment. Patient is **vasopressor-dependent with feculent peritonitis**. Safest reconstruction?",
+              "choices": [
+                {
+                  "label": "Hartmann procedure (end colostomy + stapled/closed rectal stump) — avoid high-risk primary anastomosis",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 20,
+                    "trust": 20,
+                    "clockMin": 20
+                  },
+                  "feedback": "Classic damage-control safety! Unstable/perforated/vasopressor-dependent patients get a **Hartmann procedure**; avoid primary anastomosis when leak risk is prohibitive."
+                },
+                {
+                  "label": "Single-stage primary colorectal anastomosis without diversion",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -30,
+                    "trust": -25,
+                    "clockMin": 25
+                  },
+                  "feedback": "Unacceptable anastomotic leak rate in septic shock + unprepared edematous bowel + vasopressors!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Left-Sided Obstruction Handled Safely!",
+              "teachingPoint": "Closed-loop LBO with **cecum >10–12 cm** = emergent surgery (Laplace's law). Never give oral bowel prep. In shock/feculent peritonitis, choose **Hartmann procedure**."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "High-Risk Colorectal Error.",
+              "teachingPoint": "Oral bowel prep in complete LBO causes cecal perforation; primary anastomosis in shock leads to catastrophic leak."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-crc-q01",
@@ -592,7 +912,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-hpb-c01",
+          "title": "Acute Cholangitis — TG18 Severe Decompression",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 126 | BP 84/50 | Temp 39.2°C | SpO2 94% | Confused | Bilirubin 6.8 | WBC 21,000 | CBD 12 mm w/ stone",
+              "prompt": "A 61F has **fever, RUQ pain, jaundice, hypotension, and confusion** (*Reynolds pentad* = Grade III severe acute cholangitis, TG18). After LR bolus & IV piperacillin-tazobactam, what is the **definitive life-saving intervention**?",
+              "meters": {
+                "stability": 50,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "URGENT biliary decompression via ERCP (or PTBD if ERCP unavailable/fails) — do NOT delay for elective cholecystectomy",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 25,
+                    "trust": 25,
+                    "clockMin": 20
+                  },
+                  "feedback": "Exact! **TG18 Grade III acute cholangitis** is pus under pressure — antibiotics alone cannot cure it. **Urgent ERCP decompression** is mandatory (PTBD is the rescue option)."
+                },
+                {
+                  "label": "Continue IV antibiotics alone for 5 days and schedule laparoscopic cholecystectomy next week",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 90
+                  },
+                  "feedback": "Fatal delay! Refractory septic shock from obstructive cholangitis rapidly progresses to multi-organ failure without drainage."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Post-ERCP: Pus drained, CBD stent placed; afebrile by POD 2, BP 120/76 off pressors",
+              "prompt": "Patient recovers well after ERCP stenting & stone clearance. What follow-up surgical plan reduces recurrent biliary events?",
+              "choices": [
+                {
+                  "label": "Interval/index cholecystectomy once sepsis resolves (and plan stent removal per endoscopist)",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 15,
+                    "clockMin": 10
+                  },
+                  "feedback": "Correct! Removing the gallbladder prevents recurrent cholangitis/pancreatitis, and tracking **CBD stent removal** prevents 'forgotten stent' stone formation."
+                },
+                {
+                  "label": "Discharge without gallbladder removal or stent follow-up instructions",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -15,
+                    "trust": -20,
+                    "clockMin": 10
+                  },
+                  "feedback": "High recurrence of cholangitis and risk of a forgotten occluded biliary stent!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Severe Cholangitis Decompressed!",
+              "teachingPoint": "**Reynolds pentad** (Charcot triad + shock + altered sensorium) = **TG18 Grade III**. Resuscitate + IV antibiotics + **urgent ERCP/PTBD decompression**, then cholecystectomy & stent removal plan."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Missed Biliary Decompression.",
+              "teachingPoint": "Obstructive cholangitis with shock requires urgent biliary drainage — antibiotics alone fail."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-hpb-q01",

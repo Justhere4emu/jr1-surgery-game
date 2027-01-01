@@ -212,6 +212,34 @@ describe('clinical & data regression invariants', () => {
     const genPack = readPublicJson<{ modules: { id: string; drills: unknown[] }[] }>('data/new/pack_new_general_principles.json');
     expect(genPack.modules).toHaveLength(5);
     expect(genPack.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(44);
+
+    // v1.2 Organ Specialties packs & branching case coverage
+    const orgA = readPublicJson<{ modules: { id: string; cases: unknown[]; drills: unknown[] }[] }>('data/new/pack_new_organ_specialties_a.json');
+    const orgB = readPublicJson<{ modules: { id: string; cases: unknown[]; drills: unknown[] }[] }>('data/new/pack_new_organ_specialties_b.json');
+    expect(orgA.modules).toHaveLength(5);
+    expect(orgB.modules).toHaveLength(5);
+    expect(orgA.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(40);
+    expect(orgB.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(40);
+    expect(orgA.modules.every((m) => m.cases.length >= 1)).toBe(true);
+    expect(orgB.modules.every((m) => m.cases.length >= 1)).toBe(true);
+
+    // Every core, principles, deep & specialty module has at least 1 branching case
+    for (const rel of [
+      'data/new/pack_new_core_surgery.json',
+      'data/new/pack_new_general_principles.json',
+      'data/new/pack_new_p4_p6_deep.json',
+      'data/new/pack_new_ward_and_specialties.json',
+    ]) {
+      const pk = readPublicJson<{ modules: { id: string; cases: unknown[] }[] }>(rel);
+      expect(pk.modules.every((m) => m.cases.length >= 1), rel).toBe(true);
+    }
+
+    // Critical v1.2 abbreviation coverage
+    const abbr = readPublicJson<[string, string, string, string][]>('data/abbreviations.json');
+    const abbrKeys = new Set(abbr.map((r) => r[0].toLowerCase()));
+    for (const term of ['MRND', 'SND', 'OPSI', 'TIPSS', 'NSGCT', 'OSMF', 'GIST', 'TRAM', 'DCS', 'HVPG', 'BDI', 'TURBT']) {
+      expect(abbrKeys.has(term.toLowerCase()), term).toBe(true);
+    }
   });
 });
 

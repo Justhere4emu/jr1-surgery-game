@@ -379,7 +379,86 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-safe-c01",
+          "title": "Samira Kohli Consent & MCCD Form-4 Sequence",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "Intra-op: Diagnostic laparoscopy (consented for diagnostic scope + ovarian cystectomy only)",
+              "prompt": "During a **non-emergent** diagnostic laparoscopy, the surgeon discovers an unexpected benign-appearing **fibroid uterus** and asks to proceed immediately with **total hysterectomy** without waking the patient. Under **Samira Kohli v. Dr. Prabha Manchanda (SC India, 2008)**, what is the legal rule?",
+              "meters": {
+                "stability": 90,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "DO NOT perform unconsented hysterectomy! Complete only the consented procedure — additional non-life-saving surgery needs prior valid consent (wake & discuss)",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 5,
+                    "trust": 25,
+                    "clockMin": 10
+                  },
+                  "feedback": "Exact Indian medicolegal law! Under **Samira Kohli (2008)**, consent for one procedure is **NOT blanket consent** for additional non-emergent organ removal — only immediate life-saving measures are excepted."
+                },
+                {
+                  "label": "Take a quick signature from the patient's husband outside OT and remove the uterus now",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -5,
+                    "trust": -35,
+                    "clockMin": 20
+                  },
+                  "feedback": "Invalid! When a competent adult patient can be awakened and asked, **proxy family consent does NOT override Samira Kohli** for non-emergent procedures."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Ward documentation: Completing MCCD (Form 4) after a hospital death",
+              "prompt": "A 68M dies of **septic shock (1 d)** secondary to **perforated duodenal ulcer (3 d)**; background **Type 2 DM (10 yr)**. Which line goes on **Part I(a) (Immediate cause)** of MCCD Form 4?",
+              "choices": [
+                {
+                  "label": "Part I(a): Septic shock → I(b): Perforated duodenal ulcer; Part II: Type 2 Diabetes Mellitus (never write 'cardiopulmonary arrest'!)",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 5,
+                    "trust": 20,
+                    "clockMin": 5
+                  },
+                  "feedback": "Textbook **ORGI / WHO MCCD Form 4**! Part I traces the causal chain **backward** (immediate → antecedent → underlying), Part II lists contributing conditions, and **'cardiopulmonary arrest'** is a mode of dying — never a valid cause!"
+                },
+                {
+                  "label": "Part I(a): Cardiopulmonary arrest; leave Part I(b) and Part II blank",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": 0,
+                    "trust": -25,
+                    "clockMin": 10
+                  },
+                  "feedback": "Rejected! 'Cardiopulmonary arrest' / 'natural death' is a **mode of dying**, not a valid medical cause of death under RBD Act / MCCD rules."
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Indian Consent & MCCD Certified!",
+              "teachingPoint": "**Samira Kohli (2008):** no unconsented non-emergent extra surgery — proxy consent does not suffice if patient can be woken. **MCCD Form 4:** never write 'cardiopulmonary arrest'; order Part I immediate → underlying."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Medicolegal Documentation Error.",
+              "teachingPoint": "Respect patient autonomy under Samira Kohli; fill true causal chain in MCCD Form 4."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-p4s-q01",

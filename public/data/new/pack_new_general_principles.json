@@ -730,7 +730,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "gen-eds-c01",
+          "title": "High-Output Ileostomy & Electrosurgery Safety",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 112 | BP 94/62 | Ileostomy output: 2,600 mL/24 h | Creatinine 2.1 (baseline 0.9) | Na 129 | Mg 1.2",
+              "prompt": "A 52M on POD 9 after emergency **end ileostomy** is dizzy with **2.6 L/day watery stoma output**. What is the key bedside fluid/electrolyte principle?",
+              "meters": {
+                "stability": 65,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "Restrict hypotonic plain water, start isotonic oral glucose-electrolyte ORS + IV LR/Mg²⁺ replacement, and start loperamide (after ruling out C. diff/obstruction)",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 20,
+                    "trust": 20,
+                    "clockMin": 15
+                  },
+                  "feedback": "Textbook! Plain water **drives sodium & fluid loss** across the jejunoileal mucosa. Use **isotonic/WHO-type ORS, IV crystalloid + Mg²⁺**, exclude *C. diff*, then add antimotility agents."
+                },
+                {
+                  "label": "Tell him to drink 4 liters of plain tap water daily to 'flush his kidneys'",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -25,
+                    "trust": -25,
+                    "clockMin": 30
+                  },
+                  "feedback": "Major trap! Excess hypotonic plain water worsens high-output ileostomy flux, hyponatremia, and AKI."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Pre-op check in OT: Patient has a permanent cardiac pacemaker & monopolar pad needed",
+              "prompt": "Next day in OT, a patient with an **implanted cardiac pacemaker** needs dissection near a vessel. Which **electrosurgery setup** is safest?",
+              "choices": [
+                {
+                  "label": "Prefer **bipolar forceps** (or harmonic/ultrasonic); if monopolar is required, place return pad **away from the pacemaker** so current doesn't cross the chest + check cardiology/magnet plan",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 5
+                  },
+                  "feedback": "Exact! **Bipolar** confines current between the two tips (no return pad needed), avoiding electromagnetic interference across the pacemaker."
+                },
+                {
+                  "label": "Use high-wattage monopolar coagulation with the dispersive pad placed directly over the chest beside the pacemaker",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -30,
+                    "trust": -30,
+                    "clockMin": 5
+                  },
+                  "feedback": "Dangerous! Current crossing the device can cause pacemaker inhibition, inappropriate shock, or myocardial lead burn."
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Stoma & OT Energy Safety Mastered!",
+              "teachingPoint": "High-output ileostomy (>1.5–2 L/d): **restrict plain water**, use **isotonic ORS + IV LR + Mg²⁺**, exclude *C. diff*, then loperamide. Prefer **bipolar/ultrasonic** around pacemakers."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Stoma / Electrosurgery Hazard.",
+              "teachingPoint": "Plain water worsens ileostomy losses; monopolar current across a pacemaker risks arrhythmia/inhibition."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "gen-eds-q01",
@@ -984,7 +1064,86 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "gen-gft-c01",
+          "title": "Why Skin Grafts Fail & Acute Transplant Rejection",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 82 | BP 122/78 | Chronic tibial wound with exposed bare cortical bone (NO periosteum) & positive beta-hemolytic Strep swab",
+              "prompt": "A resident proposes placing a **split-thickness skin graft (STSG)** directly over **exposed bare tibial bone without periosteum** while *Strep pyogenes* is active. Why will it fail?",
+              "meters": {
+                "stability": 80,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "Cancel STSG! Bare bone lacks vascular bed (needs a **flap**), AND *Group A Strep* destroys grafts — treat infection first!",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 10,
+                    "trust": 25,
+                    "clockMin": 10
+                  },
+                  "feedback": "Gold-standard answer! Skin grafts survive by plasmatic imbibition → inosculation → revascularization, so **bare bone/tendon/cartilage (no periosteum/paratenon/perichondrium)** CANNOT take a graft. *Strep pyogenes* (>10⁵ CFU or ANY growth) dissolves grafts!"
+                },
+                {
+                  "label": "Apply a thin meshed STSG right away and leave it uncovered to 'air dry'",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -15,
+                    "trust": -25,
+                    "clockMin": 20
+                  },
+                  "feedback": "Guaranteed 100% graft loss from avascular bed + *Streptococcus* fibrinolysis + desiccation/shear!"
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "10 days post-deceased-donor kidney transplant | Fever 38.1°C | Tender swollen graft | Creatinine jumped 1.3 → 2.6 | Oliguria",
+              "prompt": "A renal transplant recipient on **POD 10** develops graft tenderness, rising creatinine, and oliguria. Doppler rules out vascular thrombosis; USG rules out obstruction. Most likely diagnosis?",
+              "choices": [
+                {
+                  "label": "Acute rejection (usually T-cell mediated) — confirm with **graft biopsy** and treat per transplant team (high-dose IV steroids)",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 15
+                  },
+                  "feedback": "Correct! **Days–weeks** post-transplant = **acute rejection** (typically cellular, reversible with pulse steroids). Contrast with **minutes–hours** hyperacute (preformed ABO/HLA antibodies) vs **months–years** chronic allograft nephropathy."
+                },
+                {
+                  "label": "Hyperacute ABO rejection — perform immediate emergency nephrectomy without Doppler or biopsy",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -30,
+                    "trust": -25,
+                    "clockMin": 30
+                  },
+                  "feedback": "Hyperacute rejection occurs **intra-operatively within minutes to hours**; removing a salvageable kidney with POD-10 acute rejection is a catastrophic error!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Graft Bed & Rejection Timing Nailed!",
+              "teachingPoint": "Grafts need a **vascular bed** (never bare bone without periosteum — use a **flap**) and **no *Group A Strep***. Transplant rejection: **Hyperacute** (min–hr), **Acute** (days–mo, biopsy + steroids), **Chronic** (mo–yr)."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Graft / Transplant Timing Error.",
+              "teachingPoint": "Never graft avascular bone or active *Strep pyogenes*; distinguish hyperacute (minutes) from acute (days–weeks) rejection."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "gen-gft-q01",
@@ -1198,7 +1357,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "gen-lop-c01",
+          "title": "CO₂ Pneumoperitoneum Collapse & WHO Pain Ladder",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "Laparoscopy insufflation pressure 15 mmHg | HR drops 84 → 42 | BP crashes 116/72 → 68/40 | SpO2 94%",
+              "prompt": "Immediately after starting **CO₂ pneumoperitoneum** at 15 mmHg, the patient develops **sudden bradycardia + hypotension** (vasovagal/IVC compression or gas embolism). What is your **INSTANT FIRST MOVE**?",
+              "meters": {
+                "stability": 50,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "DESUFFLATE the abdomen immediately, stop CO₂, place head-down left lateral (Durant) if embolism suspected, give 100% O2 + atropine/IV fluid",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 25,
+                    "trust": 25,
+                    "clockMin": 1
+                  },
+                  "feedback": "Spot on! **Instant desufflation** reverses both vagal peritoneal stretch and IVC compression (and halts CO₂ entrainment in gas embolism). Resume later at lower pressure (8–10 mmHg) if stable."
+                },
+                {
+                  "label": "Increase CO₂ insufflation pressure to 20 mmHg so you can see the vessels better",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -35,
+                    "trust": -30,
+                    "clockMin": 5
+                  },
+                  "feedback": "Fatal mistake! Raising IAP worsens IVC collapse, cardiac output drop, and CO₂ embolism."
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Palliative clinic: 64M metastatic pancreatic Ca | Severe constant epigastric pain 9/10 | eGFR 24 mL/min",
+              "prompt": "A metastatic cancer patient with **CKD (eGFR 24)** has severe 9/10 pain uncontrolled by tramadol. Which **WHO Step-3 strong opioid** is **SAFEST** in severe renal impairment?",
+              "choices": [
+                {
+                  "label": "Fentanyl (or low-dose methadone/buprenorphine under palliative specialist) — avoid routine morphine/codeine due to active toxic metabolites",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 10
+                  },
+                  "feedback": "Exact! **Morphine-6-glucuronide (M6G)** and **morphine-3-glucuronide** accumulate in renal failure causing narcosis, myoclonus, and respiratory depression. **Fentanyl** has no active renal metabolites!"
+                },
+                {
+                  "label": "High-dose scheduled IV morphine + oral codeine every 4 hours with no renal adjustment",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -20,
+                    "trust": -25,
+                    "clockMin": 15
+                  },
+                  "feedback": "High risk of severe **M6G-induced sedation, respiratory arrest, and neurotoxicity** in eGFR <30!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Laparoscopy & Palliative Care Safe!",
+              "teachingPoint": "Sudden hypotension/bradycardia on insufflation = **DESUFFLATE IMMEDIATELY**. In **CKD (eGFR <30)**, prefer **fentanyl** over morphine (avoids **M6G** accumulation)."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Laparoscopy / Opioid Safety Error.",
+              "teachingPoint": "Always desufflate first on CO₂ collapse; adjust opioids for renal failure to avoid M6G toxicity."
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "gen-lop-q01",

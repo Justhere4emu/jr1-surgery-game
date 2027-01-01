@@ -1,17 +1,5 @@
 [
   [
-    "±",
-    "Plus or Minus",
-    "Labs/Rad",
-    "Tolerance range (e.g. Winter's 1.5(HCO3) + 8 ± 2)"
-  ],
-  [
-    "1:1:1",
-    "1 PRBC : 1 FFP : 1 Platelets",
-    "Surgery",
-    "Balanced massive transfusion protocol (MTP) ratio"
-  ],
-  [
     "10e",
     "10th Edition",
     "Guidelines",
@@ -40,6 +28,12 @@
     "Legacy IPC Sec 166B (Denying Emergency Care)",
     "Law/Regional",
     "Replaced by BNS Sec 200"
+  ],
+  [
+    "1:1:1",
+    "1 PRBC : 1 FFP : 1 Platelets",
+    "Surgery",
+    "Balanced massive transfusion protocol (MTP) ratio"
   ],
   [
     "1D",
@@ -253,9 +247,9 @@
   ],
   [
     "ACC",
-    "American College of Cardiology",
+    "American College of Cardiology / Adrenocortical Carcinoma",
     "Guidelines",
-    ""
+    "Context-dependent: cardiology college or malignant adrenal tumor (>4 cm, >10 HU)"
   ],
   [
     "Acetazol.",
@@ -328,6 +322,12 @@
     "Antidiuretic Hormone",
     "Clinical",
     "Vasopressin"
+  ],
+  [
+    "ADT",
+    "Androgen Deprivation Therapy",
+    "Surgery",
+    "Standard systemic backbone for metastatic prostate cancer"
   ],
   [
     "AES",
@@ -445,9 +445,9 @@
   ],
   [
     "ALT",
-    "Alanine Aminotransferase",
+    "Alanine Aminotransferase / Anterolateral Thigh Flap",
     "Labs/Rad",
-    "Hepatocellular LFT marker"
+    "Context-dependent: hepatocellular LFT marker or workhorse microsurgical free flap"
   ],
   [
     "anat",
@@ -535,9 +535,9 @@
   ],
   [
     "ARR",
-    "Absolute Risk Reduction",
+    "Absolute Risk Reduction / Aldosterone-to-Renin Ratio",
     "Guidelines",
-    "NNT = 1 / ARR"
+    "Context-dependent: NNT = 1 / ARR, or primary aldosteronism (Conn) screen"
   ],
   [
     "ART",
@@ -726,16 +726,16 @@
     "Thiamine; give BEFORE glucose in alcohol withdrawal / Wernicke risk"
   ],
   [
-    "B1–B5",
-    "Breast Core Biopsy Pathology Categories (1–5)",
-    "Labs/Rad",
-    "Triple assessment pathology pillar (B1 = normal/unsatisfactory, B5 = malignant)"
-  ],
-  [
     "B12",
     "Vitamin B12",
     "Surgery",
     "Cobalamin"
+  ],
+  [
+    "B1–B5",
+    "Breast Core Biopsy Pathology Categories (1–5)",
+    "Labs/Rad",
+    "Triple assessment pathology pillar (B1 = normal/unsatisfactory, B5 = malignant)"
   ],
   [
     "BB",
@@ -750,6 +750,12 @@
     ""
   ],
   [
+    "BCG",
+    "Bacillus Calmette-Guérin",
+    "Surgery",
+    "Intravesical immunotherapy for high-risk NMIBC (or TB vaccine)"
+  ],
+  [
     "BCIT",
     "British Columbia Institute of Technology",
     "Guidelines",
@@ -760,6 +766,18 @@
     "Breast-Conserving Surgery",
     "Surgery",
     "Negative margin = 'no ink on tumor'; requires adjuvant RT"
+  ],
+  [
+    "BDI",
+    "Bile Duct Injury",
+    "Surgery",
+    "Major lap chole complication prevented by Strasberg's CVS & bailout"
+  ],
+  [
+    "BEP",
+    "Bleomycin, Etoposide, Cisplatin",
+    "Surgery",
+    "Standard chemotherapy regimen for metastatic testicular GCT / NSGCT"
   ],
   [
     "BG",
@@ -1272,6 +1290,24 @@
     "e.g. CN VII facial nerve exam"
   ],
   [
+    "CN VII",
+    "Facial Nerve (Cranial Nerve VII)",
+    "Clinical",
+    "Main trunk landmark in parotidectomy: tragal pointer / tympanomastoid suture"
+  ],
+  [
+    "CN XI",
+    "Spinal Accessory Nerve (Cranial Nerve XI)",
+    "Clinical",
+    "Traverses Level V posterior triangle; trapezius/shoulder shrug"
+  ],
+  [
+    "CN XII",
+    "Hypoglossal Nerve (Cranial Nerve XII)",
+    "Clinical",
+    "At risk in submandibular excision; tongue deviates TOWARD injured side"
+  ],
+  [
     "CNB",
     "Core Needle Biopsy",
     "Surgery",
@@ -1602,6 +1638,12 @@
     "Non-invasive breast neoplasia"
   ],
   [
+    "DCS",
+    "Damage Control Surgery",
+    "Surgery",
+    "Triggered by lethal triad (hypothermia, acidosis, coagulopathy); pack & ICU fix"
+  ],
+  [
     "DDAVP",
     "Desmopressin",
     "Surgery",
@@ -1692,6 +1734,12 @@
     "Patient identifier"
   ],
   [
+    "DOI",
+    "Depth of Invasion",
+    "Guidelines",
+    "AJCC 8e Oral SCC T-stage modifier (>3–4 mm → elective neck dissection)"
+  ],
+  [
     "DON",
     "Dysthyroid Optic Neuropathy",
     "Clinical",
@@ -1726,6 +1774,12 @@
     "Drug Reaction with Eosinophilia and Systemic Symptoms",
     "Clinical",
     "Severe drug rash"
+  ],
+  [
+    "DSRS",
+    "Distal Splenorenal Shunt (Warren Shunt)",
+    "Surgery",
+    "Selective portal-systemic shunt preserving hepatopetal liver flow"
   ],
   [
     "DST",
@@ -1786,6 +1840,18 @@
     "Eye / Verbal / Motor Response",
     "Clinical",
     "GCS 3–15 components: E1–4, V1–5, M1–6"
+  ],
+  [
+    "EA",
+    "Esophageal Atresia",
+    "Clinical",
+    "Neonatal drooling/choking; coiled NG tube (pure EA = gasless abdomen)"
+  ],
+  [
+    "EA/TEF",
+    "Esophageal Atresia / Tracheoesophageal Fistula",
+    "Clinical",
+    "Type C (~85%): upper blind pouch + distal TEF (air in stomach!)"
   ],
   [
     "EAU",
@@ -1906,6 +1972,12 @@
     "Emergency Medicine",
     "Clinical",
     "EM:RAP / EM Cases"
+  ],
+  [
+    "ENE",
+    "Extranodal Extension",
+    "Guidelines",
+    "AJCC 8e Head & Neck N-stage modifier (tumor breaching lymph node capsule)"
   ],
   [
     "ENT",
@@ -2334,6 +2406,12 @@
     "Severe TBI = post-resus GCS 3–8"
   ],
   [
+    "GCT",
+    "Germ Cell Tumor",
+    "Clinical",
+    "Testicular/ovarian/mediastinal tumor (seminoma vs NSGCT)"
+  ],
+  [
     "Gd",
     "Gadolinium",
     "Labs/Rad",
@@ -2386,6 +2464,12 @@
     "Glucose-Dependent Insulinotropic Polypeptide",
     "Surgery",
     "Dual GIP/GLP-1 receptor agonists (e.g. tirzepatide) — peri-op aspiration hold"
+  ],
+  [
+    "GIST",
+    "Gastrointestinal Stromal Tumor",
+    "Clinical",
+    "CD117 (c-KIT)+ / DOG1+; wedge resection (no lymphadenectomy) + imatinib"
   ],
   [
     "GJ",
@@ -2446,6 +2530,12 @@
     "Gynecology / Gynecologic",
     "Surgery",
     "Specialty shorthand"
+  ],
+  [
+    "H&N",
+    "Head and Neck",
+    "Surgery",
+    "Head & neck surgical oncology / airway subspecialty"
   ],
   [
     "H+",
@@ -2752,6 +2842,12 @@
     "Hypertension",
     "Clinical",
     "Chronic elevated blood pressure"
+  ],
+  [
+    "HVPG",
+    "Hepatic Venous Pressure Gradient",
+    "Labs/Rad",
+    "Normal 1–5 mmHg; portal HTN ≥10 mmHg; variceal bleed ≥12 mmHg"
   ],
   [
     "hx",
@@ -3324,6 +3420,12 @@
     "Arterial vs venous leg ulcer landmarks"
   ],
   [
+    "LBO",
+    "Large Bowel Obstruction",
+    "Clinical",
+    "Closed-loop cecal diameter >10–12 cm risks perforation (Laplace's law)"
+  ],
+  [
     "LC",
     "Laparoscopic Cholecystectomy",
     "Surgery",
@@ -3678,16 +3780,16 @@
     "Weight-based drug dose"
   ],
   [
-    "mg/m²",
-    "Milligrams per Square Meter (BSA)",
-    "Labs/Rad",
-    "Body-surface-area-based dose (e.g. MTX 50 mg/m²)"
-  ],
-  [
     "mg/mL",
     "Milligrams per Milliliter",
     "Labs/Rad",
     "Drug concentration"
+  ],
+  [
+    "mg/m²",
+    "Milligrams per Square Meter (BSA)",
+    "Labs/Rad",
+    "Body-surface-area-based dose (e.g. MTX 50 mg/m²)"
   ],
   [
     "Mg2+ / Mg²⁺",
@@ -3736,6 +3838,12 @@
     "Myocardial Infarction",
     "Clinical",
     "Cardiogenic shock / inferior MI acute abdomen mimic"
+  ],
+  [
+    "MIBC",
+    "Muscle-Invasive Bladder Cancer",
+    "Clinical",
+    "≥T2 bladder carcinoma (neoadjuvant chemo + radical cystectomy)"
   ],
   [
     "min",
@@ -3876,6 +3984,12 @@
     "Removes breast + NAC + level I–II nodes; spares pec major"
   ],
   [
+    "MRND",
+    "Modified Radical Neck Dissection",
+    "Surgery",
+    "Clears Levels I–V; Type I spares SAN, II spares SAN+IJV, III spares SAN+IJV+SCM"
+  ],
+  [
     "MRSA",
     "Methicillin-Resistant Staphylococcus aureus",
     "Clinical",
@@ -3976,6 +4090,12 @@
     "Non-Contrast Computed Tomography",
     "Labs/Rad",
     "First-line imaging in acute head trauma / renal stone"
+  ],
+  [
+    "NCPF",
+    "Non-Cirrhotic Portal Fibrosis",
+    "Clinical",
+    "Indian cause of intrahepatic non-cirrhotic portal hypertension"
   ],
   [
     "NCVBDC",
@@ -4104,6 +4224,12 @@
     "NMC Act 2019 registration for RMP BNS 106(1) protection"
   ],
   [
+    "NMIBC",
+    "Non-Muscle-Invasive Bladder Cancer",
+    "Clinical",
+    "Ta / CIS / T1 bladder urothelial carcinoma (TURBT + intravesical BCG)"
+  ],
+  [
     "NMJ",
     "Neuromuscular Junction",
     "Clinical",
@@ -4198,6 +4324,12 @@
     "Nephrogenic Systemic Fibrosis",
     "Clinical",
     "Gadolinium risk in severe CKD"
+  ],
+  [
+    "NSGCT",
+    "Non-Seminomatous Germ Cell Tumor",
+    "Clinical",
+    "Testicular GCT (elevated AFP overrides pure seminoma histology!)"
   ],
   [
     "NSI",
@@ -4296,6 +4428,12 @@
     "Specialty / consult shorthand"
   ],
   [
+    "OPSI",
+    "Overwhelming Post-Splenectomy Infection",
+    "Clinical",
+    "Fulminant encapsulated sepsis (SHiN); prevent with 2-wk pre/post vaccines"
+  ],
+  [
     "OR / OT",
     "Operating Room / Operating Theatre",
     "Surgery",
@@ -4326,6 +4464,12 @@
     ""
   ],
   [
+    "OSMF",
+    "Oral Submucous Fibrosis",
+    "Clinical",
+    "Areca-nut premalignant fibrotic bands + progressive trismus (India)"
+  ],
+  [
     "OT",
     "Operating Theatre",
     "Surgery",
@@ -4342,12 +4486,6 @@
     "P Wave, T Wave, U Wave (ECG)",
     "Labs/Rad",
     "HyperK (peaked T, flat P) & HypoK (U wave)"
-  ],
-  [
-    "P_bar",
-    "Barometric Pressure",
-    "Labs/Rad",
-    "Altitude correction factor in Global ARDS (× P_bar/760)"
   ],
   [
     "P-L2 / R-M3",
@@ -4368,12 +4506,6 @@
     "Immediate Day-1 shift skills, trauma, shock, safety & MLC"
   ],
   [
-    "P1–P5 (Breast)",
-    "Breast Clinical Examination Score (1–5)",
-    "Clinical",
-    "Triple assessment exam pillar (P5 = malignant; distinct from P1–P6 deck tiers)"
-  ],
-  [
     "P1a",
     "Pack 1a — Day-1 Skills Lab",
     "Guidelines",
@@ -4390,6 +4522,12 @@
     "Pack 1c — Safety, MLC & Regional Red Flags",
     "Guidelines",
     "Night Duty deck pack identifier"
+  ],
+  [
+    "P1–P5 (Breast)",
+    "Breast Clinical Examination Score (1–5)",
+    "Clinical",
+    "Triple assessment exam pillar (P5 = malignant; distinct from P1–P6 deck tiers)"
   ],
   [
     "P2",
@@ -4480,6 +4618,12 @@
     "Pack 6a — Viva & OSCE Prep",
     "Guidelines",
     "JR1 Prep deck pack identifier"
+  ],
+  [
+    "P_bar",
+    "Barometric Pressure",
+    "Labs/Rad",
+    "Altitude correction factor in Global ARDS (× P_bar/760)"
   ],
   [
     "PaCO2",
@@ -5082,6 +5226,12 @@
     "Emergency lateral canthotomy/cantholysis"
   ],
   [
+    "RCC",
+    "Renal Cell Carcinoma",
+    "Clinical",
+    "Classic triad: hematuria + flank pain + mass (10%); Stauffer syndrome; VHL"
+  ],
+  [
     "RCEM",
     "Royal College of Emergency Medicine (UK)",
     "Guidelines",
@@ -5194,6 +5344,12 @@
     "Ribonucleic Acid",
     "Labs/Rad",
     ""
+  ],
+  [
+    "RND",
+    "Radical Neck Dissection",
+    "Surgery",
+    "Clears Levels I–V + sacrifices SAN, IJV, and SCM"
   ],
   [
     "ROC",
@@ -5346,6 +5502,12 @@
     "Non-contrast CT ± LP; exclude ruptured aneurysm"
   ],
   [
+    "SAN",
+    "Spinal Accessory Nerve (CN XI)",
+    "Surgery",
+    "Crosses Level V (posterior triangle); injury causes winged/drooping shoulder"
+  ],
+  [
     "SAP",
     "Severe Acute Pancreatitis",
     "Clinical",
@@ -5478,6 +5640,12 @@
     "2025 Surgical Antimicrobial Prophylaxis"
   ],
   [
+    "SHiN",
+    "S. pneumoniae, H. influenzae b, N. meningitidis",
+    "Clinical",
+    "Mnemonic for encapsulated organisms causing OPSI post-splenectomy"
+  ],
+  [
     "SI",
     "Shock Index",
     "Clinical",
@@ -5536,6 +5704,12 @@
     "Sepsis, Nutrition, Anatomy, Procedure",
     "Guidelines",
     "Structured enterocutaneous fistula management sequence"
+  ],
+  [
+    "SND",
+    "Selective Neck Dissection",
+    "Surgery",
+    "Preserves 1+ lymph node levels (e.g. supraomohyoid I–III for oral SCC)"
   ],
   [
     "SnNout",
@@ -5656,6 +5830,12 @@
     "Standard Treatment Guidelines",
     "Law/Regional",
     ""
+  ],
+  [
+    "STS",
+    "Soft Tissue Sarcoma",
+    "Clinical",
+    "Red flags: >5 cm, deep, growing, painful — MRI + longitudinal CNB!"
   ],
   [
     "STSG",
@@ -5856,6 +6036,12 @@
     "Laparoscopic inguinal hernia repair"
   ],
   [
+    "TFL",
+    "Tensor Fasciae Latae Flap",
+    "Surgery",
+    "Classic myocutaneous flap for Stage 4 trochanteric pressure ulcers"
+  ],
+  [
     "TG18",
     "Tokyo Guidelines 2018",
     "Guidelines",
@@ -5896,6 +6082,12 @@
     "Transjugular Intrahepatic Portosystemic Shunt",
     "Surgery",
     "Pre-emptive ≤72 hr in high-risk variceal bleed"
+  ],
+  [
+    "TIPSS",
+    "Transjugular Intrahepatic Portosystemic Shunt",
+    "Surgery",
+    "Rescue bridge for refractory variceal bleed; increases encephalopathy"
   ],
   [
     "TLD",
@@ -5970,6 +6162,12 @@
     "Non-cardiogenic edema ≤6 hr post-transfusion"
   ],
   [
+    "TRAM",
+    "Transverse Rectus Abdominis Myocutaneous Flap",
+    "Surgery",
+    "Autologous breast reconstruction pedicled on superior epigastric a."
+  ],
+  [
     "TSH",
     "Thyroid-Stimulating Hormone",
     "Labs/Rad",
@@ -5980,6 +6178,12 @@
     "Thyroid-Stimulating Hormone Receptor",
     "Labs/Rad",
     "Autoantibody target in Graves' disease & orbitopathy"
+  ],
+  [
+    "TURBT",
+    "Transurethral Resection of Bladder Tumor",
+    "Surgery",
+    "Staging & initial treatment for bladder urothelial carcinoma"
   ],
   [
     "TVS",
@@ -6168,6 +6372,12 @@
     "120-min pre-incision MRSA SAP infusion"
   ],
   [
+    "VATS",
+    "Video-Assisted Thoracoscopic Surgery",
+    "Surgery",
+    "Minimally invasive thoracic approach (e.g. Stage 2 empyema, biopsy)"
+  ],
+  [
     "vax",
     "Vaccine / Vaccination",
     "Surgery",
@@ -6348,10 +6558,46 @@
     "Age / duration unit"
   ],
   [
+    "ZES",
+    "Zollinger-Ellison Syndrome",
+    "Clinical",
+    "Gastrinoma → severe/jejunal ulcers + diarrhea; fasting gastrin >1,000 + pH <2"
+  ],
+  [
     "ZT",
     "Tubercle of Zuckerkandl",
     "Surgery",
     "Posterolateral thyroid landmark pointing directly to RLN"
+  ],
+  [
+    "±",
+    "Plus or Minus",
+    "Labs/Rad",
+    "Tolerance range (e.g. Winter's 1.5(HCO3) + 8 ± 2)"
+  ],
+  [
+    "µg/day",
+    "Micrograms per Day",
+    "Labs/Rad",
+    "Inhaled steroid HPA-suppression dose (≥750 µg/day)"
+  ],
+  [
+    "µg/kg",
+    "Micrograms per Kilogram",
+    "Labs/Rad",
+    "Weight-based dose (e.g. DDAVP 0.3 µg/kg)"
+  ],
+  [
+    "µL / mm³",
+    "Microliter / Cubic Millimeter",
+    "Labs/Rad",
+    "Numerically equal cell-count unit (WBC/platelets)"
+  ],
+  [
+    "µmol/L",
+    "Micromoles per Liter",
+    "Labs/Rad",
+    "SI creatinine unit (0.3 mg/dL ≈ 26.5 µmol/L)"
   ],
   [
     "α-angle",
@@ -6412,29 +6658,5 @@
     "Delta Arterial Carbon Dioxide Pressure",
     "Labs/Rad",
     "Change from normal PaCO2 (40 mmHg)"
-  ],
-  [
-    "µg/day",
-    "Micrograms per Day",
-    "Labs/Rad",
-    "Inhaled steroid HPA-suppression dose (≥750 µg/day)"
-  ],
-  [
-    "µg/kg",
-    "Micrograms per Kilogram",
-    "Labs/Rad",
-    "Weight-based dose (e.g. DDAVP 0.3 µg/kg)"
-  ],
-  [
-    "µL / mm³",
-    "Microliter / Cubic Millimeter",
-    "Labs/Rad",
-    "Numerically equal cell-count unit (WBC/platelets)"
-  ],
-  [
-    "µmol/L",
-    "Micromoles per Liter",
-    "Labs/Rad",
-    "SI creatinine unit (0.3 mg/dL ≈ 26.5 µmol/L)"
   ]
 ]

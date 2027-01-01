@@ -236,7 +236,87 @@
           ]
         }
       ],
-      "cases": [],
+      "cases": [
+        {
+          "id": "new-opu-c01",
+          "title": "2 AM Congested Free Flap — Save the Reconstruction!",
+          "startNode": "n1",
+          "nodes": {
+            "n1": {
+              "vitals": "HR 88 | BP 118/72 | 18 h post free anterolateral thigh flap | Flap: violaceous blue, swollen, brisk dark pinprick bleeding (<1 s)",
+              "prompt": "A post-op **free flap** turns **dusky purple/blue, tense, with hyper-rapid dark bleeding on pinprick**. What is happening?",
+              "meters": {
+                "stability": 75,
+                "trust": 65,
+                "clockMin": 0
+              },
+              "choices": [
+                {
+                  "label": "Acute **VENOUS outflow thrombosis/congestion**! Call plastic/reconstructive senior IMMEDIATELY, remove tight constricting dressings/sutures at bedside, prep urgent OT re-exploration",
+                  "nextNode": "n2",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 25,
+                    "clockMin": 5
+                  },
+                  "feedback": "Exact! **Blue, tense, fast dark bleed** = **venous congestion** (most common & deadliest flap failure; worse than arterial insufficiency). Immediate senior alert + releasing tight ties saves flaps!"
+                },
+                {
+                  "label": "Diagnose arterial spasm, apply ice packs on the flap, and reassess at 8 AM rounds",
+                  "nextNode": "n_bad",
+                  "fatal": true,
+                  "delta": {
+                    "stability": -25,
+                    "trust": -30,
+                    "clockMin": 120
+                  },
+                  "feedback": "Catastrophic! **Arterial insufficiency** is pale, cool, sluggish/absent bleed. Cooling vasoconstricts further, and waiting 6 hours guarantees irreversible flap necrosis!"
+                }
+              ]
+            },
+            "n2": {
+              "vitals": "Senior arriving in 10 min | Neck positioning flexed | External suture line tight over pedicle",
+              "prompt": "While waiting 10 minutes for OT, which **bedside maneuver** can relieve pedicle compression without harming the anastomosis?",
+              "choices": [
+                {
+                  "label": "Check/neutralize head/limb positioning (avoid kinking pedicle), loosen tight circumferential tapes/dressings, keep patient warm & normotensive",
+                  "nextNode": "n_good",
+                  "optimal": true,
+                  "delta": {
+                    "stability": 15,
+                    "trust": 20,
+                    "clockMin": 5
+                  },
+                  "feedback": "Textbook bedside salvage! Eliminating external compression, warming the room, and optimizing MAP buys precious minutes before OT venous re-anastomosis *(medicinal leeches are only for selected non-re-explorable venous congestion)*."
+                },
+                {
+                  "label": "Apply a tight compressive elastic bandage over the flap pedicle to 'reduce swelling'",
+                  "nextNode": "n_bad",
+                  "delta": {
+                    "stability": -30,
+                    "trust": -25,
+                    "clockMin": 10
+                  },
+                  "feedback": "Crushes the low-pressure venous pedicle instantly — total flap loss!"
+                }
+              ]
+            },
+            "n_good": {
+              "isEnd": true,
+              "outcomeType": "win",
+              "outcome": "Free Flap Venous Salvage Initiated!",
+              "teachingPoint": "**Arterial failure** = pale, cool, empty, sluggish/no bleed. **Venous congestion** = dusky purple, swollen, brisk **dark** bleed (most common!). Urgent senior call + loosen ties + neutralize position + OT re-exploration."
+            },
+            "n_bad": {
+              "isEnd": true,
+              "outcomeType": "fail",
+              "outcome": "Missed Flap Compromise.",
+              "teachingPoint": "A purple, tense, fast-bleeding flap is **venous thrombosis** — an acute surgical emergency, never 'observe till morning' or compress!"
+            }
+          }
+        }
+      ],
       "drills": [
         {
           "id": "new-opu-q01",
