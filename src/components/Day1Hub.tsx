@@ -71,10 +71,16 @@ export function Day1Hub() {
   const openModule = useGameStore((s) => s.openModule);
   const openCalc = useGameStore((s) => s.openCalc);
   const openVideoInTheater = useGameStore((s) => s.openVideoInTheater);
+  const day1SkillId = useGameStore((s) => s.day1SkillId);
+  const openDay1Skill = useGameStore((s) => s.openDay1Skill);
+  const closeDay1Skill = useGameStore((s) => s.closeDay1Skill);
 
   const [cat, setCat] = useState<(typeof CATEGORIES)[number]>('All');
   const [query, setQuery] = useState('');
-  const [selected, setSelected] = useState<Day1Skill | null>(null);
+  const selected = useMemo(
+    () => (day1SkillId ? skills.find((s) => s.id === day1SkillId) || null : null),
+    [day1SkillId, skills]
+  );
   const [survivalTab, setSurvivalTab] = useState<'none' | 'bmw' | 'isbar' | 'orders' | 'cannula' | 'emergency'>('none');
   const [zoomSrc, setZoomSrc] = useState<{ src: string; alt: string; caption?: string } | null>(null);
 
@@ -83,41 +89,17 @@ export function Day1Hub() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         if (zoomSrc) setZoomSrc(null);
-        else closeSkill();
+        else closeDay1Skill();
       }
-    };
-    const onPop = () => {
-      setZoomSrc(null);
-      setSelected(null);
     };
     window.addEventListener('keydown', onKey);
-    window.addEventListener('popstate', onPop);
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      window.removeEventListener('popstate', onPop);
-    };
-  }, [selected, zoomSrc]);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [selected, zoomSrc, closeDay1Skill]);
 
-  const openSkill = (sk: Day1Skill) => {
-    if (!selected && typeof window !== 'undefined') {
-      try {
-        window.history.pushState({ jr1Day1Modal: true }, '');
-      } catch {
-        // ignore
-      }
-    }
-    setSelected(sk);
-  };
-
+  const openSkill = (sk: Day1Skill) => openDay1Skill(sk.id);
   const closeSkill = () => {
-    setSelected(null);
-    if (typeof window !== 'undefined' && (window.history.state as { jr1Day1Modal?: boolean } | null)?.jr1Day1Modal) {
-      try {
-        window.history.back();
-      } catch {
-        // ignore
-      }
-    }
+    setZoomSrc(null);
+    closeDay1Skill();
   };
 
   const filtered = useMemo(() => {
@@ -735,7 +717,7 @@ export function Day1Hub() {
                           <button
                             type="button"
                             onClick={() => {
-                              setSelected(null);
+                              setZoomSrc(null);
                               openVideoInTheater(vid.id);
                             }}
                             className="px-2.5 py-1.5 rounded-lg bg-orange-500/15 border border-orange-500/35 text-orange-500 dark:text-orange-300 text-[10px] font-bold shrink-0"
@@ -790,7 +772,7 @@ export function Day1Hub() {
                 type="button"
                 onClick={() => {
                   const modId = selected.linkedModuleId;
-                  setSelected(null);
+                  setZoomSrc(null);
                   openModule(modId);
                 }}
                 className="px-4 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs inline-flex items-center gap-1.5 hover:opacity-90"

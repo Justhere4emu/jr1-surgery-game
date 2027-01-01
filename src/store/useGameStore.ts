@@ -27,6 +27,7 @@ import {
   writeClassicAppState,
 } from '@/lib/cloudSync';
 import { getRankInfo, todayIsoDate } from '@/lib/format';
+import { isNavSnapshot, makeNavSnapshot, snapshotsEqual, type NavSnapshot } from '@/lib/history';
 import { playSfx } from '@/lib/audio';
 
 export type CloudStatus = 'idle' | 'syncing' | 'synced' | 'offline' | 'error';
@@ -58,6 +59,7 @@ interface GameStore {
   legendQuery: string;
   calcOpen: boolean;
   rankModalOpen: boolean;
+  day1SkillId: string | null;
   sessionCombo: number;
   maxCombo: number;
   toasts: ToastItem[];
@@ -81,6 +83,9 @@ interface GameStore {
   closeCalc: () => void;
   openRankModal: () => void;
   closeRankModal: () => void;
+  openDay1Skill: (skillId: string) => void;
+  closeDay1Skill: () => void;
+  syncFromHistory: (rawState: unknown) => void;
   pushToast: (message: string, tone?: ToastItem['tone']) => void;
   dismissToast: (id: number) => void;
 
@@ -106,6 +111,44 @@ let toastSeq = 1;
 let autoPushTimer: ReturnType<typeof setTimeout> | null = null;
 let syncInFlight = false;
 let syncQueued = false;
+
+function currentSnapshotFromStore(s: {
+  activeTab: NavTab;
+  activeModuleId: string | null;
+  legendOpen: boolean;
+  calcOpen: boolean;
+  rankModalOpen: boolean;
+  day1SkillId: string | null;
+}): NavSnapshot {
+  return makeNavSnapshot({
+    tab: s.activeTab,
+    moduleId: s.activeModuleId,
+    legendOpen: s.legendOpen,
+    calcOpen: s.calcOpen,
+    rankModalOpen: s.rankModalOpen,
+    day1SkillId: s.day1SkillId,
+  });
+}
+
+function pushNavHistory(next: NavSnapshot) {
+  if (typeof window === 'undefined') return;
+  const cur = window.history.state;
+  if (isNavSnapshot(cur) && snapshotsEqual(cur, next)) return;
+  try {
+    window.history.pushState(next, '');
+  } catch {
+    // ignore history errors
+  }
+}
+
+function replaceNavHistory(next: NavSnapshot) {
+  if (typeof window === 'undefined') return;
+  try {
+    window.history.replaceState(next, '');
+  } catch {
+    // ignore history errors
+  }
+}
 
 function scheduleCloudPush(syncFn: (silent?: boolean) => Promise<void>) {
   const cfg = getCloudConfig();
@@ -239,6 +282,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
   legendQuery: '',
   calcOpen: false,
   rankModalOpen: false,
+  day1SkillId: null,
   sessionCombo: 0,
   maxCombo: 0,
   toasts: [],
@@ -325,6 +369,11 @@ export const useGameStore = create<GameStore>((set, get) => ({
         day1AdvancedLinks: day1Data?.advancedLinks || [],
       });
 
+      // Seed base history entry so Android/browser Back always steps back 1 view instead of exiting app
+      if (typeof window !== 'undefined' && !isNavSnapshot(window.history.state)) {
+        replaceNavHistory(currentSnapshotFromStore(get()));
+      }
+
       // Auto-sync on start across every device when Secret Gist is configured
       const cloud = getCloudConfig();
       if (cloud.token && cloud.gistId && cloud.autoSync) {
@@ -341,19 +390,60 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   setTab: (tab) => {
     playSfx('tap', get().state.settings.soundEnabled, false);
-    set({ activeTab: tab, activeModuleId: tab === 'syllabus' ? get().activeModuleId : null });
+    const cur = get();
+    const nextModuleId = tab === 'syllabus' ? (cur.activeTab === 'syllabus' ? null : cur.activeModuleId) : null;
+    const nextState = {
+      activeTab: tab,
+      activeModuleId: nextModuleId,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: null,
+    };
+    const nextSnap = currentSnapshotFromStore(nextState);
+    if (!snapshotsEqual(currentSnapshotFromStore(cur), nextSnap)) {
+      pushNavHistory(nextSnap);
+    }
+    set(nextState);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   },
 
   openModule: (id) => {
     playSfx('tap', get().state.settings.soundEnabled, false);
-    set({ activeTab: 'syllabus', activeModuleId: id });
+    const cur = get();
+    const nextState = {
+      activeTab: 'syllabus' as NavTab,
+      activeModuleId: id,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: null,
+    };
+    const nextSnap = currentSnapshotFromStore(nextState);
+    if (!snapshotsEqual(currentSnapshotFromStore(cur), nextSnap)) {
+      pushNavHistory(nextSnap);
+    }
+    set(nextState);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   },
 
   openVideoInTheater: (videoId) => {
     playSfx('tap', get().state.settings.soundEnabled, false);
-    set({ activeTab: 'videos', selectedVideoId: videoId });
+    const cur = get();
+    const nextState = {
+      activeTab: 'videos' as NavTab,
+      activeModuleId: null,
+      selectedVideoId: videoId,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: null,
+    };
+    const nextSnap = currentSnapshotFromStore(nextState);
+    if (!snapshotsEqual(currentSnapshotFromStore(cur), nextSnap)) {
+      pushNavHistory(nextSnap);
+    }
+    set(nextState);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   },
 
@@ -443,53 +533,121 @@ export const useGameStore = create<GameStore>((set, get) => ({
   },
 
   openLegend: (initialQuery = '') => {
-    if (!get().legendOpen && typeof window !== 'undefined') {
-      try {
-        window.history.pushState({ jr1AbbrDrawer: true }, '');
-      } catch {
-        // ignore history API failure
-      }
+    const cur = get();
+    const nextSnap = currentSnapshotFromStore({ ...cur, legendOpen: true });
+    if (!cur.legendOpen) {
+      pushNavHistory(nextSnap);
     }
     set({ legendOpen: true, legendQuery: initialQuery });
   },
 
   closeLegend: () => {
-    if (get().legendOpen) {
-      set({ legendOpen: false });
-      if (typeof window !== 'undefined' && (window.history.state as { jr1AbbrDrawer?: boolean } | null)?.jr1AbbrDrawer) {
-        try {
-          window.history.back();
-        } catch {
-          // ignore
-        }
+    const cur = get();
+    if (!cur.legendOpen) return;
+    if (typeof window !== 'undefined' && isNavSnapshot(window.history.state) && window.history.state.legendOpen) {
+      try {
+        window.history.back();
+        return;
+      } catch {
+        // fallback below
       }
     }
+    set({ legendOpen: false });
   },
+
   setLegendQuery: (q) => set({ legendQuery: q }),
+
   openCalc: () => {
-    if (!get().calcOpen && typeof window !== 'undefined') {
-      try {
-        window.history.pushState({ jr1CalcDrawer: true }, '');
-      } catch {
-        // ignore
-      }
+    const cur = get();
+    const nextSnap = currentSnapshotFromStore({ ...cur, calcOpen: true });
+    if (!cur.calcOpen) {
+      pushNavHistory(nextSnap);
     }
     set({ calcOpen: true });
   },
+
   closeCalc: () => {
-    if (get().calcOpen) {
-      set({ calcOpen: false });
-      if (typeof window !== 'undefined' && (window.history.state as { jr1CalcDrawer?: boolean } | null)?.jr1CalcDrawer) {
-        try {
-          window.history.back();
-        } catch {
-          // ignore
-        }
+    const cur = get();
+    if (!cur.calcOpen) return;
+    if (typeof window !== 'undefined' && isNavSnapshot(window.history.state) && window.history.state.calcOpen) {
+      try {
+        window.history.back();
+        return;
+      } catch {
+        // fallback below
       }
     }
+    set({ calcOpen: false });
   },
-  openRankModal: () => set({ rankModalOpen: true }),
-  closeRankModal: () => set({ rankModalOpen: false }),
+
+  openRankModal: () => {
+    const cur = get();
+    const nextSnap = currentSnapshotFromStore({ ...cur, rankModalOpen: true });
+    if (!cur.rankModalOpen) {
+      pushNavHistory(nextSnap);
+    }
+    set({ rankModalOpen: true });
+  },
+
+  closeRankModal: () => {
+    const cur = get();
+    if (!cur.rankModalOpen) return;
+    if (typeof window !== 'undefined' && isNavSnapshot(window.history.state) && window.history.state.rankModalOpen) {
+      try {
+        window.history.back();
+        return;
+      } catch {
+        // fallback below
+      }
+    }
+    set({ rankModalOpen: false });
+  },
+
+  openDay1Skill: (skillId) => {
+    const cur = get();
+    const nextSnap = currentSnapshotFromStore({ ...cur, day1SkillId: skillId });
+    if (cur.day1SkillId !== skillId) {
+      pushNavHistory(nextSnap);
+    }
+    set({ day1SkillId: skillId });
+  },
+
+  closeDay1Skill: () => {
+    const cur = get();
+    if (!cur.day1SkillId) return;
+    if (typeof window !== 'undefined' && isNavSnapshot(window.history.state) && window.history.state.day1SkillId) {
+      try {
+        window.history.back();
+        return;
+      } catch {
+        // fallback below
+      }
+    }
+    set({ day1SkillId: null });
+  },
+
+  syncFromHistory: (rawState) => {
+    if (isNavSnapshot(rawState)) {
+      set({
+        activeTab: rawState.tab,
+        activeModuleId: rawState.moduleId,
+        legendOpen: rawState.legendOpen,
+        calcOpen: rawState.calcOpen,
+        rankModalOpen: rawState.rankModalOpen,
+        day1SkillId: rawState.day1SkillId,
+      });
+      return;
+    }
+    // Fallback if browser pops to a pre-app/empty entry inside the SPA
+    set({
+      activeTab: 'dashboard',
+      activeModuleId: null,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: null,
+    });
+  },
 
   pushToast: (message, tone = 'info') => {
     const id = toastSeq++;

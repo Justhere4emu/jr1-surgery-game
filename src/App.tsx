@@ -22,6 +22,11 @@ export default function App() {
 
   useEffect(() => {
     boot();
+    const onPop = (e: PopStateEvent) => {
+      useGameStore.getState().syncFromHistory(e.state);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
   }, [boot]);
 
   if (loading) {

@@ -70,15 +70,8 @@ export function CalcDrawer() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close();
     };
-    const onPop = () => {
-      useGameStore.setState({ calcOpen: false });
-    };
     window.addEventListener('keydown', onKey);
-    window.addEventListener('popstate', onPop);
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      window.removeEventListener('popstate', onPop);
-    };
+    return () => window.removeEventListener('keydown', onKey);
   }, [open, close]);
 
   if (!open) return null;

@@ -12,6 +12,11 @@ import {
   safeUrl,
   todayIsoDate,
 } from '@/lib/format';
+import {
+  isNavSnapshot,
+  makeNavSnapshot,
+  snapshotsEqual,
+} from '@/lib/history';
 
 function readPublicJson<T>(relPath: string): T {
   const full = resolve(process.cwd(), 'public', relPath);
@@ -203,5 +208,40 @@ describe('clinical & data regression invariants', () => {
     const pack3c = readPublicJson<{ modules: { drills: { id: string; answerIndex?: number }[] }[] }>('data/legacy/pack3c_pharma_med_crossovers.json');
     const q12 = pack3c.modules.flatMap((m) => m.drills).find((d) => d.id === 'reg-6state-chronic-phrases-q12');
     expect(q12?.answerIndex).toBe(0);
+  });
+});
+
+describe('history.ts unified back-navigation stack', () => {
+  it('validates snapshots and detects exact state equality', () => {
+    const a = makeNavSnapshot({
+      tab: 'day1',
+      moduleId: null,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: 'd1-male-foley',
+    });
+    const b = makeNavSnapshot({
+      tab: 'day1',
+      moduleId: null,
+      legendOpen: false,
+      calcOpen: false,
+      rankModalOpen: false,
+      day1SkillId: 'd1-male-foley',
+    });
+    const c = makeNavSnapshot({
+      tab: 'day1',
+      moduleId: null,
+      legendOpen: false,
+      calcOpen: true,
+      rankModalOpen: false,
+      day1SkillId: 'd1-male-foley',
+    });
+
+    expect(isNavSnapshot(a)).toBe(true);
+    expect(isNavSnapshot(null)).toBe(false);
+    expect(isNavSnapshot({ jr1AbbrDrawer: true })).toBe(false);
+    expect(snapshotsEqual(a, b)).toBe(true);
+    expect(snapshotsEqual(a, c)).toBe(false);
   });
 });

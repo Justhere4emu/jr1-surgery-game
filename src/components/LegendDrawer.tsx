@@ -13,21 +13,14 @@ export function LegendDrawer() {
   const [cat, setCat] = useState<(typeof CATEGORIES)[number]>('All');
   const prevOpenRef = useRef(false);
 
-  // Escape key & mobile Back button (popstate) close drawer cleanly
+  // Escape key closes drawer via unified history handler
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close();
     };
-    const onPop = () => {
-      useGameStore.setState({ legendOpen: false });
-    };
     window.addEventListener('keydown', onKey);
-    window.addEventListener('popstate', onPop);
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      window.removeEventListener('popstate', onPop);
-    };
+    return () => window.removeEventListener('keydown', onKey);
   }, [open, close]);
 
   // Reset category filter ONLY when drawer opens with a pre-filled query (never while typing!)
