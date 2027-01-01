@@ -4,6 +4,31 @@ import { useGameStore } from '@/store/useGameStore';
 
 const CATEGORIES = ['All', 'Clinical', 'Labs/Rad', 'Surgery', 'Guidelines', 'Law/Regional'] as const;
 
+function normAbbr(s: string): string {
+  return (s || '')
+    .toLowerCase()
+    .replace(/α/g, 'alpha')
+    .replace(/β/g, 'beta')
+    .replace(/γ/g, 'gamma')
+    .replace(/[δΔ]/g, 'delta')
+    .replace(/[µμ]/g, 'u')
+    .replace(/⁺/g, '+')
+    .replace(/⁻/g, '-')
+    .replace(/²/g, '2')
+    .replace(/³/g, '3')
+    .replace(/₀/g, '0')
+    .replace(/₁/g, '1')
+    .replace(/₂/g, '2')
+    .replace(/₃/g, '3')
+    .replace(/₄/g, '4')
+    .replace(/[–—]/g, '-')
+    .replace(/→/g, '->');
+}
+
+function squashAbbr(s: string): string {
+  return normAbbr(s).replace(/[\s'()[\]\-/.,:+]+/g, '');
+}
+
 export function LegendDrawer() {
   const open = useGameStore((s) => s.legendOpen);
   const query = useGameStore((s) => s.legendQuery);
@@ -32,17 +57,15 @@ export function LegendDrawer() {
   }, [open, query]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const rawQ = query.trim();
+    const q = normAbbr(rawQ);
+    const qs = squashAbbr(rawQ);
     return entries
       .filter((e) => {
         if (cat !== 'All' && e.category !== cat) return false;
         if (!q) return true;
-        return (
-          e.term.toLowerCase().includes(q) ||
-          e.full.toLowerCase().includes(q) ||
-          e.category.toLowerCase().includes(q) ||
-          (e.note || '').toLowerCase().includes(q)
-        );
+        const fields = [e.term, e.full, e.category, e.note || ''];
+        return fields.some((f) => normAbbr(f).includes(q) || (qs.length >= 2 && squashAbbr(f).includes(qs)));
       })
       .sort((a, b) => a.term.localeCompare(b.term));
   }, [entries, query, cat]);

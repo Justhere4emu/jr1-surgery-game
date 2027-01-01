@@ -1,15 +1,147 @@
 [
   [
+    "±",
+    "Plus or Minus",
+    "Labs/Rad",
+    "Tolerance range (e.g. Winter's 1.5(HCO3) + 8 ± 2)"
+  ],
+  [
+    "1:1:1",
+    "1 PRBC : 1 FFP : 1 Platelets",
+    "Surgery",
+    "Balanced massive transfusion protocol (MTP) ratio"
+  ],
+  [
+    "10e",
+    "10th Edition",
+    "Guidelines",
+    "Legacy ATLS 10e (replaced by 11e in July 2025)"
+  ],
+  [
+    "11e",
+    "11th Edition",
+    "Guidelines",
+    "ATLS 11e (xABCDE, launched July 2025)"
+  ],
+  [
+    "14O / 16G / 17W / 18Gr / 20P / 22B / 24Y / 26V",
+    "ISO 10555-5 IV Cannula Color-Gauge Codes",
+    "Surgery",
+    "14 Orange, 16 Grey, 17 White, 18 Green, 20 Pink, 22 Blue, 24 Yellow, 26 Violet"
+  ],
+  [
+    "164A",
+    "Legacy CrPC Sec 164A (Rape Victim Medical Exam)",
+    "Law/Regional",
+    "Replaced by BNSS Sec 184"
+  ],
+  [
+    "166B",
+    "Legacy IPC Sec 166B (Denying Emergency Care)",
+    "Law/Regional",
+    "Replaced by BNS Sec 200"
+  ],
+  [
+    "1D",
+    "GRADE: Strong Rec, Very Low-Quality Evidence",
+    "Guidelines",
+    "WSES 2020 unstable PPU open surgery"
+  ],
+  [
+    "2-PAM / PAM",
+    "Pralidoxime (2-Pyridine Aldoxime Methyl Chloride)",
+    "Surgery",
+    "AChE reactivator paired with atropine in OP poisoning"
+  ],
+  [
     "20WBCT",
     "20-Minute Whole Blood Clotting Test",
     "Labs/Rad",
     "Clean, dry glass tube — viper coagulopathy screen"
   ],
   [
+    "22e",
+    "22nd Edition",
+    "Guidelines",
+    "Harrison's / Sabiston 22e reference"
+  ],
+  [
+    "28e",
+    "28th Edition",
+    "Guidelines",
+    "Bailey & Love's Short Practice of Surgery 28e"
+  ],
+  [
+    "2C",
+    "GRADE: Weak Rec, Low-Quality Evidence",
+    "Guidelines",
+    "WSES 2020 PPU repair / antifungal note"
+  ],
+  [
+    "304A",
+    "Legacy IPC Sec 304A (Death by Negligence)",
+    "Law/Regional",
+    "Replaced by BNS Sec 106(1)"
+  ],
+  [
+    "357C",
+    "Legacy CrPC Sec 357C (Free Emergency Care + Police Info)",
+    "Law/Regional",
+    "Replaced by BNSS Sec 397 (+ POCSO)"
+  ],
+  [
+    "3TC",
+    "Lamivudine",
+    "Surgery",
+    "NRTI component in HIV PEP regimens (TLD / TDF/3TC/EFV)"
+  ],
+  [
+    "4 C's",
+    "Color, Consistency, Contractility, Circulation",
+    "Surgery",
+    "Intra-op muscle viability assessment"
+  ],
+  [
+    "4+1",
+    "1 External + 4 Internal Bleeding Sites",
+    "Clinical",
+    "ATLS primary survey: floor, chest, abdomen, pelvis, long bones"
+  ],
+  [
+    "4e",
+    "4th Edition",
+    "Guidelines",
+    "BTF 4e severe TBI guideline"
+  ],
+  [
     "4F-PCC",
     "4-Factor Prothrombin Complex Concentrate",
     "Surgery",
     "Preferred rapid warfarin reversal alongside IV vitamin K"
+  ],
+  [
+    "6 Ps",
+    "Pain, Pallor, Pulselessness, Polar, Paresthesia, Paralysis",
+    "Clinical",
+    "Acute limb ischemia bedside signs (ESVS 2020)"
+  ],
+  [
+    "65B",
+    "Legacy IEA Sec 65B (Electronic Records)",
+    "Law/Regional",
+    "Replaced by BSA Sec 63(4)"
+  ],
+  [
+    "A1c",
+    "Hemoglobin A1c (Glycated Hemoglobin)",
+    "Labs/Rad",
+    "Long-term glycemic marker"
+  ],
+  [
+    "A2 / HbA2",
+    "Hemoglobin A2",
+    "Labs/Rad",
+    "Minor adult hemoglobin (α2δ2)"
   ],
   [
     "AAA",
@@ -36,6 +168,12 @@
     "ECG precordial lead V5 landmark (5th ICS, level with V4)"
   ],
   [
+    "AAO",
+    "American Academy of Ophthalmology",
+    "Guidelines",
+    "AAO PPP 2025 (distinct from AAO-HNS)"
+  ],
+  [
     "AAO-HNS",
     "American Academy of Otolaryngology–Head & Neck Surgery",
     "Guidelines",
@@ -52,6 +190,12 @@
     "American Burn Association",
     "Guidelines",
     ""
+  ],
+  [
+    "ABC",
+    "Airway, Breathing, Circulation",
+    "Clinical",
+    "Rapid initial survey (e.g. epistaxis / trauma)"
   ],
   [
     "ABCDE",
@@ -96,16 +240,40 @@
     "Arterial vs venous ulcer cutoff"
   ],
   [
+    "abx",
+    "Antibiotics",
+    "Surgery",
+    "Common ward shorthand"
+  ],
+  [
+    "AC",
+    "Anterior Chamber — or Air Conditioning",
+    "Clinical",
+    "Context-dependent: eye exam (shallow AC) vs cold OT SCD trigger"
+  ],
+  [
     "ACC",
     "American College of Cardiology",
     "Guidelines",
     ""
   ],
   [
+    "Acetazol.",
+    "Acetazolamide",
+    "Surgery",
+    "Carbonic anhydrase inhibitor (AACG 500 mg PO/IV)"
+  ],
+  [
     "ACG",
     "American College of Gastroenterology",
     "Guidelines",
     ""
+  ],
+  [
+    "ACh",
+    "Acetylcholine",
+    "Clinical",
+    "Neurotransmitter at nicotinic NMJs & muscarinic synapses"
   ],
   [
     "ACIP",
@@ -142,6 +310,12 @@
     "Acute Compartment Syndrome",
     "Clinical",
     "Surgical emergency — do not wait for pulselessness"
+  ],
+  [
+    "ACT",
+    "Artemisinin-Based Combination Therapy",
+    "Clinical",
+    "First-line malaria regimen"
   ],
   [
     "ACTH",
@@ -192,6 +366,18 @@
     ""
   ],
   [
+    "Ag/Ab",
+    "Antigen / Antibody",
+    "Labs/Rad",
+    "4th-generation HIV combo test"
+  ],
+  [
+    "AHA",
+    "American Heart Association",
+    "Guidelines",
+    "ACC/AHA peri-op cardiac guidelines"
+  ],
+  [
     "AHRQ",
     "Agency for Healthcare Research and Quality",
     "Guidelines",
@@ -210,10 +396,22 @@
     ""
   ],
   [
+    "AIN",
+    "Acute Interstitial Nephritis",
+    "Clinical",
+    "Severe delayed non-IgE drug reaction"
+  ],
+  [
     "AIR",
     "Appendicitis Inflammatory Response Score",
     "Guidelines",
     ""
+  ],
+  [
+    "AJCC",
+    "American Joint Committee on Cancer",
+    "Guidelines",
+    "TNM staging conventions"
   ],
   [
     "AJRCCM",
@@ -226,6 +424,12 @@
     "Acute Kidney Injury",
     "Clinical",
     "Staged by KDIGO criteria"
+  ],
+  [
+    "Alb",
+    "Albumin",
+    "Labs/Rad",
+    "Corrected AG / nutrition / Child-Pugh marker"
   ],
   [
     "ALI",
@@ -246,10 +450,28 @@
     "Hepatocellular LFT marker"
   ],
   [
+    "anat",
+    "Anatomical (Waste)",
+    "Surgery",
+    "BMW Yellow category shorthand"
+  ],
+  [
+    "Ann Emerg Med",
+    "Annals of Emergency Medicine",
+    "Guidelines",
+    "Alvarado 1986 publication"
+  ],
+  [
     "ANP",
     "Atrial Natriuretic Peptide",
     "Labs/Rad",
     ""
+  ],
+  [
+    "ant. / post.",
+    "Anterior / Posterior",
+    "Surgery",
+    "Anatomical orientation shorthand"
   ],
   [
     "anti-HBs",
@@ -264,10 +486,40 @@
     "HCV screening test"
   ],
   [
+    "ANZ",
+    "Australia and New Zealand",
+    "Law/Regional",
+    "2025 multi-society GLP-1 consensus"
+  ],
+  [
     "AP",
     "Anteroposterior",
     "Labs/Rad",
     "X-ray projection"
+  ],
+  [
+    "APIC",
+    "Assoc. for Professionals in Infection Control & Epidemiology",
+    "Guidelines",
+    "SSI prevention guidance"
+  ],
+  [
+    "APLMA",
+    "Asia Pacific Leaders Malaria Alliance",
+    "Guidelines",
+    "Regional malaria elimination roadmap"
+  ],
+  [
+    "approx.",
+    "Approximately",
+    "Clinical",
+    "Also ~ in timings & cutoffs"
+  ],
+  [
+    "Aprac",
+    "Apraclonidine",
+    "Surgery",
+    "Alpha-2 agonist eye drop (AACG 1%)"
   ],
   [
     "aPTT",
@@ -288,6 +540,18 @@
     "NNT = 1 / ARR"
   ],
   [
+    "ART",
+    "Antiretroviral Therapy",
+    "Surgery",
+    "HIV treatment & nodal ART/PEP center starter packs"
+  ],
+  [
+    "art. / lig. / n. / v.",
+    "Artery / Ligament / Nerve / Vein",
+    "Surgery",
+    "Anatomical abbreviations in SVGs"
+  ],
+  [
     "AS",
     "Assam",
     "Law/Regional",
@@ -300,10 +564,22 @@
     "Physical status class I–VI"
   ],
   [
+    "ASAP",
+    "As Soon As Possible",
+    "Surgery",
+    "Urgent open-fracture IV antibiotic timing"
+  ],
+  [
     "ASBO",
     "Adhesive Small Bowel Obstruction",
     "Clinical",
     "WSC protocol when stable"
+  ],
+  [
+    "ASGE",
+    "American Society for Gastrointestinal Endoscopy",
+    "Guidelines",
+    "2019 CBD-stone risk stratification"
   ],
   [
     "ASHP",
@@ -336,6 +612,18 @@
     ""
   ],
   [
+    "ATA",
+    "American Thyroid Association",
+    "Guidelines",
+    "Thyroid storm treatment sequence"
+  ],
+  [
+    "ATE",
+    "Average Treatment Effect",
+    "Guidelines",
+    "Causal inference effect measure"
+  ],
+  [
     "ATG",
     "Antithymocyte Globulin",
     "Surgery",
@@ -348,10 +636,22 @@
     "11th Ed., 2025"
   ],
   [
+    "ATM",
+    "Annals of Translational Medicine",
+    "Guidelines",
+    "Laparoscopic groin anatomy citation"
+  ],
+  [
     "ATN",
     "Acute Tubular Necrosis",
     "Clinical",
     ""
+  ],
+  [
+    "ATP",
+    "Adenosine Triphosphate",
+    "Labs/Rad",
+    "Cellular energy / sterile DAMP molecule"
   ],
   [
     "ATS",
@@ -376,6 +676,12 @@
     "Atypia of Undetermined Significance",
     "Guidelines",
     "Bethesda 2023 Category III"
+  ],
+  [
+    "AUS/FLUS",
+    "Atypia / Follicular Lesion of Undetermined Significance",
+    "Guidelines",
+    "Legacy dual Bethesda III term (now AUS in 2023)"
   ],
   [
     "AV",
@@ -408,10 +714,22 @@
     ""
   ],
   [
+    "B-lines",
+    "Sonographic B-lines",
+    "Labs/Rad",
+    "Lung US interstitial edema artifacts (2024 Global ARDS)"
+  ],
+  [
     "B1",
     "Vitamin B1",
     "Surgery",
     "Thiamine; give BEFORE glucose in alcohol withdrawal / Wernicke risk"
+  ],
+  [
+    "B1–B5",
+    "Breast Core Biopsy Pathology Categories (1–5)",
+    "Labs/Rad",
+    "Triple assessment pathology pillar (B1 = normal/unsatisfactory, B5 = malignant)"
   ],
   [
     "B12",
@@ -420,10 +738,22 @@
     "Cobalamin"
   ],
   [
+    "BB",
+    "Button Battery",
+    "Clinical",
+    "Esophageal electrochemical burn emergency (<2 hr removal)"
+  ],
+  [
     "BCC",
     "Basal Cell Carcinoma",
     "Clinical",
     ""
+  ],
+  [
+    "BCIT",
+    "British Columbia Institute of Technology",
+    "Guidelines",
+    "UWS chest-tube diagram attribution"
   ],
   [
     "BCS",
@@ -468,6 +798,12 @@
     ""
   ],
   [
+    "BM",
+    "Bowel Movement",
+    "Clinical",
+    "FDA SPS/Kayexalate contraindication if absent post-op"
+  ],
+  [
     "BMI",
     "Body Mass Index",
     "Clinical",
@@ -510,16 +846,40 @@
     ""
   ],
   [
+    "BP Handle",
+    "Bard-Parker Scalpel Handle (#3 vs #4)",
+    "Surgery",
+    "#3 fits blades #10–15; #4 fits blades #20–24"
+  ],
+  [
     "BPH",
     "Benign Prostatic Hyperplasia",
     "Clinical",
     ""
   ],
   [
+    "BPS",
+    "Best Practice in Surgery (Univ. of Toronto)",
+    "Guidelines",
+    "ASBO WSC guideline source"
+  ],
+  [
     "BR",
     "Bihar",
     "Law/Regional",
     "State filter tag"
+  ],
+  [
+    "BRAF",
+    "B-Raf Proto-Oncogene",
+    "Labs/Rad",
+    "Oncogene (MH genetics distractor)"
+  ],
+  [
+    "BRCA1 / BRCA2",
+    "Breast Cancer Genes 1 & 2",
+    "Labs/Rad",
+    "Tumor-suppressor genes (distractor)"
   ],
   [
     "BSA",
@@ -552,6 +912,18 @@
     ""
   ],
   [
+    "BV",
+    "Blood Volume",
+    "Clinical",
+    "Massive hemothorax >1,500 mL or >1/3 BV"
+  ],
+  [
+    "BW / adj BW",
+    "Body Weight / Adjusted Body Weight",
+    "Clinical",
+    "SSC 2026 fluid dosing in obesity (BMI >30 kg/m²)"
+  ],
+  [
     "BWPS",
     "Burch-Wartofsky Point Scale",
     "Guidelines",
@@ -564,16 +936,64 @@
     "Antibiotic-associated colitis"
   ],
   [
+    "C/SC/NC",
+    "Critical / Semi-Critical / Non-Critical",
+    "Guidelines",
+    "Spaulding reprocessing categories (also SC/NC)"
+  ],
+  [
     "C46-A2",
     "CLSI C46-A2 Blood Gas Pre-analytical Standard",
     "Guidelines",
     ""
   ],
   [
+    "CA",
+    "Cancer / Carcinoma",
+    "Clinical",
+    "Context: malignancy (e.g. lung/bladder CA); distinct from CA 19-9"
+  ],
+  [
+    "CA 19-9",
+    "Carbohydrate Antigen 19-9 (Cancer Antigen 19-9)",
+    "Labs/Rad",
+    "Pancreatobiliary/GBC marker; 5–10% Lewis(a−b−) = 0"
+  ],
+  [
     "CA-125",
     "Cancer Antigen 125",
     "Labs/Rad",
     "Ovarian epithelial tumor marker"
+  ],
+  [
+    "Ca2+ / Ca²⁺",
+    "Calcium Ion",
+    "Labs/Rad",
+    "Electrolyte in Lethal Diamond / hypocalcemia"
+  ],
+  [
+    "CaCl2",
+    "Calcium Chloride",
+    "Surgery",
+    "10% = 272 mg elemental Ca/10 mL (vesicant — central line)"
+  ],
+  [
+    "CACNA1S",
+    "Calcium Voltage-Gated Channel Subunit Alpha1 S",
+    "Labs/Rad",
+    "Secondary gene linked to malignant hyperthermia"
+  ],
+  [
+    "CAD",
+    "Coronary Artery Disease",
+    "Clinical",
+    "Caution with nebulized salbutamol tachycardia"
+  ],
+  [
+    "CADET",
+    "CO2, Acid (↓pH), 2,3-DPG, Exercise, Temperature",
+    "Clinical",
+    "Mnemonic for right shift of oxyhemoglobin dissociation curve"
   ],
   [
     "CAM",
@@ -588,6 +1008,12 @@
     "Apply 5–8 cm proximal to arterial bleed; record time"
   ],
   [
+    "CAUTI",
+    "Catheter-Associated Urinary Tract Infection",
+    "Clinical",
+    "Common Foley catheter complication"
+  ],
+  [
     "CBC",
     "Complete Blood Count",
     "Labs/Rad",
@@ -600,6 +1026,12 @@
     ""
   ],
   [
+    "CBHI",
+    "Central Bureau of Health Intelligence (India)",
+    "Law/Regional",
+    "National health statistics (snakebite underreporting)"
+  ],
+  [
     "CBMWTF",
     "Common Bio-Medical Waste Treatment Facility",
     "Law/Regional",
@@ -610,6 +1042,12 @@
     "Cartridge-Based Nucleic Acid Amplification Test",
     "Labs/Rad",
     "GeneXpert; rapid TB + rifampicin resistance"
+  ],
+  [
+    "CC0 / CC BY / CC BY-SA",
+    "Creative Commons Zero / Attribution / Attribution-ShareAlike",
+    "Law/Regional",
+    "Clinical image licenses"
   ],
   [
     "CCCR",
@@ -648,6 +1086,12 @@
     "Rutherford I/IIa ALI"
   ],
   [
+    "CE",
+    "Conformité Européenne (European Conformity)",
+    "Guidelines",
+    "CE-marked pH strip for NHS NG check"
+  ],
+  [
     "CEA",
     "Carcinoembryonic Antigen",
     "Labs/Rad",
@@ -678,10 +1122,28 @@
     "Context-dependent"
   ],
   [
+    "CFTR",
+    "Cystic Fibrosis Transmembrane Conductance Regulator",
+    "Labs/Rad",
+    "Chloride channel gene (distractor)"
+  ],
+  [
     "CG",
     "Chhattisgarh",
     "Law/Regional",
     "State filter tag"
+  ],
+  [
+    "CG20-028",
+    "WWL NHS Clinical Guideline 20-028",
+    "Guidelines",
+    "Paediatric IV fluid guideline (May 2025)"
+  ],
+  [
+    "CG32",
+    "NICE Clinical Guideline 32",
+    "Guidelines",
+    "Nutrition support / refeeding thiamine dosing"
   ],
   [
     "CHD",
@@ -690,10 +1152,28 @@
     "Context-dependent"
   ],
   [
+    "CHEST",
+    "American College of Chest Physicians / Chest Journal",
+    "Guidelines",
+    "2022 antithrombotic & 2011 atelectasis reviews"
+  ],
+  [
     "CHF",
     "Congestive Heart Failure",
     "Clinical",
     ""
+  ],
+  [
+    "CHG",
+    "Chlorhexidine Gluconate",
+    "Surgery",
+    "Antiseptic skin prep (allergy mimic)"
+  ],
+  [
+    "CI",
+    "Confidence Interval",
+    "Guidelines",
+    "Statistical precision range (e.g. 95% CI)"
   ],
   [
     "CICO",
@@ -702,10 +1182,22 @@
     "Emergency front-of-neck airway / cricothyroidotomy"
   ],
   [
+    "CION",
+    "CION Cancer Clinics",
+    "Guidelines",
+    "Indian oncology review source"
+  ],
+  [
     "CIWA",
     "Clinical Institute Withdrawal Assessment",
     "Guidelines",
     "for Alcohol"
+  ],
+  [
+    "CIWA / CIWA-Ar",
+    "Clinical Institute Withdrawal Assessment for Alcohol (Revised)",
+    "Guidelines",
+    "Alcohol withdrawal severity score (<8 mild, 8–15 mod, >15 severe / DT risk)"
   ],
   [
     "CK",
@@ -720,6 +1212,18 @@
     "Adjust renally cleared drug doses"
   ],
   [
+    "CL",
+    "Clot Lysis (ROTEM)",
+    "Labs/Rad",
+    "Hyperfibrinolysis marker (analogous to TEG LY30)"
+  ],
+  [
+    "Cl- / Cl⁻",
+    "Chloride Ion",
+    "Labs/Rad",
+    "Major extracellular anion (98–106 mEq/L)"
+  ],
+  [
     "CLSI",
     "Clinical & Laboratory Standards Institute",
     "Guidelines",
@@ -732,10 +1236,40 @@
     "ABPI <0.4–0.5 / rest pain / gangrene — urgent vascular consult"
   ],
   [
+    "cm / mm / m²",
+    "Centimeter / Millimeter / Square Meter",
+    "Labs/Rad",
+    "Length / BSA units"
+  ],
+  [
+    "cm H2O",
+    "Centimeters of Water",
+    "Labs/Rad",
+    "Airway / NIV / CPAP pressure unit"
+  ],
+  [
+    "CMAJ",
+    "Canadian Medical Association Journal",
+    "Guidelines",
+    "Chemical eye injury review"
+  ],
+  [
     "cmH2O",
     "Centimeters of Water",
     "Labs/Rad",
     "Ventilator plateau pressure unit (ARDS target <30 cmH2O)"
+  ],
+  [
+    "CMT",
+    "Cervical Motion Tenderness",
+    "Clinical",
+    "Pelvic exam sign in PID / ectopic pregnancy"
+  ],
+  [
+    "CN",
+    "Cranial Nerve",
+    "Clinical",
+    "e.g. CN VII facial nerve exam"
   ],
   [
     "CNB",
@@ -774,10 +1308,28 @@
     "Blue Bovie button: interrupted high-voltage hemostasis"
   ],
   [
+    "coag / coags",
+    "Coagulation Profile / Studies",
+    "Labs/Rad",
+    "PT/INR, aPTT, fibrinogen panel"
+  ],
+  [
+    "CODA",
+    "Comparison of Outcomes of Antibiotic Drugs & Appendectomy",
+    "Guidelines",
+    "NEJM 2020 appendicitis trial"
+  ],
+  [
     "COHb",
     "Carboxyhemoglobin",
     "Labs/Rad",
     "Co-oximetry marker for CO poisoning in smoke inhalation"
+  ],
+  [
+    "Conv. / Rev.",
+    "Conventional / Reverse (Cutting Needle)",
+    "Surgery",
+    "Skin prefers reverse-cutting (edge on outer curve)"
   ],
   [
     "COPD",
@@ -804,6 +1356,12 @@
     "same as CK"
   ],
   [
+    "CPK-MB",
+    "Creatine Phosphokinase-MB (CK-MB)",
+    "Labs/Rad",
+    "Cardiac muscle isoenzyme"
+  ],
+  [
     "CPP",
     "Cerebral Perfusion Pressure",
     "Clinical",
@@ -822,10 +1380,28 @@
     "UKMLA clinical OSCE exam component"
   ],
   [
+    "Cr / SCr",
+    "Creatinine / Serum Creatinine",
+    "Labs/Rad",
+    "Renal function / KDIGO AKI / RCRI >2.0 mg/dL"
+  ],
+  [
+    "CRASH-2",
+    "Clinical Randomisation of an Antifibrinolytic in Significant Haemorrhage 2",
+    "Guidelines",
+    "TXA trauma trial (1 g/10 min + 1 g/8 hr <3 hr)"
+  ],
+  [
     "CRC",
     "Colorectal Cancer",
     "Clinical",
     "Harvest ≥12 lymph nodes for accurate N staging"
+  ],
+  [
+    "cric",
+    "Cricothyroidotomy",
+    "Surgery",
+    "Emergency surgical airway (eFONA)"
   ],
   [
     "CRM",
@@ -846,10 +1422,22 @@
     "legacy; replaced by BNSS 2023"
   ],
   [
+    "CrPC2BNSS",
+    "CrPC-to-BNSS Comparative Statutory Reference",
+    "Law/Regional",
+    "Old-to-new Indian criminal law mapping"
+  ],
+  [
     "Cryo",
     "Cryoprecipitate",
     "Surgery",
     "Fibrinogen-rich blood product"
+  ],
+  [
+    "CS",
+    "Cesarean Section",
+    "Surgery",
+    "Pre-incision antibiotic prophylaxis timing"
   ],
   [
     "CSF",
@@ -880,6 +1468,12 @@
     "Cardiotocography",
     "Labs/Rad",
     "Fetal monitoring in pregnancy trauma"
+  ],
+  [
+    "cTNM",
+    "Clinical TNM Staging",
+    "Guidelines",
+    "Pre-treatment clinical stage (AJCC)"
   ],
   [
     "CTPA",
@@ -930,6 +1524,18 @@
     ""
   ],
   [
+    "cytotox",
+    "Cytotoxic (Waste)",
+    "Surgery",
+    "BMW Yellow(h) hazardous drug waste"
+  ],
+  [
+    "d / /d",
+    "Day(s) / Per Day",
+    "Labs/Rad",
+    "Duration / dosing interval"
+  ],
+  [
     "D-dimer",
     "Fibrin Degradation Fragment D-dimer",
     "Labs/Rad",
@@ -940,6 +1546,12 @@
     "D2 Lymphadenectomy",
     "Surgery",
     "Standard nodal dissection for curable gastric cancer"
+  ],
+  [
+    "D4 / D7",
+    "Day 4 / Day 7",
+    "Labs/Rad",
+    "Post-methotrexate β-hCG follow-up days (≥15% drop)"
   ],
   [
     "D5",
@@ -966,6 +1578,18 @@
     "Hepatitis C therapy"
   ],
   [
+    "DAMPs",
+    "Damage-Associated Molecular Patterns",
+    "Labs/Rad",
+    "Sterile trauma signals (uric acid, DNA, ATP) in post-op fever"
+  ],
+  [
+    "DAT",
+    "Direct Antiglobulin Test (Coombs)",
+    "Labs/Rad",
+    "Hemolytic transfusion reaction workup"
+  ],
+  [
     "DBP",
     "Diastolic Blood Pressure",
     "Clinical",
@@ -990,6 +1614,24 @@
     "Antifilarial therapy for endemic lymphatic filariasis"
   ],
   [
+    "Derm",
+    "Dermatology",
+    "Clinical",
+    "Specialty / clinic shorthand"
+  ],
+  [
+    "Dex / dex",
+    "Dexamethasone",
+    "Surgery",
+    "Potent glucocorticoid (1.5 mg Dex ≈ 40 mg HC)"
+  ],
+  [
+    "DEXA",
+    "Dual-Energy X-ray Absorptiometry",
+    "Labs/Rad",
+    "Bone mineral density scan (distractor)"
+  ],
+  [
     "DFU",
     "Diabetic Foot Ulcer",
     "Clinical",
@@ -1006,6 +1648,12 @@
     "Deep Inferior Epigastric Perforator Flap",
     "Surgery",
     "Autologous breast reconstruction free flap sparing rectus muscle"
+  ],
+  [
+    "disinf.",
+    "Disinfection",
+    "Surgery",
+    "Low/intermediate/high-level reprocessing"
   ],
   [
     "DKA",
@@ -1044,6 +1692,18 @@
     "Patient identifier"
   ],
   [
+    "DON",
+    "Dysthyroid Optic Neuropathy",
+    "Clinical",
+    "Graves orbitopathy emergency — normal VA does not exclude"
+  ],
+  [
+    "DOR",
+    "Diagnostic Odds Ratio",
+    "Guidelines",
+    "Pooled test accuracy metric (Chest 2011 atelectasis = 1.40)"
+  ],
+  [
     "DPG",
     "2,3-Diphosphoglycerate",
     "Labs/Rad",
@@ -1068,16 +1728,58 @@
     "Severe drug rash"
   ],
   [
+    "DST",
+    "Department of Science and Technology (India)",
+    "Law/Regional",
+    "IASST Bi-AV release authority"
+  ],
+  [
+    "DT / DTs",
+    "Delirium Tremens",
+    "Clinical",
+    "Severe alcohol withdrawal (~48–96 hr; CIWA-Ar >15)"
+  ],
+  [
     "DTC",
     "Differentiated Thyroid Cancer",
     "Clinical",
     "Papillary & follicular thyroid carcinomas"
   ],
   [
+    "DU",
+    "Duodenal Ulcer",
+    "Clinical",
+    "Perforated DU emergency"
+  ],
+  [
     "DVT",
     "Deep Vein Thrombosis",
     "Clinical",
     ""
+  ],
+  [
+    "DVT/PE",
+    "Deep Vein Thrombosis / Pulmonary Embolism",
+    "Clinical",
+    "Combined VTE shorthand"
+  ],
+  [
+    "dx",
+    "Diagnosis",
+    "Clinical",
+    "Standard chart shorthand"
+  ],
+  [
+    "E",
+    "Emergency (ASA PS Modifier)",
+    "Guidelines",
+    "Added to ASA I–V for emergency procedures (e.g. IIIE)"
+  ],
+  [
+    "e.g.",
+    "For Example (exempli gratia)",
+    "Guidelines",
+    "Latin abbreviation in notes & checklists"
   ],
   [
     "E/V/M",
@@ -1116,6 +1818,24 @@
     ""
   ],
   [
+    "ECR",
+    "European Congress of Radiology",
+    "Guidelines",
+    "EPOS ECR 2024 imaging poster"
+  ],
+  [
+    "ED",
+    "Emergency Department",
+    "Clinical",
+    "Casualty / acute intake bay"
+  ],
+  [
+    "ed.",
+    "Edition (or Editor)",
+    "Guidelines",
+    "Textbook / guideline citation shorthand"
+  ],
+  [
     "EDH",
     "Epidural Hematoma",
     "Clinical",
@@ -1134,10 +1854,22 @@
     "EBM / ARR & NNT"
   ],
   [
+    "EF",
+    "Ejection Fraction",
+    "Labs/Rad",
+    "Cardiac systolic function (<40% ASA IV example)"
+  ],
+  [
     "eFAST",
     "Extended Focused Assessment with Sonography in Trauma",
     "Labs/Rad",
     "FAST + bilateral lung US"
+  ],
+  [
+    "eFONA",
+    "Emergency Front-of-Neck Airway",
+    "Surgery",
+    "Scalpel-bougie-tube rescue in CICO"
   ],
   [
     "EFV",
@@ -1170,10 +1902,28 @@
     "Groin hernia classification"
   ],
   [
+    "EM",
+    "Emergency Medicine",
+    "Clinical",
+    "EM:RAP / EM Cases"
+  ],
+  [
     "ENT",
     "Ear, Nose & Throat",
     "Surgery",
     "Otorhinolaryngology"
+  ],
+  [
+    "EO",
+    "External Oblique",
+    "Surgery",
+    "Abdominal wall muscle / aponeurosis"
+  ],
+  [
+    "epi",
+    "Epinephrine (Adrenaline)",
+    "Surgery",
+    "Clipped drug name"
   ],
   [
     "EPO",
@@ -1186,6 +1936,12 @@
     "European Position Paper on Rhinosinusitis and Nasal Polyps",
     "Guidelines",
     ""
+  ],
+  [
+    "equiv.",
+    "Equivalent",
+    "Surgery",
+    "Dose / formulation equivalence"
   ],
   [
     "ER",
@@ -1212,10 +1968,22 @@
     ""
   ],
   [
+    "ESAIC",
+    "European Society of Anaesthesiology and Intensive Care",
+    "Guidelines",
+    "Pediatric 1-hr clear-fluid fasting"
+  ],
+  [
     "ESGE",
     "European Society of Gastrointestinal Endoscopy",
     "Guidelines",
     ""
+  ],
+  [
+    "esp.",
+    "Especially",
+    "Clinical",
+    "Qualifier shorthand"
   ],
   [
     "ESR",
@@ -1230,6 +1998,12 @@
     "2020 ALI guideline"
   ],
   [
+    "et al.",
+    "And Others (et alii)",
+    "Guidelines",
+    "Citation shorthand for multiple authors"
+  ],
+  [
     "EtCO2",
     "End-Tidal Carbon Dioxide",
     "Labs/Rad",
@@ -1242,10 +2016,34 @@
     "Low-temperature gas sterilization for heat-sensitive scopes"
   ],
   [
+    "EtO / ETO",
+    "Ethylene Oxide",
+    "Surgery",
+    "Low-temp sterilizer for heat-sensitive critical gear"
+  ],
+  [
     "ETT",
     "Endotracheal Tube",
     "Surgery",
     ""
+  ],
+  [
+    "EU",
+    "European Union",
+    "Law/Regional",
+    "EU hyponatremia rescue (150 mL 3% NaCl/20 min)"
+  ],
+  [
+    "EUA",
+    "Examination Under Anesthesia",
+    "Surgery",
+    "Complex perianal / horseshoe abscess"
+  ],
+  [
+    "euDKA",
+    "Euglycemic Diabetic Ketoacidosis",
+    "Clinical",
+    "SGLT2i peri-op complication (normal/mod glucose + ketones)"
   ],
   [
     "EUGOGO",
@@ -1270,6 +2068,12 @@
     "Endoscopic Variceal Ligation",
     "Surgery",
     "First-line banding for bleeding esophageal varices"
+  ],
+  [
+    "Ext. / Inf.",
+    "External / Inferior",
+    "Surgery",
+    "Anatomical abbreviations in SVGs"
   ],
   [
     "F(ab')2",
@@ -1302,10 +2106,22 @@
     ""
   ],
   [
+    "FENa",
+    "Fractional Excretion of Sodium",
+    "Labs/Rad",
+    "<1% prerenal vs >2–3% ATN (unreliable on diuretics)"
+  ],
+  [
     "FES",
     "Fat Embolism Syndrome",
     "Clinical",
     "Gurd criteria after long-bone fracture"
+  ],
+  [
+    "FEUrea",
+    "Fractional Excretion of Urea",
+    "Labs/Rad",
+    "Preferred on diuretics (<35% prerenal vs >50% intrinsic)"
   ],
   [
     "FFP",
@@ -1338,6 +2154,12 @@
     "Confirms HER2 amplification when IHC is equivocal (2+)"
   ],
   [
+    "FIZE",
+    "FIZE Medical",
+    "Guidelines",
+    "KDIGO AKI / urine output summary"
+  ],
+  [
     "FLUS",
     "Follicular Lesion of Undetermined Significance",
     "Guidelines",
@@ -1350,16 +2172,52 @@
     ""
   ],
   [
+    "FN",
+    "False Negative — or Follicular Neoplasm",
+    "Guidelines",
+    "Context-dependent: biostats NPV vs Bethesda Cat IV"
+  ],
+  [
     "FNAC",
     "Fine-Needle Aspiration Cytology",
     "Surgery",
     ""
   ],
   [
+    "FNHTR",
+    "Febrile Non-Hemolytic Transfusion Reaction",
+    "Clinical",
+    "Fever/chills post-transfusion reaction"
+  ],
+  [
     "FOOSH",
     "Fall On Outstretched Hand",
     "Clinical",
     "Classic mechanism for Colles' & scaphoid fractures"
+  ],
+  [
+    "Form 4 / Form 4A",
+    "MCCD Death Certificate Forms",
+    "Law/Regional",
+    "Form 4 = institutional/hospital; Form 4A = home/non-institutional"
+  ],
+  [
+    "FP",
+    "False Positive",
+    "Guidelines",
+    "Biostats contingency term (PPV)"
+  ],
+  [
+    "FQ",
+    "Fluoroquinolone",
+    "Surgery",
+    "120-min pre-incision SAP window (like vancomycin)"
+  ],
+  [
+    "Fr",
+    "French (Charrière Catheter Gauge)",
+    "Surgery",
+    "Outer diameter unit (1 Fr = 0.33 mm; Fr ÷ 3 = mm)"
   ],
   [
     "FRC",
@@ -1380,6 +2238,12 @@
     "Hematogenous spread; cannot exclude from adenoma on FNAC alone"
   ],
   [
+    "FTK",
+    "Field Testing Kit",
+    "Labs/Rad",
+    "Tube-well water arsenic screening kit"
+  ],
+  [
     "FTS",
     "Filariasis Test Strip",
     "Labs/Rad",
@@ -1396,6 +2260,48 @@
     "Fundamental Use of Surgical Energy",
     "Guidelines",
     "SAGES electrosurgery & energy-device safety program"
+  ],
+  [
+    "fx",
+    "Fracture",
+    "Surgery",
+    "Standard chart shorthand (e.g. open fx)"
+  ],
+  [
+    "g",
+    "Gram — or Gauge (G, Birmingham Wire Gauge)",
+    "Labs/Rad",
+    "Context-dependent: mass unit vs needle/IV cannula bore (lower G = wider)"
+  ],
+  [
+    "G.S.R.",
+    "General Statutory Rules (Gazette of India)",
+    "Law/Regional",
+    "BMW Rules notifications (G.S.R. 343(E), 293(E))"
+  ],
+  [
+    "g/dL",
+    "Grams per Deciliter",
+    "Labs/Rad",
+    "Hemoglobin / albumin concentration"
+  ],
+  [
+    "g/kg",
+    "Grams per Kilogram",
+    "Labs/Rad",
+    "Weight-based dose (e.g. mannitol 1–2 g/kg)"
+  ],
+  [
+    "g/L",
+    "Grams per Liter",
+    "Labs/Rad",
+    "SI hemoglobin concentration (g/dL × 10)"
+  ],
+  [
+    "G1 / G3a / G3b / G4 / G5",
+    "KDIGO CKD GFR Categories (G1–G5)",
+    "Labs/Rad",
+    "eGFR strata (≥90, 45–59, 30–44, 15–29, <15)"
   ],
   [
     "GA",
@@ -1428,6 +2334,12 @@
     "Severe TBI = post-resus GCS 3–8"
   ],
   [
+    "Gd",
+    "Gadolinium",
+    "Labs/Rad",
+    "MRI contrast agent (Group II safer in CKD)"
+  ],
+  [
     "GDA",
     "Gastroduodenal Artery",
     "Clinical",
@@ -1452,6 +2364,12 @@
     "Laparoscopic groin triangle of pain"
   ],
   [
+    "GFR",
+    "Glomerular Filtration Rate",
+    "Labs/Rad",
+    "~50% lost before SCr rises (see eGFR)"
+  ],
+  [
     "GGT",
     "Gamma-Glutamyl Transferase",
     "Labs/Rad",
@@ -1464,16 +2382,88 @@
     ""
   ],
   [
+    "GIP",
+    "Glucose-Dependent Insulinotropic Polypeptide",
+    "Surgery",
+    "Dual GIP/GLP-1 receptor agonists (e.g. tirzepatide) — peri-op aspiration hold"
+  ],
+  [
+    "GJ",
+    "Gujarat",
+    "Law/Regional",
+    "State tag (NSCAEM top-5 SCD states)"
+  ],
+  [
     "GLP-1",
     "Glucagon-Like Peptide-1 Receptor Agonist",
     "Surgery",
     "Pre-op aspiration / hold review"
   ],
   [
+    "Glu",
+    "Glucose",
+    "Labs/Rad",
+    "POC/serum glucose shorthand"
+  ],
+  [
+    "Glut.",
+    "Glutaraldehyde",
+    "Surgery",
+    "High-level disinfectant (≥2.4%)"
+  ],
+  [
+    "GOLDMARK",
+    "Glycols, Oxoproline, L-lactate, D-lactate, Methanol, Aspirin, Renal failure, Ketoacidosis",
+    "Labs/Rad",
+    "HAGMA etiology mnemonic"
+  ],
+  [
     "GOO",
     "Gastric Outlet Obstruction",
     "Clinical",
     "HypoCl, hypoK metabolic alkalosis + paradoxical aciduria"
+  ],
+  [
+    "Gr",
+    "Grade",
+    "Clinical",
+    "Severity grade (e.g. TG18 Gr I–III, Encephalopathy Gr 1–4)"
+  ],
+  [
+    "gran.",
+    "Granulomas",
+    "Labs/Rad",
+    "e.g. caseating granulomas in ileocecal TB"
+  ],
+  [
+    "gtt",
+    "Drops (guttae)",
+    "Surgery",
+    "Latin Rx unit (e.g. SSKI 5 gtt q6h)"
+  ],
+  [
+    "Gyn",
+    "Gynecology / Gynecologic",
+    "Surgery",
+    "Specialty shorthand"
+  ],
+  [
+    "H+",
+    "Hydrogen Ion",
+    "Labs/Rad",
+    "Henderson equation: [H+] = 24 × PaCO2 ÷ HCO3⁻"
+  ],
+  [
+    "H2",
+    "Histamine-2 Receptor",
+    "Surgery",
+    "H2 blockers raise gastric pH >5.5"
+  ],
+  [
+    "H2O",
+    "Water",
+    "Labs/Rad",
+    "Used in cm H2O airway pressure"
   ],
   [
     "H2O2",
@@ -1494,6 +2484,12 @@
     ""
   ],
   [
+    "haloper.",
+    "Haloperidol",
+    "Surgery",
+    "Antipsychotic (delirium — watch QTc)"
+  ],
+  [
     "Hb",
     "Hemoglobin",
     "Labs/Rad",
@@ -1510,6 +2506,18 @@
     "Glycated Hemoglobin",
     "Labs/Rad",
     "3-month average glycemic control marker; pre-op optimization"
+  ],
+  [
+    "HbAS",
+    "Sickle Cell Trait (Heterozygous HbA + HbS)",
+    "Labs/Rad",
+    "Confirm vs HbSS via HPLC"
+  ],
+  [
+    "HBB",
+    "Hemoglobin Subunit Beta Gene",
+    "Labs/Rad",
+    "Beta-globin gene (distractor)"
   ],
   [
     "HBeAg",
@@ -1542,16 +2550,34 @@
     "Active HBV marker"
   ],
   [
+    "HbSS",
+    "Homozygous Sickle Cell Disease",
+    "Labs/Rad",
+    "Confirmed by HPLC"
+  ],
+  [
     "HBV",
     "Hepatitis B Virus",
     "Clinical",
     "NSI PEP depends on HBsAg/anti-HBs"
   ],
   [
+    "HC",
+    "Hydrocortisone",
+    "Surgery",
+    "Stress-dose / thyroid storm steroid"
+  ],
+  [
     "HCC",
     "Hepatocellular Carcinoma",
     "Clinical",
     ""
+  ],
+  [
+    "hCG",
+    "Human Chorionic Gonadotropin",
+    "Labs/Rad",
+    "Pregnancy hormone (see β-hCG)"
   ],
   [
     "HCl",
@@ -1566,10 +2592,22 @@
     ""
   ],
   [
+    "HCO3 / HCO3⁻",
+    "Bicarbonate (Ion)",
+    "Labs/Rad",
+    "Normal arterial 22–26 mEq/L"
+  ],
+  [
     "HCV",
     "Hepatitis C Virus",
     "Clinical",
     "NSI follow-up serology/RNA"
+  ],
+  [
+    "HCW / HCWs",
+    "Healthcare Worker(s)",
+    "Clinical",
+    "Occupational exposure / NSI PEP context"
   ],
   [
     "HELLP",
@@ -1596,6 +2634,36 @@
     ""
   ],
   [
+    "HHS",
+    "Hyperosmolar Hyperglycemic State",
+    "Clinical",
+    "Medical mimic of acute abdomen alongside DKA"
+  ],
+  [
+    "HIC",
+    "High-Income Countries",
+    "Law/Regional",
+    "SSI rate comparison vs LMICs"
+  ],
+  [
+    "HIDA",
+    "Hepatobiliary Iminodiacetic Acid Scan",
+    "Labs/Rad",
+    "Nuclear cholescintigraphy"
+  ],
+  [
+    "high-E",
+    "High-Energy",
+    "Surgery",
+    "Trauma mechanism shorthand (Gustilo-Anderson)"
+  ],
+  [
+    "HIIT",
+    "High-Intensity Interval Training",
+    "Clinical",
+    "Exercise / prehab distractor"
+  ],
+  [
     "HIV",
     "Human Immunodeficiency Virus",
     "Clinical",
@@ -1606,6 +2674,24 @@
     "Human Leukocyte Antigen",
     "Labs/Rad",
     "MHC tissue-typing match key to preventing transplant rejection"
+  ],
+  [
+    "HLD",
+    "High-Level Disinfection",
+    "Surgery",
+    "Minimum for Spaulding semi-critical items"
+  ],
+  [
+    "HNA",
+    "Human Neutrophil Antigen",
+    "Labs/Rad",
+    "Donor anti-HNA antibodies mediate TRALI"
+  ],
+  [
+    "HOB",
+    "Head of Bed",
+    "Surgery",
+    "Elevate HOB >30° before WSC challenge"
   ],
   [
     "HPA",
@@ -1638,6 +2724,12 @@
     ""
   ],
   [
+    "hr / h",
+    "Hour(s)",
+    "Labs/Rad",
+    "Time unit"
+  ],
+  [
     "HRM",
     "High-Resolution Esophageal Manometry",
     "Labs/Rad",
@@ -1662,10 +2754,34 @@
     "Chronic elevated blood pressure"
   ],
   [
+    "hx",
+    "History",
+    "Clinical",
+    "Clinical history shorthand"
+  ],
+  [
+    "hyperK",
+    "Hyperkalemia",
+    "Clinical",
+    "Elevated serum K⁺ (>5.5 mEq/L)"
+  ],
+  [
+    "HypoCl/K met alk",
+    "Hypochloremic, Hypokalemic Metabolic Alkalosis",
+    "Clinical",
+    "Classic HPS / gastric outlet obstruction pattern"
+  ],
+  [
     "I&D",
     "Incision and Drainage",
     "Surgery",
     "Rule out pseudoaneurysm first"
+  ],
+  [
+    "IA",
+    "CDC Category IA Recommendation",
+    "Guidelines",
+    "Strongly recommended (high-to-moderate quality evidence — SSI guidelines)"
   ],
   [
     "IAP",
@@ -1674,10 +2790,28 @@
     "Abdominal compartment syndrome monitoring"
   ],
   [
+    "IAPA",
+    "Indian Association of Paediatric Anaesthesiologists",
+    "Guidelines",
+    "2023 fasting advisory"
+  ],
+  [
     "IASST",
     "Institute of Advanced Study in Science and Technology",
     "Law/Regional",
     "Guwahati, Assam"
+  ],
+  [
+    "iatroX",
+    "iatroX Clinical Reference",
+    "Guidelines",
+    "FENa vs FEUrea summary"
+  ],
+  [
+    "IB",
+    "CDC Category IB Recommendation",
+    "Guidelines",
+    "Strongly recommended (low-quality evidence or accepted practice — SSI guidelines)"
   ],
   [
     "IBD",
@@ -1690,6 +2824,12 @@
     "Ileocecal",
     "Clinical",
     "Meckel's diverticulum sits ~2 ft proximal to the IC valve"
+  ],
+  [
+    "iCa / iCa2+",
+    "Ionized Calcium",
+    "Labs/Rad",
+    "Active free calcium fraction (critical crisis ≤2.8 mg/dL)"
   ],
   [
     "ICD",
@@ -1722,6 +2862,12 @@
     ""
   ],
   [
+    "ID",
+    "Identification / Inpatient ID / Infectious Diseases",
+    "Law/Regional",
+    "Context-dependent: MLC ID marks, patient IP/ID, or ID specialty"
+  ],
+  [
     "IDSA",
     "Infectious Diseases Society of America",
     "Guidelines",
@@ -1738,6 +2884,12 @@
     "Instructions For Use",
     "Surgery",
     ""
+  ],
+  [
+    "IG",
+    "Immunoglobulin (Standard)",
+    "Surgery",
+    "Ineffective for HCV PEP"
   ],
   [
     "IgE",
@@ -1762,6 +2914,48 @@
     "Ischemic Heart Disease",
     "Clinical",
     "Individualize transfusion threshold in active bleed/ACS"
+  ],
+  [
+    "IHN",
+    "International Haemovigilance Network",
+    "Guidelines",
+    "2019 revised TACO definition"
+  ],
+  [
+    "IIB",
+    "BTF Level IIB Recommendation",
+    "Guidelines",
+    "Severe TBI ICP >22 mmHg threshold"
+  ],
+  [
+    "IIIA",
+    "Gustilo-Anderson Type IIIA Open Fracture",
+    "Surgery",
+    "High-energy / >10 cm / gross contamination; adequate soft-tissue cover"
+  ],
+  [
+    "IIIB",
+    "Gustilo-Anderson Type IIIB Open Fracture",
+    "Surgery",
+    "Extensive soft-tissue loss / periosteal stripping; needs flap cover"
+  ],
+  [
+    "IIIC",
+    "Gustilo-Anderson Type IIIC Open Fracture",
+    "Surgery",
+    "Open fracture with arterial injury requiring vascular repair"
+  ],
+  [
+    "IJCMPH",
+    "Int. J. of Community Medicine & Public Health",
+    "Guidelines",
+    "Tribal SCD burden study"
+  ],
+  [
+    "IJMEDPH",
+    "Int. J. of Medicine and Public Health",
+    "Guidelines",
+    "2026 SSI epidemiology source"
   ],
   [
     "IJV",
@@ -1800,10 +2994,22 @@
     ""
   ],
   [
+    "Inj",
+    "Injection",
+    "Surgery",
+    "Hospital order / Rx prefix"
+  ],
+  [
     "INR",
     "International Normalized Ratio",
     "Labs/Rad",
     ""
+  ],
+  [
+    "INSAKA",
+    "Indian Society of Nephrology / AKI Protocol",
+    "Guidelines",
+    "10 mg nebulized salbutamol protocol"
   ],
   [
     "INSEMA",
@@ -1812,16 +3018,40 @@
     "Evaluated omitting SLNB in selected small cN0 breast cancers"
   ],
   [
+    "Int J Biol Macromol",
+    "International Journal of Biological Macromolecules",
+    "Guidelines",
+    "IASST Bi-AV paper (2026)"
+  ],
+  [
+    "int.",
+    "Intermediate",
+    "Surgery",
+    "Intermediate-level disinfection"
+  ],
+  [
     "IO",
     "Intraosseous",
     "Surgery",
     "Rapid rescue vascular access in shock when PIV access fails"
   ],
   [
+    "IOC",
+    "Intraoperative Cholangiography",
+    "Surgery",
+    "CBD stone assessment during lap chole"
+  ],
+  [
     "IOP",
     "Intraocular Pressure",
     "Clinical",
     "Elevated in AACG / retrobulbar hemorrhage"
+  ],
+  [
+    "IP",
+    "Intraperitoneal / Infundibulopelvic / Inpatient ID",
+    "Surgery",
+    "Context-dependent: RCRI high-risk surgery, gyn lig., or ward IP number"
   ],
   [
     "IPAA",
@@ -1834,6 +3064,18 @@
     "Indian Penal Code",
     "Law/Regional",
     "legacy; replaced by BNS 2023; also Infection Prev & Control in PSM"
+  ],
+  [
+    "IQ",
+    "Intelligence Quotient",
+    "Clinical",
+    "Appelbaum capacity MCQ distractor"
+  ],
+  [
+    "IR",
+    "Interventional Radiology",
+    "Surgery",
+    "Image-guided drainage / embolization"
   ],
   [
     "IRP",
@@ -1860,10 +3102,22 @@
     "Reflex test (e.g., FISH) when breast HER2 IHC is equivocal (2+)"
   ],
   [
+    "ISJ",
+    "International Surgery Journal",
+    "Guidelines",
+    "Boey score validation studies"
+  ],
+  [
     "ISO",
     "International Organization for Standardization",
     "Guidelines",
     "IV cannula sizing/color"
+  ],
+  [
+    "IT",
+    "Intrathoracic",
+    "Surgery",
+    "High-risk surgical category in Lee's RCRI"
   ],
   [
     "IU",
@@ -1890,16 +3144,46 @@
     ""
   ],
   [
+    "IVDU",
+    "Intravenous Drug Use / User",
+    "Clinical",
+    "Risk factor for mycotic pseudoaneurysm"
+  ],
+  [
     "IVF",
     "Intravenous Fluid(s)",
     "Surgery",
     "or In Vitro Fertilization; context-dependent"
   ],
   [
+    "JAAOS",
+    "Journal of the American Academy of Orthopaedic Surgeons",
+    "Guidelines",
+    "2020 open-fracture antibiotic guide"
+  ],
+  [
+    "JAMA / JAMA Surg",
+    "Journal of the American Medical Association (Surgery)",
+    "Guidelines",
+    "Sepsis-3, SGLT2i 2025 & CDC 2017"
+  ],
+  [
+    "JAPI",
+    "Journal of the Association of Physicians of India",
+    "Guidelines",
+    "HIV PEP guidelines review"
+  ],
+  [
     "JE",
     "Japanese Encephalitis",
     "Clinical",
     "Endemic acute encephalitis — UP/Assam"
+  ],
+  [
+    "JES",
+    "Journal of the Endocrine Society",
+    "Guidelines",
+    "Endocrine Society 2023 source"
   ],
   [
     "JH",
@@ -1920,6 +3204,12 @@
     "Compress bulb to keep active negative pressure"
   ],
   [
+    "JPAD",
+    "Journal of Pakistan Assoc. of Dermatologists",
+    "Guidelines",
+    "WB arsenicosis cohort studies"
+  ],
+  [
     "JR1",
     "Junior Resident Year 1",
     "Surgery",
@@ -1930,6 +3220,30 @@
     "Jugular Venous Pressure",
     "Clinical",
     ""
+  ],
+  [
+    "k (4k–18k)",
+    "Thousand (×10³/µL)",
+    "Labs/Rad",
+    "WBC count shorthand (e.g. 12k cholangitis, 18k cholecystitis)"
+  ],
+  [
+    "K (TEG)",
+    "K Time (TEG Clot Kinetics)",
+    "Labs/Rad",
+    "Fibrin polymerization speed (analogous to ROTEM CFT)"
+  ],
+  [
+    "K+ / K⁺",
+    "Potassium Ion",
+    "Labs/Rad",
+    "Major intracellular cation (3.5–5.0 mEq/L)"
+  ],
+  [
+    "kcal / kcal/day",
+    "Kilocalorie(s) (per Day)",
+    "Surgery",
+    "Nutrition / refeeding energy target"
   ],
   [
     "KCl",
@@ -1944,10 +3258,40 @@
     "AKI staging"
   ],
   [
+    "kg",
+    "Kilogram",
+    "Labs/Rad",
+    "Weight unit (dosing / BMI)"
+  ],
+  [
+    "kg/m²",
+    "Kilograms per Square Meter",
+    "Labs/Rad",
+    "BMI unit"
+  ],
+  [
     "Ki-67",
     "Proliferation Index Marker Ki-67",
     "Labs/Rad",
     "Higher index helps distinguish Luminal B from Luminal A breast cancer"
+  ],
+  [
+    "KRAS",
+    "Kirsten Rat Sarcoma Viral Oncogene",
+    "Labs/Rad",
+    "Oncogene (MH genetics distractor)"
+  ],
+  [
+    "L",
+    "Liter (or Length)",
+    "Labs/Rad",
+    "Volume unit; also pyloric length (L) on US"
+  ],
+  [
+    "L/min / mL/min",
+    "Liters / Milliliters per Minute",
+    "Labs/Rad",
+    "Oxygen flow / infusion / eGFR rate"
   ],
   [
     "LAMA",
@@ -1956,16 +3300,46 @@
     "Document informed refusal carefully"
   ],
   [
+    "Lap / Lap Chole",
+    "Laparoscopic / Laparoscopic Cholecystectomy",
+    "Surgery",
+    "Minimally invasive surgery shorthand"
+  ],
+  [
     "LAST",
     "Local Anesthetic Systemic Toxicity",
     "Clinical",
     "Treated with 20% lipid emulsion"
   ],
   [
+    "Lat. dorsi",
+    "Latissimus Dorsi",
+    "Surgery",
+    "Posterior border of Triangle of Safety"
+  ],
+  [
+    "lat. mall. / med. mall.",
+    "Lateral / Medial Malleolus",
+    "Clinical",
+    "Arterial vs venous leg ulcer landmarks"
+  ],
+  [
+    "LC",
+    "Laparoscopic Cholecystectomy",
+    "Surgery",
+    "Early LC (3–7 d) in mild TG18 / biliary pancreatitis"
+  ],
+  [
     "LD",
     "Latissimus Dorsi Flap",
     "Surgery",
     "Pedicled workhorse flap for chest-wall / breast reconstruction"
+  ],
+  [
+    "Le a-b-",
+    "Lewis-Antigen Negative Phenotype",
+    "Labs/Rad",
+    "5–10% of population cannot synthesize CA 19-9"
   ],
   [
     "LEMON",
@@ -1996,6 +3370,12 @@
     "Luteinizing Hormone",
     "Labs/Rad",
     "Pituitary gonadotropin; gynecomastia/endocrine workup"
+  ],
+  [
+    "LITFL",
+    "Life in the Fast Lane",
+    "Guidelines",
+    "FOAMed critical care / Allen / TEG reference"
   ],
   [
     "LLQ",
@@ -2034,16 +3414,46 @@
     "e.g. Enoxaparin"
   ],
   [
+    "LOCC",
+    "Lateral Orbital Canthotomy & Cantholysis",
+    "Surgery",
+    "Emergent retrobulbar hemorrhage decompression (<2 hr)"
+  ],
+  [
     "LOS",
     "Length of Stay",
     "Surgery",
     ""
   ],
   [
+    "LP",
+    "Lumbar Puncture",
+    "Labs/Rad",
+    "Never delay AES hypoglycemia treatment for CT/LP"
+  ],
+  [
+    "LPI",
+    "Laser Peripheral Iridotomy",
+    "Surgery",
+    "Definitive treatment for AACG"
+  ],
+  [
+    "LPS",
+    "Lipopolysaccharide",
+    "Labs/Rad",
+    "Gram-negative bacterial PAMP"
+  ],
+  [
     "LR",
     "Lactated Ringer's",
     "Surgery",
     "Ringer's Lactate; balanced crystalloid"
+  ],
+  [
+    "LSCD",
+    "Limbal Stem Cell Deficiency",
+    "Clinical",
+    "Late complication of severe ocular chemical burns"
   ],
   [
     "LUD",
@@ -2064,6 +3474,18 @@
     "TEG hyperfibrinolysis parameter"
   ],
   [
+    "lytes",
+    "Electrolytes",
+    "Labs/Rad",
+    "Ward shorthand (Na, K, Cl, HCO3, PO4, Mg, Ca)"
+  ],
+  [
+    "M / F",
+    "Male / Female",
+    "Clinical",
+    "Case vignette shorthand (e.g. 64M, 32F)"
+  ],
+  [
     "M6G",
     "Morphine-6-Glucuronide",
     "Surgery",
@@ -2076,10 +3498,28 @@
     "TEG clot strength / platelets"
   ],
   [
+    "MACE",
+    "Major Adverse Cardiovascular Events",
+    "Clinical",
+    "Peri-op cardiac outcome tracked by RCRI"
+  ],
+  [
+    "maint",
+    "Maintenance",
+    "Surgery",
+    "Maintenance IV fluid rate"
+  ],
+  [
     "MAL",
     "Mid-Axillary Line",
     "Clinical",
     "ECG V6 & ICD triangle-of-safety landmark"
+  ],
+  [
+    "Mammo",
+    "Mammography",
+    "Labs/Rad",
+    "Breast imaging (≥35–40 yr)"
   ],
   [
     "MANTRELS",
@@ -2112,10 +3552,22 @@
     "ROTEM platelets + fibrinogen"
   ],
   [
+    "mcg / µg",
+    "Microgram",
+    "Labs/Rad",
+    "1 µg = 0.001 mg (also typed ug)"
+  ],
+  [
     "MCL",
     "Mid-Clavicular Line",
     "Clinical",
     "ECG lead V4 landmark (5th ICS)"
+  ],
+  [
+    "MD",
+    "Doctor of Medicine",
+    "Guidelines",
+    "Author credential in media attributions"
   ],
   [
     "MDA",
@@ -2124,10 +3576,28 @@
     "NCVBDC annual filariasis elimination program (DEC + albendazole)"
   ],
   [
+    "MDCalc",
+    "MDCalc Clinical Calculators",
+    "Guidelines",
+    "Scoring calculator reference"
+  ],
+  [
+    "MDR",
+    "Multidrug-Resistant",
+    "Clinical",
+    "Antimicrobial resistance risk from prolonged SAP"
+  ],
+  [
     "MDT",
     "Multidisciplinary Team",
     "Surgery",
     ""
+  ],
+  [
+    "meds",
+    "Medications",
+    "Surgery",
+    "Ward shorthand"
   ],
   [
     "MELD",
@@ -2148,10 +3618,82 @@
     "RET mutation; exclude pheochromocytoma before MTC surgery"
   ],
   [
+    "mEq",
+    "Milliequivalent",
+    "Labs/Rad",
+    "Electrolyte amount unit"
+  ],
+  [
+    "mEq/hr",
+    "Milliequivalents per Hour",
+    "Labs/Rad",
+    "Electrolyte infusion rate"
+  ],
+  [
     "mEq/L",
     "Milliequivalents per Liter",
     "Labs/Rad",
     "Electrolyte concentration unit"
+  ],
+  [
+    "MET / METs",
+    "Metabolic Equivalent of Task",
+    "Clinical",
+    "Peri-op functional capacity cutoff (<4 METs = <1 flight stairs)"
+  ],
+  [
+    "Met Alk",
+    "Metabolic Alkalosis",
+    "Labs/Rad",
+    "Elevated HCO3⁻ acid-base disorder"
+  ],
+  [
+    "metHb",
+    "Methemoglobin",
+    "Labs/Rad",
+    "Left-shifts oxyhemoglobin curve & alters SpO2"
+  ],
+  [
+    "mg",
+    "Milligram",
+    "Labs/Rad",
+    "Drug / mass unit"
+  ],
+  [
+    "mg/day",
+    "Milligrams per Day",
+    "Surgery",
+    "Daily medication dose"
+  ],
+  [
+    "mg/dL",
+    "Milligrams per Deciliter",
+    "Labs/Rad",
+    "Glucose / Cr / bilirubin unit"
+  ],
+  [
+    "mg/kg",
+    "Milligrams per Kilogram",
+    "Labs/Rad",
+    "Weight-based drug dose"
+  ],
+  [
+    "mg/m²",
+    "Milligrams per Square Meter (BSA)",
+    "Labs/Rad",
+    "Body-surface-area-based dose (e.g. MTX 50 mg/m²)"
+  ],
+  [
+    "mg/mL",
+    "Milligrams per Milliliter",
+    "Labs/Rad",
+    "Drug concentration"
+  ],
+  [
+    "Mg2+ / Mg²⁺",
+    "Magnesium Ion",
+    "Labs/Rad",
+    "Cofactor to replete in refractory hypoK/Ca & alcohol withdrawal"
   ],
   [
     "MgSO4",
@@ -2160,10 +3702,52 @@
     "First-line for torsades de pointes (2 g IV) & eclampsia"
   ],
   [
+    "MH",
+    "Malignant Hyperthermia",
+    "Clinical",
+    "Hypermetabolic crisis triggered by volatiles / succinylcholine"
+  ],
+  [
+    "MH (State)",
+    "Maharashtra",
+    "Law/Regional",
+    "State tag (NSCAEM top-5 SCD states; see MH = Malignant Hyperthermia)"
+  ],
+  [
+    "MHA",
+    "Ministry of Home Affairs (India)",
+    "Law/Regional",
+    "BNS/BNSS/BSA commencement notifications"
+  ],
+  [
+    "MHAUS",
+    "Malignant Hyperthermia Assoc. of the United States",
+    "Guidelines",
+    "MH crisis protocol"
+  ],
+  [
     "MHRA",
     "Medicines and Healthcare products Regulatory Agency",
     "Guidelines",
     "UK"
+  ],
+  [
+    "MI",
+    "Myocardial Infarction",
+    "Clinical",
+    "Cardiogenic shock / inferior MI acute abdomen mimic"
+  ],
+  [
+    "min",
+    "Minute(s)",
+    "Labs/Rad",
+    "Time unit"
+  ],
+  [
+    "mIU / mIU/mL",
+    "Milli-International Unit(s) (per Milliliter)",
+    "Labs/Rad",
+    "Anti-HBs titer (≥10 mIU/mL protective) & β-hCG"
   ],
   [
     "ML",
@@ -2178,10 +3762,28 @@
     "IV infusion rate"
   ],
   [
+    "mL/kg/day",
+    "Milliliters per Kilogram per Day",
+    "Surgery",
+    "Pediatric daily fluid rate (also mL/kg/d)"
+  ],
+  [
     "mL/kg/hr",
     "Milliliters per Kilogram per Hour",
     "Labs/Rad",
     "Weight-based UOP / fluid target"
+  ],
+  [
+    "mL/kg/hr (mL/kg/h)",
+    "Milliliters per Kilogram per Hour",
+    "Labs/Rad",
+    "Weight-based urine output / fluid infusion target"
+  ],
+  [
+    "mL/min/1.73 m²",
+    "mL/min per 1.73 m² Body Surface Area",
+    "Labs/Rad",
+    "Indexed eGFR unit"
   ],
   [
     "MLC",
@@ -2202,16 +3804,58 @@
     "Pressure unit"
   ],
   [
+    "MMI",
+    "Methimazole",
+    "Surgery",
+    "Thionamide alternative to PTU in thyroid storm"
+  ],
+  [
+    "mmol",
+    "Millimole",
+    "Labs/Rad",
+    "SI molar amount"
+  ],
+  [
     "mmol/L",
     "Millimoles per Liter",
     "Labs/Rad",
     "SI concentration unit"
   ],
   [
+    "MMP",
+    "Matrix Metalloproteinase",
+    "Labs/Rad",
+    "Zinc-dependent remodeling enzyme in wound healing"
+  ],
+  [
+    "mo",
+    "Month(s)",
+    "Labs/Rad",
+    "Age / timeline unit"
+  ],
+  [
+    "Mod / Mod-Sev",
+    "Moderate / Moderate–Severe",
+    "Clinical",
+    "Severity grading shorthand"
+  ],
+  [
+    "MoEFCC",
+    "Ministry of Environment, Forest & Climate Change (India)",
+    "Law/Regional",
+    "BMW Rules annual reporting authority"
+  ],
+  [
     "MoHFW",
     "Ministry of Health & Family Welfare",
     "Law/Regional",
     "India"
+  ],
+  [
+    "MP",
+    "Madhya Pradesh",
+    "Law/Regional",
+    "State tag (NSCAEM top-5 SCD states)"
   ],
   [
     "MRCP",
@@ -2238,6 +3882,12 @@
     ""
   ],
   [
+    "ms",
+    "Millisecond",
+    "Labs/Rad",
+    "ECG interval duration (e.g. QRS ≥120 ms)"
+  ],
+  [
     "MTC",
     "Medullary Thyroid Carcinoma",
     "Clinical",
@@ -2260,6 +3910,18 @@
     "Nausea / Vomiting",
     "Clinical",
     ""
+  ],
+  [
+    "Na+ / Na⁺",
+    "Sodium Ion",
+    "Labs/Rad",
+    "Major extracellular cation (135–145 mEq/L)"
+  ],
+  [
+    "NABH",
+    "National Accreditation Board for Hospitals & Healthcare Providers",
+    "Law/Regional",
+    "Indian hospital quality & BMW audits"
   ],
   [
     "NAC",
@@ -2328,6 +3990,12 @@
     "Regional pit viper / Assam belt"
   ],
   [
+    "neb",
+    "Nebulized",
+    "Surgery",
+    "Inhalation route (e.g. salbutamol)"
+  ],
+  [
     "NEC",
     "Necrotizing Enterocolitis",
     "Clinical",
@@ -2338,6 +4006,12 @@
     "New England Journal of Medicine",
     "Guidelines",
     "Peer-reviewed medical journal & procedural video series"
+  ],
+  [
+    "nEq / nEq/L",
+    "Nanoequivalent / Nanoequivalents per Liter",
+    "Labs/Rad",
+    "Hydrogen ion [H+] concentration (~40 nEq/L at pH 7.40)"
   ],
   [
     "NEX",
@@ -2352,6 +4026,18 @@
     "Ryle's Tube"
   ],
   [
+    "ng / ng/mL",
+    "Nanogram / Nanograms per Milliliter",
+    "Labs/Rad",
+    "Hormone / biomarker unit"
+  ],
+  [
+    "NG12",
+    "NICE Guideline NG12",
+    "Guidelines",
+    "Urgent suspected cancer referral (age ≥30 breast lump)"
+  ],
+  [
     "NGT",
     "Nasogastric Tube",
     "Surgery",
@@ -2362,6 +4048,12 @@
     "National Health Service",
     "Guidelines",
     "UK"
+  ],
+  [
+    "NHSRC",
+    "National Health Systems Resource Centre (India)",
+    "Law/Regional",
+    "MoHFW Snakebite STG"
   ],
   [
     "NICE",
@@ -2394,10 +4086,28 @@
     ""
   ],
   [
+    "NLP",
+    "No Light Perception",
+    "Clinical",
+    "Worst visual acuity grade"
+  ],
+  [
     "NMBA",
     "Neuromuscular Blocking Agent",
     "Surgery",
     "e.g. Succinylcholine, rocuronium"
+  ],
+  [
+    "NMC",
+    "National Medical Commission (India)",
+    "Law/Regional",
+    "NMC Act 2019 registration for RMP BNS 106(1) protection"
+  ],
+  [
+    "NMJ",
+    "Neuromuscular Junction",
+    "Clinical",
+    "Nicotinic cholinergic synapse"
   ],
   [
     "NMSC",
@@ -2418,10 +4128,22 @@
     "e.g. Solid organ trauma"
   ],
   [
+    "norepi",
+    "Norepinephrine (Noradrenaline)",
+    "Surgery",
+    "First-line septic shock vasopressor"
+  ],
+  [
     "NPA",
     "Nasopharyngeal Airway",
     "Surgery",
     "Avoid in suspected base-of-skull fracture"
+  ],
+  [
+    "NPH",
+    "Neutral Protamine Hagedorn (Insulin)",
+    "Surgery",
+    "Intermediate-acting insulin (NOT for acute hyperK)"
   ],
   [
     "NPO",
@@ -2440,6 +4162,18 @@
     "Negative Predictive Value (TN / (TN + FN))",
     "Guidelines",
     ""
+  ],
+  [
+    "NRB",
+    "Non-Rebreather Mask",
+    "Surgery",
+    "High-concentration O2 mask"
+  ],
+  [
+    "NRT",
+    "Nicotine Replacement Therapy",
+    "Surgery",
+    "ERAS 2025 smoking cessation ≥4 wk pre-op"
   ],
   [
     "NS",
@@ -2484,6 +4218,18 @@
     ""
   ],
   [
+    "nutr.",
+    "Nutrition",
+    "Surgery",
+    "ERAS pre-op screening"
+  ],
+  [
+    "NYSORA",
+    "New York School of Regional Anesthesia",
+    "Guidelines",
+    "FDA SGLT2i hold reference"
+  ],
+  [
     "O2",
     "Oxygen",
     "Labs/Rad",
@@ -2494,6 +4240,18 @@
     "Obstetrics & Gynecology",
     "Surgery",
     ""
+  ],
+  [
+    "obstr.",
+    "Obstruction",
+    "Clinical",
+    "Airway / bowel obstruction shorthand"
+  ],
+  [
+    "Octreo/Terli",
+    "Octreotide / Terlipressin",
+    "Surgery",
+    "Vasoactive splanchnic drugs in variceal bleed"
   ],
   [
     "OD",
@@ -2508,6 +4266,18 @@
     "Rapid sodium overcorrection risk"
   ],
   [
+    "OG",
+    "Orogastric (Tube)",
+    "Surgery",
+    "Preferred over NG in base-of-skull / midface fracture"
+  ],
+  [
+    "OP",
+    "Organophosphate / Outpatient / Operation (op)",
+    "Clinical",
+    "Context-dependent: SLUDGE poisoning, clinic, or surgical procedure"
+  ],
+  [
     "OPA",
     "Oropharyngeal (Guedel) Airway",
     "Surgery",
@@ -2520,6 +4290,12 @@
     ""
   ],
   [
+    "Ophth",
+    "Ophthalmology",
+    "Clinical",
+    "Specialty / consult shorthand"
+  ],
+  [
     "OR / OT",
     "Operating Room / Operating Theatre",
     "Surgery",
@@ -2530,6 +4306,12 @@
     "Office of the Registrar General of India",
     "Law/Regional",
     "Oversees MCCD / CRS"
+  ],
+  [
+    "ORMC",
+    "Orlando Regional Medical Center",
+    "Guidelines",
+    "Acute appendicitis EBM guideline"
   ],
   [
     "ORS",
@@ -2550,10 +4332,154 @@
     ""
   ],
   [
+    "OTC",
+    "Over-the-Counter",
+    "Surgery",
+    "Non-prescription medication"
+  ],
+  [
+    "P / T / U (waves)",
+    "P Wave, T Wave, U Wave (ECG)",
+    "Labs/Rad",
+    "HyperK (peaked T, flat P) & HypoK (U wave)"
+  ],
+  [
+    "P_bar",
+    "Barometric Pressure",
+    "Labs/Rad",
+    "Altitude correction factor in Global ARDS (× P_bar/760)"
+  ],
+  [
+    "P-L2 / R-M3",
+    "EHS Groin Hernia Classification Examples",
+    "Surgery",
+    "P/R Primary/Recurrent · L/M/F Lat/Med/Femoral · 1/2/3 size"
+  ],
+  [
     "P/F",
     "PaO2 / FiO2 Ratio",
     "Labs/Rad",
     "ARDS oxygenation severity index"
+  ],
+  [
+    "P1",
+    "Priority 1 (Night-Duty Core Tier)",
+    "Guidelines",
+    "Immediate Day-1 shift skills, trauma, shock, safety & MLC"
+  ],
+  [
+    "P1–P5 (Breast)",
+    "Breast Clinical Examination Score (1–5)",
+    "Clinical",
+    "Triple assessment exam pillar (P5 = malignant; distinct from P1–P6 deck tiers)"
+  ],
+  [
+    "P1a",
+    "Pack 1a — Day-1 Skills Lab",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P1b",
+    "Pack 1b — Trauma, Shock & ABG",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P1c",
+    "Pack 1c — Safety, MLC & Regional Red Flags",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P2",
+    "Priority 2 (Acute Ward & OT Tier)",
+    "Guidelines",
+    "Acute abdomen, peri-op, imaging, infection & crossovers"
+  ],
+  [
+    "P2a",
+    "Pack 2a — Acute Abdomen & GI Emergencies",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P2b",
+    "Pack 2b — OT, Post-Op, Imaging & Infection",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P2c",
+    "Pack 2c — High-Yield Ward Crossovers",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P3",
+    "Priority 3 (Specialty & Sciences Tier)",
+    "Guidelines",
+    "Ophth, derm, peds, IC/EBM, basic sciences, pharma & phrases"
+  ],
+  [
+    "P3a",
+    "Pack 3a — Ophth, Derm, Peds & IC/EBM",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P3b",
+    "Pack 3b — Basic Surgical Sciences",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P3c",
+    "Pack 3c — Pharma, Medicine & 6-State Phrases",
+    "Guidelines",
+    "Night Duty deck pack identifier"
+  ],
+  [
+    "P4",
+    "Priority 4 (JR1 Prep — Ward Ops)",
+    "Guidelines",
+    "Ward orders, handover, consent, MCCD & blood checks"
+  ],
+  [
+    "P4a",
+    "Pack 4a — Ward Orders, Handover, Consent & MCCD",
+    "Guidelines",
+    "JR1 Prep deck pack identifier"
+  ],
+  [
+    "P5",
+    "Priority 5 (JR1 Prep — Specialty)",
+    "Guidelines",
+    "Burns, vascular, urology & neuro TBI"
+  ],
+  [
+    "P50",
+    "Partial Pressure of O2 at 50% Hb Saturation",
+    "Labs/Rad",
+    "Right shift increases P50 (easier tissue O2 unloading)"
+  ],
+  [
+    "P5a",
+    "Pack 5a — Specialty Prep (Burns, Vasc, Uro, TBI)",
+    "Guidelines",
+    "JR1 Prep deck pack identifier"
+  ],
+  [
+    "P6",
+    "Priority 6 (JR1 Prep — Viva & OSCE)",
+    "Guidelines",
+    "Breast, thyroid, hernia & obstructive jaundice"
+  ],
+  [
+    "P6a",
+    "Pack 6a — Viva & OSCE Prep",
+    "Guidelines",
+    "JR1 Prep deck pack identifier"
   ],
   [
     "PaCO2",
@@ -2572,6 +4498,12 @@
     "Puncture, Aspiration, Injection, Re-aspiration",
     "Surgery",
     "Minimally invasive liver hydatid cyst treatment (avoid if cystobiliary fistula)"
+  ],
+  [
+    "PAMPs",
+    "Pathogen-Associated Molecular Patterns",
+    "Labs/Rad",
+    "Microbial innate immune triggers"
   ],
   [
     "PaO2",
@@ -2610,6 +4542,18 @@
     "Context-dependent"
   ],
   [
+    "PCO2",
+    "Partial Pressure of Carbon Dioxide",
+    "Labs/Rad",
+    "General CO2 pressure (see PaCO2)"
+  ],
+  [
+    "PDGF",
+    "Platelet-Derived Growth Factor",
+    "Labs/Rad",
+    "Macrophage wound-healing cytokine"
+  ],
+  [
     "PDS",
     "Polydioxanone Suture",
     "Surgery",
@@ -2620,6 +4564,18 @@
     "Pulmonary Embolism",
     "Clinical",
     "Also Physical Exam in context"
+  ],
+  [
+    "Pec",
+    "Pectoralis (Major)",
+    "Surgery",
+    "Anterior border of Triangle of Safety"
+  ],
+  [
+    "Peds",
+    "Pediatrics",
+    "Clinical",
+    "Specialty shorthand"
   ],
   [
     "PEEP",
@@ -2640,10 +4596,22 @@
     ""
   ],
   [
+    "perf",
+    "Perforation",
+    "Surgery",
+    "Hollow-viscus perforation shorthand"
+  ],
+  [
     "PET-CT",
     "Positron Emission Tomography–CT",
     "Labs/Rad",
     "Oncology staging, metabolic activity & occult metastasis check"
+  ],
+  [
+    "pg / pg/mL",
+    "Picogram / Picograms per Milliliter",
+    "Labs/Rad",
+    "BNP / hormone concentration unit"
   ],
   [
     "pH",
@@ -2652,10 +4620,28 @@
     "Normal arterial pH 7.35–7.45"
   ],
   [
+    "PHC",
+    "Primary Health Centre",
+    "Law/Regional",
+    "Mandatory ASV stock since 2024"
+  ],
+  [
+    "PIB",
+    "Press Information Bureau (Govt. of India)",
+    "Law/Regional",
+    "NAP-SE & NSCAEM official releases"
+  ],
+  [
     "PID",
     "Pelvic Inflammatory Disease",
     "Clinical",
     ""
+  ],
+  [
+    "pip-tazo",
+    "Piperacillin-Tazobactam",
+    "Surgery",
+    "Broad-spectrum antipseudomonal beta-lactam"
   ],
   [
     "PIV",
@@ -2676,6 +4662,18 @@
     "UK GMC licensing clinical exam (OSCE = PLAB 2)"
   ],
   [
+    "Plt",
+    "Platelet(s)",
+    "Labs/Rad",
+    "Coagulation / TEG MA / transfusion component"
+  ],
+  [
+    "PMCD",
+    "Perimortem Cesarean Delivery",
+    "Surgery",
+    "Resuscitative hysterotomy at 4 min of maternal arrest"
+  ],
+  [
     "PMH",
     "Past Medical History",
     "Clinical",
@@ -2692,6 +4690,18 @@
     "Polymorphonuclear Leukocyte",
     "Labs/Rad",
     "Neutrophil"
+  ],
+  [
+    "PN",
+    "Parenteral Nutrition",
+    "Surgery",
+    "IV nutrition (see TPN)"
+  ],
+  [
+    "PNA",
+    "Pneumonia",
+    "Clinical",
+    "5 W's post-op fever (\"Wind\")"
   ],
   [
     "PO",
@@ -2742,16 +4752,40 @@
     "Endoscopic treatment option for achalasia"
   ],
   [
+    "POINTER",
+    "Postponed or Immediate Drainage in Infected Necrotizing Pancreatitis",
+    "Guidelines",
+    "Step-up timing RCT"
+  ],
+  [
+    "POISE",
+    "PeriOperative ISchemic Evaluation Trial",
+    "Guidelines",
+    "De novo morning beta-blockers raise stroke/mortality"
+  ],
+  [
     "PONV",
     "Post-Operative Nausea and Vomiting",
     "Clinical",
     ""
   ],
   [
+    "PP",
+    "Pulse Pressure",
+    "Clinical",
+    "SBP − DBP (narrow in hypovolemic shock)"
+  ],
+  [
     "PPI",
     "Proton Pump Inhibitor",
     "Surgery",
     ""
+  ],
+  [
+    "PPP",
+    "Preferred Practice Pattern",
+    "Guidelines",
+    "AAO ophthalmology guideline series"
   ],
   [
     "PPU",
@@ -2778,10 +4812,40 @@
     "Universal donor = O−"
   ],
   [
+    "pre-op / post-op",
+    "Pre-Operative / Post-Operative",
+    "Surgery",
+    "Peri-op timing qualifiers"
+  ],
+  [
+    "pre-tx",
+    "Pre-Treatment",
+    "Clinical",
+    "Baseline before therapy (e.g. BG <7 mmol/L)"
+  ],
+  [
+    "Pred / pred",
+    "Prednisone / Prednisolone",
+    "Surgery",
+    "Systemic glucocorticoid (10 mg Pred ≈ 40 mg HC)"
+  ],
+  [
     "PRN",
     "As Needed",
     "Surgery",
     "pro re nata"
+  ],
+  [
+    "proj.",
+    "Projectile",
+    "Clinical",
+    "Non-bilious projectile vomiting (HPS)"
+  ],
+  [
+    "PS",
+    "Physical Status",
+    "Guidelines",
+    "ASA Physical Status (PS I–VI)"
   ],
   [
     "PSM",
@@ -2794,6 +4858,12 @@
     "Prothrombin Time / International Normalized Ratio",
     "Labs/Rad",
     "Extrinsic pathway / warfarin"
+  ],
+  [
+    "PTBD",
+    "Percutaneous Transhepatic Biliary Drainage",
+    "Surgery",
+    "Cholangitis decompression if ERCP fails/unavailable"
   ],
   [
     "PTC",
@@ -2814,6 +4884,18 @@
     "Drives humoral hypercalcemia of malignancy"
   ],
   [
+    "pTNM",
+    "Pathologic TNM Staging",
+    "Guidelines",
+    "Post-resection histopathologic stage"
+  ],
+  [
+    "pts",
+    "Patients (or Points)",
+    "Clinical",
+    "Context-dependent: clinical count or score total"
+  ],
+  [
     "PTU",
     "Propylthiouracil",
     "Surgery",
@@ -2832,10 +4914,52 @@
     "Anterior duodenal ulcer perforates; posterior bleeds (GDA)"
   ],
   [
+    "pulm",
+    "Pulmonary",
+    "Clinical",
+    "Lung / pulmonary edema shorthand"
+  ],
+  [
+    "PULP",
+    "Peptic Ulcer Perforation Score",
+    "Guidelines",
+    "WSES 2020 mortality score"
+  ],
+  [
     "PVC",
     "Polyvinyl Chloride",
     "Surgery",
     "Standard flexible tubing material (e.g., ETT)"
+  ],
+  [
+    "PVD",
+    "Peripheral Vascular Disease",
+    "Clinical",
+    "Caution for radial ABG / digital epi; arsenicosis blackfoot"
+  ],
+  [
+    "q10min",
+    "Every 10 Minutes (quaque 10 minuta)",
+    "Surgery",
+    "Honey / sucralfate button battery dosing"
+  ],
+  [
+    "q15m",
+    "Every 15 Minutes (quaque 15 minuta)",
+    "Surgery",
+    "Pilocarpine AACG drop schedule"
+  ],
+  [
+    "q2-4h",
+    "Every 2 to 4 Hours",
+    "Surgery",
+    "Serial monitoring interval (e.g. Na q2-4 hr)"
+  ],
+  [
+    "q4-6h",
+    "Every 4 to 6 Hours",
+    "Surgery",
+    "Dosing interval (e.g. propranolol / MMI)"
   ],
   [
     "q4h",
@@ -2880,10 +5004,34 @@
     "ECG; torsades risk if prolonged"
   ],
   [
+    "R (TEG)",
+    "Reaction Time (TEG)",
+    "Labs/Rad",
+    "Time to initial fibrin clot (factors → FFP; ROTEM CT)"
+  ],
+  [
+    "r/o",
+    "Rule Out",
+    "Clinical",
+    "Standard chart shorthand (e.g. r/o JNA)"
+  ],
+  [
     "R0/R1/R2",
     "Resection Margin Classification",
     "Labs/Rad",
     "R0 = clear · R1 = microscopic residual · R2 = gross residual tumor"
+  ],
+  [
+    "R1",
+    "R1 Side Chain (Beta-Lactam)",
+    "Labs/Rad",
+    "Chemical side chain driving IgE penicillin/cephalosporin cross-reactivity"
+  ],
+  [
+    "R1–R5",
+    "Breast Imaging Suspicion Score (1–5)",
+    "Labs/Rad",
+    "US / mammography triple assessment score"
   ],
   [
     "RA",
@@ -2896,6 +5044,12 @@
     "Renin-Angiotensin-Aldosterone System",
     "Clinical",
     ""
+  ],
+  [
+    "RadCall",
+    "RadCall Clinical Reference",
+    "Guidelines",
+    "TEG interpretation source"
   ],
   [
     "RAI",
@@ -2928,10 +5082,22 @@
     "Emergency lateral canthotomy/cantholysis"
   ],
   [
+    "RCEM",
+    "Royal College of Emergency Medicine (UK)",
+    "Guidelines",
+    "Thoracic trauma / finger thoracostomy"
+  ],
+  [
     "RCRI",
     "Revised Cardiac Risk Index",
     "Guidelines",
     "Peri-op cardiac risk"
+  ],
+  [
+    "RCT",
+    "Randomized Controlled Trial",
+    "Guidelines",
+    "Gold-standard interventional study design"
   ],
   [
     "RDT",
@@ -2940,10 +5106,40 @@
     "e.g. malaria antigen strip"
   ],
   [
+    "rec",
+    "Recommendation",
+    "Guidelines",
+    "Guideline recommendation shorthand"
+  ],
+  [
+    "Reg",
+    "Registrar",
+    "Surgery",
+    "Senior Resident / Registrar escalation role"
+  ],
+  [
+    "resp.",
+    "Respiratory",
+    "Labs/Rad",
+    "ABG / ventilation shorthand"
+  ],
+  [
+    "resus",
+    "Resuscitation",
+    "Surgery",
+    "Fluid / emergency resuscitation"
+  ],
+  [
     "RET",
     "Rearranged During Transfection Proto-Oncogene",
     "Labs/Rad",
     "Germline mutation driving MEN2 & medullary thyroid cancer"
+  ],
+  [
+    "retic",
+    "Reticulocyte Count",
+    "Labs/Rad",
+    "Hemolysis / marrow response marker"
   ],
   [
     "RFT",
@@ -3000,6 +5196,18 @@
     ""
   ],
   [
+    "ROC",
+    "Receiver Operating Characteristic (AUC)",
+    "Labs/Rad",
+    "Diagnostic score discrimination curve"
+  ],
+  [
+    "Roc / Vec",
+    "Rocuronium / Vecuronium",
+    "Surgery",
+    "Aminosteroid NMBAs (reversed by sugammadex)"
+  ],
+  [
     "ROM",
     "Risk of Malignancy",
     "Guidelines",
@@ -3036,6 +5244,12 @@
     "Dialysis"
   ],
   [
+    "RS",
+    "Refeeding Syndrome",
+    "Clinical",
+    "Hypo-PO4/K/Mg within 5 d of refeeding starved patients"
+  ],
+  [
     "RSI",
     "Rapid Sequence Intubation",
     "Surgery",
@@ -3054,6 +5268,12 @@
     "or Renal Tubular Acidosis; context-dependent"
   ],
   [
+    "rTNM",
+    "Recurrent Tumor TNM Staging",
+    "Guidelines",
+    "Stage at cancer recurrence"
+  ],
+  [
     "RUG",
     "Retrograde Urethrogram",
     "Labs/Rad",
@@ -3066,10 +5286,40 @@
     ""
   ],
   [
+    "RV",
+    "Right Ventricle / Right Ventricular",
+    "Clinical",
+    "RV strain on echo in massive PE"
+  ],
+  [
+    "rx",
+    "Prescription / Treatment",
+    "Surgery",
+    "Standard medical Rx symbol"
+  ],
+  [
+    "RYR1",
+    "Ryanodine Receptor 1 Gene",
+    "Labs/Rad",
+    "Primary gene causing malignant hyperthermia"
+  ],
+  [
     "S/F",
     "SpO2 / FiO2 Ratio",
     "Labs/Rad",
     "Non-invasive oxygenation surrogate"
+  ],
+  [
+    "S1–S5",
+    "Breast Clinical Examination Score (alt. to P1–P5)",
+    "Clinical",
+    "Alternative notation in triple assessment"
+  ],
+  [
+    "S3",
+    "Third Heart Sound (Gallop)",
+    "Clinical",
+    "Cardiogenic shock / volume overload sign"
   ],
   [
     "SA",
@@ -3100,6 +5350,12 @@
     "Severe Acute Pancreatitis",
     "Clinical",
     "or Surgical Antibiotic Prophylaxis; context-dependent"
+  ],
+  [
+    "SB",
+    "Small Bowel",
+    "Surgery",
+    "3-6-9 abdominal X-ray rule (<3 cm, valvulae)"
   ],
   [
     "SBAR",
@@ -3180,10 +5436,34 @@
     "Crescentic CT, crosses sutures"
   ],
   [
+    "sec / s",
+    "Second(s)",
+    "Labs/Rad",
+    "Time unit"
+  ],
+  [
+    "Sens / Spec",
+    "Sensitivity / Specificity",
+    "Guidelines",
+    "Sens = TP/(TP+FN) | Spec = TN/(TN+FP)"
+  ],
+  [
+    "sev",
+    "Severe",
+    "Clinical",
+    "Severity shorthand"
+  ],
+  [
     "SGA",
     "Supraglottic Airway",
     "Surgery",
     "e.g., LMA / i-gel; rescue airway above the vocal cords"
+  ],
+  [
+    "SGLT2",
+    "Sodium-Glucose Cotransporter-2",
+    "Surgery",
+    "Renal glucose transporter (see SGLT2i)"
   ],
   [
     "SGLT2i",
@@ -3192,10 +5472,22 @@
     "Pre-op hold for euglycemic DKA risk"
   ],
   [
+    "SHC",
+    "Stanford Health Care",
+    "Guidelines",
+    "2025 Surgical Antimicrobial Prophylaxis"
+  ],
+  [
     "SI",
     "Shock Index",
     "Clinical",
     "HR / SBP; ≥0.9–1.0 raises occult shock concern"
+  ],
+  [
+    "SIADH",
+    "Syndrome of Inappropriate Antidiuretic Hormone",
+    "Clinical",
+    "Post-op stress-induced free-water retention"
   ],
   [
     "SIPA",
@@ -3222,6 +5514,12 @@
     "Axillary staging in clinically node-negative breast cancer"
   ],
   [
+    "SLUDGE",
+    "Salivation, Lacrimation, Urination, Defecation, GI distress, Emesis",
+    "Clinical",
+    "OP poisoning muscarinic mnemonic"
+  ],
+  [
     "SMA",
     "Superior Mesenteric Artery",
     "Surgery",
@@ -3238,6 +5536,12 @@
     "Sepsis, Nutrition, Anatomy, Procedure",
     "Guidelines",
     "Structured enterocutaneous fistula management sequence"
+  ],
+  [
+    "SnNout",
+    "High Sensitivity + Negative test rules OUT",
+    "Guidelines",
+    "Diagnostic test rule-out mnemonic"
   ],
   [
     "SOAP",
@@ -3258,6 +5562,18 @@
     "Always verify local hospital SOP"
   ],
   [
+    "SPA",
+    "Sphenopalatine Artery",
+    "Surgery",
+    "Main posterior epistaxis source"
+  ],
+  [
+    "SPAQI",
+    "Society for Perioperative Assessment & Quality Improvement",
+    "Guidelines",
+    "2025 GLP-1 consensus"
+  ],
+  [
     "SPCB",
     "State Pollution Control Board",
     "Law/Regional",
@@ -3274,6 +5590,12 @@
     "Peripheral Oxygen Saturation",
     "Labs/Rad",
     ""
+  ],
+  [
+    "SpPin",
+    "High Specificity + Positive test rules IN",
+    "Guidelines",
+    "Diagnostic test rule-in mnemonic"
   ],
   [
     "SPS",
@@ -3312,6 +5634,24 @@
     ""
   ],
   [
+    "ST",
+    "ST Segment (ECG) — or Stage (St)",
+    "Labs/Rad",
+    "Context-dependent: ST depression/elevation vs KDIGO AKI St 1–3"
+  ],
+  [
+    "stat",
+    "Immediately (statim)",
+    "Surgery",
+    "Give / act immediately without delay"
+  ],
+  [
+    "steth",
+    "Stethoscope",
+    "Surgery",
+    "Non-critical Spaulding example"
+  ],
+  [
     "STG",
     "Standard Treatment Guidelines",
     "Law/Regional",
@@ -3322,6 +5662,18 @@
     "Split-Thickness Skin Graft (Thiersch)",
     "Surgery",
     "Partial dermis; donor re-epithelializes; MORE secondary contraction"
+  ],
+  [
+    "subcut",
+    "Subcutaneous",
+    "Surgery",
+    "Same as SC"
+  ],
+  [
+    "sucral.",
+    "Sucralfate",
+    "Surgery",
+    "Esophageal mucosal barrier (button battery alternative)"
   ],
   [
     "SVC",
@@ -3342,6 +5694,12 @@
     "Stable: Modified Valsalva → rapid-push Adenosine"
   ],
   [
+    "T",
+    "Temperature",
+    "Clinical",
+    "Vital sign shorthand (T, HR, BP, RR, SpO2)"
+  ],
+  [
     "T3",
     "Triiodothyronine",
     "Labs/Rad",
@@ -3352,6 +5710,24 @@
     "Thyroxine",
     "Labs/Rad",
     ""
+  ],
+  [
+    "T4/T3",
+    "Thyroxine / Triiodothyronine",
+    "Labs/Rad",
+    "Thyroid hormones (peripheral T4→T3 deiodination)"
+  ],
+  [
+    "T6",
+    "Sixth Thoracic Spinal Level",
+    "Clinical",
+    "Neurogenic shock injury level (~above T6)"
+  ],
+  [
+    "TA",
+    "Transversus Abdominis",
+    "Surgery",
+    "Deepest flat abdominal wall muscle / aponeurosis"
   ],
   [
     "TACO",
@@ -3384,6 +5760,12 @@
     ""
   ],
   [
+    "TBG",
+    "Thyroxine-Binding Globulin",
+    "Labs/Rad",
+    "Serum T4 carrier (aspirin displaces T4 from TBG)"
+  ],
+  [
     "TBI",
     "Traumatic Brain Injury",
     "Clinical",
@@ -3408,10 +5790,28 @@
     "3rd Ed., 2023"
   ],
   [
+    "Td / Tdap",
+    "Tetanus-Diphtheria / Tdap Booster",
+    "Surgery",
+    "Adult wound tetanus prophylaxis vaccines"
+  ],
+  [
     "TDF",
     "Tenofovir Disoproxil Fumarate",
     "Surgery",
     "HIV PEP backbone"
+  ],
+  [
+    "TDF/3TC/DTG",
+    "Tenofovir + Lamivudine + Dolutegravir",
+    "Surgery",
+    "Preferred HIV PEP regimen (= TLD)"
+  ],
+  [
+    "TDF/3TC/EFV",
+    "Tenofovir + Lamivudine + Efavirenz",
+    "Surgery",
+    "NACO 2021 baseline HIV PEP regimen"
   ],
   [
     "TDS",
@@ -3438,6 +5838,12 @@
     "Viscoelastic coagulation assay"
   ],
   [
+    "temp",
+    "Temperature",
+    "Clinical",
+    "Vital sign / storage temperature"
+  ],
+  [
     "TEN",
     "Toxic Epidermal Necrolysis",
     "Clinical",
@@ -3454,6 +5860,12 @@
     "Tokyo Guidelines 2018",
     "Guidelines",
     "Cholecystitis & cholangitis"
+  ],
+  [
+    "TGF-β / TGF",
+    "Transforming Growth Factor-Beta",
+    "Labs/Rad",
+    "Wound-healing / fibrosis cytokine"
   ],
   [
     "THOA",
@@ -3480,6 +5892,12 @@
     "Passive immunization for dirty wounds"
   ],
   [
+    "TIPS",
+    "Transjugular Intrahepatic Portosystemic Shunt",
+    "Surgery",
+    "Pre-emptive ≤72 hr in high-risk variceal bleed"
+  ],
+  [
     "TLD",
     "Tenofovir + Lamivudine + Dolutegravir",
     "Surgery",
@@ -3490,6 +5908,12 @@
     "Total Mesorectal Excision",
     "Surgery",
     "Sharp dissection in Heald's 'holy plane' for rectal cancer"
+  ],
+  [
+    "TN / TP",
+    "True Negative / True Positive",
+    "Guidelines",
+    "2×2 contingency table cells"
   ],
   [
     "TNBC",
@@ -3534,6 +5958,12 @@
     ""
   ],
   [
+    "Trach",
+    "Tracheostomy",
+    "Surgery",
+    "Mature ≥7 d vs immature <7 d tract"
+  ],
+  [
     "TRALI",
     "Transfusion-Related Acute Lung Injury",
     "Clinical",
@@ -3564,10 +5994,34 @@
     "Score 0–7"
   ],
   [
+    "TWOC",
+    "Trial Without Catheter",
+    "Surgery",
+    "Post-retention Foley removal voiding trial"
+  ],
+  [
+    "tx",
+    "Treatment / Therapy",
+    "Clinical",
+    "Standard chart shorthand (e.g. pre-tx)"
+  ],
+  [
     "TXA",
     "Tranexamic Acid",
     "Surgery",
     "Antifibrinolytic — trauma, epistaxis"
+  ],
+  [
+    "U",
+    "Unit(s)",
+    "Surgery",
+    "Insulin / heparin dosing unit"
+  ],
+  [
+    "U/mL",
+    "Units per Milliliter",
+    "Labs/Rad",
+    "Tumor marker unit (e.g. CA 19-9 <37 U/mL)"
   ],
   [
     "UC",
@@ -3612,6 +6066,30 @@
     "Airway prediction"
   ],
   [
+    "ULN",
+    "Upper Limit of Normal",
+    "Labs/Rad",
+    "e.g. Amylase/lipase ≥3× ULN in AP"
+  ],
+  [
+    "UMN",
+    "Upper Motor Neuron",
+    "Clinical",
+    "UMN facial palsy spares forehead vs LMN"
+  ],
+  [
+    "unilat",
+    "Unilateral",
+    "Clinical",
+    "One-sided exam finding"
+  ],
+  [
+    "unk",
+    "Unknown",
+    "Clinical",
+    "Unknown immunization status"
+  ],
+  [
     "UOP",
     "Urine Output",
     "Clinical",
@@ -3622,6 +6100,12 @@
     "Uttar Pradesh",
     "Law/Regional",
     "State filter tag"
+  ],
+  [
+    "US",
+    "United States",
+    "Law/Regional",
+    "US 3% NaCl bolus (100 mL/10 min) & CDC/FDA references"
   ],
   [
     "US / USG",
@@ -3660,16 +6144,46 @@
     "PE imaging option in pregnancy/CKD"
   ],
   [
+    "V1",
+    "Vasopressin V1 (V1a) Receptor",
+    "Clinical",
+    "Vascular smooth muscle vasoconstrictor receptor"
+  ],
+  [
+    "VA",
+    "Visual Acuity",
+    "Clinical",
+    "Baseline eye exam (never delay chemical burn irrigation for VA)"
+  ],
+  [
     "VAN",
     "Vein, Artery, Nerve",
     "Surgery",
     "Subcostal groove order — hug superior border of lower rib"
   ],
   [
+    "Vanc",
+    "Vancomycin",
+    "Surgery",
+    "120-min pre-incision MRSA SAP infusion"
+  ],
+  [
+    "vax",
+    "Vaccine / Vaccination",
+    "Surgery",
+    "Immunization shorthand"
+  ],
+  [
     "VBG",
     "Venous Blood Gas",
     "Labs/Rad",
     ""
+  ],
+  [
+    "VEGF",
+    "Vascular Endothelial Growth Factor",
+    "Labs/Rad",
+    "Angiogenesis cytokine in wound healing"
   ],
   [
     "VF",
@@ -3684,6 +6198,12 @@
     "Viper envenoming — screened via 20WBCT"
   ],
   [
+    "VKA",
+    "Vitamin K Antagonist",
+    "Surgery",
+    "e.g. Warfarin"
+  ],
+  [
     "VL",
     "Video Laryngoscopy",
     "Surgery",
@@ -3696,6 +6216,12 @@
     ""
   ],
   [
+    "vs",
+    "Versus",
+    "Guidelines",
+    "Comparison shorthand"
+  ],
+  [
     "VT",
     "Ventricular Tachycardia",
     "Clinical",
@@ -3706,6 +6232,30 @@
     "Venous Thromboembolism",
     "Clinical",
     "DVT + PE"
+  ],
+  [
+    "VUMC",
+    "Vanderbilt University Medical Center",
+    "Guidelines",
+    "Pediatric burn fluid protocol"
+  ],
+  [
+    "w/",
+    "With",
+    "Clinical",
+    "Standard chart shorthand"
+  ],
+  [
+    "w/o",
+    "Without",
+    "Clinical",
+    "Standard chart shorthand"
+  ],
+  [
+    "WATERFALL",
+    "Early Weight-Based Aggressive vs Nonaggressive Fluid Resuscitation in AP",
+    "Guidelines",
+    "NEJM 2022 moderate LR trial"
   ],
   [
     "WB",
@@ -3732,6 +6282,18 @@
     ""
   ],
   [
+    "WJGE",
+    "World Journal of Gastrointestinal Endoscopy",
+    "Guidelines",
+    "Caustic ingestion guideline"
+  ],
+  [
+    "wk / wks",
+    "Week(s)",
+    "Labs/Rad",
+    "Duration unit"
+  ],
+  [
     "WLE",
     "Wide Local Excision",
     "Surgery",
@@ -3756,10 +6318,40 @@
     ""
   ],
   [
+    "WWL",
+    "Wrightington, Wigan & Leigh NHS Foundation Trust",
+    "Guidelines",
+    "Pediatric IV fluid guideline CG20-028"
+  ],
+  [
+    "x1 / x2 / ×3",
+    "1, 2, or 3 Times (Repeat Count)",
+    "Surgery",
+    "Number of cannulae or bolus repeats"
+  ],
+  [
     "xABCDE",
     "Exsanguinating hemorrhage + Airway, Breathing, Circulation, Disability, Exposure",
     "Clinical",
     "ATLS 11e primary survey"
+  ],
+  [
+    "ypTNM",
+    "Post-Neoadjuvant Pathologic TNM Staging",
+    "Guidelines",
+    "Pathologic stage after neoadjuvant therapy (e.g. ypT2N0M0)"
+  ],
+  [
+    "yr / y",
+    "Year(s)",
+    "Labs/Rad",
+    "Age / duration unit"
+  ],
+  [
+    "ZT",
+    "Tubercle of Zuckerkandl",
+    "Surgery",
+    "Posterolateral thyroid landmark pointing directly to RLN"
   ],
   [
     "α-angle",
@@ -3768,9 +6360,81 @@
     "TEG/ROTEM rate of clot formation / fibrinogen activity"
   ],
   [
+    "α1",
+    "Alpha-1 Adrenergic Receptor",
+    "Clinical",
+    "Vasoconstrictor target (norepinephrine / phenylephrine)"
+  ],
+  [
     "β-hCG",
     "Beta Human Chorionic Gonadotropin",
     "Labs/Rad",
     "Pregnancy / ectopic / germ cell tumor marker"
+  ],
+  [
+    "β1",
+    "Beta-1 Adrenergic Receptor",
+    "Clinical",
+    "Cardiac inotropy/chronotropy target"
+  ],
+  [
+    "β2",
+    "Beta-2 Adrenergic Receptor",
+    "Clinical",
+    "Bronchodilation / vasodilation / intracellular K⁺ shift"
+  ],
+  [
+    "Δ/Δ",
+    "Delta Ratio (ΔAG / ΔHCO3⁻)",
+    "Labs/Rad",
+    "<1: +NAGMA | 1–2: pure HAGMA | >2: +Met Alk"
+  ],
+  [
+    "ΔAG",
+    "Delta Anion Gap",
+    "Labs/Rad",
+    "Measured AG − normal AG (12 mEq/L)"
+  ],
+  [
+    "ΔHCO3-",
+    "Delta Bicarbonate",
+    "Labs/Rad",
+    "Change from normal HCO3⁻ (24 mEq/L)"
+  ],
+  [
+    "ΔP",
+    "Delta Pressure (Perfusion Pressure)",
+    "Clinical",
+    "DBP − compartment pressure (≤30 mmHg = ACS fasciotomy cutoff)"
+  ],
+  [
+    "ΔPaCO2",
+    "Delta Arterial Carbon Dioxide Pressure",
+    "Labs/Rad",
+    "Change from normal PaCO2 (40 mmHg)"
+  ],
+  [
+    "µg/day",
+    "Micrograms per Day",
+    "Labs/Rad",
+    "Inhaled steroid HPA-suppression dose (≥750 µg/day)"
+  ],
+  [
+    "µg/kg",
+    "Micrograms per Kilogram",
+    "Labs/Rad",
+    "Weight-based dose (e.g. DDAVP 0.3 µg/kg)"
+  ],
+  [
+    "µL / mm³",
+    "Microliter / Cubic Millimeter",
+    "Labs/Rad",
+    "Numerically equal cell-count unit (WBC/platelets)"
+  ],
+  [
+    "µmol/L",
+    "Micromoles per Liter",
+    "Labs/Rad",
+    "SI creatinine unit (0.3 mg/dL ≈ 26.5 µmol/L)"
   ]
 ]
