@@ -211,7 +211,7 @@ describe('clinical & data regression invariants', () => {
 
     const genPack = readPublicJson<{ modules: { id: string; drills: unknown[] }[] }>('data/new/pack_new_general_principles.json');
     expect(genPack.modules).toHaveLength(5);
-    expect(genPack.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(40);
+    expect(genPack.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(44);
   });
 });
 

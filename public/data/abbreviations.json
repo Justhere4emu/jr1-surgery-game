@@ -1002,6 +1002,12 @@
     "Consumptive coagulopathy"
   ],
   [
+    "DIEP",
+    "Deep Inferior Epigastric Perforator Flap",
+    "Surgery",
+    "Autologous breast reconstruction free flap sparing rectus muscle"
+  ],
+  [
     "DKA",
     "Diabetic Ketoacidosis",
     "Clinical",
@@ -1956,6 +1962,12 @@
     "Treated with 20% lipid emulsion"
   ],
   [
+    "LD",
+    "Latissimus Dorsi Flap",
+    "Surgery",
+    "Pedicled workhorse flap for chest-wall / breast reconstruction"
+  ],
+  [
     "LEMON",
     "Look, Evaluate 3-3-2, Mallampati, Obstruction, Neck mobility",
     "Guidelines",
@@ -2668,6 +2680,12 @@
     "Past Medical History",
     "Clinical",
     ""
+  ],
+  [
+    "PMMC",
+    "Pectoralis Major Myocutaneous Flap",
+    "Surgery",
+    "Workhorse pedicled flap for head & neck reconstruction in India"
   ],
   [
     "PMN",
@@ -3436,6 +3454,12 @@
     "Tokyo Guidelines 2018",
     "Guidelines",
     "Cholecystitis & cholangitis"
+  ],
+  [
+    "THOA",
+    "Transplantation of Human Organs and Tissues Act (1994)",
+    "Law/Regional",
+    "India legal framework governing brain-stem death certification & organ donation"
   ],
   [
     "TI-RADS",

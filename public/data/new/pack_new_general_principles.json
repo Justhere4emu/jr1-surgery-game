@@ -89,6 +89,26 @@
               "badge": "Textbook",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/gen_gas_gangrene_xray.webp",
+              "alt": "Plain radiograph of the lower limb demonstrating gas in soft-tissue planes typical of gas gangrene",
+              "sourceName": "Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gas_Gangrene_in_XRay.jpg",
+              "preserveUncropped": true,
+              "caption": "Gas gangrene / NSTI: radiolucent gas tracking through muscle/soft-tissue planes — emergent OT debridement + Penicillin G + Clindamycin!"
+            },
+            {
+              "src": "./images/gen_actinomycosis_gram.webp",
+              "alt": "Gram stain showing branching filamentous Actinomyces bacteria forming a sulfur granule",
+              "sourceName": "Wikimedia Commons",
+              "license": "CC BY-SA 2.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Actinomycosis_-_Gram_stain_(5285453121).jpg",
+              "preserveUncropped": true,
+              "caption": "Actinomycosis: Gram-positive branching filamentous bacilli forming sulfur granules — crosses fascial planes; prolonged penicillin."
+            }
           ]
         }
       ],
@@ -385,6 +405,26 @@
               "badge": "Textbook",
               "verified": true
             }
+          ],
+          "media": [
+            {
+              "src": "./images/derm_superficial_bcc.webp",
+              "alt": "Basal cell carcinoma lesion showing classic pearly rolled/raised border",
+              "sourceName": "Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Basal_cell_carcinoma.jpg",
+              "preserveUncropped": true,
+              "caption": "BCC (\"rodent ulcer\"): classic pearly rolled/beaded border with telangiectasia (vs everted edge in SCC!)."
+            },
+            {
+              "src": "./images/venous_ulcer_leg.webp",
+              "alt": "Venous leg ulcer over medial gaiter area showing healing sloping edges",
+              "sourceName": "Wikimedia Commons",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Venous_ulcer.jpg",
+              "preserveUncropped": true,
+              "caption": "Gaiter-area venous ulcer — look for sloping edge (active healing) & always verify ABPI >0.8 before full compression."
+            }
           ]
         }
       ],
@@ -605,7 +645,7 @@
         {
           "id": "gen-eds-b01",
           "title": "Electrosurgery / Energy Devices, Drains & Stoma Principles",
-          "body": "**Energy Devices in OT:** Choosing wrongly causes lateral thermal bowel/nerve injury or pacemaker failure. Remember **capacitive coupling & insulation failure** in laparoscopic monopolar instruments!\n\n**Stoma Assessment:** Always check **mucosa color** using a **clear glass test tube + torch** inside the lumen (pink = viable; dusky/black **below fascia** = emergent OT revision!).",
+          "body": "**Energy Devices in OT:** Choosing wrongly causes lateral thermal bowel/nerve injury or pacemaker failure. Remember **capacitive coupling & insulation failure** in laparoscopic monopolar instruments!\n\n**Stoma Assessment:** Always check **mucosa color** using a **clear glass test tube + torch** inside the lumen (pink = viable; dusky/black **below fascia** = emergent OT revision!).\n\n**Stoma Complications (Early vs Late):** Early = ischemia/necrosis, retraction, mucocutaneous separation, bleeding, high-output dehydration. Late = **parastomal hernia** (most common late colostomy complication!), prolapse, stenosis, peristomal skin excoriation.",
           "table": {
             "headers": [
               "Device / Drain / Stoma",
@@ -666,6 +706,26 @@
               "citation": "Bailey & Love's Short Practice of Surgery 28e — Stomas & Drains",
               "badge": "Textbook",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/gen_colostomy_diagram.webp",
+              "alt": "Diagram showing ascending, transverse, descending, and sigmoid colostomy sites",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0247_Colostomy.png",
+              "preserveUncropped": true,
+              "caption": "Colostomy sites: flush with skin, formed stool toward distal left/sigmoid colon (vs RIF spouted Brooke ileostomy)."
+            },
+            {
+              "src": "./images/gen_parastomal_hernia.webp",
+              "alt": "Clinical photo of a large parastomal hernia bulging adjacent to a colostomy appliance",
+              "sourceName": "Wikimedia Commons (Mikael Häggström)",
+              "license": "CC0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Colostomy_and_parastomal_hernia.JPG",
+              "preserveUncropped": true,
+              "caption": "Parastomal hernia — the most common late complication of a colostomy! Repair if obstructed, strangulated, or appliance fails."
             }
           ]
         }
@@ -794,6 +854,32 @@
           "type": "flashcard",
           "front": "Why must you **NEVER** fire monopolar cautery over **wet alcohol/chlorhexidine skin prep**?",
           "back": "**Operating room FIRE risk!** Alcohol-based prep must **dry completely** (pool-check umbilicus, hair, skin folds!) before draping or energizing any electrosurgical device."
+        },
+        {
+          "id": "gen-eds-q06",
+          "type": "mcq",
+          "prompt": "Which complication is the **most common LATE complication** of an end colostomy (seen as a bulge around the appliance)?",
+          "options": [
+            "Hyperacute rejection",
+            "Parastomal hernia",
+            "Acute pneumothorax",
+            "Subclavian vein thrombosis"
+          ],
+          "answerIndex": 1,
+          "rationale": "Parastomal hernia occurs in up to 30–50% of colostomies long-term. Early complications include ischemia/necrosis, retraction & mucocutaneous separation; other late ones include prolapse, stenosis & skin excoriation."
+        },
+        {
+          "id": "gen-eds-q07",
+          "type": "mcq",
+          "prompt": "During **laparoscopic monopolar electrosurgery**, what causes an unseen **thermal bowel burn** outside the camera view?",
+          "options": [
+            "Using sterile saline irrigation",
+            "Insulation failure or capacitive coupling along the laparoscopic shaft",
+            "Lowering CO2 pressure to 12 mmHg",
+            "Turning off the bipolar generator"
+          ],
+          "answerIndex": 1,
+          "rationale": "Stray current from **insulation failure** or **capacitive coupling** (especially through hybrid plastic-metal trocars or open activation) arcs off-screen to bowel!"
         }
       ]
     },
@@ -822,7 +908,7 @@
         {
           "id": "gen-gft-b01",
           "title": "STSG vs FTSG, Flaps & Solid-Organ Transplantation Rejection",
-          "body": "A **graft** has **no** intrinsic blood supply (relies entirely on the recipient bed); a **flap** brings its **own** vascular pedicle (works over irradiated/avascular/bare bone beds!).\n\n**3 Phases of Skin Graft Take:** **(1) Plasmatic Imbibition (0–48 h):** absorbs nutrients by diffusion. **(2) Inosculation (48–72 h):** donor & recipient capillaries kiss/align. **(3) Neovascularization (days 4–7):** true ingrowth of new vessels.\n\n**Top Causes of Graft Failure:** **#1 Hematoma/Seroma** (lifts graft off bed!), **#2 Infection** (*Pseudomonas* / Group A *Strep*!), **#3 Shear/Movement**.\n\n**Core Transplant Immunosuppressants:** **Tacrolimus / Cyclosporine** (CNIs — nephrotoxicity, tremor, diabetes, ↑K+); **Mycophenolate (MMF)** (GI upset, leukopenia, **teratogenic**); **Steroids** (hyperglycemia, infection, poor healing).",
+          "body": "A **graft** has **no** intrinsic blood supply (relies entirely on the recipient bed); a **flap** brings its **own** vascular pedicle (works over irradiated/avascular/bare bone beds!).\n\n**3 Phases of Skin Graft Take:** **(1) Plasmatic Imbibition (0–48 h):** absorbs nutrients by diffusion. **(2) Inosculation (48–72 h):** donor & recipient capillaries kiss/align. **(3) Neovascularization (days 4–7):** true ingrowth of new vessels.\n\n**Top Causes of Graft Failure:** **#1 Hematoma/Seroma** (lifts graft off bed!), **#2 Infection** (*Pseudomonas* / Group A *Strep*!), **#3 Shear/Movement**.\n\n**Core Transplant Immunosuppressants:** **Tacrolimus / Cyclosporine** (CNIs — nephrotoxicity, tremor, diabetes, ↑K+); **Mycophenolate (MMF)** (GI upset, leukopenia, **teratogenic**); **Steroids** (hyperglycemia, infection, poor healing).\n\n**Classic Flaps:** **Pedicled** (stay attached to original vessel): **PMMC** (Indian head/neck workhorse), **LD** (breast/chest wall). **Free Microvascular** (vessels divided & re-anastomosed under microscope): **DIEP** (breast, spares rectus), **Radial Forearm** (tongue/oral defect), **Fibula** (mandible!).\n\n**Brain-Stem Death (India THOA 1994):** Irreversible coma of known cause (exclude hypothermia, drugs/NMBAs, shock, severe metabolic/electrolyte derangement) + **absent brainstem reflexes** (pupils, corneal, VOR/oculocephalic, gag/cough) + positive **apnea test** (no breathing at PaCO2 ≥60 mmHg or ≥20 mmHg rise), certified twice (6 hr apart) by an authorized board.",
           "table": {
             "headers": [
               "Comparison",
@@ -874,6 +960,26 @@
               "citation": "SRB's Manual of Surgery — Plastic Surgery & Transplantation",
               "badge": "Textbook",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/gen_skin_graft_meshed.webp",
+              "alt": "Meshed split-thickness skin graft (STSG) healing over an ankle burn defect",
+              "sourceName": "Wikimedia Commons (Giftrapped)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Skin_Graft_on_Ankle_after_Third_Degree_Burns.jpg",
+              "preserveUncropped": true,
+              "caption": "Meshed STSG (Thiersch): expands coverage & lets fluid escape (reduces hematoma failure!) — trades durability/cosmesis for take."
+            },
+            {
+              "src": "./images/gen_kidney_transplant.webp",
+              "alt": "Diagram of heterotopic kidney transplant placed in the iliac fossa with native kidneys left in place",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kidney_Transplant.png",
+              "preserveUncropped": true,
+              "caption": "Kidney transplant sits heterotopically in the **iliac fossa** (anastomosed to external/internal iliac vessels & bladder; native kidneys usually left untouched)."
             }
           ]
         }
@@ -974,6 +1080,32 @@
           ],
           "answerIndex": 1,
           "rationale": "MMF carries high risk of miscarriage and congenital malformations — transition to azathioprine under transplant team guidance pre-conception."
+        },
+        {
+          "id": "gen-gft-q07",
+          "type": "mcq",
+          "prompt": "Which flap is a **free microvascular flap** (rectus-sparing) vs the classic Indian **pedicled** head-and-neck workhorse flap?",
+          "options": [
+            "DIEP = free flap; PMMC = pedicled flap",
+            "PMMC = free flap; DIEP = pedicled flap",
+            "Both are split-thickness skin grafts",
+            "Both require bare avascular bone with no blood supply"
+          ],
+          "answerIndex": 0,
+          "rationale": "**DIEP** (deep inferior epigastric perforator) is a muscle-sparing free microvascular breast flap; **PMMC** (pectoralis major myocutaneous) is a pedicled head/neck workhorse widely used in India."
+        },
+        {
+          "id": "gen-gft-q08",
+          "type": "mcq",
+          "prompt": "Before performing an **apnea test** to certify **brain-stem death (India THOA 1994)**, which reversible mimic **MUST be excluded** first?",
+          "options": [
+            "Mild seasonal rhinitis",
+            "Hypothermia, sedatives/neuromuscular blockers, shock & severe metabolic/electrolyte derangement",
+            "History of cataract surgery",
+            "Old healed appendectomy scar"
+          ],
+          "answerIndex": 1,
+          "rationale": "Brain-stem death requires irreversible known etiology + exclusion of confounders (hypothermia, drugs/NMBAs, shock, acid-base/electrolyte crisis) + absent brainstem reflexes + positive apnea test (2 certifications, 6 h apart)."
         }
       ]
     },
@@ -1051,6 +1183,17 @@
               "citation": "WHO Cancer Pain Ladder & NCCN Adult Cancer Pain",
               "badge": "Guideline",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/gen_laparoscopy_diagram.webp",
+              "alt": "Sagittal diagram showing CO2 pneumoperitoneum lifting anterior abdominal wall with laparoscope inserted",
+              "sourceName": "Wikimedia Commons (BruceBlaus)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0602_Laparoscopy_02.png",
+              "preserveUncropped": true,
+              "caption": "CO2 pneumoperitoneum (12–15 mmHg) lifts the abdominal wall away from bowel — remember ↑SVR, ↑PaCO2 & Durant maneuver if sudden ↓EtCO2!"
             }
           ]
         }

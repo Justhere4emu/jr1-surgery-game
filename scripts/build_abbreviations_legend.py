@@ -663,6 +663,10 @@ EXTRA_NEW_GAME: list[tuple[str, str, str, str]] = [
     ("SNAP", "Sepsis, Nutrition, Anatomy, Procedure", "Guidelines", "Structured enterocutaneous fistula management sequence"),
     ("STSG", "Split-Thickness Skin Graft (Thiersch)", "Surgery", "Partial dermis; donor re-epithelializes; MORE secondary contraction"),
     ("TNF-α", "Tumor Necrosis Factor Alpha", "Labs/Rad", "Pro-inflammatory cytokine driving injury/sepsis response"),
+    ("DIEP", "Deep Inferior Epigastric Perforator Flap", "Surgery", "Autologous breast reconstruction free flap sparing rectus muscle"),
+    ("LD", "Latissimus Dorsi Flap", "Surgery", "Pedicled workhorse flap for chest-wall / breast reconstruction"),
+    ("PMMC", "Pectoralis Major Myocutaneous Flap", "Surgery", "Workhorse pedicled flap for head & neck reconstruction in India"),
+    ("THOA", "Transplantation of Human Organs and Tissues Act (1994)", "Law/Regional", "India legal framework governing brain-stem death certification & organ donation"),
 ]
 
 # Parse RAW_TEXT
