@@ -9,7 +9,7 @@
       "category": "Sampling & Labs",
       "title": "Vital Signs, NEWS2 & Bedside Monitoring",
       "subtitle": "BP cuff sizing, silent RR 60 s, Temp, SpO2 caveats, CRT, AVPU/GCS, Pain & UOP",
-      "gaugePill": "RR 12–20 · SpO2 ≥96% · SBP ≥111 · HR 51–90 · T 36.1–38°C",
+      "gaugePill": "RR 12–20 · SpO2 ≥96% (Scale 1; COPD 88–92%) · SBP 111–219 · HR 51–90 · T 36.1–38.0°C",
       "bmwBin": "general",
       "bmwNote": "Wipe cuff, stethoscope & oximeter probe with 70% alcohol swab between every patient (IPC!).",
       "linkedModuleId": "mod-jr2-paperwork-exam",
@@ -57,7 +57,7 @@
         "Respiratory Rate (RR): count SILENTLY for 60 full seconds while keeping fingers on radial pulse (patients alter breathing if told!). Early sepsis alert if RR ≥22!",
         "Blood Pressure (BP): proper cuff width (≥40% arm circ), bladder ≥80%, heart level. Estimate systolic by palpation first, then inflate +20–30 mmHg & deflate 2–3 mmHg/s (Korotkoff I = SBP, V = DBP). Also check Shock Index = HR/SBP (≥0.9–1.0 = occult shock!).",
         "SpO2: warm dry finger, check good pulsatile waveform, ALWAYS document O2 flow (e.g., '96% on RA' vs '96% on 4L NC'!). Target 88–92% in known hypercapnic COPD.",
-        "Temperature: digital oral/tympanic (note axillary reads ~0.5°C lower — fever ≥38.0°C / hypothermia <36.0°C = red flag!).",
+        "Temperature: digital oral/tympanic (note axillary reads ~0.5°C lower — SIRS alert ≥38.0°C / <36.0°C; NEWS2 red = ≤35.0°C!).",
         "Capillary Refill Time (CRT): press sternum or fingertip pulp 5 s & release — normal <2 seconds!",
         "Neuro (ACVPU / GCS 3–15) + Pain (0–10 NRS) + Urine Output (target ≥0.5 mL/kg/hr adults, ≥1 mL/kg/hr peds/electrical burns).",
         "Total NEWS2: Single parameter = 3 (Red) OR total ≥5–6 → urgent clinician review! Total ≥7 → EMERGENCY critical care / senior STAT!"
@@ -96,7 +96,7 @@
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Color-coding_of_IV_cannulas.jpg",
           "preserveUncropped": true,
-          "caption": "14G Orange / 16G Grey = trauma/MTP · 18G Green = blood/resus · 20G Pink = routine adult · 22G Blue = fragile/elderly (exact mL/min varies by manufacturer/length)."
+          "caption": "Peripheral IV Cannula (ISO 10555-5): 'Oh Grey, White Green, Pink Blue Yellow Violet' → 14G Orange, 16G Grey, 17G White, 18G Green, 20G Pink, 22G Blue, 24G Yellow, 26G Violet."
         }
       ],
       "beforeYouTouch": [
@@ -272,7 +272,7 @@
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nasogastric_Intubation.png",
           "preserveUncropped": true,
-          "caption": "Tube follows the nasal floor straight back into the esophagus and stomach — confirm tip below the diaphragm on CXR before feeding!"
+          "caption": "Nasogastric (Ryle's) Tube: 'NEX measurement' = Nose → Ear → Xiphoid (typically ~50–55 cm in adults). Before ANY feed/med/flush: 1st line = aspirate pH ≤ 5.5 (CE-marked strip; whoosh test is unreliable!); 2nd line = CXR if no aspirate, pH > 5.5, or high-risk patient."
         }
       ],
       "beforeYouTouch": [
@@ -330,7 +330,7 @@
           "license": "Public domain",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_catheter_in_place.png",
           "preserveUncropped": true,
-          "caption": "HUB FIRST, THEN BALLOON: advance fully to the Y-junction and confirm urine return BEFORE inflating with sterile water!"
+          "caption": "Foley Indwelling Urinary Catheter: 'HUB FIRST, THEN BALLOON' — always advance to the Y-junction and see urine before inflating!"
         }
       ],
       "beforeYouTouch": [
@@ -388,7 +388,7 @@
           "license": "Public domain",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Foley_catheter_in_place.png",
           "preserveUncropped": true,
-          "caption": "Female urethra is short (~4 cm): still confirm free urine flow before inflating balloon with 10 mL sterile water."
+          "caption": "Foley Indwelling Urinary Catheter: 'HUB FIRST, THEN BALLOON' — always advance to the Y-junction and see urine before inflating!"
         }
       ],
       "beforeYouTouch": [
@@ -519,7 +519,7 @@
           "license": "CC BY-SA 3.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Needle_holder.jpg",
           "preserveUncropped": true,
-          "caption": "Load curved needle 2/3 back from tip at 90° so you never bend or snap the needle."
+          "caption": "Needle Holder (Mayo-Hegar): 'Cross-hatch grips the curve' — looks like a short heavy hemostat with criss-cross teeth (often gold-ringed handles = tungsten carbide!)."
         },
         {
           "src": "./images/suture_packet.webp",
@@ -527,7 +527,7 @@
           "sourceName": "Wikimedia Commons (Saltanat ebli)",
           "license": "CC0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sterilized_surgical_suture.PLAIN_01.JPG",
-          "caption": "Swaged Surgical Suture Packet: More zeros = thinner! (5-0 face, 3-0 limbs, 0 or #1 loop mass closure). Triangle icon cuts tough skin; circle "
+          "caption": "Swaged Surgical Suture Packet: More zeros = thinner! (5-0 face, 3-0 limbs, 0 or #1 loop mass closure). Triangle icon cuts tough skin; circle dot spares soft bowel/vessels."
         },
         {
           "src": "./images/mayo_scissors.webp",
@@ -609,23 +609,23 @@
           "sourceName": "Wikimedia Commons (R. Henrik Nilsson)",
           "license": "CC BY 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:1990s_stainless_scalpel_31728_blade_size_3_by_Swedish_company_Esselte.jpg",
-          "caption": "Scalpel (Bard-Parker Handle & Blade): '11 stabs the abscess, 15 does delicate face/peds, 10 cuts big skin.' Handle #3 fits 1x blades (10/11/15); #4 "
+          "caption": "Scalpel (Bard-Parker Handle & Blade): '11 stabs the abscess, 15 does delicate face/peds, 10 cuts big skin.' Handle #3 fits 1x blades (10/11/15); #4 fits 2x blades (20–24)!"
         },
         {
           "src": "./images/inst_hemostat.webp",
-          "alt": "Hemostatic / Artery Forceps (Kelly / Mosquito) — Tapered jaws with **parallel transverse serrations** (NO interlocking tip teeth like Koche",
+          "alt": "Hemostatic / Artery Forceps (Kelly / Mosquito) — Tapered jaws with parallel transverse serrations (NO interlocking tip teeth like Koche",
           "sourceName": "Wikimedia Commons (SnowBink)",
           "license": "CC0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hemostat.jpg",
-          "caption": "Hemostatic / Artery Forceps (Kelly / Mosquito): 'TRANSVERSE ONLY = ARTERY FORCEPS.' Kelly = half-serrated; Mosquito = tiny & full-serrated; Crile = mid-size &"
+          "caption": "Hemostatic / Artery Forceps (Kelly / Mosquito): 'TRANSVERSE ONLY = ARTERY FORCEPS.' Kelly = half-serrated; Mosquito = tiny & full-serrated; Crile = mid-size & full-serrated; Kocher = adds killer teeth!"
         },
         {
           "src": "./images/inst_sponge_forceps.webp",
-          "alt": "Sponge-Holding Forceps (Rampley's / Foerster) — Very long (~9.5 in) slim handles ending in **oval/ring-shaped fenestrated jaws** with tran",
+          "alt": "Sponge-Holding Forceps (Rampley's / Foerster) — Very long (~9.5 in) slim handles ending in oval/ring-shaped fenestrated jaws with tran",
           "sourceName": "Wikimedia Commons (Saltanat ebli)",
           "license": "CC0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sponge_Rampley_Forceps_Clamp_02.JPG",
-          "caption": "Sponge-Holding Forceps (Rampley's / Foerster): 'OVAL RING = SWAB KING' — largest ring-tipped forceps on the tray for betadine painting & mopping deep cavitie"
+          "caption": "Sponge-Holding Forceps (Rampley's / Foerster): 'OVAL RING = SWAB KING' — largest ring-tipped forceps on the tray for betadine painting & mopping deep cavities."
         }
       ],
       "beforeYouTouch": [
@@ -797,7 +797,7 @@
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oropharyngeal_airways.jpg",
           "preserveUncropped": true,
-          "caption": "Size OPA from corner of mouth (or center of incisors) to angle of mandible. Deeply unconscious patients lacking gag reflex only!"
+          "caption": "Guedel Oropharyngeal Airway (OPA): Sizing = center of incisors / corner of mouth to angle of mandible (nose-to-earlobe is for NPA!). Insert inverted 180° → rotate in adults; straight with tongue depressor in children!"
         },
         {
           "src": "./images/inst_laryngoscope.webp",
@@ -809,27 +809,27 @@
         },
         {
           "src": "./images/inst_ett.webp",
-          "alt": "Cuffed Endotracheal Tube (ETT) — Curved clear PVC tube with **universal 15 mm connector**, **centimeter depth marks**, **ra",
+          "alt": "Cuffed Endotracheal Tube (ETT) — Curved clear PVC tube with universal 15 mm connector, centimeter depth marks, **ra",
           "sourceName": "Wikimedia Commons (ICUnurses)",
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Endotracheal_Tube.JPG",
-          "caption": "Cuffed Endotracheal Tube (ETT): '21 for Women, 23 for Men' at the teeth (rule of thumb!) — target cuff pressure **20–30 cmH2O** by manometer ("
+          "caption": "Cuffed Endotracheal Tube (ETT): '21 for Women, 23 for Men' at the teeth (rule of thumb!) — target cuff pressure 20–30 cmH2O by manometer (palpation alone is unreliable); confirm with waveform EtCO2!"
         },
         {
           "src": "./images/inst_lma_airway.webp",
-          "alt": "Laryngeal Mask Airway (LMA) — Wide curved breathing tube ending in an **inflatable oval spoon-shaped cuff** that seats a",
+          "alt": "Laryngeal Mask Airway (LMA) — Wide curved breathing tube ending in an inflatable oval spoon-shaped cuff that seats a",
           "sourceName": "Wikimedia Commons (Wikimedia Commons)",
           "license": "CC BY 3.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Laryngeal_mask_100.jpg",
-          "caption": "Laryngeal Mask Airway (LMA): 'SITS ABOVE CORDS = RESCUE AIRWAY' — fastest blind bridge when intubation fails ('Can't Intubate, Can Oxygenat"
+          "caption": "Laryngeal Mask Airway (LMA): 'SITS ABOVE CORDS = RESCUE AIRWAY' — fastest blind bridge when intubation fails ('Can't Intubate, Can Oxygenate'!)."
         },
         {
           "src": "./images/inst_npa_airway.webp",
-          "alt": "Nasopharyngeal Airway (NPA) — Soft flexible curved rubber/PVC tube with a **beveled tip** and wide **flared flange** (pr",
+          "alt": "Nasopharyngeal Airway (NPA) — Soft flexible curved rubber/PVC tube with a beveled tip and wide flared flange (pr",
           "sourceName": "Wikimedia Commons (Struppig taucher)",
           "license": "CC BY 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:A_R%C3%BCsch_Wirupren_Nasopharyngeal_Airway_displayed_in_the_size_28_Ch.jpg",
-          "caption": "Nasopharyngeal Airway (NPA): 'NPA = NO GAG PROBLEM' — tolerated in drowsy/semi-conscious patients (size = tip of nose to earlobe; insert pe"
+          "caption": "Nasopharyngeal Airway (NPA): 'NPA = NO GAG PROBLEM' — tolerated in drowsy/semi-conscious patients (size = tip of nose to earlobe; insert perpendicular along nasal floor!)."
         }
       ],
       "beforeYouTouch": [
@@ -986,11 +986,11 @@
       "media": [
         {
           "src": "./images/inst_tracheostomy.webp",
-          "alt": "Tracheostomy Tube (Jackson Metallic Shown) — Short, strongly curved neck airway tube with **neck flange (tape slots)**, **outer cannula",
+          "alt": "Tracheostomy Tube (Jackson Metallic Shown) — Short, strongly curved neck airway tube with neck flange (tape slots), **outer cannula",
           "sourceName": "Wikimedia Commons (A7N8X)",
           "license": "CC BY-SA 3.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cannula_tracheostomica.jpg",
-          "caption": "Tracheostomy Tube (Jackson Metallic Shown): 'INNER CANNULA SAVES LIVES' — if a tracheostomy blocks with mucus plug, unlock & pull the inner cannula FIRST "
+          "caption": "Tracheostomy Tube (Jackson Metallic Shown): 'INNER CANNULA SAVES LIVES' — if a tracheostomy blocks with mucus plug, unlock & pull the inner cannula FIRST while oxygenating! (Note: metallic Jackson tube shown is uncuffed with no 15 mm AMBU connector!)"
         },
         {
           "src": "./images/gm_trach_vs_cric_diagram.webp",
@@ -1039,7 +1039,7 @@
       ],
       "steps": [
         "Tracheostomy Care: clean inner cannula regularly, suction briefly (<10–15 s, pre-oxygenate!), keep cuff 20–30 cmH2O, inspect stoma skin.",
-        "Fresh (<7 d) Dislodged Trach: give 100% O2 to face + stoma, call ENT/anesthesia STAT, prepare ORAL ETT intubation — NO blind forcing!",
+        "Fresh (<7 d) Dislodged Trach: give 100% O2 to face + stoma, call ENT/anesthesia STAT, confirm patent upper airway (if **total laryngectomy** → oxygenate/intubate via STOMA only, oral ETT is impossible!) and prepare oral ETT intubation — NO blind forcing!",
         "ICD Removal: cut suture cleanly, ask patient for FULL EXPIRATION / gentle Valsalva, pull swiftly in 1 smooth motion, seal immediately with occlusive Vaseline gauze + tape; check post-pull CXR if indicated.",
         "CVC Removal: lay patient SUPINE / slight Trendelenburg (NEVER sitting!), stop infusions, pull while patient exhales/hums, apply firm pressure 5–10 min, inspect tip intact, apply airtight dressing, keep flat 30 min.",
         "NPWT/VAC Check: confirm −125 mmHg continuous seal, intact foam count (record number of pieces!), change q48–72h."
@@ -1047,7 +1047,7 @@
       "indianWardPitfalls": [
         "Always count & record EVERY piece of black/white VAC foam removed so none is retained inside the wound!",
         "Sudden cough/desat/mill-wheel murmur after pulling an IJ CVC = venous air embolism → seal site + LEFT lateral Trendelenburg (Durant) + 100% O2!",
-        "2% lignocaine plain max for 60 kg adult = ONLY 13.5 mL (270 mg) — keep 20% Intralipid location known in OT!"
+        "2% lignocaine plain max for 60 kg adult = 13.5 mL (270 mg; conservative BNF/Indian anesthesia 3 mg/kg limit = ONLY 9 mL / 180 mg!) — keep 20% Intralipid location known in OT!"
       ]
     }
   ],

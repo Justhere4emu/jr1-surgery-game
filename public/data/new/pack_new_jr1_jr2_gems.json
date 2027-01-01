@@ -15,7 +15,7 @@
       "origin": "new",
       "estMinutes": 24,
       "cheatCard": [
-        "**Local Anesthetic Max Doses**: **Lignocaine plain** = **3–4.5 mg/kg** (max ~300 mg) · **with adrenaline** = **7 mg/kg** (max ~500 mg) · **Bupivacaine plain** = **2–2.5 mg/kg** (with epi **3 mg/kg**). *1% = 10 mg/mL!* (LAST → **20% Lipid Emulsion!**)",
+        "**Local Anesthetic Max Doses**: **Lignocaine plain** = **3–4.5 mg/kg** (max ~300 mg) · **with adrenaline** = **7 mg/kg** (max ~500 mg) · **Bupivacaine plain** = **2–2.5 mg/kg** (max ~175 mg; w/ epi **3 mg/kg**, max ~225 mg). *1% = 10 mg/mL!* (LAST → **20% Lipid Emulsion!**)",
         "**Tracheostomy Dislodgement**: **<7 days** (*immature tract!*) = **DO NOT force tube blindly** (creates false pretracheal passage!) → **oral ETT intubation!** **≥7–10 days** (*mature tract*) = carefully reinsert same/1-size-smaller tube!",
         "**ICD Removal**: output **<100–200 mL/24 h**, **NO air leak (no bubbling)**, **lung expanded on CXR** → pull swiftly at **full expiration / Valsalva** + occlusive dressing! **CVC Removal**: **supine / Trendelenburg**, pull during **expiration/hum**, firm pressure + **occlusive dressing** (*prevents air embolism!*).",
         "**NPWT / VAC (`−125 mmHg`)** — **4 Absolute Contraindications**: **exposed major vessel/nerve/unprotected bowel** (fistula!), **untreated osteomyelitis**, **malignancy in wound**, **necrotic eschar** (debride first!)."
@@ -50,7 +50,7 @@
               ],
               [
                 "ICD (Chest Tube) Removal",
-                "**Zero bubbling/air leak**, serous **<100–200 mL/24 h**, expanded CXR → pull on **full expiration / Valsalva**",
+                "**Zero bubbling/air leak**, serous **<100–200 mL/24 h**, expanded CXR → pull on **full expiration / Valsalva** *(BTS 2023 accepts end-inspiration or end-expiration!)*",
                 "Seal immediately with petroleum/occlusive gauze (watch PTX recurrence!)"
               ],
               [
@@ -71,7 +71,7 @@
               [
                 "*C. difficile* Colitis",
                 "Post-abx watery diarrhea + leukocytosis; **toxin EIA / NAAT**",
-                "**1st-line: Oral Vancomycin or Fidaxomicin** (stop offending abx!). **Fulminant/toxic megacolon**: **subtotal colectomy + end ileostomy!**"
+                "**1st-line (IDSA 2021):** **Fidaxomicin preferred** (PO 200 mg BID ×10 d) or **oral Vancomycin 125 mg QID ×10 d** (accessible Indian standard). **Fulminant/ileus:** **PO/NG vanc 500 mg QID + IV metronidazole 500 mg q8h** (± rectal vanc); toxic megacolon/perforation → **subtotal colectomy + end ileostomy!**"
               ]
             ]
           },
@@ -227,7 +227,7 @@
             "50 mL (1,000 mg)"
           ],
           "answerIndex": 1,
-          "rationale": "`60 kg × 4.5 mg/kg = 270 mg`. Since **2% = 20 mg/mL**, `270 ÷ 20 = 13.5 mL`! Exceeding max dose risks **LAST** (metallic taste, tinnitus, seizures, arrest → **20% Intralipid!**)."
+          "rationale": "`60 kg × 4.5 mg/kg = 270 mg` → **`13.5 mL` of 2%** (`20 mg/mL`). *(Note: conservative BNF/Indian anesthesia limit = **3 mg/kg plain** → `9 mL` of 2% for 60 kg!)* Exceeding max dose risks **LAST** (metallic taste, tinnitus, seizures, arrest → **20% Intralipid!**)."
         },
         {
           "id": "jr2-wicu-q02",
@@ -362,11 +362,11 @@
             },
             {
               "q": "Exact **life-saving antidote**?",
-              "a": "**20% Lipid Emulsion (Intralipid)** — `1.5 mL/kg` bolus over 1 min followed by `0.25 mL/kg/min` infusion!"
+              "a": "**20% Lipid Emulsion (Intralipid, ASRA 2020/2023)** — **<70 kg:** `1.5 mL/kg` bolus over **2–3 min**, then `0.25 mL/kg/min`; **≥70 kg:** ~**100 mL** bolus over 2–3 min, then ~**250 mL** over 15–20 min (max ~**12 mL/kg**!)."
             },
             {
               "q": "Which drug must you **reduce/avoid** in LAST cardiac arrest?",
-              "a": "Avoid **lidocaine/propofol/vasopressin/large adrenaline (>1 mcg/kg) boluses**; use **benzodiazepine** for seizures!"
+              "a": "Avoid **lidocaine, CCBs, β-blockers, propofol, vasopressin & large adrenaline (>1 mcg/kg) boluses**; use **benzodiazepine** for seizures!"
             }
           ]
         }
@@ -384,7 +384,7 @@
         "**Ochsner-Sherren Regimen** (**appendiceal mass/phlegmon** — NO abscess/peritonitis!): **NPO/IV fluids, IV antibiotics, analgesia, mark mass edges daily, chart HR/Temp/WBC/size**. *Abort → OT if rising HR/fever/spreading tenderness/enlarging mass!*",
         "**Rectal Prolapse**: **Fit/young** → **Abdominal rectopexy** (*Wells / ventral mesh rectopexy*). **Frail elderly** → **Perineal** (*Altemeier proctosigmoidectomy* [full-thickness] or *Delorme mucosal sleeve*!).",
         "**Obturator Hernia** (*'Little old lady hernia'*): elderly thin cachectic woman, medial thigh/knee pain on **hip extension/abduction/IR** = **Howship-Romberg sign!** (Look for SBO without visible groin lump!)",
-        "**BCLC / Milan Criteria (HCC)**: **1 lesion ≤5 cm** OR **up to 3 lesions each ≤3 cm**, NO vascular invasion/mets → **Liver Transplant eligible!** (*AFP >400 + arterial wash-in / portal venous washout on triphasic CT = diagnostic — no biopsy needed!*)."
+        "**BCLC / Milan Criteria (HCC)**: **1 lesion ≤5 cm** OR **up to 3 lesions each ≤3 cm**, NO vascular invasion/mets → **Liver Transplant eligible!** (*Cirrhotic liver, lesion ≥1 cm: APHE + portal venous/delayed washout [LI-RADS 5] = diagnostic — no biopsy needed! AFP ≥400 alone is no longer diagnostic [AASLD 2023].*)."
       ],
       "abbreviations": [
         "HCC",
@@ -434,7 +434,7 @@
               ],
               [
                 "Bariatric Intro (Sleeve vs RYGB)",
-                "BMI ≥40 (or ≥35 w/ comorbidity; **Indian cutoffs lower: ≥37.5 / ≥32.5!**)",
+                "Indian **OSSI**: **≥37.5** (± comorbidity) or **32.5–37.4** w/ comorbidity *(**ASMBS/IFSO 2022 global:** ≥35 / ≥30)*",
                 "**Sleeve:** leak at angle of His, GERD worsens · **RYGB:** best for GERD/T2DM; **internal hernia, marginal ulcer, B1/B12/iron/Ca deficiency!**"
               ]
             ]
@@ -639,10 +639,10 @@
           "type": "mcq",
           "prompt": "Which **bariatric procedure** is most likely to **worsen severe pre-existing GERD** vs improve it?",
           "options": [
-            "Sleeve gastrectomy worsens GERD; RYGB improves GERD!",
-            "RYGB always worsens GERD",
-            "Both worsen GERD equally",
-            "Neither affects reflux"
+            "Sleeve gastrectomy (worsens) vs RYGB (improves)",
+            "RYGB (worsens) vs Sleeve gastrectomy (improves)",
+            "BPD-DS (improves) vs Sleeve gastrectomy (improves)",
+            "Adjustable band (improves) vs RYGB (worsens)"
           ],
           "answerIndex": 0,
           "rationale": "**Sleeve gastrectomy** creates a high-pressure tube (worsens **GERD/Barrett's**; watch **staple-line leak near angle of His!**). **RYGB** diverts acid & bile (**best for GERD + T2DM**; watch **internal hernia / marginal ulcer / Peterson's space!**)."
@@ -753,12 +753,12 @@
             "rows": [
               [
                 "AAST **Liver** Trauma (2018)",
-                "I <10%/<1 cm · II 10–50%/1–3 cm · III >50%/>3 cm · IV 25–75% lobe · V >75% lobe / juxtahepatic IVC",
+                "I <10%/<1 cm · II 10–50%/1–3 cm · III >50%/>3 cm **or contained bleed** · IV 25–75% lobe **or free peritoneal bleed** · V >75% lobe / **juxtahepatic venous (IVC/major hepatic v.)**",
                 "Stable → **NOM** ± angioembolization · Unstable → **perihepatic packing** + **Pringle maneuver!**"
               ],
               [
                 "AAST **Kidney** Trauma (2018)",
-                "I contusion/hematoma · II <1 cm no collecting · III >1 cm no urine leak · IV **collecting system/vascular injury** · V **shattered/avulsed**",
+                "I contusion · II **≤1 cm** no urine leak · III >1 cm **or contained bleed (inside Gerota)** · IV **urinary extravasation / UPJ / segmental vessel / bleed beyond Gerota** · V **main vessel/hilar avulsion or shattered kidney**",
                 "Even Gr I–IV mostly **NOM** if stable! *Gross hematuria + shock/expanding hematoma = OT!*"
               ],
               [
@@ -768,13 +768,13 @@
               ],
               [
                 "Buerger's (TAO)",
-                "**Shionoya 5 criteria:** <50 y, **smoking**, infrapopliteal, upper-limb/phlebitis, **NO atherosclerosis risk**",
+                "**Shionoya 5 criteria:** <50 y, **smoking**, infrapopliteal, upper-limb/phlebitis, **NO atherosclerotic risk factors other than smoking** (no DM/HTN/dyslipidemia)",
                 "**ABSOLUTE smoking/tobacco cessation** (only proven limb-saving Rx!)"
               ],
               [
                 "Urolithiasis Ladder",
                 "Ureteric ≤5–10 mm · Renal 1–2 cm · **>2 cm / staghorn** · **Lower pole >1 cm**",
-                "Ureter: **MET/URS** · Renal ≤2 cm: **ESWL/RIRS** · **>2 cm/staghorn: PCNL** · **Pyonephrosis: STAT DJ stent/PCN!**"
+                "Ureter: **MET/URS** · Renal ≤2 cm: **ESWL/RIRS** *(lower pole 1–2 cm: **RIRS/PCNL** favored!)* · **>2 cm/staghorn: PCNL** · **Pyonephrosis: STAT DJ stent/PCN!**"
               ]
             ]
           },
@@ -965,7 +965,7 @@
           "options": [
             "No focal neurologic deficit",
             "No intoxication",
-            "Age <65 years (that's Canadian C-Spine Rule!)",
+            "Age <65 years",
             "No midline cervical tenderness / no distracting injury / normal alertness"
           ],
           "answerIndex": 2,
@@ -1063,7 +1063,7 @@
         "**Operative Note (Medico-Legal Golden 12)**: Patient ID, Date/Time, Pre- & Post-op Diagnosis, Procedure, Surgeons/Anesthetist, Anesthesia, **Findings**, **Incision & Steps**, **Implants/Mesh/Drains**, **EBL**, **Specimens sent (NBF!)**, **Post-op plan/VTE/abx**!",
         "**Discharge Summary Must-Haves**: Diagnosis, Brief Course & **exact procedure/findings**, **key discharge meds (duration/dose)**, **pending histopathology follow-up**, **suture/drain/stent removal date**, and **RED-FLAG return warnings**!",
         "**DNB Long Case (30 min) Flow**: ID → Chief Complaints (chronological) → **HOPI** (SOCRATES + systemic + red flags) → Past/Drug/Family/Personal → **General Exam** → **Local Exam** (Inspection → Palpation → Percussion → Auscultation + **nodes!**) → **Provisional Diagnosis + Differentials + Investigations + Treatment**!",
-        "**NEWS2**: **Single parameter score = 3** OR **aggregate ≥5–6** = **urgent clinician bedside review!** **Aggregate ≥7** = **emergency critical-care / rapid-response escalation!**"
+        "**NEWS2**: **Single parameter score = 3** OR **aggregate 5–6** = **urgent clinician bedside review!** **Aggregate ≥7** = **emergency critical-care / rapid-response escalation!**"
       ],
       "abbreviations": [
         "NEWS2",
@@ -1245,7 +1245,7 @@
           "options": [
             "Score 0",
             "Score 1–2",
-            "Aggregate ≥5–6 (OR single parameter = 3!)",
+            "Aggregate 5–6 (OR single parameter = 3!)",
             "Only score = 20"
           ],
           "answerIndex": 2,

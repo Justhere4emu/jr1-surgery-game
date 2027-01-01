@@ -17,7 +17,7 @@
       "cheatCard": [
         "**Kanavel's 4 Cardinal Signs** of **Pyogenic Flexor Tenosynovitis**: (1) **Flexed resting posture**, (2) **Fusiform swelling**, (3) **Tenderness along flexor tendon sheath**, (4) **Exquisite pain on passive extension** → **EMERGENCY IV abx + tendon-sheath washout!**",
         "**Felon** (tense pulp-space abscess with fibrous septa) = **mid-lateral or volar longitudinal incision** *(never fish-mouth!)*. **Fight bite** (clenched fist over tooth!) = ***Eikenella corrodens*** → **open washout + amoxicillin-clavulanate** *(never suture shut!)*.",
-        "**3 Classic Nerve Deformities**: **Radial** = *wrist drop* (`cock-up splint`) · **Median** = *ape hand / hand of benediction* (`Phalen / OK sign — AIN!`) · **Ulnar** = *claw hand* (**Froment sign** — *adductor pollicis*, `knuckle-bender splint`).",
+        "**3 Classic Nerve Deformities**: **Radial** = *wrist drop* (`cock-up splint`) · **Median** = *ape hand* (low static) / *hand of benediction* (high, on fist!) · `Phalen / OK sign — AIN!` · **Ulnar** = *claw hand* (**Froment sign** — *adductor pollicis*, `knuckle-bender splint`).",
         "**Ulnar Paradox**: **HIGH ulnar palsy** (elbow) causes **LESS clawing** than **LOW ulnar palsy** (wrist) because **FDP to ring/little is also paralyzed!**"
       ],
       "abbreviations": [
@@ -49,12 +49,12 @@
               ],
               [
                 "Median Nerve (C6–T1)",
-                "**Ape hand**, **Phalen/Tinel (CTS)**, **OK sign failure (AIN = FPL + FDP index)**, volar 3½ digits sensory",
+                "**Ape hand**, **Phalen/Tinel (CTS)**, **OK sign failure (AIN = FPL + FDP index + PQ)**, volar 3½ digits sensory",
                 "**Carpal tunnel decompression** (transverse carpal ligament) if refractory"
               ],
               [
                 "Ulnar Nerve (C8–T1)",
-                "**Claw hand (4th–5th)**, **Froment sign** (IP thumb flexion via FPL!), **Card test** (interossei), volar 1½ digits",
+                "**Claw hand (4th–5th)**, **Froment sign** (IP thumb flexion via FPL!), **Card test** (palmar interossei), volar (± dorsal if above Guyon) 1½ digits",
                 "**Knuckle-bender splint**; *high lesion = LESS clawing (ulnar paradox)*"
               ],
               [
@@ -366,7 +366,7 @@
       "origin": "new",
       "estMinutes": 20,
       "cheatCard": [
-        "**Bilious (GREEN) vomiting in a neonate = Malrotation with Midgut Volvulus** until proven otherwise! → **Upper GI contrast** (*corkscrew sign*, DJ junction right of midline) → **EMERGENCY Ladd procedure!**",
+        "**Bilious (GREEN) vomiting in a neonate = Malrotation with Midgut Volvulus** until proven otherwise! → **If stable:** **Upper GI contrast** *(unstable/peritonitic → straight to OT!)* (*corkscrew sign*, DJ junction right of midline) → **EMERGENCY Ladd procedure!**",
         "**Hirschsprung Disease**: failure of **neural crest migration** → **absent ganglion cells** (*Auerbach & Meissner plexuses*) in distal colon/rectum! Delayed meconium **>48 h**, **squirt/blast sign** on PR, **full-thickness rectal biopsy** confirms!",
         "**CDH (Bochdalek ~85–90% posterolateral LEFT)**: **bowel loops in chest, scaphoid abdomen** → **NEVER bag-mask ventilate!** (**Immediate endotracheal intubation + NG tube decompression + gentle ventilation**!).",
         "**Omphalocele** (*midline, **covered by sac**, cord inserts ON sac, **associated trisomies/Beckwith-Wiedemann!**) vs **Gastroschisis** (**RIGHT of intact cord**, **NO sac**, mat edematous bowel, **few chromosomal anomalies!**)."
@@ -558,7 +558,7 @@
           "prompt": "Which **gold-standard diagnostic test** confirms **Hirschsprung disease** (aganglionic megacolon)?",
           "options": [
             "Plain abdominal X-ray alone",
-            "Rectal biopsy showing **absent ganglion cells** in Auerbach/Meissner plexuses (+ hypertrophied AChE nerve fibers)",
+            "Rectal biopsy (≥2 cm above dentate line!) showing **absent ganglion cells** (suction = Meissner; full-thickness = Auerbach + ↑AChE fibers)",
             "Serum alpha-fetoprotein",
             "Urine VMA/HVA"
           ],

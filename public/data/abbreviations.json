@@ -174,6 +174,12 @@
     "Epistaxis"
   ],
   [
+    "AAST",
+    "American Association for the Surgery of Trauma",
+    "Guidelines",
+    "Solid-organ trauma injury grading scales (2018: spleen, liver, kidney I–V)"
+  ],
+  [
     "AB",
     "Blood Group AB",
     "Labs/Rad",
@@ -318,6 +324,12 @@
     ""
   ],
   [
+    "ACVPU",
+    "Alert, Confusion, Verbal, Pain, Unresponsive",
+    "Clinical",
+    "NEWS2 consciousness scale (adds new Confusion vs AVPU)"
+  ],
+  [
     "ADH",
     "Antidiuretic Hormone",
     "Clinical",
@@ -450,6 +462,12 @@
     "Context-dependent: hepatocellular LFT marker or workhorse microsurgical free flap"
   ],
   [
+    "AMBU",
+    "Artificial Manual Breathing Unit (BVM)",
+    "Surgery",
+    "Bag-valve-mask resuscitator for manual ventilation"
+  ],
+  [
     "anat",
     "Anatomical (Waste)",
     "Surgery",
@@ -496,6 +514,12 @@
     "Anteroposterior",
     "Labs/Rad",
     "X-ray projection"
+  ],
+  [
+    "APC",
+    "Adenomatous Polyposis Coli Gene",
+    "Labs/Rad",
+    "Mutated in FAP / Gardner syndrome & FAP-associated desmoid tumors"
   ],
   [
     "APIC",
@@ -598,6 +622,12 @@
     "American Society for Parenteral and Enteral Nutrition",
     "Guidelines",
     "Refeeding syndrome"
+  ],
+  [
+    "ASRA",
+    "American Society of Regional Anesthesia & Pain Medicine",
+    "Guidelines",
+    "LAST 20% Intralipid checklist (2020/2023)"
   ],
   [
     "AST",
@@ -912,6 +942,12 @@
     ""
   ],
   [
+    "BSC",
+    "Best Supportive Care",
+    "Surgery",
+    "Palliative/symptom-directed care for BCLC Stage D HCC / end-stage disease"
+  ],
+  [
     "BT",
     "Blood Transfusion",
     "Surgery",
@@ -940,6 +976,12 @@
     "Blood Volume",
     "Clinical",
     "Massive hemothorax >1,500 mL or >1/3 BV"
+  ],
+  [
+    "BVM",
+    "Bag-Valve-Mask (AMBU)",
+    "Surgery",
+    "Manual ventilation device (1 breath q6s / 10/min in arrest!)"
   ],
   [
     "BW / adj BW",
@@ -1074,6 +1116,12 @@
     "Clinical image licenses"
   ],
   [
+    "CCB",
+    "Calcium Channel Blocker",
+    "Surgery",
+    "e.g. nifedipine (Raynaud's); avoid in LAST arrest"
+  ],
+  [
     "CCCR",
     "Calcium-to-Creatinine Clearance Ratio",
     "Labs/Rad",
@@ -1084,6 +1132,12 @@
     "Cholecystectomy",
     "Surgery",
     ""
+  ],
+  [
+    "CD117",
+    "Cluster of Differentiation 117 (c-KIT)",
+    "Labs/Rad",
+    "Signature IHC marker for Gastrointestinal Stromal Tumor (GIST)"
   ],
   [
     "CD15",
@@ -1108,6 +1162,12 @@
     "Congenital Diaphragmatic Hernia",
     "Clinical",
     "Bochdalek (~85–90% left posterolateral); NO bag-mask — ETT + NG!"
+  ],
+  [
+    "CDH1",
+    "Cadherin-1 (E-cadherin) Gene",
+    "Labs/Rad",
+    "Mutated in hereditary/diffuse signet-ring gastric carcinoma"
   ],
   [
     "CDT",
@@ -1156,6 +1216,12 @@
     "Cystic Fibrosis Transmembrane Conductance Regulator",
     "Labs/Rad",
     "Chloride channel gene (distractor)"
+  ],
+  [
+    "CFU",
+    "Colony-Forming Unit",
+    "Labs/Rad",
+    "Quantitative wound/urine bacterial count (e.g. >10⁵ CFU/mL)"
   ],
   [
     "CG",
@@ -1216,6 +1282,12 @@
     "CION Cancer Clinics",
     "Guidelines",
     "Indian oncology review source"
+  ],
+  [
+    "CIS",
+    "Carcinoma in Situ",
+    "Clinical",
+    "High-grade non-invasive neoplasia (e.g., bladder NMIBC treated w/ BCG)"
   ],
   [
     "CIWA",
@@ -1482,6 +1554,12 @@
     "Old-to-new Indian criminal law mapping"
   ],
   [
+    "CRT",
+    "Capillary Refill Time / Chemoradiotherapy",
+    "Clinical",
+    "Context-dependent: bedside perfusion (<2 s normal) or oncology concurrent chemo-RT"
+  ],
+  [
     "Cryo",
     "Cryoprecipitate",
     "Surgery",
@@ -1498,6 +1576,12 @@
     "Cerebrospinal Fluid",
     "Labs/Rad",
     ""
+  ],
+  [
+    "CSPH",
+    "Clinically Significant Portal Hypertension",
+    "Clinical",
+    "HVPG ≥10 mmHg (varices bleed ≥12 mmHg)"
   ],
   [
     "CSSD",
@@ -1728,6 +1812,12 @@
     "Low/intermediate/high-level reprocessing"
   ],
   [
+    "DJ",
+    "Double-J Ureteric Stent",
+    "Surgery",
+    "Internal ureteric stent for decompression/pyonephrosis (track removal date!)"
+  ],
+  [
     "DKA",
     "Diabetic Ketoacidosis",
     "Clinical",
@@ -1752,6 +1842,12 @@
     ""
   ],
   [
+    "DNB",
+    "Diplomate of National Board",
+    "Law/Regional",
+    "NBEMS postgraduate broad-specialty residency qualification in India"
+  ],
+  [
     "DOAC",
     "Direct Oral Anticoagulant",
     "Surgery",
@@ -1762,6 +1858,12 @@
     "Date of Birth",
     "Law/Regional",
     "Patient identifier"
+  ],
+  [
+    "DOG1",
+    "Discovered on GIST-1",
+    "Labs/Rad",
+    "High-sensitivity IHC marker confirming GIST alongside CD117"
   ],
   [
     "DOI",
@@ -1828,6 +1930,12 @@
     "Differentiated Thyroid Cancer",
     "Clinical",
     "Papillary & follicular thyroid carcinomas"
+  ],
+  [
+    "DTPI",
+    "Deep Tissue Pressure Injury",
+    "Clinical",
+    "NPIAP category: intact/non-intact purple/maroon pressure injury"
   ],
   [
     "DU",
@@ -1906,6 +2014,18 @@
     "External Branch of Superior Laryngeal Nerve",
     "Surgery",
     "Thyroid surgery landmark"
+  ],
+  [
+    "EBV",
+    "Epstein-Barr Virus",
+    "Clinical",
+    "Linked to nasopharyngeal carcinoma & select lymphomas"
+  ],
+  [
+    "ECA",
+    "External Carotid Artery",
+    "Clinical",
+    "Splayed from ICA by carotid body tumor (Lyre sign)"
   ],
   [
     "ECG",
@@ -2010,6 +2130,12 @@
     "AJCC 8e Head & Neck N-stage modifier (tumor breaching lymph node capsule)"
   ],
   [
+    "ENSAT",
+    "European Network for the Study of Adrenal Tumors",
+    "Guidelines",
+    "2023 adrenal incidentaloma & ACC guideline"
+  ],
+  [
     "ENT",
     "Ear, Nose & Throat",
     "Surgery",
@@ -2074,6 +2200,12 @@
     "European Society of Anaesthesiology and Intensive Care",
     "Guidelines",
     "Pediatric 1-hr clear-fluid fasting"
+  ],
+  [
+    "ESE",
+    "European Society of Endocrinology",
+    "Guidelines",
+    "2023 adrenal incidentaloma guideline (w/ ENSAT)"
   ],
   [
     "ESGE",
@@ -2188,6 +2320,12 @@
     "Divalent Pepsin-Digested IgG Antibody Fragment",
     "Surgery",
     "Antivenom: 2 Fab arms, Fc removed"
+  ],
+  [
+    "FAP",
+    "Familial Adenomatous Polyposis",
+    "Clinical",
+    "APC mutation; ~100% colorectal cancer risk + desmoid tumors"
   ],
   [
     "FAST",
@@ -2326,6 +2464,12 @@
     "False Positive",
     "Guidelines",
     "Biostats contingency term (PPV)"
+  ],
+  [
+    "FPL",
+    "Flexor Pollicis Longus",
+    "Surgery",
+    "Median/AIN-innervated thumb IP flexor (compensates in Froment's sign)"
   ],
   [
     "FQ",
@@ -2568,6 +2712,12 @@
     "e.g. caseating granulomas in ileocecal TB"
   ],
   [
+    "GTN",
+    "Glyceryl Trinitrate (Nitroglycerin)",
+    "Surgery",
+    "Topical ointment for chronic anal fissure relaxation"
+  ],
+  [
     "gtt",
     "Drops (guttae)",
     "Surgery",
@@ -2754,6 +2904,12 @@
     "Absent Auerbach/Meissner ganglion cells; rectal biopsy confirms"
   ],
   [
+    "HDU",
+    "High Dependency Unit",
+    "Surgery",
+    "Step-down ICU care (e.g., Grade III splenic trauma NOM monitoring)"
+  ],
+  [
     "HELLP",
     "Hemolysis, Elevated Liver enzymes, Low Platelets",
     "Clinical",
@@ -2856,6 +3012,12 @@
     ""
   ],
   [
+    "HPE",
+    "Histopathological Examination",
+    "Labs/Rad",
+    "Definitive tissue pathology report (always track pending HPE at discharge!)"
+  ],
+  [
     "HPLC",
     "High-Performance Liquid Chromatography",
     "Labs/Rad",
@@ -2866,6 +3028,12 @@
     "Hypertrophic Pyloric Stenosis",
     "Clinical",
     "Pediatric non-bilious projectile vomiting"
+  ],
+  [
+    "HPV",
+    "Human Papillomavirus",
+    "Clinical",
+    "Linked to oropharyngeal SCC (cystic neck met!), cervical & penile Ca"
   ],
   [
     "HR",
@@ -2902,6 +3070,12 @@
     "Hypertension",
     "Clinical",
     "Chronic elevated blood pressure"
+  ],
+  [
+    "HU",
+    "Hounsfield Unit",
+    "Labs/Rad",
+    "CT attenuation scale (≤10 HU = lipid-rich benign adrenal adenoma)"
   ],
   [
     "HVA",
@@ -2988,6 +3162,12 @@
     "Meckel's diverticulum sits ~2 ft proximal to the IC valve"
   ],
   [
+    "ICA",
+    "Internal Carotid Artery",
+    "Clinical",
+    "Splayed from ECA by carotid body paraganglioma (Lyre sign)"
+  ],
+  [
     "iCa / iCa2+",
     "Ionized Calcium",
     "Labs/Rad",
@@ -3054,6 +3234,12 @@
     "Ineffective for HCV PEP"
   ],
   [
+    "IGAP",
+    "Inferior Gluteal Artery Perforator Flap",
+    "Surgery",
+    "Perforator flap for ischial pressure injuries (vs SGAP for sacral!)"
+  ],
+  [
     "IgE",
     "Immunoglobulin E",
     "Labs/Rad",
@@ -3106,6 +3292,12 @@
     "Gustilo-Anderson Type IIIC Open Fracture",
     "Surgery",
     "Open fracture with arterial injury requiring vascular repair"
+  ],
+  [
+    "IJ",
+    "Internal Jugular Vein",
+    "Surgery",
+    "Preferred CVC site (US-guided); remove supine/Trendelenburg"
   ],
   [
     "IJCMPH",
@@ -3276,6 +3468,12 @@
     "IV cannula sizing/color"
   ],
   [
+    "ISUP",
+    "International Society of Urological Pathology",
+    "Guidelines",
+    "Prostate cancer Grade Groups (1–5) mapped from Gleason score"
+  ],
+  [
     "IT",
     "Intrathoracic",
     "Surgery",
@@ -3286,6 +3484,12 @@
     "International Unit",
     "Labs/Rad",
     "TIG, insulin, heparin dosing unit"
+  ],
+  [
+    "IUD",
+    "Intrauterine Device",
+    "Surgery",
+    "Associated with pelvic Actinomyces israelii infection"
   ],
   [
     "IUP",
@@ -3316,6 +3520,12 @@
     "Intravenous Fluid(s)",
     "Surgery",
     "or In Vitro Fertilization; context-dependent"
+  ],
+  [
+    "IWGDF",
+    "International Working Group on the Diabetic Foot",
+    "Guidelines",
+    "Global diabetic foot ulcer & offloading guidelines"
   ],
   [
     "JAAOS",
@@ -3376,6 +3586,12 @@
     "Junior Resident Year 1",
     "Surgery",
     ""
+  ],
+  [
+    "JR2",
+    "Junior Resident Year 2",
+    "Law/Regional",
+    "Second-year postgraduate surgical resident in India"
   ],
   [
     "JVP",
@@ -3456,6 +3672,12 @@
     "Oxygen flow / infusion / eGFR rate"
   ],
   [
+    "LA",
+    "Local Anesthetic / Left Atrium",
+    "Surgery",
+    "Context-dependent: lignocaine/bupivacaine max doses, or cardiac chamber"
+  ],
+  [
     "LAMA",
     "Leave Against Medical Advice",
     "Law/Regional",
@@ -3504,6 +3726,12 @@
     "Pedicled workhorse flap for chest-wall / breast reconstruction"
   ],
   [
+    "LDH",
+    "Lactate Dehydrogenase",
+    "Labs/Rad",
+    "Testicular germ cell tumor burden marker (also pleural Light's criteria)"
+  ],
+  [
     "Le a-b-",
     "Lewis-Antigen Negative Phenotype",
     "Labs/Rad",
@@ -3538,6 +3766,12 @@
     "Luteinizing Hormone",
     "Labs/Rad",
     "Pituitary gonadotropin; gynecomastia/endocrine workup"
+  ],
+  [
+    "LI-RADS",
+    "Liver Imaging Reporting & Data System",
+    "Guidelines",
+    "Standardized CT/MRI HCC diagnosis (LR-5 = definitive without biopsy!)"
   ],
   [
     "LIS",
@@ -3642,6 +3876,12 @@
     ""
   ],
   [
+    "LUTS",
+    "Lower Urinary Tract Symptoms",
+    "Clinical",
+    "Storage/voiding symptoms typical of BPH/obstruction"
+  ],
+  [
     "LY30",
     "Lysis at 30 Minutes",
     "Labs/Rad",
@@ -3706,6 +3946,18 @@
     "Mean Arterial Pressure",
     "Clinical",
     "Diastolic + 1/3 pulse pressure"
+  ],
+  [
+    "MASLD",
+    "Metabolic Dysfunction-Associated Steatotic Liver Disease",
+    "Clinical",
+    "Updated term replacing NAFLD (cirrhosis/HCC risk)"
+  ],
+  [
+    "MBBS",
+    "Bachelor of Medicine, Bachelor of Surgery",
+    "Law/Regional",
+    "Primary medical qualification in India/Commonwealth"
   ],
   [
     "MBP",
@@ -3984,6 +4236,12 @@
     ""
   ],
   [
+    "MMA",
+    "Middle Meningeal Artery",
+    "Clinical",
+    "Rupture causes acute Epidural Hematoma (EDH, biconvex CT)"
+  ],
+  [
     "MMF",
     "Mycophenolate Mofetil",
     "Surgery",
@@ -4140,6 +4398,12 @@
     "India HIV PEP"
   ],
   [
+    "NACT",
+    "Neoadjuvant Chemotherapy",
+    "Surgery",
+    "Pre-op systemic therapy (e.g., TNBC, HER2+, IBC T4d)"
+  ],
+  [
     "NAGMA",
     "Normal Anion Gap Metabolic Acidosis",
     "Labs/Rad",
@@ -4156,6 +4420,12 @@
     "North American Society for Pediatric Gastroenterology, Hepatology & Nutrition",
     "Guidelines",
     "Button battery/FB"
+  ],
+  [
+    "NBEMS",
+    "National Board of Examinations in Medical Sciences",
+    "Law/Regional",
+    "Governing body for DNB/DrNB residencies in India"
   ],
   [
     "NBF",
@@ -4278,6 +4548,12 @@
     "NG12 cancer referral"
   ],
   [
+    "NICU",
+    "Neonatal Intensive Care Unit",
+    "Surgery",
+    "Critical-care unit for CDH/EA-TEF/gastroschisis stabilization"
+  ],
+  [
     "NIFTP",
     "Noninvasive Follicular Thyroid Neoplasm with Papillary-like Nuclear Features",
     "Clinical",
@@ -4366,6 +4642,12 @@
     "Neutral Protamine Hagedorn (Insulin)",
     "Surgery",
     "Intermediate-acting insulin (NOT for acute hyperK)"
+  ],
+  [
+    "NPIAP",
+    "National Pressure Injury Advisory Panel",
+    "Guidelines",
+    "Updated body (formerly NPUAP) for pressure injury staging"
   ],
   [
     "NPO",
@@ -4512,6 +4794,12 @@
     "Preferred over NG in base-of-skull / midface fracture"
   ],
   [
+    "OM",
+    "Osteomyelitis / Otitis Media",
+    "Clinical",
+    "Context-dependent: bone infection (Wagner 3) or cleft-palate middle-ear effusion"
+  ],
+  [
     "OP",
     "Organophosphate / Outpatient / Operation (op)",
     "Clinical",
@@ -4554,6 +4842,12 @@
     "Oversees MCCD / CRS"
   ],
   [
+    "ORIF",
+    "Open Reduction and Internal Fixation",
+    "Surgery",
+    "Operative fracture stabilization (e.g. displaced bony mallet/open fx)"
+  ],
+  [
     "ORMC",
     "Orlando Regional Medical Center",
     "Guidelines",
@@ -4566,6 +4860,12 @@
     ""
   ],
   [
+    "OSCC",
+    "Oral Squamous Cell Carcinoma",
+    "Clinical",
+    "India's top male malignancy; AJCC 8e uses DOI & ENE"
+  ],
+  [
     "OSCE",
     "Objective Structured Clinical Examination",
     "Guidelines",
@@ -4576,6 +4876,12 @@
     "Oral Submucous Fibrosis",
     "Clinical",
     "Areca-nut premalignant fibrotic bands + progressive trismus (India)"
+  ],
+  [
+    "OSSI",
+    "Obesity and Metabolic Surgery Society of India",
+    "Guidelines",
+    "Indian bariatric BMI cutoffs (≥37.5 or ≥32.5 w/ comorbidity)"
   ],
   [
     "OT",
@@ -4968,6 +5274,12 @@
     "Neutrophil"
   ],
   [
+    "PMRT",
+    "Post-Mastectomy Radiotherapy",
+    "Surgery",
+    "Adjuvant chest-wall/nodal RT (e.g. T4/IBC, N2+, positive margins)"
+  ],
+  [
     "PN",
     "Parenteral Nutrition",
     "Surgery",
@@ -5052,6 +5364,12 @@
     "SBP − DBP (narrow in hypovolemic shock)"
   ],
   [
+    "PPHN",
+    "Persistent Pulmonary Hypertension of the Newborn",
+    "Clinical",
+    "Critical hazard in Bochdalek CDH prior to delayed repair"
+  ],
+  [
     "PPI",
     "Proton Pump Inhibitor",
     "Surgery",
@@ -5122,6 +5440,12 @@
     "Physical Status",
     "Guidelines",
     "ASA Physical Status (PS I–VI)"
+  ],
+  [
+    "PSA",
+    "Prostate-Specific Antigen",
+    "Labs/Rad",
+    "Prostate marker (falsely raised by acute retention/catheter/prostatitis)"
   ],
   [
     "PSM",
@@ -5292,6 +5616,12 @@
     "Standard chart shorthand (e.g. r/o JNA)"
   ],
   [
+    "R0",
+    "Microscopically Margin-Negative Resection",
+    "Guidelines",
+    "No tumor at ink (complete curative oncologic margin)"
+  ],
+  [
     "R0/R1/R2",
     "Resection Margin Classification",
     "Labs/Rad",
@@ -5308,6 +5638,12 @@
     "Breast Imaging Suspicion Score (1–5)",
     "Labs/Rad",
     "US / mammography triple assessment score"
+  ],
+  [
+    "R2",
+    "Macroscopically Margin-Positive Resection",
+    "Guidelines",
+    "Gross visible tumor left behind after surgery"
   ],
   [
     "RA",
@@ -5772,6 +6108,12 @@
     "e.g., LMA / i-gel; rescue airway above the vocal cords"
   ],
   [
+    "SGAP",
+    "Superior Gluteal Artery Perforator Flap",
+    "Surgery",
+    "Perforator flap for sacral pressure injuries (vs IGAP for ischial!)"
+  ],
+  [
     "SGLT2",
     "Sodium-Glucose Cotransporter-2",
     "Surgery",
@@ -5824,6 +6166,12 @@
     "Stevens-Johnson Syndrome",
     "Clinical",
     "Severe mucocutaneous drug reaction, <10% BSA"
+  ],
+  [
+    "SLE",
+    "Systemic Lupus Erythematosus",
+    "Clinical",
+    "Cause of secondary Raynaud's phenomenon"
   ],
   [
     "SLNB",
@@ -5956,6 +6304,12 @@
     "Saturated Solution of Potassium Iodide",
     "Surgery",
     "Thyroid storm after PTU/methimazole"
+  ],
+  [
+    "SST",
+    "Serum Separator Tube (Yellow-top)",
+    "Labs/Rad",
+    "Gel clot-activator Vacutainer for LFT/RFT/electrolytes"
   ],
   [
     "SSTI",
@@ -6136,6 +6490,12 @@
     "The Bethesda System for Reporting Thyroid Cytopathology",
     "Guidelines",
     "3rd Ed., 2023"
+  ],
+  [
+    "TCC",
+    "Total Contact Cast / Transitional Cell Carcinoma",
+    "Surgery",
+    "Context-dependent: diabetic foot offloading cast, or urothelial cancer"
   ],
   [
     "Td / Tdap",
@@ -6324,6 +6684,12 @@
     ""
   ],
   [
+    "TPR",
+    "Temperature, Pulse, Respiration Chart",
+    "Clinical",
+    "Standard Indian ward bedside vitals flowsheet"
+  ],
+  [
     "Trach",
     "Tracheostomy",
     "Surgery",
@@ -6354,10 +6720,22 @@
     "Autoantibody target in Graves' disease & orbitopathy"
   ],
   [
+    "TT",
+    "Tetanus Toxoid",
+    "Surgery",
+    "Active tetanus immunization (pair with TIG in dirty wound + <3/unknown doses!)"
+  ],
+  [
     "TURBT",
     "Transurethral Resection of Bladder Tumor",
     "Surgery",
     "Staging & initial treatment for bladder urothelial carcinoma"
+  ],
+  [
+    "TV",
+    "Tidal Volume",
+    "Labs/Rad",
+    "ARDSnet lung-protective target: 6 mL/kg PBW"
   ],
   [
     "TVS",
@@ -6480,6 +6858,12 @@
     "State filter tag"
   ],
   [
+    "UPJ",
+    "Ureteropelvic Junction",
+    "Clinical",
+    "Renal injury site upgrading AAST 2018 kidney trauma to Grade IV"
+  ],
+  [
     "URS",
     "Ureteroscopy (Semi-Rigid / Flexible)",
     "Surgery",
@@ -6588,6 +6972,12 @@
     "Shockable cardiac arrest rhythm"
   ],
   [
+    "VHL",
+    "Von Hippel-Lindau Gene (3p)",
+    "Labs/Rad",
+    "Tumor suppressor mutated in clear cell RCC & pheochromocytoma"
+  ],
+  [
     "VICC",
     "Venom-Induced Consumption Coagulopathy",
     "Clinical",
@@ -6652,6 +7042,12 @@
     "Without",
     "Clinical",
     "Standard chart shorthand"
+  ],
+  [
+    "WAGR",
+    "Wilms, Aniridia, Genitourinary, Retardation",
+    "Clinical",
+    "WT1 (11p13) contiguous deletion syndrome"
   ],
   [
     "WATERFALL",

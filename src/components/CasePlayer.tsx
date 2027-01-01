@@ -121,7 +121,7 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
         {node.vitals && (
           <div className="font-mono text-xs sm:text-sm font-bold flex items-center gap-2" style={{ color: ecgColor }}>
             <Activity className="w-4 h-4 shrink-0" />
-            <span>{node.vitals}</span>
+            <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(node.vitals) }} />
           </div>
         )}
 

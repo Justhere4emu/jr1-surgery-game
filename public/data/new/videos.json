@@ -1693,7 +1693,7 @@
         }
       ],
       "checkpoint": {
-        "prompt": "Which **single parameter score** on NEWS2 mandates an urgent bedside clinician review even if total score is 3?",
+        "prompt": "Which **single parameter score** on NEWS2 mandates an urgent bedside clinician review even when the aggregate total is low (e.g., 3)?",
         "options": [
           "Any single parameter scoring 3 (Red!)",
           "Only total ≥15",
@@ -1755,7 +1755,7 @@
       "sourceName": "Level Up RN (YouTube Embedded)",
       "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
       "accessType": "youtube",
-      "searchQuery": "Geeky Medics tracheostomy care OSCE guide",
+      "searchQuery": "Level Up RN tracheostomy care and suctioning",
       "durationLabel": "6–10 min",
       "moduleIds": [
         "mod-jr2-ward-icu-skills"
@@ -1784,7 +1784,7 @@
           "Place NG tube into stoma"
         ],
         "answerIndex": 1,
-        "rationale": "Fresh tracts (<7–10 days) are immature — blind pushing creates a fatal false pretracheal passage!"
+        "rationale": "Fresh tracts (<7–10 days) are immature — blind pushing creates a fatal false pretracheal passage! (If total laryngectomy, oxygenate/intubate via STOMA only.)"
       },
       "youtubeId": "KW0eSGFfc4c"
     },
@@ -1797,7 +1797,7 @@
       "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
       "accessType": "youtube",
       "searchQuery": "wound vac negative pressure wound therapy application nurse",
-      "durationLabel": "4–8 min",
+      "durationLabel": "<1 min (Short)",
       "moduleIds": [
         "mod-jr2-ward-icu-skills"
       ],

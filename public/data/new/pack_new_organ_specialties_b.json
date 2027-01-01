@@ -208,7 +208,7 @@
             "Patient age & blood group"
           ],
           "answerIndex": 1,
-          "rationale": "**DOI** upstages T-category (5 mm / 10 mm cutoffs), and **ENE (extranodal extension)** upstages N-category to N2a/N3b — both strongly drive adjuvant RT/chemoRT!"
+          "rationale": "**DOI** upstages T-category (5 mm / 10 mm cutoffs), and **ENE (extranodal extension)** upstages N-category (**cN3b** if clinically overt; **pN2a** single ≤3 cm or **pN3b** >3 cm/multiple/contralateral) — both strongly drive adjuvant RT/chemoRT!"
         },
         {
           "id": "v12-oral-q03",
@@ -327,7 +327,7 @@
       "cheatCard": [
         "**Massive Hemothorax — Thoracotomy Criteria (ATLS)**: **≥1,500 mL** immediate chest-tube output **OR ≥200 mL/hr for 2–4 consecutive hours** **OR** ongoing hemodynamic instability!",
         "**Empyema (3 Stages)**: (1) **Exudative** (free thin fluid → ICD + abx), (2) **Fibrinopurulent** (septations → ICD + tPA/DNase or **VATS**), (3) **Organizing** (thick fibrous peel / trapped lung → **decortication**!). *Light/pH <7.2 / glucose <40–60 = drain!*",
-        "**Cardiac Tamponade — Beck's Triad**: **Hypotension + Muffled heart sounds + Distended neck veins (↑JVP)**. Diagnose bedside with **POCUS/echo** → **emergent pericardiocentesis / subxiphoid window**!",
+        "**Cardiac Tamponade — Beck's Triad**: **Hypotension + Muffled heart sounds + Distended neck veins (↑JVP)**. Diagnose bedside with **POCUS/echo** → **Medical:** echo-guided pericardiocentesis · **Traumatic:** **emergent surgical decompression** (window/thoracotomy/sternotomy; needle ONLY a bridge if no OR!)!",
         "**Aortic Dissection**: **Stanford A** (involves **ascending aorta**) = **EMERGENT SURGERY!** **Stanford B** (descending only) = **Medical (IV labetalol/esmolol: HR ≤60, SBP 100–120 FIRST, then vasodilator!)** unless complicated!"
       ],
       "abbreviations": [
@@ -359,17 +359,17 @@
               [
                 "Empyema (3 Stages)",
                 "Pleural **pH <7.2, glucose <40–60, frank pus, +Gram/culture**; CT **split-pleura sign**",
-                "1: ICD+Abx · 2: VATS/fibrinolytics · 3: **Decortication**"
+                "1: small-bore ICD (≤14F) + Abx · 2: VATS / tPA+DNase · 3: **Decortication**"
               ],
               [
                 "Cardiac Tamponade",
                 "**Beck's triad** (↓BP, ↑JVP, muffled sounds) + **pulsus paradoxus >10 mmHg**",
-                "**Emergency subxiphoid pericardiocentesis** / pericardial window"
+                "**Medical:** echo-guided pericardiocentesis · **Traumatic:** emergent surgical decompression (pericardiocentesis = temporizing bridge only!)"
               ],
               [
                 "Aortic Dissection",
                 "Tearing chest→back pain, **BP/pulse deficit**, widened mediastinum; **CTA**",
-                "**Type A** (ascending): **OT STAT!** · **Type B** (descending): **β-block first (HR ≤60)**"
+                "**Type A** (ascending): **OT STAT!** · **Type B** (descending): **β-block first (HR ≤60)** *(TEVAR if complicated: malperfusion/rupture/refractory pain)*"
               ],
               [
                 "Anterior Mediastinal 4 Ts",
@@ -444,7 +444,7 @@
               },
               "choices": [
                 {
-                  "label": "Activate MTP + TXA and call cardiothoracic/trauma surgeon STAT for **emergent anterolateral thoracotomy** (*≥1,500 mL initial = thoracotomy!*)",
+                  "label": "Activate MTP + TXA (if within 3 h of injury!) and call cardiothoracic/trauma surgeon STAT for **emergent anterolateral thoracotomy** (*≥1,500 mL initial = thoracotomy!*)",
                   "nextNode": "n2",
                   "optimal": true,
                   "delta": {
@@ -690,11 +690,11 @@
               [
                 "GIST",
                 "Interstitial cells of Cajal; **CD117 (c-KIT)+ / DOG1+**; **stomach #1 (60%)**",
-                "**Wedge resection (avoid capsule rupture!)**, **NO lymphadenectomy**, **imatinib** for high risk"
+                "**Wedge resection (avoid capsule rupture!)**, **NO routine lymphadenectomy** *(rare SDH-deficient exception)*, **imatinib** *(watch PDGFRA D842V resistance!)*"
               ],
               [
                 "Desmoid (Fibromatosis)",
-                "**Gardner syndrome (FAP / APC)**; β-catenin+; locally aggressive, **never metastasizes**",
+                "**FAP/Gardner (APC)** or sporadic (**CTNNB1**); β-catenin+; locally aggressive, **never metastasizes**",
                 "**Active surveillance first** for asymptomatic; surgery/systemic if progressive"
               ],
               [
@@ -968,7 +968,7 @@
         {
           "id": "v12-rec-b01",
           "title": "Flap Vascularity, Z-Plasty Math, Pressure Ulcers & Scars",
-          "body": "A **flap** carries its **own intrinsic blood supply** (unlike a graft, which depends on the wound bed!). Flaps are classified by **circulation**: **Random** (subdermal plexus — e.g., Z-plasty, Limberg rhomboid; *length:width safe ratio ~1:1–1.5:1 on trunk/limbs, up to 3:1 on face*) vs **Axial** (named artery — e.g., PMMC, LD, forehead flap, radial forearm).\n\n**Pressure Ulcer Staging (NPUAP/EPUAP):**\n- **Stage 1:** Non-blanchable erythema, intact skin\n- **Stage 2:** Partial-thickness dermis loss / blister\n- **Stage 3:** Full-thickness skin loss (**fat visible**, NO bone/muscle)\n- **Stage 4:** **Exposed bone, tendon, or muscle** *(requires debridement + **myocutaneous flap**, e.g., gluteus maximus / V-Y / TFL — NOT STSG!)*",
+          "body": "A **flap** carries its **own intrinsic blood supply** (unlike a graft, which depends on the wound bed!). Flaps are classified by **circulation**: **Random** (subdermal plexus — e.g., Z-plasty, Limberg rhomboid; *length:width safe ratio ~1:1–1.5:1 on trunk/limbs, up to 3:1 on face*) vs **Axial** (named artery — e.g., PMMC, LD, forehead flap, radial forearm).\n\n**Pressure Injury Staging (NPIAP/EPUAP — also Unstageable & DTPI):**\n- **Stage 1:** Non-blanchable erythema, intact skin\n- **Stage 2:** Partial-thickness dermis loss / blister\n- **Stage 3:** Full-thickness skin loss (**fat visible**, NO bone/muscle)\n- **Stage 4:** **Exposed bone, tendon, or muscle** *(requires debridement + **myocutaneous flap**, e.g., gluteus maximus / V-Y / TFL — NOT STSG!)*",
           "table": {
             "headers": [
               "Flap / Procedure",
@@ -1099,7 +1099,7 @@
                     "trust": 25,
                     "clockMin": 20
                   },
-                  "feedback": "Textbook! **Sacral** → gluteus maximus flap · **Ischial** → posterior thigh / hamstring / SGAP · **Trochanteric** → **Tensor Fasciae Latae (TFL)** flap!"
+                  "feedback": "Textbook! **Sacral** → gluteus maximus / **SGAP** · **Ischial** → posterior thigh / hamstring / **IGAP** · **Trochanteric** → **Tensor Fasciae Latae (TFL)** flap!"
                 },
                 {
                   "label": "Leave exposed sacral bone completely dry to 'granulate by air'",
@@ -1140,7 +1140,7 @@
             "100%"
           ],
           "answerIndex": 2,
-          "rationale": "Memorize the Z-plasty table: **30° = 25% · 45° = 50% · 60° = 75% (most commonly used!) · 75° = 100% · 90° = 120%**!"
+          "rationale": "Memorize the Z-plasty table: **30° = 25% · 45° = 50% · 60° = 75% (most commonly used!) · 75° = 100% · 90° = 120%** *(theoretical gains; angles >60° are rarely used as single flaps due to tension/tip necrosis!)*!"
         },
         {
           "id": "v12-rec-q02",
@@ -1491,7 +1491,7 @@
         {
           "id": "v12-op-q03",
           "type": "mcq",
-          "prompt": "Which **3 structures** form the **trauma 'Lethal Triad'** triggering **Damage Control Surgery (DCS)**?",
+          "prompt": "Which **3 physiological derangements** form the **trauma 'Lethal Triad'** triggering **Damage Control Surgery (DCS)**?",
           "options": [
             "Fever, leukocytosis, tachycardia",
             "Hypothermia, Acidosis, Coagulopathy",

@@ -31,7 +31,7 @@
         {
           "id": "v12-sal-b01",
           "title": "Parotid vs Submandibular Masses, Sialolithiasis & CN VII Landmarks",
-          "body": "Always distinguish **inflammatory/obstructive** (mealtime pain & swelling = sialolithiasis) from **neoplastic** (painless slow-growing mass; sudden growth, pain, skin fixation, hard consistency, trismus, or **facial nerve palsy** = **malignancy red flags**).\n\n**Key Rule of Gland Size vs Malignancy:** Parotid ~20% malignant, Submandibular ~40–50% malignant, Sublingual/Minor salivary glands ~70–90% malignant!\n\n**Diagnostic Workup:** High-resolution **USG + FNAC** (avoid open incisional biopsy of parotid — risks CN VII injury & tumor seeding!). Use **MRI with diffusion/contrast** for deep-lobe tumors, skull-base extension, or perineural spread.",
+          "body": "Always distinguish **inflammatory/obstructive** (mealtime pain & swelling = sialolithiasis) from **neoplastic** (painless slow-growing mass; sudden growth, pain, skin fixation, hard consistency, trismus, or **facial nerve palsy** = **malignancy red flags**).\n\n**Key Rule of Gland Size vs Malignancy:** Parotid ~20% malignant, Submandibular ~40–50% malignant, Sublingual ~70–90% malignant; Minor salivary glands ~50–60% (varies by site)!\n\n**Diagnostic Workup:** High-resolution **USG + FNAC** (avoid open incisional biopsy of parotid — risks CN VII injury & tumor seeding!). Use **MRI with diffusion/contrast** for deep-lobe tumors, skull-base extension, or perineural spread.",
           "table": {
             "headers": [
               "Entity / Tumor",
@@ -85,10 +85,10 @@
               "sourceName": "Wikimedia Commons (James Heilman, MD)",
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Salivary_stone_in_submandibular_salivary_duct.jpg",
-              "alt": "Radiopaque salivary stone visible at the submandibular (Wharton's) duct orifice (arrow)"
+              "alt": "Calcified salivary stone visible at the submandibular (Wharton's) duct orifice (arrow)"
             }
           ],
-          "seniorTrap": "During **submandibular gland excision**, always protect **3 nerves**: (1) **Marginal mandibular nerve** (branch of CN VII — incise ≥2–3 cm below mandible border / Hayes-Martin maneuver), (2) **Lingual nerve** (superior to Wharton's duct), and (3) **Hypoglossal nerve (CN XII)** (deep/medial on hyoglossus). During **parotidectomy**, identify CN VII trunk using the **tragal pointer** (1 cm deep & inferior), **tympanomastoid suture**, and **posterior belly of digastric**.",
+          "seniorTrap": "During **submandibular gland excision**, always protect **3 nerves**: (1) **Marginal mandibular nerve** (branch of CN VII — incise ≥2–3 cm below mandible border / Hayes-Martin maneuver), (2) **Lingual nerve** (loops superior, lateral, then inferior/medial to Wharton's duct — 'double-crossing'), and (3) **Hypoglossal nerve (CN XII)** (deep/medial on hyoglossus). During **parotidectomy**, identify CN VII trunk using the **tragal pointer** (1 cm deep & inferior), **tympanomastoid suture**, and **posterior belly of digastric**.",
           "sources": [
             {
               "citation": "Bailey & Love's Short Practice of Surgery 28e — Salivary Glands",
@@ -243,7 +243,7 @@
           "options": [
             "Parotid gland (~20% malignant)",
             "Submandibular gland (~40–50% malignant)",
-            "Sublingual / minor salivary glands (~70–90% malignant)",
+            "Sublingual gland (~70–90% malignant; minor glands ~50–60%)",
             "All glands have equal malignancy risk"
           ],
           "answerIndex": 2,
@@ -633,7 +633,7 @@
             },
             {
               "q": "Classic surface landmark in Level V?",
-              "a": "**Erb's point** (posterior border of SCM where great auricular/lesser occipital/transverse cervical/SAN emerge — SAN exits ~1 cm superior to Erb's point)."
+              "a": "**Erb's point** (posterior border of SCM where great auricular, lesser occipital, transverse cervical & supraclavicular nerves emerge — SAN exits ~1 cm superior to Erb's point)."
             },
             {
               "q": "Why must we check for a normal thyroid before Sistrunk operation?",
@@ -669,7 +669,7 @@
         {
           "id": "v12-adr-b01",
           "title": "Adrenal Incidentaloma, Pheochromocytoma & MEN 1 / 2A / 2B",
-          "body": "Every **adrenal incidentaloma** (≥1 cm on CT/MRI) needs TWO questions: **(1) Is it hormonally functional?** (screen **1 mg overnight dexamethasone suppression** for Cushing, **plasma/urine metanephrines** for pheo, and **ARR** if hypertensive/hypokalemic) and **(2) Is it malignant?** (adrenocortical carcinoma risk rises sharply at **>4 cm** or **>10–20 HU** on non-contrast CT with delayed washout).\n\n**Golden Surgical Rule:** **NEVER biopsy an adrenal mass** before biochemically excluding **pheochromocytoma** (and generally avoid biopsy in suspected resectable ACC due to tract seeding!).",
+          "body": "Every **adrenal incidentaloma** (≥1 cm on CT/MRI) needs TWO questions: **(1) Is it hormonally functional?** (screen **1 mg overnight dexamethasone suppression** for Cushing, **plasma/urine metanephrines** for pheo, and **ARR** if hypertensive/hypokalemic) and **(2) Is it malignant?** (**≤10 HU** = benign lipid-rich adenoma; **11–20 HU & <4 cm** = low-risk indeterminate; **>20 HU or ≥4 cm** with **slow/poor washout** raises ACC risk per ESE/ENSAT 2023).\n\n**Golden Surgical Rule:** **NEVER biopsy an adrenal mass** before biochemically excluding **pheochromocytoma** (and generally avoid biopsy in suspected resectable ACC due to tract seeding!).",
           "table": {
             "headers": [
               "Disorder",
@@ -699,12 +699,12 @@
               ],
               [
                 "Insulinoma (Whipple Triad)",
-                "Fasting glucose <50 + neuroglycopenic symptoms + relief with glucose (**↑insulin & ↑C-peptide**)",
+                "Fasting plasma glucose <55 mg/dL + neuroglycopenic symptoms + relief with glucose (**↑insulin & ↑C-peptide**)",
                 "Endoscopic US/CT localizes; enucleation or distal pancreatectomy *(check MEN1!)*"
               ],
               [
                 "Gastrinoma (ZES)",
-                "Recurrent/jejunal peptic ulcers + diarrhea; **fasting gastrin >1,000 + pH <2**",
+                "Recurrent/jejunal peptic ulcers + diarrhea; **fasting gastrin >1,000 + pH <2 (measured off PPI under supervision!)**",
                 "Passaro's **gastrinoma triangle**; high-dose PPI + resection *(~25% MEN1!)*"
               ]
             ]
@@ -780,7 +780,7 @@
               ]
             },
             "n2": {
-              "vitals": "Pre-op day 14: BP 124/78 seated, mild nasal congestion & orthostasis (well α-blocked!) | HR 96",
+              "vitals": "Pre-op day 14: BP 124/78 seated, mild nasal congestion & orthostasis (well α-blocked!) | HR 72",
               "prompt": "Patient is safely α-blocked + hydrated and taken for **laparoscopic left adrenalectomy**. Immediately after clipping the **main adrenal vein**, what common post-op danger must anesthesia & JR1 watch for?",
               "choices": [
                 {
@@ -968,8 +968,8 @@
       "cheatCard": [
         "Splenic trauma decision = **HEMODYNAMICS FIRST**! **Unstable + FAST+** → **Immediate laparotomy (splenectomy)**. **Stable** → **CT Abdomen + AAST Grade** → **NOM** ± angioembolization (*even Grade IV–V if stable & monitored!*).",
         "**OPSI (Overwhelming Post-Splenectomy Infection)**: encapsulated organisms (**SHiN**: *S. pneumoniae*, *H. influenzae* b, *N. meningitidis*). Vaccinate **2 wks BEFORE elective** OR **2 wks AFTER emergency** splenectomy *(never forget — highest risk in first 2 yrs & children!)*.",
-        "**Portal HTN = HVPG >5 mmHg** (varices bleed at **≥12 mmHg**). **India #1 non-cirrhotic cause = EHPVO** (*extrahepatic portal vein obstruction* — normal LFTs, big spleen, variceal bleed!).",
-        "**Acute Variceal Bleed**: **resuscitate restrictively (Hb target 7–8 g/dL!)**, **IV terlipressin/octreotide**, **IV ceftriaxone**, **endoscopic band ligation (EVL) within 12 h**. **TIPSS** = rescue bridge (shunts portal → hepatic vein; increases **encephalopathy**!)."
+        "**Portal HTN = HVPG >5 mmHg** (varices bleed at **≥12 mmHg**). **India #1 pediatric/young-adult non-cirrhotic cause = EHPVO** *(adults also NCPF!)* (*extrahepatic portal vein obstruction* — normal LFTs, big spleen, variceal bleed!).",
+        "**Acute Variceal Bleed**: **resuscitate restrictively (start PRBC if Hb <7, target 7–9 g/dL — Baveno VII!)**, **IV terlipressin/octreotide/somatostatin** *(caution terlipressin in severe hypoxemia/IHD!)*, **IV ceftriaxone**, **endoscopic band ligation (EVL) within 12 h**. **TIPSS** = rescue bridge (shunts portal → hepatic vein; increases **encephalopathy**!)."
       ],
       "abbreviations": [
         "AAST",
@@ -985,7 +985,7 @@
         {
           "id": "v12-spl-b01",
           "title": "AAST Splenic Trauma, Post-Splenectomy Care & Portal Hypertension",
-          "body": "The spleen is the **#1 injured solid organ in blunt abdominal trauma**. Look for left lower rib fractures (9–11), left shoulder tip pain (**Kehr sign** — diaphragmatic irritation), and Morison/splenorenal free fluid on FAST.\n\n**Post-Splenectomy Hematologic Findings:** **Howell-Jolly bodies** (nuclear remnants in RBCs — classic proof of asplenia!), target cells, thrombocytosis (often peaks >10 lakh/mm³ day 7–14), leukocytosis.\n\n**Portal Hypertension Classification:**\n- **Pre-hepatic:** **EHPVO** (very common in Indian children/young adults — cavernoma on Doppler, **preserved liver function!**)\n- **Intra-hepatic:** Cirrhosis (alcohol, HBV/HCV, MASLD), NCPF (India)\n- **Post-hepatic:** Budd-Chiari syndrome (hepatic vein thrombosis), constrictive pericarditis",
+          "body": "The spleen is the **#1 injured solid organ in blunt abdominal trauma**. Look for left lower rib fractures (9–11), left shoulder tip pain (**Kehr sign** — diaphragmatic irritation), and Morison/splenorenal free fluid on FAST.\n\n**Post-Splenectomy Hematologic Findings:** **Howell-Jolly bodies** (nuclear remnants in RBCs — classic proof of asplenia!), target cells, thrombocytosis (typically peaks ~5–10 lakh/mm³ day 7–14), leukocytosis.\n\n**Portal Hypertension Classification:**\n- **Pre-hepatic:** **EHPVO** (very common in Indian children/young adults — cavernoma on Doppler, **preserved liver function!**)\n- **Intra-hepatic:** Cirrhosis (alcohol, HBV/HCV, MASLD), NCPF (India)\n- **Post-hepatic:** Budd-Chiari syndrome (hepatic vein thrombosis), constrictive pericarditis",
           "table": {
             "headers": [
               "AAST Grade (2018)",
@@ -1005,17 +1005,17 @@
               ],
               [
                 "Grade III",
-                "Subcapsular **>50%**, expanding/ruptured, OR tear **>3 cm** depth",
+                "Subcapsular **>50%**, expanding/ruptured, intraparenchymal **≥5 cm**, OR tear **>3 cm** depth",
                 "NOM + ICU/HDU monitoring (± angioembolization if blush)"
               ],
               [
                 "Grade IV",
-                "Active bleeding / **vascular injury** or **>25% devascularization**",
+                "Vascular injury (pseudoaneurysm/AVF), **active bleeding confined WITHIN capsule**, OR **>25% devascularization**",
                 "Angioembolization vs surgery (per stability & facility)"
               ],
               [
                 "Grade V",
-                "**Shattered spleen** or hilar vascular injury with devascularized spleen",
+                "**Active bleeding extending BEYOND capsule into peritoneum**, **shattered spleen**, OR hilar vascular injury devascularizing spleen",
                 "High failure rate — **splenectomy** if unstable/failing NOM"
               ]
             ]
@@ -1317,7 +1317,7 @@
               [
                 "Renal Cell Ca (Clear Cell)",
                 "CT enhancing cortical mass; **paraneoplastic** (↑EPO/polycythemia, ↑Ca²⁺, HTN, Stauffer syndrome); **IVC thrombus**",
-                "**Partial nephrectomy** (T1a ≤4 cm) or **radical nephrectomy** (*VHL* gene, 3p)"
+                "**Partial nephrectomy** (T1a ≤4 cm; also T1b 4–7 cm when feasible!) or **radical nephrectomy** (*VHL* gene, 3p)"
               ],
               [
                 "Bladder Urothelial Ca",
@@ -1337,7 +1337,7 @@
               [
                 "Ischemic Priapism",
                 "**Painful rigid corpora, soft glans** >4 h; sickle cell / drugs; hypoxic ABG",
-                "**Corporal aspiration/irrigation + intracavernosal phenylephrine** (emergency!)"
+                "**Corporal aspiration/irrigation + intracavernosal phenylephrine** *(monitor BP/HR; distal shunt if refractory!)*"
               ],
               [
                 "Varicocele",
@@ -1496,7 +1496,7 @@
             "High-dose radiotherapy alone"
           ],
           "answerIndex": 0,
-          "rationale": "High-risk **NMIBC** receives **intravesical BCG** (reduces recurrence & progression). **Muscle-invasive bladder cancer (≥T2)** requires **neoadjuvant cisplatin chemo + radical cystectomy**!"
+          "rationale": "High-risk **NMIBC** receives **re-TURBT** (for T1 or missing detrusor muscle!) followed by **intravesical BCG**. **Muscle-invasive bladder cancer (≥T2)** requires **neoadjuvant cisplatin chemo + radical cystectomy**!"
         },
         {
           "id": "v12-uro-q03",

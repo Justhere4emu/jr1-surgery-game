@@ -429,7 +429,7 @@
         {
           "id": "new-aun-q05",
           "type": "mcq",
-          "prompt": "Under **Rutherford Acute Limb Ischemia (ALI)** staging, **motor weakness + sensory loss + absent arterial AND venous Doppler signals** classifies as:",
+          "prompt": "Under **Rutherford Acute Limb Ischemia (ALI)** staging, **profound paralysis (rigor) + profound anesthesia + absent arterial AND venous Doppler signals** classifies as:",
           "options": [
             "Class I (Viable)",
             "Class IIa (Marginally threatened)",
@@ -463,7 +463,7 @@
             "Ignore CPP"
           ],
           "answerIndex": 0,
-          "rationale": "**CPP = MAP − ICP**! Treat **ICP >22 mmHg**, target **CPP 60–70 mmHg**, **SpO2 >94%**, **SBP ≥100–110 mmHg**, avoid routine prophylactic hyperventilation (**PaCO2 35–40 mmHg**)!"
+          "rationale": "**CPP = MAP − ICP**! Treat **ICP >22 mmHg**, target **CPP 60–70 mmHg**, **SpO2 >94%**, **SBP ≥100 mmHg** (50–69 y) / **≥110 mmHg** (15–49 or >70 y), avoid routine prophylactic hyperventilation (**PaCO2 35–40 mmHg**)!"
         },
         {
           "id": "new-aun-l01",

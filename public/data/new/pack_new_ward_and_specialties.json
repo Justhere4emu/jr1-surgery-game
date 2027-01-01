@@ -389,7 +389,7 @@
                     "trust": 25,
                     "clockMin": 5
                   },
-                  "feedback": "Exact! **Blue, tense, fast dark bleed** = **venous congestion** (most common & deadliest flap failure; worse than arterial insufficiency). Immediate senior alert + releasing tight ties saves flaps!"
+                  "feedback": "Exact! **Blue, tense, fast dark bleed** = **venous congestion** (most common free-flap compromise; both venous and arterial thrombosis cause necrosis if delayed). Immediate senior alert + releasing tight ties saves flaps!"
                 },
                 {
                   "label": "Diagnose arterial spasm, apply ice packs on the flap, and reassess at 8 AM rounds",
@@ -511,12 +511,12 @@
           "prompt": "After **decompression of chronic urinary retention**, a patient produces **>200 mL/h clear urine for 3 hours** (**post-obstructive diuresis**). Safe ward rule?",
           "options": [
             "Clamp Foley permanently",
-            "Monitor BP/electrolytes closely & replace ~50% of excess urine output (avoid hypovolemia + hypokalemia!)",
+            "Monitor BP/electrolytes closely & replace ~50% of the previous hour's urine output (e.g., 0.45% NS/balanced crystalloid) when >200 mL/h × ≥2 h!",
             "Give IV furosemide",
             "Stop all IV fluids blindly"
           ],
           "answerIndex": 1,
-          "rationale": "Post-obstructive diuresis risks **rapid dehydration, hypotension & hypokalemia** — replace **~50% (partial) of hourly output** if ongoing/pathologic with serial electrolytes!"
+          "rationale": "Post-obstructive diuresis risks **rapid dehydration, hypotension & hypokalemia** — replace **~50% of the previous hour's urine output** if >200 mL/h × ≥2 h with serial electrolytes!"
         },
         {
           "id": "new-opu-l01",
