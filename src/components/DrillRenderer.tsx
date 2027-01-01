@@ -277,7 +277,7 @@ export function DrillRenderer({
                   <span className="w-6 h-6 rounded-lg bg-black/10 dark:bg-white/10 font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                     {String.fromCharCode(65 + idx)}
                   </span>
-                  <span className="text-sm leading-snug flex-1">{opt}</span>
+                  <span className="text-sm leading-snug flex-1" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(opt) }} />
                   {answered && isCorrect && <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0" />}
                   {answered && isPicked && !isCorrect && <XCircle className="w-5 h-5 text-rose-500 shrink-0" />}
                 </button>
@@ -433,11 +433,13 @@ export function DrillRenderer({
               {!wasCorrect && (
                 <ol className="list-decimal pl-5 space-y-0.5 text-xs">
                   {drill.orderedItems.map((it, i) => (
-                    <li key={i}>{it}</li>
+                    <li key={i} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(it) }} />
                   ))}
                 </ol>
               )}
-              {drill.rationale && <p className="mt-1.5 text-xs opacity-90">{drill.rationale}</p>}
+              {drill.rationale && (
+                <p className="mt-1.5 text-xs opacity-90" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(drill.rationale) }} />
+              )}
             </div>
           )}
         </div>
@@ -485,7 +487,7 @@ export function DrillRenderer({
                           }}
                           className={`p-2.5 rounded-xl border text-left text-xs sm:text-sm transition-all ${cls}`}
                         >
-                          {opt}
+                          <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(opt) }} />
                         </button>
                       );
                     })}
@@ -581,7 +583,7 @@ export function DrillRenderer({
                   <span className="w-6 h-6 rounded-lg bg-black/10 dark:bg-white/10 font-mono text-xs font-bold flex items-center justify-center shrink-0">
                     {String.fromCharCode(65 + idx)}
                   </span>
-                  <span className="flex-1">{opt}</span>
+                  <span className="flex-1" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(opt) }} />
                 </button>
               );
             })}
@@ -832,7 +834,7 @@ export function DrillRenderer({
                           onClick={() => setSlotPicks((p) => ({ ...p, [f.key]: opt }))}
                           className={`px-3 py-1.5 rounded-lg border text-xs sm:text-sm ${cls}`}
                         >
-                          {opt}
+                          <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(opt) }} />
                         </button>
                       );
                     })}
@@ -891,14 +893,14 @@ export function DrillRenderer({
                   }}
                   className={`w-full text-left p-3 rounded-xl border text-sm ${cls}`}
                 >
-                  {opt}
+                  <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(opt) }} />
                 </button>
               );
             })}
           </div>
           {answered && (
             <div className={`p-3 rounded-xl border text-sm ${wasCorrect ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-rose-500/10 border-rose-500/30'}`}>
-              {drill.rationale}
+              <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(drill.rationale || '') }} />
             </div>
           )}
         </div>

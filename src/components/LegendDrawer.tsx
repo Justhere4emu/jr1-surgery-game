@@ -159,27 +159,30 @@ export function LegendDrawer() {
               {cat !== 'All' ? ` in ${cat}` : ''}.
             </div>
           ) : (
-            filtered.map((item) => (
-              <div
-                key={item.term}
-                className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)]"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="flex items-baseline gap-2 min-w-0">
-                    <span className="font-mono font-extrabold text-xs px-2 py-0.5 rounded-md bg-teal-500/15 text-teal-700 dark:text-teal-300 border border-teal-500/30 shrink-0">
-                      {item.term}
+            filtered.map((item) => {
+              const isWideCode = item.term.length > 14;
+              return (
+                <div
+                  key={item.term}
+                  className="rounded-xl p-2.5 bg-[var(--bg-subtle)] border border-[var(--border)] overflow-hidden"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div className={`min-w-0 flex-1 ${isWideCode ? 'flex flex-col gap-1' : 'flex items-baseline gap-2 flex-wrap'}`}>
+                      <span className="font-mono font-extrabold text-xs px-2 py-0.5 rounded-md bg-teal-500/15 text-teal-700 dark:text-teal-300 border border-teal-500/30 break-words max-w-full w-fit">
+                        {item.term}
+                      </span>
+                      <span className="text-sm font-bold leading-snug break-words">{item.full}</span>
+                    </div>
+                    <span className="text-[10px] font-semibold text-[var(--text-muted)] shrink-0 mt-0.5">
+                      {item.category}
                     </span>
-                    <span className="text-sm font-bold leading-snug break-words">{item.full}</span>
                   </div>
-                  <span className="text-[10px] font-semibold text-[var(--text-muted)] shrink-0 mt-0.5">
-                    {item.category}
-                  </span>
+                  {item.note && (
+                    <p className="text-xs text-[var(--text-muted)] mt-1 leading-snug">{item.note}</p>
+                  )}
                 </div>
-                {item.note && (
-                  <p className="text-xs text-[var(--text-muted)] mt-1 leading-snug">{item.note}</p>
-                )}
-              </div>
-            ))
+              );
+            })
           )}
         </div>
       </aside>

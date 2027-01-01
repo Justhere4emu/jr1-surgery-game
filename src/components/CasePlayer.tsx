@@ -193,7 +193,7 @@ export function CasePlayer({ caseDef, onComplete, onExit }: CasePlayerProps) {
                 <span className="w-6 h-6 rounded-lg bg-[var(--accent-soft)] text-[var(--accent)] font-mono text-xs font-extrabold flex items-center justify-center shrink-0">
                   {idx + 1}
                 </span>
-                <span className="flex-1 leading-snug">{ch.label}</span>
+                <span className="flex-1 leading-snug" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(ch.label) }} />
               </button>
             ))}
           </div>

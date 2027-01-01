@@ -86,7 +86,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <div className="flex items-center gap-1 mt-0.5 whitespace-nowrap">
                 <span className="text-[9.5px] sm:text-[11px] font-bold" style={{ color: rank.current.color }}>
                   {rank.current.icon} <span className="hidden sm:inline">{rank.current.name}</span>
-                  <span className="sm:hidden">{rank.current.tierLabel.slice(0, 4)}</span>
+                  <span className="sm:hidden">
+                    {rank.current.tierLabel.length <= 6 ? rank.current.tierLabel : `${rank.current.tierLabel.slice(0, 4)}…`}
+                  </span>
                 </span>
                 <div className="hidden sm:block w-16 h-1.5 rounded-full bg-black/15 dark:bg-white/10 overflow-hidden">
                   <div className="h-full transition-all" style={{ width: `${rank.pct}%`, backgroundColor: rank.current.color }} />

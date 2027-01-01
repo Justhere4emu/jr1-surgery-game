@@ -162,7 +162,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
         )}
 
         {/* Section Tabs */}
-        <div className="flex gap-1.5 overflow-x-auto pt-1">
+        <div className="flex flex-wrap gap-1.5 pt-1">
           {([
             ['briefing', `Briefing (${mod.briefing.length})`],
             ['cases', `Cases (${mod.cases.length})`],
