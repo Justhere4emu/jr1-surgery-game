@@ -271,7 +271,20 @@ describe('clinical & data regression invariants', () => {
     }
 
     const videos = readPublicJson<{ videos: { id: string }[] }>('data/new/videos.json');
-    expect(videos.videos.length).toBeGreaterThanOrEqual(60);
+    expect(videos.videos.length).toBeGreaterThanOrEqual(68);
+
+    // JR1/JR2 Missing & Light Gems pack
+    const gems = readPublicJson<{ modules: { id: string; cases: unknown[]; drills: unknown[] }[] }>('data/new/pack_new_jr1_jr2_gems.json');
+    expect(gems.modules).toHaveLength(4);
+    expect(gems.modules.every((m) => m.cases.length >= 1)).toBe(true);
+    expect(gems.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(36);
+
+    // Day 1 upgraded to 16 playbooks incl. Vitals/NEWS2 & Trach/ICD/CVC/VAC/LA
+    const d1 = readPublicJson<{ skills: { id: string; media?: unknown[]; videoIds?: string[] }[] }>('data/new/day1.json');
+    expect(d1.skills).toHaveLength(16);
+    expect(d1.skills.some((s) => s.id === 'd1-vitals-news2')).toBe(true);
+    expect(d1.skills.some((s) => s.id === 'd1-trach-icd-care')).toBe(true);
+    expect(d1.skills.every((s) => (s.media?.length ?? 0) >= 1 && (s.videoIds?.length ?? 0) >= 1)).toBe(true);
   });
 });
 

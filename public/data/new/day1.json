@@ -3,6 +3,72 @@
   "title": "Indian JR1 — Day 1 Ward Survival Playbook",
   "skills": [
     {
+      "id": "d1-vitals-news2",
+      "order": 0,
+      "tier": "Tier 1 — Every Shift",
+      "category": "Sampling & Labs",
+      "title": "Vital Signs, NEWS2 & Bedside Monitoring",
+      "subtitle": "BP cuff sizing, silent RR 60 s, Temp, SpO2 caveats, CRT, AVPU/GCS, Pain & UOP",
+      "gaugePill": "RR 12–20 · SpO2 ≥96% · SBP ≥111 · HR 51–90 · T 36.1–38°C",
+      "bmwBin": "general",
+      "bmwNote": "Wipe cuff, stethoscope & oximeter probe with 70% alcohol swab between every patient (IPC!).",
+      "linkedModuleId": "mod-jr2-paperwork-exam",
+      "targets": {
+        "observed": 2,
+        "supervised": 3,
+        "independent": 15
+      },
+      "videoIds": [
+        "vid-vitals-bp-osce",
+        "vid-observations-news2"
+      ],
+      "media": [
+        {
+          "src": "./images/gm_bp_monitor.webp",
+          "alt": "Automated digital blood pressure monitor and upper-arm cuff displaying systolic/diastolic BP and pulse rate",
+          "sourceName": "Wikimedia Commons (Jacek Halicki)",
+          "license": "CC BY-SA 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:2020_Sfigmomanometr_elektroniczny.jpg",
+          "caption": "Manual or validated cuff: bladder covers ≥80% arm circumference; arm supported at heart level."
+        },
+        {
+          "src": "./images/gm_pulse_oximeter.webp",
+          "alt": "Fingertip pulse oximeter displaying peripheral oxygen saturation (SpO2) and pulse rate",
+          "sourceName": "Wikimedia Commons (Rcp.basheer)",
+          "license": "CC BY-SA 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Puls_oxymeter.jpg",
+          "caption": "SpO2 waveform must match pulse! Falsely normal in CO poisoning; low in cold vasoconstriction/nail polish."
+        }
+      ],
+      "beforeYouTouch": [
+        "Sanitize hands + stethoscope/probe (WHO 5 Moments).",
+        "Confirm patient rested 5 min before BP; note whether on Room Air (21%) vs exact O2 L/min!",
+        "Check AVPU / GCS & ask Pain score (0–10 NRS) right alongside numeric vitals."
+      ],
+      "tray": [
+        "Validated manual sphygmomanometer (proper cuff size!) + stethoscope",
+        "Pulse oximeter (adult/peds probe)",
+        "Digital thermometer (oral/axillary/tympanic disposable cover)",
+        "Watch with second hand (for silent 60-second RR & radial pulse)",
+        "Torch (pupils) + Pain NRS chart + NEWS2 / TPR sheet"
+      ],
+      "steps": [
+        "HR / Pulse: palpate radial artery 30 s (60 s if irregular!) — record rate, rhythm, volume & character (check carotid if BP <80 or shock!).",
+        "Respiratory Rate (RR): count SILENTLY for 60 full seconds while keeping fingers on radial pulse (patients alter breathing if told!). Early sepsis alert if RR ≥22!",
+        "Blood Pressure (BP): proper cuff width (≥40% arm circ), bladder ≥80%, heart level. Estimate systolic by palpation first, then inflate +20–30 mmHg & deflate 2–3 mmHg/s (Korotkoff I = SBP, V = DBP). Also check Shock Index = HR/SBP (≥0.9–1.0 = occult shock!).",
+        "SpO2: warm dry finger, check good pulsatile waveform, ALWAYS document O2 flow (e.g., '96% on RA' vs '96% on 4L NC'!). Target 88–92% in known hypercapnic COPD.",
+        "Temperature: digital oral/tympanic (note axillary reads ~0.5°C lower — fever ≥38.0°C / hypothermia <36.0°C = red flag!).",
+        "Capillary Refill Time (CRT): press sternum or fingertip pulp 5 s & release — normal <2 seconds!",
+        "Neuro (ACVPU / GCS 3–15) + Pain (0–10 NRS) + Urine Output (target ≥0.5 mL/kg/hr adults, ≥1 mL/kg/hr peds/electrical burns).",
+        "Total NEWS2: Single parameter = 3 (Red) OR total ≥5–6 → urgent clinician review! Total ≥7 → EMERGENCY critical care / senior STAT!"
+      ],
+      "indianWardPitfalls": [
+        "Never copy 'RR 18' blindly onto TPR charts — RR is the SINGLE earliest warning sign of sepsis, leak, PE & acidosis!",
+        "SpO2 99% in an enclosed-space fire victim does NOT rule out lethal carbon monoxide (CO) poisoning — check ABG/COHb!",
+        "Small cuff on obese arm = falsely HIGH BP; never skip Shock Index (HR 112 / BP 102 = SI 1.1 → occult shock!)."
+      ]
+    },
+    {
       "id": "d1-piv-cannula",
       "order": 1,
       "tier": "Tier 1 — Every Shift",
@@ -454,6 +520,30 @@
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Needle_holder.jpg",
           "preserveUncropped": true,
           "caption": "Load curved needle 2/3 back from tip at 90° so you never bend or snap the needle."
+        },
+        {
+          "src": "./images/suture_packet.webp",
+          "alt": "Swaged Surgical Suture Packet — Foil/paper card showing USP gauge (e.g. 2-0, 3-0), absorbable vs non-absorbable, length, n",
+          "sourceName": "Wikimedia Commons (Saltanat ebli)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sterilized_surgical_suture.PLAIN_01.JPG",
+          "caption": "Swaged Surgical Suture Packet: More zeros = thinner! (5-0 face, 3-0 limbs, 0 or #1 loop mass closure). Triangle icon cuts tough skin; circle "
+        },
+        {
+          "src": "./images/mayo_scissors.webp",
+          "alt": "Mayo Scissors (Straight / Curved) — Thick, sturdy blades with blunt/rounded tips and short jaw-to-handle ratio. Straight = sut",
+          "sourceName": "Wikimedia Commons (Saltanat ebli)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mayo_scissors.jpg",
+          "caption": "Mayo Scissors (Straight / Curved): 'MAYO = MUSCLE & MAYBE SUTURES' — thick, heavy, blunt workhorse. Straight for Suture ('S' = 'S')!"
+        },
+        {
+          "src": "./images/inst_adson_forceps.webp",
+          "alt": "Adson Dissecting Forceps (Toothed / Non-Toothed) — Short, wide ergonomic thumb grip tapering sharply to very fine narrow tips (spring-loaded,",
+          "sourceName": "Wikimedia Commons (SnowBink)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adson_00.jpg",
+          "caption": "Adson Dissecting Forceps (Toothed / Non-Toothed): 'ADSON = A-FINE SKIN GRIP' — wide belly to hold like a pencil, needle-thin tip for crisp skin eversion."
         }
       ],
       "beforeYouTouch": [
@@ -500,7 +590,8 @@
         "independent": 3
       },
       "videoIds": [
-        "vid-scrub-gown"
+        "vid-scrub-gown",
+        "vid-local-anesthesia"
       ],
       "media": [
         {
@@ -511,6 +602,30 @@
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0007_Abscess.png",
           "preserveUncropped": true,
           "caption": "Check fluctuance AND rule out pulsation/bruit (pseudoaneurysm!) before putting a blade on any swelling. (Perianal/deep abscesses → Senior/OT drainage.)"
+        },
+        {
+          "src": "./images/inst_scalpel.webp",
+          "alt": "Scalpel (Bard-Parker Handle & Blade) — Flat ribbed metallic handle with a slotted notched tip where disposable steel blades snap ",
+          "sourceName": "Wikimedia Commons (R. Henrik Nilsson)",
+          "license": "CC BY 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:1990s_stainless_scalpel_31728_blade_size_3_by_Swedish_company_Esselte.jpg",
+          "caption": "Scalpel (Bard-Parker Handle & Blade): '11 stabs the abscess, 15 does delicate face/peds, 10 cuts big skin.' Handle #3 fits 1x blades (10/11/15); #4 "
+        },
+        {
+          "src": "./images/inst_hemostat.webp",
+          "alt": "Hemostatic / Artery Forceps (Kelly / Mosquito) — Tapered jaws with **parallel transverse serrations** (NO interlocking tip teeth like Koche",
+          "sourceName": "Wikimedia Commons (SnowBink)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hemostat.jpg",
+          "caption": "Hemostatic / Artery Forceps (Kelly / Mosquito): 'TRANSVERSE ONLY = ARTERY FORCEPS.' Kelly = half-serrated; Mosquito = tiny & full-serrated; Crile = mid-size &"
+        },
+        {
+          "src": "./images/inst_sponge_forceps.webp",
+          "alt": "Sponge-Holding Forceps (Rampley's / Foerster) — Very long (~9.5 in) slim handles ending in **oval/ring-shaped fenestrated jaws** with tran",
+          "sourceName": "Wikimedia Commons (Saltanat ebli)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sponge_Rampley_Forceps_Clamp_02.JPG",
+          "caption": "Sponge-Holding Forceps (Rampley's / Foerster): 'OVAL RING = SWAB KING' — largest ring-tipped forceps on the tray for betadine painting & mopping deep cavitie"
         }
       ],
       "beforeYouTouch": [
@@ -683,6 +798,38 @@
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oropharyngeal_airways.jpg",
           "preserveUncropped": true,
           "caption": "Size OPA from corner of mouth (or center of incisors) to angle of mandible. Deeply unconscious patients lacking gag reflex only!"
+        },
+        {
+          "src": "./images/inst_laryngoscope.webp",
+          "alt": "Video / Curved Laryngoscope — Rigid L-shaped handle + curved blade with light source/camera near tip to lift the epiglot",
+          "sourceName": "Wikimedia Commons (KARL STORZ Endoskope)",
+          "license": "CC BY-SA 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:1st_generation_Video_Laryngoscope.jpg",
+          "caption": "Video / Curved Laryngoscope: 'Curved Mac = Vallecula!' — lifts the hypoepiglottic ligament indirectly so vocal cords pop into view."
+        },
+        {
+          "src": "./images/inst_ett.webp",
+          "alt": "Cuffed Endotracheal Tube (ETT) — Curved clear PVC tube with **universal 15 mm connector**, **centimeter depth marks**, **ra",
+          "sourceName": "Wikimedia Commons (ICUnurses)",
+          "license": "CC BY-SA 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Endotracheal_Tube.JPG",
+          "caption": "Cuffed Endotracheal Tube (ETT): '21 for Women, 23 for Men' at the teeth (rule of thumb!) — target cuff pressure **20–30 cmH2O** by manometer ("
+        },
+        {
+          "src": "./images/inst_lma_airway.webp",
+          "alt": "Laryngeal Mask Airway (LMA) — Wide curved breathing tube ending in an **inflatable oval spoon-shaped cuff** that seats a",
+          "sourceName": "Wikimedia Commons (Wikimedia Commons)",
+          "license": "CC BY 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Laryngeal_mask_100.jpg",
+          "caption": "Laryngeal Mask Airway (LMA): 'SITS ABOVE CORDS = RESCUE AIRWAY' — fastest blind bridge when intubation fails ('Can't Intubate, Can Oxygenat"
+        },
+        {
+          "src": "./images/inst_npa_airway.webp",
+          "alt": "Nasopharyngeal Airway (NPA) — Soft flexible curved rubber/PVC tube with a **beveled tip** and wide **flared flange** (pr",
+          "sourceName": "Wikimedia Commons (Struppig taucher)",
+          "license": "CC BY 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:A_R%C3%BCsch_Wirupren_Nasopharyngeal_Airway_displayed_in_the_size_28_Ch.jpg",
+          "caption": "Nasopharyngeal Airway (NPA): 'NPA = NO GAG PROBLEM' — tolerated in drowsy/semi-conscious patients (size = tip of nose to earlobe; insert pe"
         }
       ],
       "beforeYouTouch": [
@@ -778,9 +925,19 @@
         "independent": 1
       },
       "videoIds": [
-        "vid-scrub-gown"
+        "vid-scrub-gown",
+        "vid-hand-hygiene-who"
       ],
-      "media": [],
+      "media": [
+        {
+          "src": "./images/clin_biohazard_sharps.webp",
+          "alt": "Rigid puncture-proof biohazard sharps container (White bin rule)",
+          "sourceName": "Wikimedia Commons (Stefan Bellini)",
+          "license": "CC0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Container_for_medical_sharp_and_infectious_waste.jpg",
+          "preserveUncropped": true
+        }
+      ],
       "beforeYouTouch": [
         "India BMW Colors: YELLOW (anatomical/soiled cotton/blood bags/expired drugs) · RED (contaminated plastics: IV sets, tubing, syringes w/o needle, gloves, catheters, urobags) · WHITE Translucent (puncture-proof metal sharps: needles, scalpels, blades) · BLUE (glassware: broken ampoules, vials, metallic implants).",
         "Locate your hospital's NSI / HIV PEP Emergency Kit (TLD) on Day 1!"
@@ -802,6 +959,95 @@
         "Most JR1 needle-sticks happen when RECAPPING used needles — NEVER recap!",
         "Broken glass ampoules go in BLUE (glassware), NOT White (metal sharps)!",
         "Save India's National Snakebite Helpline: 15400 (NAP-SE — pilot rollout in select states/UTs; confirm local availability); **20WBCT** in clean, dry glass tube, undisturbed 20 min, tip gently once!"
+      ]
+    },
+    {
+      "id": "d1-trach-icd-care",
+      "order": 15,
+      "tier": "Tier 2 — Weekly",
+      "category": "Wounds & OT",
+      "title": "Trach Care, ICD/CVC Removal, VAC & LA Doses",
+      "subtitle": "Safe bedside removal rules, fresh <7d trach trap, NPWT & lignocaine math",
+      "gaugePill": "Ligno 4.5 / 7 mg/kg · VAC −125 mmHg · Trach cuff 20–30",
+      "bmwBin": "yellow-red",
+      "bmwNote": "Used suction tubing/catheter/CVC → Red · Soiled gauze/trach ties/VAC foam → Yellow · Suture blade/needle → White sharps",
+      "linkedModuleId": "mod-jr2-ward-icu-skills",
+      "targets": {
+        "observed": 2,
+        "supervised": 3,
+        "independent": 5
+      },
+      "videoIds": [
+        "vid-trach-care",
+        "vid-chest-tube-removal",
+        "vid-cvc-removal",
+        "vid-vac-dressing"
+      ],
+      "media": [
+        {
+          "src": "./images/inst_tracheostomy.webp",
+          "alt": "Tracheostomy Tube (Jackson Metallic Shown) — Short, strongly curved neck airway tube with **neck flange (tape slots)**, **outer cannula",
+          "sourceName": "Wikimedia Commons (A7N8X)",
+          "license": "CC BY-SA 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cannula_tracheostomica.jpg",
+          "caption": "Tracheostomy Tube (Jackson Metallic Shown): 'INNER CANNULA SAVES LIVES' — if a tracheostomy blocks with mucus plug, unlock & pull the inner cannula FIRST "
+        },
+        {
+          "src": "./images/gm_trach_vs_cric_diagram.webp",
+          "alt": "Laryngeal anatomy diagram contrasting cricothyroid membrane (A) vs tracheostomy tracheal rings (B)",
+          "sourceName": "Wikimedia Commons (PhilippN)",
+          "license": "CC BY-SA 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cricothyrotomy.png",
+          "preserveUncropped": true,
+          "caption": "A = Cricothyroid membrane (emergency airway) · B = Tracheostomy rings 2–3 (elective/ICU)."
+        },
+        {
+          "src": "./images/gm_npwt_vac.webp",
+          "alt": "Negative pressure wound therapy (NPWT / KCI Wound VAC) black reticulated foam application",
+          "sourceName": "Wikimedia Commons (Noles1984 at English Wikipedia)",
+          "license": "Public domain",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:KCI_Wound_Vac01.jpg",
+          "caption": "NPWT / VAC (−125 mmHg): NEVER over exposed vessels, bowel, untreated OM, or malignancy."
+        },
+        {
+          "src": "./images/chest_tube_uws_diagram.webp",
+          "alt": "Labelled chest tube underwater seal drainage diagram",
+          "sourceName": "Wikimedia Commons (BCIT)",
+          "license": "CC BY-SA 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Labelled_chest_tube_drainage_system.png",
+          "preserveUncropped": true
+        },
+        {
+          "src": "./images/diag_cvc_diagram.webp",
+          "alt": "Diagram of non-tunneled central venous catheter (CVC) placement",
+          "sourceName": "Wikimedia Commons (BruceBlaus. When using this image in external sources it can be c)",
+          "license": "CC BY 3.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0181_Catheter_CentralVenousAccessDevice_NonTunneled.png",
+          "preserveUncropped": true
+        }
+      ],
+      "beforeYouTouch": [
+        "Check exact day post-tracheostomy (<7 days = IMMATURE tract — NEVER force blindly if dislodged!).",
+        "Verify ICD removal criteria: <100–200 mL/24 h serous, ZERO air leak/bubbling, expanded CXR.",
+        "Weigh patient before infiltrating local anesthetic (2% lignocaine = 20 mg/mL; plain max 4.5 mg/kg!)."
+      ],
+      "tray": [
+        "Emergency tracheostomy kit at bedside (same size + 1 size smaller + obturator + AMBU + suction)",
+        "Stitch cutter + petroleum/occlusive Vaseline gauze + sterile Tegaderm (for ICD/CVC removal)",
+        "Sterile gloves, 2% chlorhexidine/alcohol swabs, 5 mL syringe (cuff check)",
+        "Cuff manometer (target 20–30 cmH2O)"
+      ],
+      "steps": [
+        "Tracheostomy Care: clean inner cannula regularly, suction briefly (<10–15 s, pre-oxygenate!), keep cuff 20–30 cmH2O, inspect stoma skin.",
+        "Fresh (<7 d) Dislodged Trach: give 100% O2 to face + stoma, call ENT/anesthesia STAT, prepare ORAL ETT intubation — NO blind forcing!",
+        "ICD Removal: cut suture cleanly, ask patient for FULL EXPIRATION / gentle Valsalva, pull swiftly in 1 smooth motion, seal immediately with occlusive Vaseline gauze + tape; check post-pull CXR if indicated.",
+        "CVC Removal: lay patient SUPINE / slight Trendelenburg (NEVER sitting!), stop infusions, pull while patient exhales/hums, apply firm pressure 5–10 min, inspect tip intact, apply airtight dressing, keep flat 30 min.",
+        "NPWT/VAC Check: confirm −125 mmHg continuous seal, intact foam count (record number of pieces!), change q48–72h."
+      ],
+      "indianWardPitfalls": [
+        "Always count & record EVERY piece of black/white VAC foam removed so none is retained inside the wound!",
+        "Sudden cough/desat/mill-wheel murmur after pulling an IJ CVC = venous air embolism → seal site + LEFT lateral Trendelenburg (Durant) + 100% O2!",
+        "2% lignocaine plain max for 60 kg adult = ONLY 13.5 mL (270 mg) — keep 20% Intralipid location known in OT!"
       ]
     }
   ],

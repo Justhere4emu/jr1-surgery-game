@@ -762,6 +762,12 @@
     "UWS chest-tube diagram attribution"
   ],
   [
+    "BCLC",
+    "Barcelona Clinic Liver Cancer Staging",
+    "Guidelines",
+    "Guides HCC care: resection/RFA/transplant (0/A), TACE (B), systemic (C)"
+  ],
+  [
     "BCS",
     "Breast-Conserving Surgery",
     "Surgery",
@@ -1246,6 +1252,12 @@
     "Chloride Ion",
     "Labs/Rad",
     "Major extracellular anion (98–106 mEq/L)"
+  ],
+  [
+    "CLABSI",
+    "Central Line-Associated Bloodstream Infection",
+    "Guidelines",
+    "Prevented by CHG prep, maximal sterile barrier & daily removal check"
   ],
   [
     "CLSI",
@@ -2088,6 +2100,12 @@
     "2020 ALI guideline"
   ],
   [
+    "ESWL",
+    "Extracorporeal Shock Wave Lithotripsy",
+    "Surgery",
+    "Non-invasive stone fragmentation (renal ≤1–2 cm non-lower-pole)"
+  ],
+  [
     "et al.",
     "And Others (et alii)",
     "Guidelines",
@@ -2818,6 +2836,12 @@
     "Head of Bed",
     "Surgery",
     "Elevate HOB >30° before WSC challenge"
+  ],
+  [
+    "HOPI",
+    "History of Presenting Illness",
+    "Clinical",
+    "Core chronological section of DNB/MS long-case presentation"
   ],
   [
     "HPA",
@@ -3792,6 +3816,12 @@
     "Electrolyte concentration unit"
   ],
   [
+    "MET",
+    "Medical Expulsive Therapy",
+    "Surgery",
+    "Alpha-blocker (tamsulosin) aiding 5–10 mm ureteric stone passage"
+  ],
+  [
     "MET / METs",
     "Metabolic Equivalent of Task",
     "Clinical",
@@ -4188,10 +4218,22 @@
     "Hydrogen ion [H+] concentration (~40 nEq/L at pH 7.40)"
   ],
   [
+    "NEWS2",
+    "National Early Warning Score 2",
+    "Guidelines",
+    "6-vital bedside score; red=3 or total ≥5–6 → urgent review; ≥7 → STAT"
+  ],
+  [
     "NEX",
     "Nose–Earlobe–Xiphoid",
     "Surgery",
     "External NG tube length estimate"
+  ],
+  [
+    "NEXUS",
+    "National Emergency X-Radiography Utilization Study",
+    "Guidelines",
+    "5 clinical criteria to clear C-spine without imaging"
   ],
   [
     "NG",
@@ -4344,10 +4386,22 @@
     ""
   ],
   [
+    "NPWT",
+    "Negative Pressure Wound Therapy",
+    "Surgery",
+    "Controlled subatmospheric dressing (−125 mmHg); avoid exposed vessels/bowel"
+  ],
+  [
     "NRB",
     "Non-Rebreather Mask",
     "Surgery",
     "High-concentration O2 mask"
+  ],
+  [
+    "NRS",
+    "Numeric Rating Scale (Pain 0–10)",
+    "Clinical",
+    "Standard bedside pain assessment documented with vital signs"
   ],
   [
     "NRT",
@@ -4716,6 +4770,12 @@
     "Routine PBD for bilirubin <14.6 mg/dL raises complications (van der Gaag 2010)"
   ],
   [
+    "PBW",
+    "Predicted Body Weight",
+    "Labs/Rad",
+    "Calculated from HEIGHT (ARDSnet 6 mL/kg PBW tidal volume!)"
+  ],
+  [
     "PCA",
     "Patient-Controlled Analgesia",
     "Surgery",
@@ -4738,6 +4798,12 @@
     "Percutaneous Nephrostomy / Penicillin",
     "Surgery",
     "Context-dependent"
+  ],
+  [
+    "PCNL",
+    "Percutaneous Nephrolithotomy",
+    "Surgery",
+    "Gold-standard for renal stones >2 cm or staghorn calculi"
   ],
   [
     "PCO2",
@@ -5358,6 +5424,12 @@
     "Hemolysis / marrow response marker"
   ],
   [
+    "RFA",
+    "Radiofrequency Ablation",
+    "Surgery",
+    "Curative thermal ablation for small (<3 cm) unresectable HCC"
+  ],
+  [
     "RFT",
     "Renal Function Tests",
     "Labs/Rad",
@@ -5380,6 +5452,12 @@
     "Rabies Immunoglobulin",
     "Surgery",
     "Passive immunization for Category III animal bites alongside vaccine"
+  ],
+  [
+    "RIRS",
+    "Retrograde Intrarenal Surgery",
+    "Surgery",
+    "Flexible ureteroscopy for renal calculi up to ~2 cm"
   ],
   [
     "RL",
@@ -5518,6 +5596,12 @@
     "Prescription / Treatment",
     "Surgery",
     "Standard medical Rx symbol"
+  ],
+  [
+    "RYGB",
+    "Roux-en-Y Gastric Bypass",
+    "Surgery",
+    "Bariatric surgery favoring severe GERD & T2DM; watch internal hernia/B1"
   ],
   [
     "RYR1",
@@ -5982,6 +6066,12 @@
     "Deepest flat abdominal wall muscle / aponeurosis"
   ],
   [
+    "TACE",
+    "Transarterial Chemoembolization",
+    "Surgery",
+    "First-line locoregional therapy for BCLC Stage B intermediate HCC"
+  ],
+  [
     "TACO",
     "Transfusion-Associated Circulatory Overload",
     "Clinical",
@@ -5992,6 +6082,12 @@
     "Transcatheter Arterial Embolization",
     "Surgery",
     ""
+  ],
+  [
+    "TAO",
+    "Thromboangiitis Obliterans (Buerger's Disease)",
+    "Clinical",
+    "Young male smokers; corkscrew collaterals; Rx = quit tobacco!"
   ],
   [
     "TAPP",
@@ -6384,6 +6480,12 @@
     "State filter tag"
   ],
   [
+    "URS",
+    "Ureteroscopy (Semi-Rigid / Flexible)",
+    "Surgery",
+    "Endoscopic ureteric stone laser lithotripsy"
+  ],
+  [
     "US",
     "United States",
     "Law/Regional",
@@ -6436,6 +6538,12 @@
     "Visual Acuity",
     "Clinical",
     "Baseline eye exam (never delay chemical burn irrigation for VA)"
+  ],
+  [
+    "VAC",
+    "Vacuum-Assisted Closure",
+    "Surgery",
+    "Proprietary/common term for NPWT; record foam piece count every change!"
   ],
   [
     "VAN",
@@ -6568,6 +6676,12 @@
     "World Health Organization",
     "Guidelines",
     ""
+  ],
+  [
+    "WIfI",
+    "Wound, Ischemia, and foot Infection",
+    "Guidelines",
+    "SVS classification predicting 1-yr amputation risk in diabetic foot/CLTI"
   ],
   [
     "WJES",

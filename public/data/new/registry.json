@@ -100,6 +100,15 @@
       "origin": "new",
       "expectedModules": 2,
       "summary": "Kanavel signs, fight bites, radial/median/ulnar nerve palsies + Hirschsprung, malrotation/Ladd, CDH, omphalocele vs gastroschisis & Wilms vs neuroblastoma."
+    },
+    {
+      "packId": "pack_new_jr1_jr2_gems",
+      "title": "JR1/JR2 Missing & Light Gems — Ward/ICU, GI, Trauma/Stone & Paperwork",
+      "priority": "P5",
+      "path": "./data/new/pack_new_jr1_jr2_gems.json",
+      "origin": "new",
+      "expectedModules": 4,
+      "summary": "LA max doses, trach care/decannulation, NPWT/VAC, ICD/CVC removal, ARDSnet, C. diff, Ochsner-Sherren, rectal prolapse, rare hernias, GERD, BCLC, bariatric, NEXUS/Canadian C-spine, AAST liver/kidney, Wagner/WIfI, Buerger/Raynaud, PCNL/URS/ESWL, op notes & DNB long/short cases."
     }
   ]
 }

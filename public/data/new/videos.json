@@ -1621,6 +1621,336 @@
         "rationale": "Long thoracic n. innervates serratus anterior."
       },
       "youtubeId": "LKCbfJD-AXM"
+    },
+    {
+      "id": "vid-vitals-bp-osce",
+      "title": "Manual Blood Pressure Measurement — OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Geeky Medics blood pressure measurement OSCE guide",
+      "durationLabel": "6–9 min",
+      "moduleIds": [
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Blood Pressure Measurement | Manual Blood Pressure | OSCE Gu",
+          "note": "By Geeky Medics"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Correct Cuff Size & Korotkoff Sounds",
+          "caption": "Cuff bladder covers ≥80% arm circumference; arm supported at heart level; palpate systolic estimate first to avoid auscultatory gap.",
+          "image": "./images/gm_bp_monitor.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "What happens if you use a blood pressure cuff that is TOO SMALL on a large arm?",
+        "options": [
+          "Falsely HIGH BP reading",
+          "Falsely LOW BP reading",
+          "No change",
+          "Disables pulse oximetry"
+        ],
+        "answerIndex": 0,
+        "rationale": "An undersized cuff requires higher pressure to compress the brachial artery → **falsely elevated BP**!"
+      },
+      "youtubeId": "HMSTSZVWhMI"
+    },
+    {
+      "id": "vid-observations-news2",
+      "title": "Vital Signs & NEWS2 Observations — OSCE Guide",
+      "category": "Exam & OSCE",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Geeky Medics observations NEWS2 vital signs OSCE",
+      "durationLabel": "7–11 min",
+      "moduleIds": [
+        "mod-jr2-paperwork-exam",
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Vital Signs Measurement | OSCE Guide | Observations | NEWS2 ",
+          "note": "By Geeky Medics"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Complete 6-Parameter NEWS2 Charting",
+          "caption": "RR (count silently 60 s!), SpO2, Room Air vs O2, SBP, HR, ACVPU, Temp + CRT & urine output.",
+          "image": "./images/gm_pulse_oximeter.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which **single parameter score** on NEWS2 mandates an urgent bedside clinician review even if total score is 3?",
+        "options": [
+          "Any single parameter scoring 3 (Red!)",
+          "Only total ≥15",
+          "Score of 1",
+          "Score of 0"
+        ],
+        "answerIndex": 0,
+        "rationale": "NEWS2 **single red score = 3** OR **aggregate ≥5–6** requires urgent review; **≥7** triggers emergency critical-care escalation!"
+      },
+      "youtubeId": "llosVAoeojQ"
+    },
+    {
+      "id": "vid-chest-tube-removal",
+      "title": "Chest Tube (ICD) Removal Technique",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "HealthPartnersMedEd (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "chest tube removal procedure Valsalva medical",
+      "durationLabel": "4–8 min",
+      "moduleIds": [
+        "mod-jr2-ward-icu-skills",
+        "skill-icd-insertion"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Chest Tube Removal",
+          "note": "By HealthPartnersMedEd"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Remove on Full Expiration / Valsalva",
+          "caption": "Confirm <100–200 mL/24h serous output, zero air leak, and expanded lung on CXR before swift removal + occlusive seal.",
+          "image": "./images/chest_tube_uws_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Best patient breathing phase when swiftly pulling a chest tube (ICD)?",
+        "options": [
+          "Deep inspiration",
+          "Full expiration / gentle Valsalva",
+          "Coughing hard",
+          "During open mouth gasp"
+        ],
+        "answerIndex": 1,
+        "rationale": "Positive intrathoracic pressure prevents air from rushing into the pleural cavity!"
+      },
+      "youtubeId": "opLb5YxJPUU"
+    },
+    {
+      "id": "vid-trach-care",
+      "title": "Tracheostomy Care, Suctioning & Inner Cannula",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Level Up RN (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Geeky Medics tracheostomy care OSCE guide",
+      "durationLabel": "6–10 min",
+      "moduleIds": [
+        "mod-jr2-ward-icu-skills"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Tracheostomy Care and Suctioning - Clinical Nursing Skills",
+          "note": "By Level Up RN"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Inner Cannula, Cuff Check & Emergency Rule",
+          "caption": "Keep cuff 20–30 cmH2O and spare tube/obturator/AMBU at bedside. NEVER blindly push a dislodged <7-day fresh tracheostomy!",
+          "image": "./images/gm_trach_vs_cric_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "A fresh POD-3 tracheostomy dislodges with dropping SpO2. Safest airway move?",
+        "options": [
+          "Force it back in blindly",
+          "100% O2 + call senior/ENT + oral ETT intubation!",
+          "Wait 2 hours",
+          "Place NG tube into stoma"
+        ],
+        "answerIndex": 1,
+        "rationale": "Fresh tracts (<7–10 days) are immature — blind pushing creates a fatal false pretracheal passage!"
+      },
+      "youtubeId": "KW0eSGFfc4c"
+    },
+    {
+      "id": "vid-vac-dressing",
+      "title": "Negative Pressure Wound Therapy (NPWT / VAC) Application",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Level Up RN (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "wound vac negative pressure wound therapy application nurse",
+      "durationLabel": "4–8 min",
+      "moduleIds": [
+        "mod-jr2-ward-icu-skills"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Wound Vacs: Wound Care SHORT | @LevelUpRN",
+          "note": "By Level Up RN"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Check Absolute Contraindications First",
+          "caption": "Set −125 mmHg typically; change foam every 48–72 h. NEVER apply over malignancy, bare vessels, or untreated enteric fistula!",
+          "image": "./images/gm_npwt_vac.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which wound is an ABSOLUTE contraindication to NPWT / VAC foam?",
+        "options": [
+          "Clean debrided tibial soft-tissue wound",
+          "Exposed major blood vessel or active wound malignancy",
+          "STSG bolster",
+          "Dehisced laparotomy wound over intact fascia"
+        ],
+        "answerIndex": 1,
+        "rationale": "VAC suction over exposed arteries or bowel risks catastrophic hemorrhage or enterocutaneous fistula!"
+      },
+      "youtubeId": "sIf_JGo7hU8"
+    },
+    {
+      "id": "vid-cvc-removal",
+      "title": "Central Venous Catheter (CVC) Safe Removal",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Rookie Medic Guide (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "central venous catheter removal air embolism nursing",
+      "durationLabel": "4–7 min",
+      "moduleIds": [
+        "mod-jr2-ward-icu-skills"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "How to Remove a Central Line Safely: Preventing Air Embolism",
+          "note": "By Rookie Medic Guide"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Flat/Trendelenburg + Airtight Occlusion",
+          "caption": "Pull during expiration/hum with patient supine/head-down; press 5–10 min + seal with occlusive dressing to prevent air embolism.",
+          "image": "./images/diag_cvc_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Sudden cough, hypoxia & 'mill-wheel' murmur right after removing an IJ central line → immediate position?",
+        "options": [
+          "Sit upright 90°",
+          "Left lateral decubitus + Trendelenburg (Durant maneuver) + 100% O2!",
+          "Prone flat",
+          "Walking test"
+        ],
+        "answerIndex": 1,
+        "rationale": "Traps venous air bubble in the RV apex away from the pulmonary outflow tract!"
+      },
+      "youtubeId": "5px8QDDvPDQ"
+    },
+    {
+      "id": "vid-nissen-fundo",
+      "title": "Laparoscopic Nissen Fundoplication Overview",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "DR T K SWAMY (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "laparoscopic Nissen fundoplication surgical overview",
+      "durationLabel": "8–15 min",
+      "moduleIds": [
+        "mod-jr2-gi-hernia-hpbgems"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "LAPAROSCOPIC NISSEN FUNDOPLICATION",
+          "note": "By DR T K SWAMY"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Hiatal Closure + Floppy 360° Wrap",
+          "caption": "Choose Nissen (360°) for normal esophageal motility vs Toupet (270°) for weak motility.",
+          "image": "./images/gm_hiatal_hernia_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which wrap is preferred for GERD when esophageal manometry shows WEAK motility?",
+        "options": [
+          "Tight Nissen 360°",
+          "Partial posterior Toupet 270°",
+          "Esophagectomy",
+          "No surgery ever"
+        ],
+        "answerIndex": 1,
+        "rationale": "Toupet 270° lowers post-op dysphagia and gas-bloat when motility is impaired."
+      },
+      "youtubeId": "8Eh-E43nm7k"
+    },
+    {
+      "id": "vid-pcnl-urs",
+      "title": "Kidney Stones — PCNL vs URS vs ESWL Overview",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "European Association of Urology (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "PCNL ureteroscopy ESWL kidney stone treatment urology",
+      "durationLabel": "4–8 min",
+      "moduleIds": [
+        "mod-jr2-trauma-vasc-uro"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Removal of kidney stones: PCNL",
+          "note": "By European Association of Urology"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Stone Size & Sepsis Triage",
+          "caption": "Ureteric ≤10 mm: MET/URS · Renal 1–2 cm: ESWL/RIRS · >2 cm/staghorn: PCNL · Septic obstruction: STAT DJ stent / PCN!",
+          "image": "./images/gm_ureteric_stone_ct.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "First-line treatment for an obstructing ureteric stone WITH septic shock (pyonephrosis)?",
+        "options": [
+          "Emergent ESWL",
+          "Urgent DJ stent or PCN drainage (+ IV antibiotics)!",
+          "Oral tamsulosin",
+          "Discharge home"
+        ],
+        "answerIndex": 1,
+        "rationale": "Pus under pressure must be decompressed before attempting definitive stone fragmentation!"
+      },
+      "youtubeId": "D6vO2ASsQaU"
     }
   ]
 }
