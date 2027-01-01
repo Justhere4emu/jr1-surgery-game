@@ -213,6 +213,51 @@
           "type": "flashcard",
           "front": "What is the **most common complication** of circumferential full-thickness burn of the chest wall?",
           "back": "Restrictive **loss of chest-wall compliance** causing hypoxia and high airway pressures → treated immediately with **bilateral anterior-axillary + subcostal escharotomy**."
+        },
+        {
+          "id": "new-burns-q03",
+          "type": "mcq",
+          "prompt": "In **enclosed-space fire** with **normal SpO2 (99%)**, altered sensorium, and **lactic acidosis >8 mmol/L**, what two toxic inhalations MUST be considered?",
+          "options": [
+            "CO poisoning (give 100% O2!) & Cyanide toxicity (hydroxocobalamin!)",
+            "Simple hyperventilation",
+            "Only heat stroke",
+            "Alcohol withdrawal only"
+          ],
+          "answerIndex": 0,
+          "rationale": "Standard pulse oximetry **cannot distinguish COHb from oxyhemoglobin** (falsely reads 99–100%!). Give **100% O2**, check **COHb**, and suspect **cyanide** if refractory lactic acidosis."
+        },
+        {
+          "id": "new-burns-q04",
+          "type": "mcq",
+          "prompt": "A **16 kg 4-year-old** sustains **20% TBSA partial-thickness scald burns**. Using **ABLS pediatric formula (3 mL/kg/%TBSA LR)**, what is the total 24 h resuscitation volume (BEFORE dextrose maintenance)?",
+          "options": [
+            "480 mL",
+            "960 mL (half = 480 mL in first 8 h from burn!)",
+            "1,920 mL",
+            "3,200 mL"
+          ],
+          "answerIndex": 1,
+          "rationale": "`3 × 16 × 20 = 960 mL` LR over 24 h (half in first 8 h from time of burn) **PLUS dextrose-containing maintenance fluid** (prevents pediatric hypoglycemia!). Target UOP **≥1 mL/kg/hr**."
+        },
+        {
+          "id": "new-burns-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Escharotomy vs Fasciotomy in Burns**.",
+          "stages": [
+            {
+              "q": "Difference between **escharotomy** and **fasciotomy**?",
+              "a": "**Escharotomy** incises ONLY the dead inelastic **burn eschar down to subcutaneous fat** (no anesthesia needed — full-thickness burn is insensate!). **Fasciotomy** opens **deep muscular fascia** (high-voltage electrical / compartment syndrome)."
+            },
+            {
+              "q": "Classic chest escharotomy lines?",
+              "a": "**Bilateral anterior axillary lines** + **costal margin** + optional **infraclavicular** cross-incisions (frees chest excursion like a breastplate!)."
+            },
+            {
+              "q": "Key limb warning signs?",
+              "a": "Circumferential full-thickness burn with tense swelling, pain on passive stretch, paresthesia, or **diminishing Doppler signals**."
+            }
+          ]
         }
       ]
     },
@@ -244,6 +289,32 @@
               "citation": "BTF 4th Edition Severe TBI Guideline",
               "badge": "Guideline",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/clin_dry_gangrene.webp",
+              "alt": "Severe ischemic/gas gangrene clinical presentation",
+              "sourceName": "Wikimedia Commons (Engelbert Schröpfer, Stephan Rauthe and Thomas Meyer.)",
+              "license": "CC BY 2.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Clostridium_perfringens_gas_gangrene.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/testicular_torsion_usg.webp",
+              "alt": "Color Doppler USG showing absent flow in testicular torsion",
+              "sourceName": "Wikimedia Commons (Chee-Wai Mak and Wen-Sheng Tzeng)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Scrotal_ultrasonography_of_testicular_torsion.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/edh_biconvex_ct_sharp.webp",
+              "alt": "NCCT head showing acute lentiform epidural hematoma and skull fracture",
+              "sourceName": "Wikimedia Commons (Hellerhoff)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Epidurale_Blutung_-_CT_-_WT-KF.jpg",
+              "preserveUncropped": true
             }
           ]
         }
@@ -354,6 +425,85 @@
           ],
           "answerIndex": 1,
           "rationale": "Classic high-risk torsion (<6h salvage window >90%) — **NEVER delay OT for Doppler**! Always fix the contralateral testis too (bell-clapper deformity is bilateral)."
+        },
+        {
+          "id": "new-aun-q05",
+          "type": "mcq",
+          "prompt": "Under **Rutherford Acute Limb Ischemia (ALI)** staging, **motor weakness + sensory loss + absent arterial AND venous Doppler signals** classifies as:",
+          "options": [
+            "Class I (Viable)",
+            "Class IIa (Marginally threatened)",
+            "Class IIb (Immediately threatened)",
+            "Class III (Irreversible — primary amputation!)"
+          ],
+          "answerIndex": 3,
+          "rationale": "**I** viable (intact sensory/motor, both Doppler+) · **IIa** minimal sensory · **IIb** rest pain/motor deficit (emergent revasc!) · **III** rigor/paralysis/no venous Doppler (**amputation** — revascularizing dead muscle causes **lethal K⁺/myoglobin washout!**)."
+        },
+        {
+          "id": "new-aun-q06",
+          "type": "mcq",
+          "prompt": "What is the **classic TWIST score threshold** suggesting **HIGH risk of testicular torsion** (proceed straight to **emergent scrotal exploration** — NO Doppler delay!)?",
+          "options": [
+            "0–2",
+            "3–4",
+            "5–7 (max 7: swelling 2, hard testis 2, absent cremasteric 1, N/V 1, high-riding 1)",
+            "Only score = 7"
+          ],
+          "answerIndex": 2,
+          "rationale": "**TWIST 5–7 = high risk → immediate OT exploration + bilateral orchidopexy** within the **6-hour salvage window**! (3–4 = urgent Doppler.)"
+        },
+        {
+          "id": "new-aun-q07",
+          "type": "mcq",
+          "prompt": "Under **BTF 4th Ed. severe TBI guidelines**, what is the **ICP treatment threshold** and **target CPP**?",
+          "options": [
+            "ICP >22 mmHg · CPP 60–70 mmHg",
+            "ICP >40 mmHg · CPP 30–40 mmHg",
+            "ICP >10 mmHg · CPP >120 mmHg",
+            "Ignore CPP"
+          ],
+          "answerIndex": 0,
+          "rationale": "**CPP = MAP − ICP**! Treat **ICP >22 mmHg**, target **CPP 60–70 mmHg**, **SpO2 >94%**, **SBP ≥100–110 mmHg**, avoid routine prophylactic hyperventilation (**PaCO2 35–40 mmHg**)!"
+        },
+        {
+          "id": "new-aun-l01",
+          "type": "loadout",
+          "prompt": "Match the **intracranial bleed CT shape** to its **ruptured vessel**.",
+          "slots": [
+            {
+              "key": "edh",
+              "label": "Biconvex lens (stops at sutures)",
+              "options": [
+                "Middle meningeal artery (EDH)",
+                "Bridging cortical veins (SDH)",
+                "Circle of Willis berry aneurysm (SAH)"
+              ]
+            },
+            {
+              "key": "sdh",
+              "label": "Crescentic (crosses sutures)",
+              "options": [
+                "Middle meningeal artery (EDH)",
+                "Bridging cortical veins (SDH)",
+                "Circle of Willis berry aneurysm (SAH)"
+              ]
+            },
+            {
+              "key": "sah",
+              "label": "Basal cisterns star-shaped hyperdensity",
+              "options": [
+                "Middle meningeal artery (EDH)",
+                "Bridging cortical veins (SDH)",
+                "Circle of Willis berry aneurysm (SAH)"
+              ]
+            }
+          ],
+          "answerMap": {
+            "edh": "Middle meningeal artery (EDH)",
+            "sdh": "Bridging cortical veins (SDH)",
+            "sah": "Circle of Willis berry aneurysm (SAH)"
+          },
+          "rationale": "Always distinguish **EDH** (biconvex, MMA, lucid interval) vs **SDH** (crescentic, bridging veins, elderly/alcohol) vs **SAH** (thunderclap)!"
         }
       ]
     },
@@ -375,6 +525,24 @@
               "citation": "Supreme Court of India — Samira Kohli (2008) / RBD Act Form 4",
               "badge": "Law",
               "verified": true
+            }
+          ],
+          "media": [
+            {
+              "src": "./images/day1_blood_transfusion.webp",
+              "alt": "Packed red blood cells bag hanging beside 0.9% normal saline during transfusion",
+              "sourceName": "Wikimedia Commons (SantyBoyMX)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blood_unit_during_transfusion.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/day1_vacutainer_tubes.webp",
+              "alt": "Color-coded Vacutainer blood collection tubes (Light Blue, Purple, Yellow, Red)",
+              "sourceName": "Wikimedia Commons (Tannim101)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg",
+              "preserveUncropped": true
             }
           ]
         }
@@ -504,6 +672,63 @@
           "type": "flashcard",
           "front": "What does **ISBAR** stand for during a 3 AM escalation call to your Senior Reg?",
           "back": "**I**dentify (name, ward, patient) · **S**ituation (exact urgent problem) · **B**ackground (diagnosis, POD, comorbidities) · **A**ssessment (vitals, labs, what you think) · **R**ecommendation (specific action + read-back!)."
+        },
+        {
+          "id": "new-safe-q04",
+          "type": "mcq",
+          "prompt": "What are the **5 Mandatory Bedside Transfusion Checks** performed **by 2 staff members** right before hanging PRBCs?",
+          "options": [
+            "Patient ID (2 identifiers), blood group/Rh match, unit/bag number vs compatibility label, expiry date, and bag integrity (leaks/clots/hemolysis)",
+            "Only ask patient's first name",
+            "Only check room number",
+            "Only check Hb level"
+          ],
+          "answerIndex": 0,
+          "rationale": "Stay at bedside for the **first 15 minutes** (slow rate) — **acute hemolytic ABO reaction (AHTR)** hits early! **STOP transfusion immediately** if fever/rigors/back pain/hypotension/dark urine!"
+        },
+        {
+          "id": "new-safe-q05",
+          "type": "mcq",
+          "prompt": "Under **WHO / India RBD Act MCCD Form 4**, where do **comorbidities contributing to death** (NOT part of the direct causal chain) belong?",
+          "options": [
+            "Part I(a)",
+            "Part I(b)",
+            "Part II",
+            "Delete from certificate"
+          ],
+          "answerIndex": 2,
+          "rationale": "**Part I** = direct causal sequence (immediate → antecedent → underlying). **Part II** = significant contributing conditions (e.g., DM, HTN, CKD)."
+        },
+        {
+          "id": "new-safe-s01",
+          "type": "sequence",
+          "prompt": "Order the **ISBAR** clinical handover format for escalating a crashing surgical patient.",
+          "orderedItems": [
+            "I — Identify yourself, role, patient name & bed number",
+            "S — Situation: single concise emergency statement + current vitals",
+            "B — Background: admission diagnosis, procedure/POD, key PMH/allergies",
+            "A — Assessment: your clinical impression (e.g. suspected septic shock/leak)",
+            "R — Recommendation: exact action & timeframe needed (come assess STAT / OT)"
+          ]
+        },
+        {
+          "id": "new-safe-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Informed Consent Exceptions in India**.",
+          "stages": [
+            {
+              "q": "Name **3 requirements** for valid consent under *Samira Kohli (2008)*?",
+              "a": "1. **Capacity** (competent adult), 2. **Voluntariness** (free of coercion), 3. **Adequate disclosure** (nature, benefits, **common & serious risks**, and alternatives in understandable language!)."
+            },
+            {
+              "q": "True emergency with unconscious patient and no relative?",
+              "a": "Under **BNS Sec 30** (*old IPC 92*) and *Parmanand Katara (1989)*: **never delay life-saving emergency care** for consent or FIR — act in good faith, document clearly!"
+            },
+            {
+              "q": "Can a husband sign for a competent awake wife's elective surgery?",
+              "a": "**No!** In India, only a **competent adult patient** consents for their own elective procedure."
+            }
+          ]
         }
       ]
     }

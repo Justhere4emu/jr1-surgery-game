@@ -1098,6 +1098,12 @@
     ""
   ],
   [
+    "CDH",
+    "Congenital Diaphragmatic Hernia",
+    "Clinical",
+    "Bochdalek (~85–90% left posterolateral); NO bag-mask — ETT + NG!"
+  ],
+  [
     "CDT",
     "Catheter-Directed Thrombolysis",
     "Surgery",
@@ -1518,6 +1524,12 @@
     "Gold standard for suspected PE"
   ],
   [
+    "CTS",
+    "Carpal Tunnel Syndrome",
+    "Clinical",
+    "Median nerve compression under transverse carpal ligament (Phalen/Tinel)"
+  ],
+  [
     "CUT",
     "Cutting Mode (Electrosurgery)",
     "Surgery",
@@ -1690,6 +1702,12 @@
     "Deep Inferior Epigastric Perforator Flap",
     "Surgery",
     "Autologous breast reconstruction free flap sparing rectus muscle"
+  ],
+  [
+    "DIP",
+    "Distal Interphalangeal Joint",
+    "Clinical",
+    "Mallet finger = dropped DIP from terminal extensor disruption"
   ],
   [
     "disinf.",
@@ -2176,6 +2194,18 @@
     "U.S. Food and Drug Administration",
     "Guidelines",
     ""
+  ],
+  [
+    "FDP",
+    "Flexor Digitorum Profundus",
+    "Surgery",
+    "Flexes DIP joint (test holding PIP straight); paralyzed in high ulnar palsy"
+  ],
+  [
+    "FDS",
+    "Flexor Digitorum Superficialis",
+    "Surgery",
+    "Flexes PIP joint (test holding adjacent fingers extended)"
   ],
   [
     "FENa",
@@ -2700,6 +2730,12 @@
     "Occupational exposure / NSI PEP context"
   ],
   [
+    "HD",
+    "Hirschsprung Disease",
+    "Clinical",
+    "Absent Auerbach/Meissner ganglion cells; rectal biopsy confirms"
+  ],
+  [
     "HELLP",
     "Hemolysis, Elevated Liver enzymes, Low Platelets",
     "Clinical",
@@ -2842,6 +2878,12 @@
     "Hypertension",
     "Clinical",
     "Chronic elevated blood pressure"
+  ],
+  [
+    "HVA",
+    "Homovanillic Acid",
+    "Labs/Rad",
+    "Urine dopamine metabolite elevated in neuroblastoma"
   ],
   [
     "HVPG",
@@ -3474,6 +3516,12 @@
     "Pituitary gonadotropin; gynecomastia/endocrine workup"
   ],
   [
+    "LIS",
+    "Lateral Internal Sphincterotomy",
+    "Surgery",
+    "Gold-standard surgical treatment for refractory chronic anal fissure"
+  ],
+  [
     "LITFL",
     "Life in the Fast Lane",
     "Guidelines",
@@ -3664,6 +3712,12 @@
     "Mid-Clavicular Line",
     "Clinical",
     "ECG lead V4 landmark (5th ICS)"
+  ],
+  [
+    "MCP",
+    "Metacarpophalangeal Joint",
+    "Clinical",
+    "Safe-splint position keeps MCP joints flexed 70–90°"
   ],
   [
     "MD",
@@ -4782,6 +4836,18 @@
     ""
   ],
   [
+    "PIN",
+    "Posterior Interosseous Nerve",
+    "Surgery",
+    "Motor branch of radial nerve; palsy causes finger drop WITHOUT wrist drop"
+  ],
+  [
+    "PIP",
+    "Proximal Interphalangeal Joint",
+    "Clinical",
+    "Hand safe-splint position keeps IP joints fully extended (0°)"
+  ],
+  [
     "pip-tazo",
     "Piperacillin-Tazobactam",
     "Surgery",
@@ -5748,6 +5814,12 @@
     "2025 GLP-1 consensus"
   ],
   [
+    "SPC",
+    "Suprapubic Catheter",
+    "Surgery",
+    "Bypass bladder drainage when urethral catheterization fails/contraindicated"
+  ],
+  [
     "SPCB",
     "State Pollution Control Board",
     "Law/Regional",
@@ -6090,6 +6162,12 @@
     "Rescue bridge for refractory variceal bleed; increases encephalopathy"
   ],
   [
+    "TIS",
+    "Carcinoma in Situ (Tis)",
+    "Guidelines",
+    "AJCC T-stage for non-invasive intraepithelial carcinoma"
+  ],
+  [
     "TLD",
     "Tenofovir + Lamivudine + Dolutegravir",
     "Surgery",
@@ -6426,6 +6504,12 @@
     ""
   ],
   [
+    "VMA",
+    "Vanillylmandelic Acid",
+    "Labs/Rad",
+    "Urine catecholamine metabolite elevated in neuroblastoma"
+  ],
+  [
     "vs",
     "Versus",
     "Guidelines",
@@ -6526,6 +6610,12 @@
     "World Society of Emergency Surgery",
     "Guidelines",
     ""
+  ],
+  [
+    "WT1",
+    "Wilms Tumor Gene 1 (11p13)",
+    "Labs/Rad",
+    "Associated with Wilms tumor (nephroblastoma) & WAGR syndrome"
   ],
   [
     "WWL",

@@ -14,7 +14,9 @@
       "durationLabel": "10–14 min",
       "moduleIds": [
         "skill-icd-insertion",
-        "gs-trauma-xabcde"
+        "gs-trauma-xabcde",
+        "mod-v12-thoracic-beyond-icd",
+        "mod-gen-energy-drains-stomas"
       ],
       "chapters": [
         {
@@ -140,7 +142,9 @@
       "durationLabel": "8–15 min",
       "moduleIds": [
         "gs-biliary-pancreatitis",
-        "mod-new-hpb-vascular"
+        "mod-new-hpb-vascular",
+        "mod-v12-operative-steps",
+        "mod-gen-lap-onco-palliative"
       ],
       "chapters": [
         {
@@ -510,7 +514,8 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "gs-shock-resus",
-        "gs-biliary-pancreatitis"
+        "gs-biliary-pancreatitis",
+        "mod-v12-spleen-portal-htn"
       ],
       "chapters": [],
       "storyboard": []
@@ -526,7 +531,8 @@
       "youtubeId": "x1XR4AOi8q0",
       "durationLabel": "Embedded",
       "moduleIds": [
-        "skill-icd-insertion"
+        "skill-icd-insertion",
+        "mod-v12-thoracic-beyond-icd"
       ],
       "chapters": [],
       "storyboard": []
@@ -558,7 +564,8 @@
       "youtubeId": "YHzqWR7vw38",
       "durationLabel": "Embedded",
       "moduleIds": [
-        "gs-trauma-xabcde"
+        "gs-trauma-xabcde",
+        "mod-v12-spleen-portal-htn"
       ],
       "chapters": [],
       "storyboard": []
@@ -608,7 +615,8 @@
       "youtubeId": "xdk8qj4mHZA",
       "durationLabel": "Embedded",
       "moduleIds": [
-        "gs-acute-appendicitis"
+        "gs-acute-appendicitis",
+        "mod-v12-operative-steps"
       ],
       "chapters": [],
       "storyboard": []
@@ -625,7 +633,8 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "mod-new-hernias",
-        "prep-hernia-jaundice-viva"
+        "prep-hernia-jaundice-viva",
+        "mod-v12-operative-steps"
       ],
       "chapters": [],
       "storyboard": []
@@ -659,7 +668,9 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "gs-acute-appendicitis",
-        "viva-labs-core"
+        "viva-labs-core",
+        "mod-v12-peds-extras",
+        "mod-new-upper-gi"
       ],
       "chapters": [],
       "storyboard": []
@@ -693,7 +704,8 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "mod-new-thyroid",
-        "prep-thyroid-bethesda"
+        "prep-thyroid-bethesda",
+        "mod-v12-neck-swellings"
       ],
       "chapters": [],
       "storyboard": []
@@ -760,7 +772,9 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "micro-ssi-prophylaxis",
-        "skill-suturing-knots"
+        "skill-suturing-knots",
+        "mod-gen-metabolic-infections",
+        "mod-gen-grafts-flaps-transplant"
       ],
       "chapters": [],
       "storyboard": []
@@ -809,7 +823,8 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "skill-id-debride",
-        "skill-suturing-knots"
+        "skill-suturing-knots",
+        "mod-gen-grafts-flaps-transplant"
       ],
       "chapters": [],
       "storyboard": []
@@ -892,7 +907,8 @@
       "youtubeId": "wmjNkYX3qOM",
       "durationLabel": "Embedded",
       "moduleIds": [
-        "mod-new-hernias"
+        "mod-new-hernias",
+        "mod-gen-lap-onco-palliative"
       ],
       "chapters": [],
       "storyboard": []
@@ -925,7 +941,8 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "prep-urology-emergencies",
-        "mod-new-ali-uro-neuro-deep"
+        "mod-new-ali-uro-neuro-deep",
+        "mod-v12-uro-onco-andrology"
       ],
       "chapters": [],
       "storyboard": []
@@ -942,7 +959,12 @@
       "durationLabel": "Embedded",
       "moduleIds": [
         "viva-labs-core",
-        "mod-new-onc-plastics-uro"
+        "mod-new-onc-plastics-uro",
+        "mod-v12-salivary",
+        "mod-v12-neck-swellings",
+        "mod-v12-oral-hn-cleft",
+        "mod-v12-sarcomas-retroperitoneal",
+        "mod-gen-ulcers-sinus-swelling"
       ],
       "chapters": [],
       "storyboard": []
@@ -1083,7 +1105,8 @@
       "url": "https://www.youtube.com/watch?v=1k4B_fIX_t0",
       "durationLabel": "6–8 min",
       "moduleIds": [
-        "prep-ward-handover-isbar"
+        "prep-ward-handover-isbar",
+        "mod-new-ward-calls"
       ],
       "chapters": [
         {
@@ -1206,7 +1229,9 @@
       "durationLabel": "10–12 min",
       "moduleIds": [
         "prep-blood-transfusion-orders",
-        "psych-heme-delirium-transfusion"
+        "psych-heme-delirium-transfusion",
+        "mod-new-p4-safety-deep",
+        "mod-new-ward-calls"
       ],
       "chapters": [
         {
@@ -1241,7 +1266,8 @@
       "url": "https://www.youtube.com/watch?v=1U_voTdZpdM",
       "durationLabel": "14–18 min",
       "moduleIds": [
-        "gs-trauma-xabcde"
+        "gs-trauma-xabcde",
+        "mod-new-ward-calls"
       ],
       "chapters": [
         {
@@ -1263,6 +1289,338 @@
           "image": "./images/day1_bvm_ambu.webp"
         }
       ]
+    },
+    {
+      "id": "vid-parotidectomy",
+      "title": "Superficial Parotidectomy & Facial Nerve Landmarks",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "Icahn School of Medicine (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "superficial parotidectomy facial nerve identification surgical",
+      "durationLabel": "8–15 min",
+      "moduleIds": [
+        "mod-v12-salivary"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Parotidectomy",
+          "note": "By Icahn School of Medicine"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Identify CN VII Trunk Safely",
+          "caption": "Locate the tragal pointer, tympanomastoid suture, and posterior belly of digastric before dissecting superficial lobe.",
+          "image": "./images/path_pleomorphic_adenoma.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Safest definitive operation for superficial-lobe pleomorphic adenoma?",
+        "options": [
+          "Intracapsular enucleation",
+          "Superficial parotidectomy preserving CN VII",
+          "Incisional wedge biopsy",
+          "Radiotherapy alone"
+        ],
+        "answerIndex": 1,
+        "rationale": "Pseudopods cause high recurrence after enucleation — perform superficial parotidectomy."
+      },
+      "youtubeId": "004eMOfSRXQ"
+    },
+    {
+      "id": "vid-sistrunk",
+      "title": "Sistrunk Procedure — Thyroglossal Duct Cyst",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "Mayo Clinic (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Sistrunk procedure thyroglossal duct cyst surgical",
+      "durationLabel": "8–12 min",
+      "moduleIds": [
+        "mod-v12-neck-swellings"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Sistrunk Procedure for Excision of a Thyroglossal Duct Cyst",
+          "note": "By Mayo Clinic"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Excise Cyst + Tract + Central Hyoid",
+          "caption": "Confirm a normal thyroid gland on USG before operating to exclude ectopic thyroid.",
+          "image": "./images/clin_thyroglossal_cyst.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which bony structure MUST be excised in the Sistrunk operation?",
+        "options": [
+          "Mandible angle",
+          "Central body of the hyoid bone",
+          "Cricoid cartilage",
+          "Clavicle head"
+        ],
+        "answerIndex": 1,
+        "rationale": "Removing the central hyoid body drops recurrence from ~50% to <3–5%."
+      },
+      "youtubeId": "MYD3B-CT7C0"
+    },
+    {
+      "id": "vid-adrenalectomy",
+      "title": "Laparoscopic Adrenalectomy — Step-by-Step Overview",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "SAGES - Minimally Invasive Surgery Videos (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "laparoscopic adrenalectomy step by step surgical",
+      "durationLabel": "10–18 min",
+      "moduleIds": [
+        "mod-v12-adrenal-endocrine"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Laparoscopic Adrenalectomy",
+          "note": "By SAGES - Minimally Invasive Surgery Videos"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Pre-Op Alpha-Blockade & Vein Control",
+          "caption": "In pheochromocytoma, alpha-block 7–14 days BEFORE beta-blockade; ligate adrenal vein early.",
+          "image": "./images/v12_pheo_histology.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which adrenal vein drains directly into the IVC (short & fragile)?",
+        "options": [
+          "Right adrenal vein",
+          "Left adrenal vein",
+          "Both equally",
+          "Neither"
+        ],
+        "answerIndex": 0,
+        "rationale": "Right enters IVC directly; left is longer and enters left renal vein."
+      },
+      "youtubeId": "Ch8YhNOExZQ"
+    },
+    {
+      "id": "vid-variceal-evl",
+      "title": "Endoscopic Variceal Band Ligation (EVL)",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "Video Journal and Encyclopedia of GI Endoscopy (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "esophageal variceal band ligation endoscopy procedure",
+      "durationLabel": "6–12 min",
+      "moduleIds": [
+        "mod-v12-spleen-portal-htn",
+        "mod-new-upper-gi"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Ligation of Esophageal Varices (Shou J. Tang)",
+          "note": "By Video Journal and Encyclopedia of GI Endoscopy"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Acute Variceal Band Ligation (EVL)",
+          "caption": "Pair with restrictive Hb 7–8 g/dL, IV terlipressin/octreotide, and IV ceftriaxone.",
+          "image": "./images/endo_esophageal_varices.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Target hemoglobin in acute variceal hemorrhage (Baveno VII)?",
+        "options": [
+          "Hb >12 g/dL",
+          "Hb 7–8 g/dL (restrictive)",
+          "Hb 10–11 g/dL",
+          "Never transfuse"
+        ],
+        "answerIndex": 1,
+        "rationale": "Over-transfusion raises portal pressure and drives fatal rebleeding."
+      },
+      "youtubeId": "vE0v24-zm4M"
+    },
+    {
+      "id": "vid-z-plasty",
+      "title": "Z-Plasty Surgical Design & Transposition",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "TeranGroup (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Z plasty plastic surgery tutorial technique",
+      "durationLabel": "5–10 min",
+      "moduleIds": [
+        "mod-v12-reconstructive-deep",
+        "mod-gen-grafts-flaps-transplant"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Virtual Z-plasty, Sifakis et al, Studies in Health and Techn",
+          "note": "By TeranGroup"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "60° Z-Plasty Transposition",
+          "caption": "Transposing equal 60° triangular flaps lengthens the central scar axis by ~75%.",
+          "image": "./images/v12_z_plasty_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Theoretical lengthening achieved by a standard 60° Z-plasty?",
+        "options": [
+          "25%",
+          "50%",
+          "75%",
+          "120%"
+        ],
+        "answerIndex": 2,
+        "rationale": "30°=25%, 45°=50%, 60°=75%, 75°=100%, 90°=120%."
+      },
+      "youtubeId": "J4gqR7J9QXg"
+    },
+    {
+      "id": "vid-stoma-care",
+      "title": "Colostomy & Ileostomy Stoma Care Guide",
+      "category": "Bedside Skills",
+      "wing": "General Principles",
+      "sourceName": "NURSINGcom (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "stoma care colostomy ileostomy bag change nurse OSCE",
+      "durationLabel": "6–10 min",
+      "moduleIds": [
+        "mod-gen-energy-drains-stomas",
+        "mod-new-colorectal"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Stoma Care: Changing a Colostomy Bag Step by Step (Nursing S",
+          "note": "By NURSINGcom"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Protect Peristomal Skin & Measure Output",
+          "caption": "Fit flange snugly around stoma; monitor ileostomy output (>1.5–2 L/d = restrict plain water!).",
+          "image": "./images/gen_colostomy_diagram.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Best oral fluid advice for a high-output ileostomy (2.6 L/d)?",
+        "options": [
+          "Drink 4 L plain tap water daily",
+          "Restrict hypotonic plain water; use isotonic glucose-electrolyte ORS + Mg2+",
+          "Stop all liquids",
+          "Give IV furosemide"
+        ],
+        "answerIndex": 1,
+        "rationale": "Hypotonic plain water worsens jejunoileal sodium/fluid loss."
+      },
+      "youtubeId": "_K4phsNsy5U"
+    },
+    {
+      "id": "vid-hand-exam",
+      "title": "Hand & Wrist Examination (OSCE Guide)",
+      "category": "Exam & OSCE",
+      "wing": "Organ Specialties",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "Geeky Medics hand and wrist examination OSCE",
+      "durationLabel": "8–12 min",
+      "moduleIds": [
+        "mod-v12-hand-nerves"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Hand and Wrist Examination - OSCE Guide (Latest) | UKMLA | C",
+          "note": "By Geeky Medics"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Look, Feel, Move + Tendons/Nerves",
+          "caption": "Test FDS vs FDP independently and check radial, median & ulnar sensory/motor domains.",
+          "image": "./images/clin_dupuytren.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "A positive Froment's sign (thumb IP flexion on pinch) indicates paralysis of:",
+        "options": [
+          "Adductor pollicis (ulnar nerve)",
+          "Abductor pollicis brevis (median)",
+          "Extensor pollicis longus (radial)",
+          "Biceps brachii"
+        ],
+        "answerIndex": 0,
+        "rationale": "FPL (median/AIN) compensates for paralyzed adductor pollicis (ulnar)."
+      },
+      "youtubeId": "sypBEG9F6uU"
+    },
+    {
+      "id": "vid-modified-radical-mastectomy",
+      "title": "Modified Radical Mastectomy (MRM) Overview",
+      "category": "Laparoscopic & OT",
+      "wing": "Organ Specialties",
+      "sourceName": "Dr. Sandeep Nayak (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "modified radical mastectomy surgical steps",
+      "durationLabel": "10–20 min",
+      "moduleIds": [
+        "mod-v12-operative-steps",
+        "mod-new-breast"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Modified radical mastectomy (MRM) surgery video | Dr. Sandee",
+          "note": "By Dr. Sandeep Nayak"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Preserve Both Pectoralis Muscles (Auchincloss)",
+          "caption": "Clear Level I & II axillary nodes while protecting long thoracic & thoracodorsal nerves.",
+          "image": "./images/clin_paget_breast.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Injury to the long thoracic nerve (Bell) during MRM causes:",
+        "options": [
+          "Wrist drop",
+          "Winged scapula (serratus anterior)",
+          "Claw hand",
+          "Foot drop"
+        ],
+        "answerIndex": 1,
+        "rationale": "Long thoracic n. innervates serratus anterior."
+      },
+      "youtubeId": "LKCbfJD-AXM"
     }
   ]
 }

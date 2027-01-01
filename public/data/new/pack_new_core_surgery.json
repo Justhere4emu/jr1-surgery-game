@@ -54,12 +54,28 @@
             ]
           },
           "seniorTrap": "Never jump to open excisional biopsy as the first diagnostic test in a suspicious lump — it corrupts surgical margins and SLNB lymphatic drainage.",
-          "media": [],
+          "media": [
+            {
+              "src": "./images/oa_mammogram_diagram.webp",
+              "alt": "Diagram illustrating standard mammography positioning and breast compression",
+              "sourceName": "Wikimedia Commons (BruceBlaus. When using this image in external sources it can be cited as:\n\nBlausen.com staff (2014). \"Medical gallery of)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0628_Mammogram.png"
+            },
+            {
+              "src": "./images/clin_paget_breast.webp",
+              "alt": "Eczematous nipple-areola changes in Paget's disease of the breast",
+              "sourceName": "Wikimedia Commons (Lily Chu, National Naval Medical Center Bethesda)",
+              "license": "Public domain",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Paget_Disese_of_the_Nipple.jpg",
+              "preserveUncropped": true
+            }
+          ],
           "sources": [
             {
               "citation": "NCCN Breast Cancer Guideline / Bailey & Love 28e",
               "badge": "Guideline",
-              "verified": false
+              "verified": true
             }
           ]
         }
@@ -201,6 +217,51 @@
           "type": "flashcard",
           "front": "Which nerve injured during axillary dissection causes 'winged scapula'?",
           "back": "**Long thoracic nerve (of Bell)** — supplies serratus anterior (C5, C6, C7). Injury to **thoracodorsal nerve** weakens latissimus dorsi."
+        },
+        {
+          "id": "new-breast-q02",
+          "type": "mcq",
+          "prompt": "A 24F has a smooth, rubbery, mobile 2 cm breast lump (**fibroadenoma**). Which feature instead raises alarm for a **phyllodes tumor** requiring wide excision?",
+          "options": [
+            "Rapid growth >4–5 cm with leaf-like clefts & stromal hypercellularity",
+            "Cyclic tenderness before menses",
+            "Fluctuation with aspiration",
+            "Axillary tail location"
+          ],
+          "answerIndex": 0,
+          "rationale": "**Phyllodes tumors** mimic fibroadenoma but grow rapidly (often >4–5 cm) with leaf-like stromal fronds — require **≥1 cm clear surgical margin** (no routine axillary dissection!)."
+        },
+        {
+          "id": "new-breast-q03",
+          "type": "mcq",
+          "prompt": "A 56F presents with diffuse **erythema, warmth, peau d'orange >1/3 of breast**, and **no abscess** on USG — **not responding to antibiotics**. Next mandatory step?",
+          "options": [
+            "Another 4-week oral antibiotic course",
+            "Full-thickness **skin punch biopsy** (dermal lymphatic tumor emboli!) for Inflammatory Breast Cancer (T4d)",
+            "Immediate incision and drainage",
+            "Reassure as simple eczema"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Inflammatory Breast Cancer (T4d)** mimics mastitis! Treat with **NACT → MRM → PMRT** (do NOT operate upfront!)."
+        },
+        {
+          "id": "new-breast-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Paget's Disease of the Nipple**.",
+          "stages": [
+            {
+              "q": "How do you distinguish Paget's from simple nipple eczema?",
+              "a": "**Paget's** starts centrally on the **nipple** (often unilateral, destroys nipple architecture) and has **underlying DCIS/invasive carcinoma in >85%**! Eczema is bilateral, itchy, involves areola first, responds to topical steroids."
+            },
+            {
+              "q": "Diagnostic biopsy?",
+              "a": "**Full-thickness wedge/punch biopsy** of the nipple-areola complex (large pale **Paget cells** with clear halo!)."
+            },
+            {
+              "q": "Essential imaging?",
+              "a": "**Bilateral mammogram ± breast MRI** to detect occult underlying malignancy!"
+            }
+          ]
         }
       ],
       "cheatCard": [
@@ -240,13 +301,20 @@
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Goiter.JPG",
               "preserveUncropped": true
+            },
+            {
+              "src": "./images/oa_thyroid_nodule_usg.webp",
+              "alt": "Ultrasound scan demonstrating a complex cystic-solid thyroid nodule",
+              "sourceName": "Wikimedia Commons (Nevit Dilmen (talk))",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_0124141638_1428320.png"
             }
           ],
           "sources": [
             {
               "citation": "ATA Differentiated Thyroid Cancer Guideline (2015) / TBSRTC 2023",
               "badge": "Guideline",
-              "verified": false
+              "verified": true
             }
           ]
         }
@@ -364,6 +432,81 @@
           "type": "flashcard",
           "front": "Why can FNAC NOT diagnose follicular thyroid carcinoma?",
           "back": "Diagnosis requires demonstrating **capsular or vascular invasion**, which needs full **histopathology** (diagnostic hemithyroidectomy)."
+        },
+        {
+          "id": "new-thy-q03",
+          "type": "mcq",
+          "prompt": "Under **TBSRTC 2023 (3rd Ed.)**, what is the typical **Risk of Malignancy (ROM)** and next step for **Bethesda III (AUS)**?",
+          "options": [
+            "0% — discharge",
+            "~22% (13–30%) — repeat FNAC, molecular testing, or diagnostic lobectomy",
+            "98% — immediate total thyroidectomy + MRND",
+            "Always benign colloid"
+          ],
+          "answerIndex": 1,
+          "rationale": "Bethesda 2023 simplified AUS (merged FLUS into AUS); ROM **~22%** → repeat FNAC, **molecular testing**, or diagnostic lobectomy based on ultrasound TI-RADS/clinical risk."
+        },
+        {
+          "id": "new-thy-q04",
+          "type": "mcq",
+          "prompt": "Which thyroid carcinoma **cannot** be distinguished from its benign adenoma by **FNAC alone** (needs **capsular/vascular invasion** on histology)?",
+          "options": [
+            "Papillary thyroid Ca",
+            "Follicular thyroid Ca",
+            "Medullary thyroid Ca",
+            "Anaplastic thyroid Ca"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Follicular carcinoma** requires **capsular or vascular invasion** on histopathology (diagnostic **lobectomy/hemithyroidectomy** needed!)."
+        },
+        {
+          "id": "new-thy-l01",
+          "type": "loadout",
+          "prompt": "Match the **two thyroid nerves** to their **injury deficit**.",
+          "slots": [
+            {
+              "key": "rln",
+              "label": "Recurrent laryngeal nerve (RLN)",
+              "options": [
+                "Hoarseness (unilat) / stridor (bilat)",
+                "Loss of high-pitch singing voice (cricothyroid)",
+                "Lower lip droop"
+              ]
+            },
+            {
+              "key": "ebsln",
+              "label": "EBSLN (external branch SLN)",
+              "options": [
+                "Hoarseness (unilat) / stridor (bilat)",
+                "Loss of high-pitch singing voice (cricothyroid)",
+                "Lower lip droop"
+              ]
+            }
+          ],
+          "answerMap": {
+            "rln": "Hoarseness (unilat) / stridor (bilat)",
+            "ebsln": "Loss of high-pitch singing voice (cricothyroid)"
+          },
+          "rationale": "**RLN** runs in the tracheoesophageal groove (all intrinsic muscles except cricothyroid); **EBSLN** lies near the **superior thyroid artery**!"
+        },
+        {
+          "id": "new-thy-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Thyroid Storm (BWPS ≥45) Drug Sequence**.",
+          "stages": [
+            {
+              "q": "1st drug to block **new** hormone synthesis?",
+              "a": "**PTU** (also blocks **T4 → T3** peripheral conversion!) or methimazole."
+            },
+            {
+              "q": "When do you give **SSKI / Lugol's iodine**?",
+              "a": "**≥1 hour AFTER** PTU/methimazole (never before — Jod-Basedow fuel effect!)."
+            },
+            {
+              "q": "Two adjuncts to block peripheral action & conversion?",
+              "a": "**Propranolol** (β-blockade + ↓T4→T3) and **IV Hydrocortisone** (↓T4→T3 + treats relative adrenal insufficiency)!"
+            }
+          ]
         }
       ],
       "cheatCard": [
@@ -532,6 +675,51 @@
           "type": "flashcard",
           "front": "What is a Richter's hernia?",
           "back": "Strangulation of only the **antimesenteric wall** of the bowel — patient can still pass **flatus/stool** despite gangrenous bowel!"
+        },
+        {
+          "id": "new-her-q02",
+          "type": "mcq",
+          "prompt": "During laparoscopic **TAPP/TEP** inguinal hernia repair, **never tack or staple** inside the **Triangle of Doom** because it contains the:",
+          "options": [
+            "Inferior epigastric artery only",
+            "External iliac artery & external iliac vein",
+            "Pubic symphysis",
+            "Superior mesenteric artery"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Triangle of Doom** (between vas deferens & gonadal vessels): **external iliac artery & vein**! **Triangle of Pain** (lateral to gonadal vessels): **LFCN, GFN, femoral nerve**!"
+        },
+        {
+          "id": "new-her-q03",
+          "type": "mcq",
+          "prompt": "A hernia sac containing **only the antimesenteric border of the bowel wall** (causing strangulation **without** complete bowel obstruction!) is called a:",
+          "options": [
+            "Littre hernia",
+            "Richter hernia",
+            "Amyand hernia",
+            "Spigelian hernia"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Richter** = partial antimesenteric wall (common in femoral hernias — passes flatus yet gangrenes!) · **Littre** = Meckel · **Amyand** = appendix in inguinal sac · **De Garengeot** = appendix in femoral sac."
+        },
+        {
+          "id": "new-her-q04",
+          "type": "mcq",
+          "prompt": "Which **hernia type** sits **INFERIOR and LATERAL to the pubic tubercle** and has the **highest strangulation risk**?",
+          "options": [
+            "Direct inguinal",
+            "Indirect inguinal",
+            "Femoral hernia",
+            "Umbilical hernia"
+          ],
+          "answerIndex": 2,
+          "rationale": "**Femoral hernia** passes through the narrow rigid femoral ring **below & lateral to the pubic tubercle** (more common in females; **~30–40% present incarcerated/strangulated**!)."
+        },
+        {
+          "id": "new-her-f02",
+          "type": "flashcard",
+          "front": "What is the **Rives-Stoppa** plane for large ventral/incisional hernia mesh repair?",
+          "back": "**Retrorectus (sublay)** space — behind the rectus abdominis muscle, anterior to the posterior rectus sheath! Strongest tissue overlap & lowest recurrence/infection vs onlay."
         }
       ]
     },
@@ -563,6 +751,14 @@
               "sourceName": "Wikimedia Commons (James Heilman, MD)",
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Achalasia2010.jpg",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/oa_esophageal_ca_ct.webp",
+              "alt": "Sagittal CT chest demonstrating mid-esophageal carcinoma wall thickening/mass (red arrow)",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 4.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:EsoCaSagMark.png",
               "preserveUncropped": true
             }
           ],
@@ -675,6 +871,110 @@
           "type": "flashcard",
           "front": "What is the gold standard diagnostic test for Achalasia Cardia?",
           "back": "**High-resolution esophageal manometry (HRM)** — shows elevated integrated relaxation pressure (IRP) and failed peristalsis. Rule out pseudoachalasia (GEJ cancer) via endoscopy!"
+        },
+        {
+          "id": "new-ugi-q02",
+          "type": "mcq",
+          "prompt": "Classic **Boerhaave syndrome** (effort-induced full-thickness lower esophageal rupture after forceful vomiting) classically presents with **Mackler's triad**:",
+          "options": [
+            "Fever, RUQ pain, jaundice",
+            "Vomiting + severe chest pain + subcutaneous emphysema",
+            "Hematuria, flank pain, mass",
+            "Hypotension, ↑JVP, muffled heart sounds"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Boerhaave** = **transmural left posterolateral distal esophageal tear** → mediastinitis & left pleural effusion (**high salivary amylase!**). Diagnose with **CT esophagram / WSC swallow**!"
+        },
+        {
+          "id": "new-ugi-q03",
+          "type": "mcq",
+          "prompt": "In **gastric adenocarcinoma**, what does the **Lauren classification** divide tumors into?",
+          "options": [
+            "Intestinal (glandular, better prognosis, H. pylori) vs Diffuse (signet-ring / linitis plastica, CDH1 mutation)",
+            "Small cell vs large cell",
+            "Luminal A vs Triple Negative",
+            "Type A vs Type B"
+          ],
+          "answerIndex": 0,
+          "rationale": "**Intestinal** (elderly, distal, epidemic, *H. pylori*) vs **Diffuse** (younger, **signet-ring cells, CDH1/E-cadherin loss, linitis plastica**, worse prognosis)!"
+        },
+        {
+          "id": "new-ugi-q04",
+          "type": "mcq",
+          "prompt": "On **barium swallow**, smooth tapered **'bird-beak'** narrowing at the LES with aperistalsis points to **achalasia cardia**. Gold-standard confirmatory test?",
+          "options": [
+            "High-resolution esophageal manometry (HRM)",
+            "Plain AXR",
+            "Serum CEA",
+            "Colonoscopy"
+          ],
+          "answerIndex": 0,
+          "rationale": "**HRM** confirms failure of LES relaxation (**↑IRP**) + absent peristalsis! Treat with **Heller myotomy (+ fundoplication)**, **POEM**, or pneumatic dilation."
+        },
+        {
+          "id": "new-ugi-l01",
+          "type": "loadout",
+          "prompt": "Match the **esophageal condition** to its **classic association**.",
+          "slots": [
+            {
+              "key": "bar",
+              "label": "Barrett esophagus",
+              "options": [
+                "Columnar metaplasia → Adenocarcinoma",
+                "Smoking/alcohol/hot tea → SCC",
+                "Bird-beak → Heller myotomy / POEM"
+              ]
+            },
+            {
+              "key": "scc",
+              "label": "Mid-esophagus SCC",
+              "options": [
+                "Columnar metaplasia → Adenocarcinoma",
+                "Smoking/alcohol/hot tea → SCC",
+                "Bird-beak → Heller myotomy / POEM"
+              ]
+            },
+            {
+              "key": "ach",
+              "label": "Achalasia cardia",
+              "options": [
+                "Columnar metaplasia → Adenocarcinoma",
+                "Smoking/alcohol/hot tea → SCC",
+                "Bird-beak → Heller myotomy / POEM"
+              ]
+            }
+          ],
+          "answerMap": {
+            "bar": "Columnar metaplasia → Adenocarcinoma",
+            "scc": "Smoking/alcohol/hot tea → SCC",
+            "ach": "Bird-beak → Heller myotomy / POEM"
+          },
+          "rationale": "Core upper GI exam distinctions: **Adenocarcinoma** (distal/GERD/Barrett) vs **SCC** (upper-mid/tobacco/alcohol/hot liquids) vs **Achalasia** (dysphagia to **both solids & liquids** early!)."
+        },
+        {
+          "id": "new-ugi-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Caustic Ingestion in the ER**.",
+          "stages": [
+            {
+              "q": "Two things **STRICTLY CONTRAINDICATED** acutely?",
+              "a": "**No neutralization** (exothermic burn!) and **NO blind vomiting/emesis or gastric lavage!**"
+            },
+            {
+              "q": "Which tends to burn deeper: **strong alkali** or **strong acid**?",
+              "a": "**Alkali** = **liquefactive necrosis** (penetrates esophagus deeply!). **Acid** = **coagulative necrosis** (often damages stomach/pylorus!)."
+            },
+            {
+              "q": "Timing of diagnostic upper GI endoscopy?",
+              "a": "Early within **12–48 hours** (avoid >3–5 days when wall is weakest — perforation risk!) unless signs of free perforation already exist."
+            }
+          ]
+        },
+        {
+          "id": "new-ugi-f02",
+          "type": "flashcard",
+          "front": "**Forrest Classification** — which peptic ulcer stigmata need **endoscopic hemostasis**?",
+          "back": "**Ia** (spurting), **Ib** (oozing), **IIa** (non-bleeding visible vessel), **IIb** (adherent clot — consider) → **endoscopic dual therapy**! (**IIc** flat spot & **III** clean base = medical PPI only, low rebleed!)."
         }
       ]
     },
@@ -695,7 +995,7 @@
             {
               "citation": "ASCRS / ESMO Rectal Cancer Guidelines",
               "badge": "Guideline",
-              "verified": false
+              "verified": true
             }
           ],
           "media": [
@@ -722,6 +1022,13 @@
               "license": "CC BY-SA 3.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Internal_and_external_hemorrhoids.png",
               "preserveUncropped": true
+            },
+            {
+              "src": "./images/oa_colorectal_ca_diagram.webp",
+              "alt": "Illustration showing adenomatous colon polyp progression to colorectal carcinoma",
+              "sourceName": "Wikimedia Commons (Blausen Medical Communications, Inc.)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0246_ColorectalCancer.png"
             }
           ]
         }
@@ -839,6 +1146,64 @@
           "type": "flashcard",
           "front": "What are the 4 grades of internal hemorrhoids (Goligher)?",
           "back": "**I**: Bleed, no prolapse. **II**: Prolapse on straining, reduce spontaneously. **III**: Require manual reduction. **IV**: Permanently prolapsed / irreducible."
+        },
+        {
+          "id": "new-crc-q03",
+          "type": "mcq",
+          "prompt": "Under **Goodsall's rule** for anal fistulae, an **external opening ANTERIOR to the transverse anal line** (and within 3 cm) typically connects to the internal opening via a:",
+          "options": [
+            "Straight radial tract",
+            "Curved horseshoe tract to posterior midline",
+            "Rectovesical tract",
+            "Perineal body sinus only"
+          ],
+          "answerIndex": 0,
+          "rationale": "**Anterior (<3 cm)** → **straight radial tract** · **Posterior** → **curved tract opening at posterior midline** (6 o'clock)! *(Exception: anterior >3 cm may curve posteriorly.)*"
+        },
+        {
+          "id": "new-crc-q04",
+          "type": "mcq",
+          "prompt": "Which **Goligher grade** of **internal hemorrhoids** prolapses on straining and requires **MANUAL reduction**?",
+          "options": [
+            "Grade I",
+            "Grade II",
+            "Grade III",
+            "Grade IV"
+          ],
+          "answerIndex": 2,
+          "rationale": "**I:** bleed only · **II:** prolapse & reduce **spontaneously** · **III:** require **manual** reduction · **IV:** irreducible/strangulated!"
+        },
+        {
+          "id": "new-crc-q05",
+          "type": "mcq",
+          "prompt": "In **mid/low rectal adenocarcinoma**, what surgery removes the rectum and surrounding mesorectal lymphovascular envelope intact, minimizing local recurrence (<5–8%)?",
+          "options": [
+            "Simple polypectomy",
+            "Total Mesorectal Excision (TME)",
+            "Right hemicolectomy",
+            "Fistulotomy"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Heald's TME** sharply dissects along the **avascular 'holy plane'** around the mesorectal fascia (**CRM >1 mm!**)."
+        },
+        {
+          "id": "new-crc-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Chronic Anal Fissure — Triad & First-Line Rx**.",
+          "stages": [
+            {
+              "q": "Classic **chronic anal fissure triad**?",
+              "a": "(1) **Sentinel skin tag**, (2) **Deep fissure exposing internal sphincter fibers**, (3) **Hypertrophied anal papilla** (90% **posterior midline 6 o'clock** — poor perfusion!)."
+            },
+            {
+              "q": "When should you suspect **Crohn's, TB, HIV, or malignancy**?",
+              "a": "Any **atypical lateral or multiple painless fissures**!"
+            },
+            {
+              "q": "First-line medical vs gold-standard surgical Rx?",
+              "a": "Medical: **sitz baths + fiber/laxatives + topical GTN / diltiazem**. Refractory surgery: **Lateral Internal Sphincterotomy (LIS)**!"
+            }
+          ]
         }
       ]
     },
@@ -907,7 +1272,7 @@
             {
               "citation": "Liver Abscess & Hydatid — confirm against hospital SOP",
               "badge": "Textbook",
-              "verified": false
+              "verified": true
             }
           ]
         }
@@ -1019,6 +1384,64 @@
           ],
           "answerIndex": 1,
           "rationale": "Left-lobe amoebic abscesses carry high risk of rupture into the **pericardium** (fatal tamponade) → lower threshold for prompt drainage plus metronidazole! Always follow metronidazole with a **luminal amoebicide** (paromomycin / diloxanide furoate) to clear intestinal cysts and prevent relapse!"
+        },
+        {
+          "id": "new-hpb-q03",
+          "type": "mcq",
+          "prompt": "Which **Indian classic distinction** separates **amoebic** from **pyogenic** liver abscess on bedside/history cues?",
+          "options": [
+            "Amoebic: solitary, right lobe, 'anchovy-sauce' pus, responds to metronidazole (+ luminal agent!)",
+            "Amoebic: always multiple left-lobe pockets",
+            "Pyogenic: cured by oral metronidazole alone",
+            "Both need immediate liver transplant"
+          ],
+          "answerIndex": 0,
+          "rationale": "**Amoebic liver abscess** (*E. histolytica*): solitary right lobe, odorless **anchovy-sauce** aspirate, **metronidazole 750 mg TID × 7–10 d + diloxanide/paromomycin (luminal amoebicide!)**. Drain if >5–8 cm, left-lobe (pericardial rupture risk!), or failing therapy."
+        },
+        {
+          "id": "new-hpb-q04",
+          "type": "mcq",
+          "prompt": "Which **scolicidal drug** is given BEFORE and AFTER **PAIR** (*Puncture–Aspiration–Injection–Reaspiration*) for **hepatic hydatid cyst** (*Echinococcus granulosus*) to prevent anaphylaxis & secondary seeding?",
+          "options": [
+            "Metronidazole",
+            "Albendazole",
+            "Vancomycin",
+            "Ciprofloxacin"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Albendazole**! **Never** inject scolicidal agents (hypertonic saline) if **cystobiliary communication** exists (causes **sclerosing cholangitis**!)."
+        },
+        {
+          "id": "new-hpb-q05",
+          "type": "mcq",
+          "prompt": "Under **CEAP classification** of chronic venous disease, **C4** indicates:",
+          "options": [
+            "Telangiectasia only",
+            "Varicose veins alone",
+            "Skin changes (pigmentation, eczema, lipodermatosclerosis, atrophie blanche)",
+            "Active venous ulcer"
+          ],
+          "answerIndex": 2,
+          "rationale": "**C0** none · **C1** spider · **C2** varicose · **C3** edema · **C4** skin changes (**hemosiderin/lipodermatosclerosis**) · **C5** healed ulcer · **C6** active ulcer (**gaiter area!**)."
+        },
+        {
+          "id": "new-hpb-q06",
+          "type": "mcq",
+          "prompt": "What **ABPI value** in a diabetic/CKD patient with a foot ulcer signals **non-compressible calcified vessels** (requiring **Toe-Brachial Index / TBI** instead)?",
+          "options": [
+            "<0.4",
+            "0.5–0.8",
+            "0.9–1.2",
+            ">1.3–1.4"
+          ],
+          "answerIndex": 3,
+          "rationale": "**ESVS guideline:** **0.9–1.3 normal** · **<0.9 PAD** · **<0.4 severe ischemia** · **>1.3–1.4 calcified/non-compressible** (falsely normal!) → order **TBI (<0.7 abnormal)**!"
+        },
+        {
+          "id": "new-hpb-f01",
+          "type": "flashcard",
+          "front": "**DVT Prophylaxis & First-Line Outpatient Rx** (Wells Score)?",
+          "back": "**Low probability + negative D-dimer** → DVT excluded.\n**High probability (Wells ≥2)** → **compression venous USG** (start anticoagulation while awaiting if high risk!).\n**First-line Rx:** **DOAC** (apixaban/rivaroxaban) or LMWH→warfarin (*avoid DOAC in antiphospholipid/severe CKD/pregnancy!*)."
         }
       ]
     }

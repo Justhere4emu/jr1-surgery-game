@@ -729,6 +729,13 @@
               "license": "CC BY-SA 4.0",
               "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adrenal_Pheochromocytoma_MP3_RBWH.JPG",
               "alt": "Histopathology of adrenal pheochromocytoma demonstrating classic nested (Zellballen) architecture"
+            },
+            {
+              "src": "./images/oa_adrenal_tumor_gross.webp",
+              "alt": "Gross resected specimen of an adrenal gland tumor with measurement scale",
+              "sourceName": "Wikimedia Commons (Halfalah)",
+              "license": "Copyrighted free use",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adrenal_Tumor.JPG"
             }
           ]
         }

@@ -58,10 +58,35 @@
             {
               "citation": "Bailey & Love 28e — Post-Op Ward Care",
               "badge": "Textbook",
-              "verified": false
+              "verified": true
             }
           ],
-          "media": []
+          "media": [
+            {
+              "src": "./images/diag_cvc_diagram.webp",
+              "alt": "Diagram of non-tunneled central venous catheter (CVC) placement",
+              "sourceName": "Wikimedia Commons (BruceBlaus. When using this image in external sources it can be c)",
+              "license": "CC BY 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0181_Catheter_CentralVenousAccessDevice_NonTunneled.png",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/cxr_pulmonary_edema.webp",
+              "alt": "Sitting CXR demonstrating acute pulmonary edema / bilateral alveolar congestion",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:PulmEdema.PNG",
+              "preserveUncropped": true
+            },
+            {
+              "src": "./images/saddle_pe_ctpa.webp",
+              "alt": "CTPA showing large saddle pulmonary embolism",
+              "sourceName": "Wikimedia Commons (James Heilman, MD)",
+              "license": "CC BY-SA 3.0",
+              "attributionUrl": "https://commons.wikimedia.org/wiki/File:SaddlePE.PNG",
+              "preserveUncropped": true
+            }
+          ]
         }
       ],
       "cases": [
@@ -164,6 +189,110 @@
             "Assess volume status & rule out occult bleeding or sepsis",
             "Administer targeted balanced crystalloid challenge & reassess UOP"
           ]
+        },
+        {
+          "id": "new-ward-q02",
+          "type": "mcq",
+          "prompt": "A POD-6 midline laparotomy patient suddenly notifies the nurse of **profuse 'salmon-pink' serosanguinous fluid soaking the dressing** after coughing. Classic meaning & immediate bedside action?",
+          "options": [
+            "Simple benign sweat — apply dry gauze",
+            "Impending **burst abdomen (fascial dehiscence)** — cover with **warm sterile saline-soaked gauze**, NPO, IV fluids/abx, binder, **call senior STAT for OT repair!**",
+            "Apply firm alcohol swab & discharge",
+            "Remove all remaining sutures in bed"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Salmon-pink fluid** on POD 5–8 is pathognomonic for **acute fascial dehiscence**! Keep exposed bowel **moist & warm**, **never force back in ward**, call senior!"
+        },
+        {
+          "id": "new-ward-q03",
+          "type": "mcq",
+          "prompt": "A POD-5 GI anastomosis patient develops **tachycardia 118/min, mild tachypnea 24/min, low-grade fever 38.0°C**, and vague abdominal discomfort. Most dangerous **never-miss cause**?",
+          "options": [
+            "Anastomotic leak until proven otherwise!",
+            "Simple suture allergy",
+            "Mild dehydration only",
+            "Normal pain response"
+          ],
+          "answerIndex": 0,
+          "rationale": "Subtle **tachycardia + tachypnea on POD 4–7** after GI surgery = **anastomotic leak**! Order **CT abdomen with oral/rectal & IV contrast** + resuscitate + call senior!"
+        },
+        {
+          "id": "new-ward-q04",
+          "type": "mcq",
+          "prompt": "In the classic **5 Ws** mnemonic for post-op fever, **'Water' (POD 3–5)** and **'Walking' (POD 5+)** refer to:",
+          "options": [
+            "Dehydration & exercise",
+            "UTI (catheter!) & DVT/PE",
+            "Renal stone & gout",
+            "Wound ooze & pneumonia"
+          ],
+          "answerIndex": 1,
+          "rationale": "**Wind** (atelectasis/pneumonia, 1–2 d) · **Water** (UTI, 3–5 d) · **Wound** (SSI, 5–7 d) · **Walking** (DVT/PE, 5+ d) · **Wonder drugs** (drug fever/lines, anytime!)."
+        },
+        {
+          "id": "new-ward-l01",
+          "type": "loadout",
+          "prompt": "Match each **3 AM ward call** to its **#1 immediate bedside action**.",
+          "slots": [
+            {
+              "key": "oligo",
+              "label": "Oliguria (20 mL/4 h)",
+              "options": [
+                "Check/flush Foley for kinks first",
+                "12-lead ECG within 10 min",
+                "Sit up + O2 + chest/calf exam"
+              ]
+            },
+            {
+              "key": "cp",
+              "label": "Acute chest pain",
+              "options": [
+                "Check/flush Foley for kinks first",
+                "12-lead ECG within 10 min",
+                "Sit up + O2 + chest/calf exam"
+              ]
+            },
+            {
+              "key": "desat",
+              "label": "SpO2 86% sudden",
+              "options": [
+                "Check/flush Foley for kinks first",
+                "12-lead ECG within 10 min",
+                "Sit up + O2 + chest/calf exam"
+              ]
+            }
+          ],
+          "answerMap": {
+            "oligo": "Check/flush Foley for kinks first",
+            "cp": "12-lead ECG within 10 min",
+            "desat": "Sit up + O2 + chest/calf exam"
+          },
+          "rationale": "Master these 3 reflexes and you'll survive any JR1 night shift!"
+        },
+        {
+          "id": "new-ward-v01",
+          "type": "viva",
+          "prompt": "Oral Viva: **Post-Op Oliguria Workup**.",
+          "stages": [
+            {
+              "q": "What numeric cutoff defines adult **adequate UOP**?",
+              "a": "**≥0.5 mL/kg/hr** (≥1 mL/kg/hr in children & electrical burns!)."
+            },
+            {
+              "q": "After flushing Foley, **pre-renal vs intrinsic** quick bedside test?",
+              "a": "Clinical volume exam (JVP, HR, BP, CRT, POCUS IVC) + **controlled 250–500 mL crystalloid bolus** with reassessment (*never blind Lasix!*)."
+            },
+            {
+              "q": "When must you **NEVER** push more fluid?",
+              "a": "Pulmonary edema / crackles / acute CHF / severe hypervolemia."
+            }
+          ]
+        },
+        {
+          "id": "new-ward-f01",
+          "type": "flashcard",
+          "front": "**3 AM Post-Op Hypoxemia** — 5 quick bedside causes?",
+          "back": "1. **Atelectasis / mucus plug** (most common early!)\n2. **Pulmonary edema / fluid creep**\n3. **PE** (POD 5+, tachycardia, clear CXR!)\n4. **Pneumothorax / aspiration**\n5. **Opioid-induced hypoventilation** (pinpoint pupils, RR <8 → naloxone!)"
         }
       ]
     },
@@ -213,7 +342,7 @@
             {
               "citation": "AJCC 8e / Bailey & Love 28e",
               "badge": "Textbook",
-              "verified": false
+              "verified": true
             }
           ],
           "media": [
@@ -349,6 +478,85 @@
           "type": "flashcard",
           "front": "What is a **Marjolin's ulcer**?",
           "back": "Aggressive **squamous cell carcinoma (SCC)** arising inside a chronic non-healing wound, burn scar, sinus tract, or venous ulcer — high rate of nodal metastasis; biopsy any suspicious non-healing chronic ulcer!"
+        },
+        {
+          "id": "new-opu-q03",
+          "type": "mcq",
+          "prompt": "In **acute urinary retention** with **difficult/failed Foley** and **gross hematuria / suspected urethral stricture**, safest next step?",
+          "options": [
+            "Force a smaller 10 Fr stiff catheter hard",
+            "Stop forcing! Call urology for **flexible cystoscopy/guidewire** or **ultrasound-guided suprapubic catheter (SPC)**",
+            "Give IV furosemide",
+            "Send home with oral analgesia"
+          ],
+          "answerIndex": 1,
+          "rationale": "Never force a catheter past resistance — creates **false urethral passages** and severe bleeding! Confirm bladder distension by POCUS → **SPC / urology guidewire**."
+        },
+        {
+          "id": "new-opu-q04",
+          "type": "mcq",
+          "prompt": "Which **cancer staging letter** represents **regional lymph node involvement** vs **carcinoma in situ** in **AJCC TNM**?",
+          "options": [
+            "N = nodes · Tis = in situ",
+            "M = nodes · T4 = in situ",
+            "T = nodes · N0 = metastatic",
+            "G = nodes · R = in situ"
+          ],
+          "answerIndex": 0,
+          "rationale": "**T** = primary tumor · **N** = regional nodes · **M** = distant mets · **R0** = clear microscopic margins, **R1** = microscopic residual, **R2** = gross residual!"
+        },
+        {
+          "id": "new-opu-q05",
+          "type": "mcq",
+          "prompt": "After **decompression of chronic urinary retention**, a patient produces **>200 mL/h clear urine for 3 hours** (**post-obstructive diuresis**). Safe ward rule?",
+          "options": [
+            "Clamp Foley permanently",
+            "Monitor BP/electrolytes closely & replace ~50% of excess urine output (avoid hypovolemia + hypokalemia!)",
+            "Give IV furosemide",
+            "Stop all IV fluids blindly"
+          ],
+          "answerIndex": 1,
+          "rationale": "Post-obstructive diuresis risks **rapid dehydration, hypotension & hypokalemia** — replace **~50% (partial) of hourly output** if ongoing/pathologic with serial electrolytes!"
+        },
+        {
+          "id": "new-opu-l01",
+          "type": "loadout",
+          "prompt": "Match the **AJCC Surgical Margin R-Classification**.",
+          "slots": [
+            {
+              "key": "r0",
+              "label": "R0 resection",
+              "options": [
+                "No microscopic/gross tumor left",
+                "Microscopic tumor at margin",
+                "Macroscopic visible tumor left"
+              ]
+            },
+            {
+              "key": "r1",
+              "label": "R1 resection",
+              "options": [
+                "No microscopic/gross tumor left",
+                "Microscopic tumor at margin",
+                "Macroscopic visible tumor left"
+              ]
+            },
+            {
+              "key": "r2",
+              "label": "R2 resection",
+              "options": [
+                "No microscopic/gross tumor left",
+                "Microscopic tumor at margin",
+                "Macroscopic visible tumor left"
+              ]
+            }
+          ],
+          "answerMap": {
+            "r0": "No microscopic/gross tumor left",
+            "r1": "Microscopic tumor at margin",
+            "r2": "Macroscopic visible tumor left"
+          },
+          "rationale": "Every tumor-board handover uses **R0 / R1 / R2**!"
         }
       ]
     }

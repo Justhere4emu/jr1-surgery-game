@@ -237,9 +237,41 @@ describe('clinical & data regression invariants', () => {
     // Critical v1.2 abbreviation coverage
     const abbr = readPublicJson<[string, string, string, string][]>('data/abbreviations.json');
     const abbrKeys = new Set(abbr.map((r) => r[0].toLowerCase()));
-    for (const term of ['MRND', 'SND', 'OPSI', 'TIPSS', 'NSGCT', 'OSMF', 'GIST', 'TRAM', 'DCS', 'HVPG', 'BDI', 'TURBT']) {
+    for (const term of ['MRND', 'SND', 'OPSI', 'TIPSS', 'NSGCT', 'OSMF', 'GIST', 'TRAM', 'DCS', 'HVPG', 'BDI', 'TURBT', 'CDH', 'HD', 'FDS', 'FDP', 'CEAP', 'TME', 'PAIR']) {
       expect(abbrKeys.has(term.toLowerCase()), term).toBe(true);
     }
+
+    // Hand & Pediatric Surgery Extras pack (Option A finale)
+    const hpPack = readPublicJson<{ modules: { id: string; cases: unknown[]; drills: unknown[] }[] }>('data/new/pack_new_hand_peds_extras.json');
+    expect(hpPack.modules).toHaveLength(2);
+    expect(hpPack.modules.every((m) => m.cases.length >= 1)).toBe(true);
+    expect(hpPack.modules.reduce((acc, m) => acc + m.drills.length, 0)).toBe(20);
+
+    // Every single non-atlas New module has >= 7 drills & >= 1 briefing image & 0 unverified sources
+    const newReg = readPublicJson<{ packs: { path: string }[] }>('data/new/registry.json');
+    const atlasIds = new Set(['mod-new-wave-a-atlas', 'mod-new-waves-bcd-atlas', 'spotter-atlas-core']);
+    for (const entry of newReg.packs) {
+      const rel = entry.path.replace(/^\.\//, '');
+      const pk = readPublicJson<{
+        modules: {
+          id: string;
+          drills: unknown[];
+          briefing: { media?: unknown[]; sources?: { verified?: boolean }[] }[];
+        }[];
+      }>(rel);
+      for (const m of pk.modules) {
+        const unver = m.briefing.flatMap((b) => b.sources ?? []).filter((s) => !s.verified);
+        expect(unver, `unverified sources in ${m.id}`).toHaveLength(0);
+        if (!atlasIds.has(m.id)) {
+          expect(m.drills.length, `drills in ${m.id}`).toBeGreaterThanOrEqual(7);
+          const imgs = m.briefing.reduce((acc, b) => acc + (b.media?.length ?? 0), 0);
+          expect(imgs, `briefing images in ${m.id}`).toBeGreaterThanOrEqual(1);
+        }
+      }
+    }
+
+    const videos = readPublicJson<{ videos: { id: string }[] }>('data/new/videos.json');
+    expect(videos.videos.length).toBeGreaterThanOrEqual(60);
   });
 });
 

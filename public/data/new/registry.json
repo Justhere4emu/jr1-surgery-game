@@ -91,6 +91,15 @@
       "origin": "new",
       "expectedModules": 5,
       "summary": "Oral cavity/OSMF/cleft lip & palate, thoracic beyond ICD (empyema, tamponade, dissection, TEF), sarcomas/GIST, flaps/Z-plasty & classic OT steps."
+    },
+    {
+      "packId": "pack_new_hand_peds_extras",
+      "title": "Hand Infections, Peripheral Nerves & Pediatric Surgery Extras",
+      "priority": "P5",
+      "path": "./data/new/pack_new_hand_peds_extras.json",
+      "origin": "new",
+      "expectedModules": 2,
+      "summary": "Kanavel signs, fight bites, radial/median/ulnar nerve palsies + Hirschsprung, malrotation/Ladd, CDH, omphalocele vs gastroschisis & Wilms vs neuroblastoma."
     }
   ]
 }
