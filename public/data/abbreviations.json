@@ -504,6 +504,12 @@
     "HCV screening test"
   ],
   [
+    "ANTT",
+    "Aseptic Non-Touch Technique",
+    "Guidelines",
+    "Protects Key-Parts (hubs/tips) and Key-Sites (wounds/punctures) from contamination"
+  ],
+  [
     "ANZ",
     "Australia and New Zealand",
     "Law/Regional",
@@ -1090,6 +1096,12 @@
     "Common Bile Duct",
     "Surgery",
     ""
+  ],
+  [
+    "CBG",
+    "Capillary Blood Glucose",
+    "Labs/Rad",
+    "Bedside finger-prick (lateral pulp, wipe 1st drop; <70 = hypoglycemia!)"
   ],
   [
     "CBHI",
@@ -4368,6 +4380,12 @@
     ""
   ],
   [
+    "N95",
+    "N95 Filtering Facepiece Respirator",
+    "Guidelines",
+    "Filters ≥95% airborne particles (TB, aerosols); requires seal check"
+  ],
+  [
     "Na+ / Na⁺",
     "Sodium Ion",
     "Labs/Rad",
@@ -4678,6 +4696,12 @@
     "Non-Rebreather Mask",
     "Surgery",
     "High-concentration O2 mask"
+  ],
+  [
+    "NRM",
+    "Non-Rebreather Oxygen Mask",
+    "Surgery",
+    "10–15 L/min (~85–95% FiO2); always pre-fill reservoir bag first!"
   ],
   [
     "NRS",
@@ -5364,6 +5388,12 @@
     "SBP − DBP (narrow in hypovolemic shock)"
   ],
   [
+    "PPE",
+    "Personal Protective Equipment",
+    "Guidelines",
+    "Don: Gown → Mask/N95 → Eye → Gloves · Doff: Gloves → Gown → HH → Eye → Mask → HH"
+  ],
+  [
     "PPHN",
     "Persistent Pulmonary Hypertension of the Newborn",
     "Clinical",
@@ -5952,16 +5982,34 @@
     "Non-invasive oxygenation surrogate"
   ],
   [
+    "S1",
+    "First Heart Sound (AV Valve Closure)",
+    "Clinical",
+    "Best heard with stethoscope diaphragm (mitral/tricuspid closure)"
+  ],
+  [
     "S1–S5",
     "Breast Clinical Examination Score (alt. to P1–P5)",
     "Clinical",
     "Alternative notation in triple assessment"
   ],
   [
+    "S2",
+    "Second Heart Sound (Semilunar Closure)",
+    "Clinical",
+    "Aortic/pulmonic closure; best heard with stethoscope diaphragm"
+  ],
+  [
     "S3",
     "Third Heart Sound (Gallop)",
     "Clinical",
     "Cardiogenic shock / volume overload sign"
+  ],
+  [
+    "S4",
+    "Fourth Heart Sound (Atrial Kick)",
+    "Clinical",
+    "Low-pitched stiff-ventricle sound; best heard with stethoscope BELL (light touch!)"
   ],
   [
     "SA",

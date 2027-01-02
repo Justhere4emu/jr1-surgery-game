@@ -1951,6 +1951,382 @@
         "rationale": "Pus under pressure must be decompressed before attempting definitive stone fragmentation!"
       },
       "youtubeId": "D6vO2ASsQaU"
+    },
+    {
+      "id": "vid-open-gloving",
+      "title": "Open Sterile Gloving & ANTT — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "RegisteredNurseRN (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "sterile gloving donning sterile gloves OSCE Geeky Medics",
+      "durationLabel": "4–7 min",
+      "moduleIds": [
+        "micro-ssi-prophylaxis",
+        "psm-ic-ebm-tetanus"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Sterile Gloving Nursing Technique Steps | Don/Donning Steril",
+          "note": "By RegisteredNurseRN"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Skin-to-Skin, Glove-to-Glove",
+          "caption": "Pick up first glove by the folded INNER cuff only; slide gloved fingers under the second OUTER cuff.",
+          "image": "./images/d1_sterile_gloves_pack.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "When putting on the FIRST sterile glove (open technique), which part may your bare hand touch?",
+        "options": [
+          "The outer sterile palm",
+          "The folded-back INNER cuff only!",
+          "The fingertips",
+          "The surgeon's gown front"
+        ],
+        "answerIndex": 1,
+        "rationale": "Bare skin touches ONLY the inside surface that will contact your skin!"
+      },
+      "youtubeId": "lumZOF-METc"
+    },
+    {
+      "id": "vid-ppe-don-doff",
+      "title": "PPE Donning & Doffing Sequence (N95, Gown, Gloves)",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "nurses quick view (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "PPE donning and doffing sequence OSCE Geeky Medics",
+      "durationLabel": "5–8 min",
+      "moduleIds": [
+        "psm-ic-ebm-tetanus",
+        "micro-ssi-prophylaxis"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Donning and Doffing  PPE",
+          "note": "By nurses quick view"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "N95 Seal Check & Reverse Doffing",
+          "caption": "Donning: Gown → Mask/N95 → Eye shield → Gloves. Doffing: Gloves → Gown → Hand hygiene → Eye → Mask (straps only!) → Hand hygiene.",
+          "image": "./images/d1_n95_respirator.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Which PPE item is removed **FIRST** during standard doffing (most contaminated)?",
+        "options": [
+          "N95 mask",
+          "Eye goggles",
+          "Gloves!",
+          "Scrub cap"
+        ],
+        "answerIndex": 2,
+        "rationale": "Gloves carry the highest bioburden — peel off carefully without snapping, then gown, hygiene, eye, mask (by straps), hygiene!"
+      },
+      "youtubeId": "t1zwxAeZBcI"
+    },
+    {
+      "id": "vid-who-checklist",
+      "title": "WHO Surgical Safety Checklist (Sign In / Time Out / Sign Out)",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "RajNEET Medical Education (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "WHO surgical safety checklist demonstration",
+      "durationLabel": "5–9 min",
+      "moduleIds": [
+        "micro-ssi-prophylaxis",
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "WHO Surgical Safety Checklist | Sign In Sign Out Checklist |",
+          "note": "By RajNEET Medical Education"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Three Mandatory OT Pauses",
+          "caption": "Sign In (pre-induction), Time Out (pre-incision — abx ≤60 min!), Sign Out (pre-exit — counts & 10% NBF specimen!).",
+          "image": "./images/d1_operating_theater.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "During which WHO pause are surgical antibiotic prophylaxis (≤60 min) and patient identity/site confirmed before skin incision?",
+        "options": [
+          "Sign In",
+          "Time Out!",
+          "Sign Out",
+          "Next morning ward round"
+        ],
+        "answerIndex": 1,
+        "rationale": "Time Out is the final hard stop right before the scalpel touches skin!"
+      },
+      "youtubeId": "aNa1Z6ETt0E"
+    },
+    {
+      "id": "vid-skin-prep-draping",
+      "title": "Surgical Skin Prep & Sterile Draping Basics",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "OT Technician - General Surgery Shorts (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "surgical skin prep sterile draping chlorhexidine",
+      "durationLabel": "5–9 min",
+      "moduleIds": [
+        "micro-ssi-prophylaxis",
+        "skill-suturing-knots"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Patient Scrub & Paint Before Surgery | Pre-Operative Skin Pr",
+          "note": "By OT Technician - General Surgery Shorts"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Center-Out & Dry Before Cautery",
+          "caption": "Prep clean-to-dirty; allow 2% CHG–70% alcohol to air dry fully (≥3 min) before firing electrocautery (OT fire risk!).",
+          "image": "./images/d1_povidone_prep.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Critical OT safety step after prepping skin with 2% CHG–70% alcohol before turning on monopolar cautery?",
+        "options": [
+          "Blot dry with sterile gauze and fire immediately",
+          "Allow full air-drying (≥3 min) so alcohol vapor dissipates (prevents OT flash fire!)",
+          "Pour extra saline over alcohol",
+          "Leave pools in the umbilicus"
+        ],
+        "answerIndex": 1,
+        "rationale": "Pooled/wet alcohol ignites instantly from electrocautery sparks under drapes!"
+      },
+      "youtubeId": "6cZ72WOcp00"
+    },
+    {
+      "id": "vid-o2-devices",
+      "title": "Oxygen Delivery Devices (NC, Mask, Venturi, NRM)",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Nurseinfo Canestar (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "oxygen delivery devices nasal cannula venturi non-rebreather OSCE",
+      "durationLabel": "5–9 min",
+      "moduleIds": [
+        "anes-preop-airway",
+        "gs-trauma-xabcde"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Oxygen Delivery Devices #oxygendelivery",
+          "note": "By Nurseinfo Canestar"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Match Device to Target SpO2",
+          "caption": "NC 1–6 L (24–44%) · Simple mask 5–10 L (min 5 L!) · NRM 10–15 L (~85–95%) · Venturi fixed FiO2 (COPD 24–28%!).",
+          "image": "./images/d1_venturi_mask_chart.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Why must a Simple Face Mask NEVER run below **5 L/min**?",
+        "options": [
+          "It turns off automatically",
+          "Patient rebreathes exhaled CO2 inside the mask!",
+          "Causes immediate O2 toxicity",
+          "Freezes the tubing"
+        ],
+        "answerIndex": 1,
+        "rationale": "Below 5 L/min, flow is too low to flush exhaled CO2 out of the mask dead space."
+      },
+      "youtubeId": "LhWMvxuAK6Y"
+    },
+    {
+      "id": "vid-stethoscope-basics",
+      "title": "Using a Stethoscope — Diaphragm vs Bell & Auscultation",
+      "category": "Exam & OSCE",
+      "wing": "Night Duty Skills",
+      "sourceName": "Lecturio Medical (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "how to use a stethoscope bell vs diaphragm OSCE",
+      "durationLabel": "5–8 min",
+      "moduleIds": [
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "How to use Stethoscope | Bell vs Diaphragm | Heart Auscultat",
+          "note": "By Lecturio Medical"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Diaphragm vs Bell & Angle Forward",
+          "caption": "Angle earpieces anteriorly along ear canal; diaphragm (firm) = high-pitched; bell (light!) = low-pitched (S3/S4/murmurs/bruits).",
+          "image": "./images/d1_stethoscope_modern.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Pressing the stethoscope **bell** HARD onto the chest causes it to:",
+        "options": [
+          "Amplify S3/S4",
+          "Stretch the skin into a diaphragm — missing low-pitched sounds!",
+          "Improve ear seal",
+          "Double heart rate"
+        ],
+        "answerIndex": 1,
+        "rationale": "Always rest the bell with **light skin contact** to hear low-pitched sounds (S3, S4, mitral stenosis rumble)!"
+      },
+      "youtubeId": "0J9UCN7Hwio"
+    },
+    {
+      "id": "vid-pupils-rapd",
+      "title": "Pupillary Reflex & Swinging Flashlight Test (RAPD)",
+      "category": "Exam & OSCE",
+      "wing": "Night Duty Skills",
+      "sourceName": "Optometry Academy (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "pupillary light reflex RAPD swinging flashlight test OSCE",
+      "durationLabel": "4–7 min",
+      "moduleIds": [
+        "ophth-surgical-emergencies",
+        "prep-neuro-tbi-gcs"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Pupil Examination | RAPD | Pupillary Light Reflex | Marcus G",
+          "note": "By Optometry Academy"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Swinging Flashlight Test",
+          "caption": "Check size, symmetry, direct & consensual reflexes, then swing penlight q2–3 s — paradoxical dilation = RAPD (optic nerve injury!).",
+          "image": "./images/hyphema_eye.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "In a head-trauma patient, a **fixed dilated unilateral pupil** points urgently to:",
+        "options": [
+          "Normal sleepiness",
+          "Uncal (transtentorial) herniation compressing CN III (EDH/SDH emergency!)",
+          "Simple conjunctivitis",
+          "Dehydration"
+        ],
+        "answerIndex": 1,
+        "rationale": "Urgent neurosurgical emergency — notify senior, check GCS/CT head immediately!"
+      },
+      "youtubeId": "G3L1h9eS5U4"
+    },
+    {
+      "id": "vid-glucometer-cbg",
+      "title": "Capillary Blood Glucose (CBG / Glucometer) — OSCE Guide",
+      "category": "Bedside Skills",
+      "wing": "Night Duty Skills",
+      "sourceName": "Geeky Medics (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "blood glucose testing glucometer OSCE Geeky Medics",
+      "durationLabel": "5–8 min",
+      "moduleIds": [
+        "skill-piv-abg"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Blood Glucose Measurement | CBG | OSCE Guide | UKMLA | CPSA ",
+          "note": "By Geeky Medics"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "Side of Pulp & Wipe 1st Drop",
+          "caption": "Prick the lateral fingertip pulp (less painful), wipe away the 1st drop (tissue fluid!), apply 2nd drop to strip.",
+          "image": "./images/d1_glucometer_devices.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "Why should you **wipe away the first drop** of capillary blood during a CBG finger-prick?",
+        "options": [
+          "Saves test strips",
+          "Avoids dilution by tissue fluid/alcohol residue that skews the reading!",
+          "Stops bleeding faster",
+          "Prevents hypoglycemia"
+        ],
+        "answerIndex": 1,
+        "rationale": "Excess alcohol or squeezed interstitial fluid alters the capillary glucose value!"
+      },
+      "youtubeId": "AyDHP9puCag"
+    },
+    {
+      "id": "vid-ecg-speed-boxes",
+      "title": "ECG Paper Speed (25 mm/s), Calibration & Rate Calculation",
+      "category": "Exam & OSCE",
+      "wing": "Night Duty Skills",
+      "sourceName": "Easymed learning (YouTube Embedded)",
+      "licenseNote": "Verified oEmbed — embeds directly inside app + offline storyboard below.",
+      "accessType": "youtube",
+      "searchQuery": "ECG paper speed small boxes large boxes heart rate calculation",
+      "durationLabel": "5–8 min",
+      "moduleIds": [
+        "biochem-electrolytes-acute",
+        "prep-ward-handover-isbar"
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "ECG Paper Reading Made Easy 📄📈 | Small Boxes, Large Boxes, A",
+          "note": "By Easymed learning"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": 1,
+          "title": "25 mm/s · 10 mm/mV Calibration",
+          "caption": "1 small box = 0.04 s (1 mm) · 1 large box = 0.20 s (5 mm) · Regular HR = 300 ÷ large boxes · Irregular HR = QRS in 10 s × 6.",
+          "image": "./images/d1_ecg_paper_grid.webp"
+        }
+      ],
+      "checkpoint": {
+        "prompt": "On standard ECG paper (**25 mm/s**), a regular rhythm with **4 large boxes** between R waves has a heart rate of:",
+        "options": [
+          "60 bpm",
+          "75 bpm",
+          "100 bpm",
+          "150 bpm"
+        ],
+        "answerIndex": 1,
+        "rationale": "`300 ÷ 4 = 75 bpm`! Sequence: 300 → 150 → 100 → 75 → 60 → 50 bpm!"
+      },
+      "youtubeId": "eSBMZiOlosc"
     }
   ]
 }

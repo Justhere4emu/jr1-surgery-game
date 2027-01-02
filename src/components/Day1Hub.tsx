@@ -26,6 +26,7 @@ import { safeUrl } from '@/lib/format';
 
 const CATEGORIES = [
   'All',
+  'OT & Hygiene',
   'Tubes & Lines',
   'Sampling & Labs',
   'Wounds & OT',
