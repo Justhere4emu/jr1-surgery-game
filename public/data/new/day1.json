@@ -1363,6 +1363,15 @@
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adult_with_air_entrainment_(Venturi)_mask.png",
           "preserveUncropped": true,
           "caption": "Venturi mask gives fixed exact FiO2 regardless of breathing pattern (Blue 24%, White 28%, Orange 31%, Yellow 35%, Red 40%, Green 60%). **Always check the exact L/min stamped on the valve** — WHO/Branson chart above: 4/4/6/8/8/12 L/min vs Intersurgical/BTS: Blue 2 L, White 4 L, Orange 6 L, Yellow 8 L, Red 10 L, Green 15 L!"
+        },
+        {
+          "src": "./images/d1_pupillary_reflex_diagram.webp",
+          "alt": "Schematic diagram of the pupillary light reflex pathway (CN II afferent, pretectal nucleus, Edinger-Westphal, CN III efferent direct & consensual)",
+          "sourceName": "Wikimedia Commons (Angusng)",
+          "license": "CC BY-SA 4.0",
+          "attributionUrl": "https://commons.wikimedia.org/wiki/File:PupillaryLightReflexNeuralPathway.jpg",
+          "preserveUncropped": true,
+          "caption": "Red = afferent (CN II) · Blue = direct efferent (CN III) · Green = consensual efferent. Swinging flashlight paradoxical dilation = RAPD (optic nerve lesion)!"
         }
       ],
       "beforeYouTouch": [

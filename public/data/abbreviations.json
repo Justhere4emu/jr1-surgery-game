@@ -1398,6 +1398,18 @@
     "e.g. CN VII facial nerve exam"
   ],
   [
+    "CN II",
+    "Optic Nerve (Cranial Nerve II)",
+    "Clinical",
+    "Afferent limb of pupillary light reflex (RAPD on swinging flashlight)"
+  ],
+  [
+    "CN III",
+    "Oculomotor Nerve (Cranial Nerve III)",
+    "Clinical",
+    "Efferent pupillary constriction; compressed in uncal herniation (blown pupil)"
+  ],
+  [
     "CN VII",
     "Facial Nerve (Cranial Nerve VII)",
     "Clinical",
@@ -2338,6 +2350,12 @@
     "Endoscopic Variceal Ligation",
     "Surgery",
     "First-line banding for bleeding esophageal varices"
+  ],
+  [
+    "EWN",
+    "Edinger-Westphal Nucleus",
+    "Clinical",
+    "Midbrain parasympathetic nucleus mediating pupillary constriction (CN III)"
   ],
   [
     "Ext. / Inf.",
@@ -7072,6 +7090,12 @@
     "Venous Blood Gas",
     "Labs/Rad",
     ""
+  ],
+  [
+    "VCTE",
+    "Vibration-Controlled Transient Elastography",
+    "Labs/Rad",
+    "FibroScan liver stiffness (Baveno VIII: ≤15 kPa + Plt ≥150k rules out CSPH)"
   ],
   [
     "VEGF",
