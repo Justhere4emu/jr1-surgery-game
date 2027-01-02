@@ -13,6 +13,7 @@ import {
 import type { DrillItem, ModuleDef } from '@/types/schema';
 import { useGameStore } from '@/store/useGameStore';
 import { findMatchingAbbreviations, formatInlineMarkdown, sanitizeSvg } from '@/lib/format';
+import { getLegacyUpdateInfo } from '@/lib/legacyUpdates';
 import { MediaViewer } from './MediaViewer';
 import { CasePlayer } from './CasePlayer';
 import { DrillRenderer } from './DrillRenderer';
@@ -96,6 +97,8 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
     return findMatchingAbbreviations(combined, abbrs);
   }, [mod, abbrs]);
 
+  const legacyUpdate = useMemo(() => getLegacyUpdateInfo(mod, videos), [mod, videos]);
+
   const finishTest = (finalScore: number) => {
     const pct = testPool.length > 0 ? Math.round((finalScore / testPool.length) * 100) : 0;
     setTestFinished(true);
@@ -114,7 +117,7 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
           >
             <ArrowLeft className="w-4 h-4" /> Back to Syllabus
           </button>
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             <span className="px-2 py-0.5 rounded-md text-[10px] font-black bg-[var(--accent-soft)] text-[var(--accent)]">
               {mod.priority}
             </span>
@@ -123,9 +126,19 @@ export function ModuleView({ mod, onBack }: { mod: ModuleDef; onBack: () => void
                 <Sparkles className="w-3 h-3" /> NEW
               </span>
             ) : (
-              <span className="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[var(--bg-subtle)] text-[var(--text-muted)]">
-                Existing Classic
-              </span>
+              <>
+                <span className="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[var(--bg-subtle)] text-[var(--text-muted)]">
+                  Existing Classic
+                </span>
+                {legacyUpdate && (
+                  <span
+                    title={legacyUpdate.summary}
+                    className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30"
+                  >
+                    Updated ({legacyUpdate.summary.replace('Updated beyond old app: ', '')})
+                  </span>
+                )}
+              </>
             )}
             {progress[mod.id]?.cleared && (
               <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-400 inline-flex items-center gap-0.5">

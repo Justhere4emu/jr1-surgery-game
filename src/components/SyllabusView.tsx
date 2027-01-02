@@ -2,12 +2,14 @@ import { useMemo, useState } from 'react';
 import { CheckCircle2, ChevronRight, Search, ShieldAlert, Sparkles } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import { getModuleStats } from '@/lib/format';
+import { getLegacyUpdateInfo } from '@/lib/legacyUpdates';
 import { ModuleView } from './ModuleView';
 
 const PRIORITIES = ['ALL', 'P1', 'P2', 'P3', 'P4', 'P5', 'P6'];
 
 export function SyllabusView() {
   const modules = useGameStore((s) => s.modules);
+  const videos = useGameStore((s) => s.videos);
   const progress = useGameStore((s) => s.state.progress);
   const originFilter = useGameStore((s) => s.state.settings.originFilter);
   const updateSettings = useGameStore((s) => s.updateSettings);
@@ -106,6 +108,7 @@ export function SyllabusView() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
         {filtered.map((m) => {
           const st = getModuleStats(m, progress);
+          const legacyUpdate = getLegacyUpdateInfo(m, videos);
           return (
             <button
               key={m.id}
@@ -124,9 +127,19 @@ export function SyllabusView() {
                         <Sparkles className="w-2.5 h-2.5" /> NEW
                       </span>
                     ) : (
-                      <span className="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[var(--bg-subtle)] text-[var(--text-muted)]">
-                        Existing
-                      </span>
+                      <>
+                        <span className="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[var(--bg-subtle)] text-[var(--text-muted)]">
+                          Existing
+                        </span>
+                        {legacyUpdate && (
+                          <span
+                            title={legacyUpdate.summary}
+                            className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[10px] font-bold bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30"
+                          >
+                            Updated
+                          </span>
+                        )}
+                      </>
                     )}
                     {st.modCleared && (
                       <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-400">
