@@ -1985,7 +1985,7 @@
         "prompt": "When putting on the FIRST sterile glove (open technique), which part may your bare hand touch?",
         "options": [
           "The outer sterile palm",
-          "The folded-back INNER cuff only!",
+          "The folded-back inner cuff only",
           "The fingertips",
           "The surgeon's gown front"
         ],
@@ -2019,7 +2019,7 @@
         {
           "step": 1,
           "title": "N95 Seal Check & Reverse Doffing",
-          "caption": "Donning: Gown → Mask/N95 → Eye shield → Gloves. Doffing: Gloves → Gown → Hand hygiene → Eye → Mask (straps only!) → Hand hygiene.",
+          "caption": "Donning: Hand hygiene → Gown → Mask/N95 → Eye shield → Gloves. Doffing: Gloves → Gown → Hand hygiene → Eye → Hand hygiene → Mask (straps only, outside airborne room!) → Hand hygiene.",
           "image": "./images/d1_n95_respirator.webp"
         }
       ],
@@ -2028,11 +2028,11 @@
         "options": [
           "N95 mask",
           "Eye goggles",
-          "Gloves!",
+          "Gloves",
           "Scrub cap"
         ],
         "answerIndex": 2,
-        "rationale": "Gloves carry the highest bioburden — peel off carefully without snapping, then gown, hygiene, eye, mask (by straps), hygiene!"
+        "rationale": "Gloves carry the highest bioburden — peel off carefully without snapping, then gown, hygiene, eye, hygiene, mask (by straps, outside airborne room), hygiene! (CDC alt. removes goggles before gown; N95 always last!)"
       },
       "youtubeId": "t1zwxAeZBcI"
     },
@@ -2069,7 +2069,7 @@
         "prompt": "During which WHO pause are surgical antibiotic prophylaxis (≤60 min) and patient identity/site confirmed before skin incision?",
         "options": [
           "Sign In",
-          "Time Out!",
+          "Time Out",
           "Sign Out",
           "Next morning ward round"
         ],
@@ -2103,7 +2103,7 @@
         {
           "step": 1,
           "title": "Center-Out & Dry Before Cautery",
-          "caption": "Prep clean-to-dirty; allow 2% CHG–70% alcohol to air dry fully (≥3 min) before firing electrocautery (OT fire risk!).",
+          "caption": "Prep clean-to-dirty; allow 2% CHG–70% alcohol to air dry fully (≥3 min on hairless skin; longer in hair/folds!) before firing electrocautery (OT fire risk!).",
           "image": "./images/d1_povidone_prep.webp"
         }
       ],
@@ -2111,7 +2111,7 @@
         "prompt": "Critical OT safety step after prepping skin with 2% CHG–70% alcohol before turning on monopolar cautery?",
         "options": [
           "Blot dry with sterile gauze and fire immediately",
-          "Allow full air-drying (≥3 min) so alcohol vapor dissipates (prevents OT flash fire!)",
+          "Allow full air-drying (≥3 min on hairless skin) so alcohol vapor dissipates",
           "Pour extra saline over alcohol",
           "Leave pools in the umbilicus"
         ],
@@ -2145,7 +2145,7 @@
         {
           "step": 1,
           "title": "Match Device to Target SpO2",
-          "caption": "NC 1–6 L (24–44%) · Simple mask 5–10 L (min 5 L!) · NRM 10–15 L (~85–95%) · Venturi fixed FiO2 (COPD 24–28%!).",
+          "caption": "NC 1–6 L (24–44%) · Simple mask 5–10 L (min 5 L!) · NRM 10–15 L (~60–80%, up to ~85–90% w/ tight seal & dual valves) · Venturi fixed FiO2 (COPD 24–28% — check valve L/min!).",
           "image": "./images/d1_venturi_mask_chart.webp"
         }
       ],
@@ -2153,7 +2153,7 @@
         "prompt": "Why must a Simple Face Mask NEVER run below **5 L/min**?",
         "options": [
           "It turns off automatically",
-          "Patient rebreathes exhaled CO2 inside the mask!",
+          "Patient rebreathes exhaled CO2 inside the mask",
           "Causes immediate O2 toxicity",
           "Freezes the tubing"
         ],
@@ -2194,7 +2194,7 @@
         "prompt": "Pressing the stethoscope **bell** HARD onto the chest causes it to:",
         "options": [
           "Amplify S3/S4",
-          "Stretch the skin into a diaphragm — missing low-pitched sounds!",
+          "Stretch the skin into a diaphragm, missing low-pitched sounds",
           "Improve ear seal",
           "Double heart rate"
         ],
@@ -2236,12 +2236,12 @@
         "prompt": "In a head-trauma patient, a **fixed dilated unilateral pupil** points urgently to:",
         "options": [
           "Normal sleepiness",
-          "Uncal (transtentorial) herniation compressing CN III (EDH/SDH emergency!)",
+          "Uncal (transtentorial) herniation compressing CN III",
           "Simple conjunctivitis",
           "Dehydration"
         ],
         "answerIndex": 1,
-        "rationale": "Urgent neurosurgical emergency — notify senior, check GCS/CT head immediately!"
+        "rationale": "Acute unilateral fixed dilated pupil in head trauma = CN III compression from uncal herniation (EDH/SDH emergency!) — notify senior & arrange CT head immediately! *(Note: video covers afferent CN II/RAPD swinging flashlight test.)*"
       },
       "youtubeId": "G3L1h9eS5U4"
     },
@@ -2277,7 +2277,7 @@
         "prompt": "Why should you **wipe away the first drop** of capillary blood during a CBG finger-prick?",
         "options": [
           "Saves test strips",
-          "Avoids dilution by tissue fluid/alcohol residue that skews the reading!",
+          "Avoids dilution by tissue fluid or alcohol residue",
           "Stops bleeding faster",
           "Prevents hypoglycemia"
         ],

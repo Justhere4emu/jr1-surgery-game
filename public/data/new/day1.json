@@ -1059,7 +1059,7 @@
       "subtitle": "WHO 5 Moments, 6-step rub vs wash, C. diff soap rule, open gloving & Key-Part safety",
       "gaugePill": "ABHR 20–30 s · Soap 40–60 s · WHO 5 Moments",
       "bmwBin": "yellow-red",
-      "bmwNote": "Used exam/sterile gloves (blood/body-fluid soiled) → Yellow/Red per hospital BMW policy (clean paper wrapper → general waste).",
+      "bmwNote": "Used exam/sterile gloves (non-chlorinated) → **Red** · Blood/body-fluid soiled gauze/cotton → **Yellow** · Clean paper wrapper → general/municipal waste.",
       "linkedModuleId": "psm-ic-ebm-tetanus",
       "targets": {
         "observed": 2,
@@ -1109,10 +1109,10 @@
       "beforeYouTouch": [
         "Remove rings, watches, and long/artificial nails (bare below the elbows!).",
         "Know WHO 5 Moments: (1) Before touching patient, (2) Before clean/aseptic task, (3) After body-fluid risk, (4) After touching patient, (5) After touching patient surroundings.",
-        "Choose SOAP & WATER (not alcohol gel!) if hands are visibly dirty, bloody, or after C. diff contact."
+        "Choose **SOAP & WATER** (not alcohol gel!) if hands are visibly dirty, bloody, **after toilet**, or after **C. diff / norovirus / spore** exposure."
       ],
       "tray": [
-        "70% alcohol-based hand rub (ABHR) OR antimicrobial soap + running water + paper towel",
+        "**60–80% alcohol-based hand rub (ABHR, typically 70%)** OR antimicrobial soap + running water + paper towel",
         "Non-sterile exam gloves (right size) OR sterile glove pack (check expiry & intact seal!)",
         "Sterile drape / tray surface (for ANTT Key-Part protection)"
       ],
@@ -1121,7 +1121,7 @@
         "Drying after wash: pat dry with single-use paper towel; turn off manual tap with elbow or paper towel (NOT clean bare hand!).",
         "Open Sterile Gloving: peel wrapper wide on clean waist-high surface. Pick up 1st glove by folded INNER cuff only (skin-to-skin!) & pull on.",
         "Slide fingers of 1st gloved hand UNDER the folded OUTER cuff of 2nd glove (glove-to-glove!), lift cleanly, pull onto 2nd hand — adjust cuffs only glove-to-glove.",
-        "ANTT (Aseptic Non-Touch Technique): identify Key-Parts (syringe tip, cannula hub, needle) & Key-Sites (IV puncture, wound) — NEVER touch them even with clean gloves!",
+        "ANTT (Aseptic Non-Touch Technique): identify Key-Parts (syringe tip, cannula hub, needle) & Key-Sites (IV puncture, wound) — NEVER touch them even with **non-sterile/clean** gloves (use sterile gloves or strict non-touch!).",
         "Glove Removal (Beak Technique): pinch outside of 1st wrist cuff, peel inside-out into palm of 2nd gloved hand; slide bare finger UNDER 2nd cuff, peel inside-out encapsulating 1st glove; discard & perform hand hygiene IMMEDIATELY."
       ],
       "indianWardPitfalls": [
@@ -1136,9 +1136,9 @@
       "category": "OT & Hygiene",
       "title": "OT Surgical Scrub, Gowning & Closed Gloving",
       "subtitle": "OT traffic zones, 3–5 min scrub, sterile field borders & de-gowning",
-      "gaugePill": "Scrub 3–5 min · Hands > Elbows · Waist-to-Chest Sterile",
+      "gaugePill": "Scrub 2–5 min (India std 3–5) · Hands > Elbows · Table-to-Chest",
       "bmwBin": "yellow",
-      "bmwNote": "Blood-soaked disposable gown/mask/cap → Yellow · Sterile plastic wraps → general / Red per OT BMW SOP.",
+      "bmwNote": "Blood-soaked disposable gown/mask/cap → **Yellow** · Used surgical gloves → **Red** · Clean sterile plastic/paper wraps → general/municipal waste.",
       "linkedModuleId": "micro-ssi-prophylaxis",
       "targets": {
         "observed": 2,
@@ -1165,11 +1165,11 @@
           "sourceName": "Wikimedia Commons (Wikimedia Commons)",
           "license": "CC BY-SA / PD (Wikimedia)",
           "attributionUrl": "https://en.wikipedia.org/wiki/Operating_theater",
-          "caption": "Sterile field zone: front of gown (chest to waist) + sleeves (2 in above elbow to cuff). Back, axillae & below waist = NON-STERILE!"
+          "caption": "Sterile field zone: front of gown (chest to sterile table/waist level) + sleeves (2 in above elbow to cuff). Neckline, shoulders, back, axillae, cuffs once hands pass through & below table = NON-STERILE!"
         }
       ],
       "beforeYouTouch": [
-        "Know the 3 OT Zones: Unrestricted (street clothes), Semi-restricted (OT scrubs, cap), Restricted (mask + sterile setup).",
+        "Know the 3 OT Zones: Unrestricted (street clothes), Semi-restricted (OT scrubs, cap, **dedicated OT footwear**), Restricted (**the operating room itself**: scrubs + cap + mask; sterile gown/gloves only when scrubbed).",
         "Put on mask & cap BEFORE starting surgical scrub; adjust glasses/loupes snugly before scrubbing.",
         "Keep fingernails short, clean, polish-free; remove all jewelry."
       ],
@@ -1180,12 +1180,12 @@
       ],
       "steps": [
         "Pre-wash: wet hands & forearms, clean under nails under running water with pick.",
-        "3–5 min Surgical Scrub: lather from fingertips → hands → forearms → 2 in above elbows (timed or counted strokes on all 4 surfaces of every digit!).",
+        "3–5 min Surgical Scrub (WHO: 2–5 min): lather from fingertips → hands → forearms → 2 in above elbows using **soft sponge/lather — avoid abrasive bristle brushing of skin** (nail pick under nails only!).",
         "Rinse keeping HANDS HIGHER THAN ELBOWS at all times so dirty water runs off elbows toward sink (NEVER down to fingertips!). Turn off tap with elbow/knee/sensor.",
         "Dry with sterile towel: start at fingertips → wrists → forearms → elbows using separate corners for each arm (drop towel cleanly — never go back up!).",
         "Gowning: pick up gown by inside neckband, let unfold away from body, slide arms in **STOPPING hands inside cuffs** (do NOT poke fingers out for closed gloving!). Circulator ties neck/back only.",
-        "Closed Gloving: through fabric-covered hands, lay 1st glove palm-down thumb-to-thumb over cuff, flip cuff over sleeve edge, slide fingers inside! Repeat for 2nd hand.",
-        "Pass outer wrap tie tab to circulator, spin carefully, receive back & tie front. **Contaminated De-gowning:** pull GOWN off first (inside-out), THEN peel gloves off last → wash hands!"
+        "Closed Gloving: through fabric-covered hands, lay 1st glove **palm-down, thumb-to-thumb, fingers pointing toward your elbow** over cuff, flip cuff over sleeve edge, slide fingers inside! Repeat for 2nd hand.",
+        "Pass outer wrap tie tab to circulator, spin carefully, receive back & tie front. **Contaminated De-gowning (AORN/AST):** circulator unties back → pull **GOWN** forward off first (inside-out, keeping gloves on!) → peel **gloves** off last inside-out → wash hands!"
       ],
       "indianWardPitfalls": [
         "Never drop your hands below waist level or tuck them under your armpits ('axillae are NOT sterile!') — rest hands clasped in front of your chest or on the sterile drape.",
@@ -1201,7 +1201,7 @@
       "subtitle": "Exact CDC/MoHFW sequence, N95 user seal check & Contact/Droplet/Airborne rules",
       "gaugePill": "Don: G-M-E-Gl · Doff: Gl-G-HH-E-M-HH",
       "bmwBin": "yellow-red",
-      "bmwNote": "Used gown/N95/mask/cap → Yellow · Goggles/face shield → disinfect (70% alcohol/hypochlorite) or Red if disposable.",
+      "bmwNote": "Used disposable gown/N95/mask/cap → **Yellow** · Used gloves & disposable eye shields → **Red** · Reusable goggles/face shield → disinfect (70% alcohol or **0.5–1% sodium hypochlorite** per SOP); reusable cloth gown → linen laundry.",
       "linkedModuleId": "psm-ic-ebm-tetanus",
       "targets": {
         "observed": 2,
@@ -1243,10 +1243,10 @@
       ],
       "steps": [
         "DONNING ORDER: (1) Hand hygiene → (2) **Gown** (tie neck & waist) → (3) **Mask / N95** (molding nosepiece + perform seal check: exhale/inhale check for edge leaks!) → (4) **Eye protection / Face shield** → (5) **Gloves** (pull OVER gown wrists!).",
-        "DOFFING STEP 1 — **Gloves** (most contaminated!): peel inside-out using beak/skin-to-skin technique & discard.",
+        "DOFFING STEP 1 — **Gloves** (most contaminated! *Remove Gloves, Gown & Eye protection at the doorway/anteroom before exiting!*): peel inside-out using beak/skin-to-skin technique & discard (**Hand hygiene!**).",
         "DOFFING STEP 2 — **Gown**: untie/break ties, peel away from shoulders/neck rolling **inside-out** into a tight ball without shaking; discard. (**Hand hygiene!**)",
-        "DOFFING STEP 3 — **Eye protection / Face shield**: lift from **clean back headband/earpieces** ONLY (never touch front visor!). Place in clean/disinfect bin or discard.",
-        "DOFFING STEP 4 — **Mask / N95** (remove OUTSIDE airborne room with door closed!): grab **bottom strap first, then top strap** — NEVER touch the contaminated front filter! Discard immediately.",
+        "DOFFING STEP 3 — **Eye protection / Face shield**: lift from **clean back headband/earpieces** ONLY (never touch front visor!). Place in disinfect bin or discard. (**Hand hygiene** before lifting mask straps!)",
+        "DOFFING STEP 4 — **Mask / N95** (remove **OUTSIDE airborne room** with door closed!): grab **bottom strap first, then top strap** — NEVER touch the contaminated front filter! Discard immediately. *(Note: MoHFW/WHO order above; CDC alt. removes goggles before gown — always keep N95 LAST!)*",
         "DOFFING FINAL — **Hand hygiene** (20–30 s ABHR or 40–60 s soap & water)."
       ],
       "indianWardPitfalls": [
@@ -1263,7 +1263,7 @@
       "subtitle": "Sign In / Time Out / Sign Out, CHG fire risk vs povidone, clean-to-dirty & sterile packs",
       "gaugePill": "CHG-Alc: Dry ≥3 min · Abx ≤60 min · 10% NBF",
       "bmwBin": "yellow-red",
-      "bmwNote": "Prepping swabs/sponges (counted!) → Yellow · Alcohol/CHG bottles → check disposal per hospital SOP.",
+      "bmwNote": "Prepping swabs/sponges (counted!) & disposable blood-soaked drapes → **Yellow** · Sharps/blades → **White** · Glass alcohol/antiseptic bottles → **Blue** · Contaminated plastic bottles → **Red** (clean uncontaminated wraps → general waste; expired liquid disinfectants → chemical/Yellow pre-treated).",
       "linkedModuleId": "micro-ssi-prophylaxis",
       "targets": {
         "observed": 2,
@@ -1298,17 +1298,17 @@
       ],
       "tray": [
         "WHO Surgical Safety Checklist board/sheet",
-        "2% CHG–70% alcohol applicator OR 10% povidone-iodine paint + Rampley sponge forceps",
+        "**2% CHG–70% alcohol applicator** OR **aqueous 10% povidone-iodine *solution*** (**5% ophthalmic solution** for eyes!)",
         "Sterile drapes (4 quadrant towels + main laparotomy/fenestrated sheet) + sterile towel clips",
         "Labeled 10% Neutral Buffered Formalin (NBF) specimen pot (ready before Sign Out)"
       ],
       "steps": [
-        "**SIGN IN (Before Anesthesia):** confirm ID, site marked, consent, pulse oximeter on, allergies, difficult airway/aspiration plan, risk of >500 mL blood loss (2 IVs + crossmatch!).",
-        "**Skin Prep:** choose **2% CHG–70% alcohol** (preferred for intact skin) OR **povidone-iodine** (mucosa, eyes, open wounds, burns, ears!). Paint **center → outward** (prep dirty areas like umbilicus/groin/anus **LAST** with separate swab!).",
-        "**FIRE SAFETY:** let **alcohol-based prep AIR DRY COMPLETELY (≥3 min)** and wipe any pooled liquid under drapes BEFORE energizing monopolar cautery!",
+        "**SIGN IN (Before Anesthesia):** confirm ID, site marked, consent, **anesthesia machine & medication check**, pulse oximeter on, allergies, difficult airway/aspiration plan, risk of **>500 mL adult (>7 mL/kg pediatric)** blood loss (2 IVs + crossmatch!).",
+        "**Skin Prep:** choose **2% CHG–70% alcohol** (preferred for intact skin) OR **aqueous povidone-iodine *solution* (never detergent scrub!)** for mucosa/ears (avoid ototoxic CHG if perforated TM), **5% ophthalmic solution** for eyes, and diluted aqueous/saline per SOP for large open wounds/burns. *(In **preterm neonates**, follow NICU protocol — risk of alcohol/CHG skin burns & iodine thyroid suppression.)* Paint **center → outward** (prep dirty areas like umbilicus/groin/anus **LAST** with separate swab!).",
+        "**FIRE SAFETY:** let **alcohol-based prep AIR DRY COMPLETELY (≥3 min on hairless skin; longer in hair/folds!)** — **do NOT wipe prepped skin prematurely**, remove prep-soaked towels/absorbent pads & inspect underneath patient for pooling BEFORE energizing monopolar cautery!",
         "**Draping:** unfold drapes slowly from operative field **outward** (protect gloved hands by cuffing under drape edge); do NOT drag drape edges upward once placed below table level.",
-        "**TIME OUT (Before Skin Incision):** entire team pauses — introduce roles, confirm patient/site/procedure, verify **prophylactic IV antibiotic given ≤60 min**, imaging displayed, sterility confirmed, critical steps reviewed.",
-        "**SIGN OUT (Before Patient Leaves OT):** confirm exact procedure recorded, **sponge / needle / instrument counts CORRECT**, **specimen in 10% NBF accurately labeled** (name + ID + site — read aloud!), equipment issues & post-op recovery plan."
+        "**TIME OUT (Before Skin Incision):** entire team pauses — introduce roles, confirm patient/site/procedure, verify **prophylactic IV antibiotic given ≤60 min** *(vancomycin/fluoroquinolones start ≤120 min!)*, imaging displayed, sterility confirmed, critical steps reviewed.",
+        "**SIGN OUT (Before Patient Leaves OT):** confirm exact procedure recorded, **sponge / needle / instrument counts CORRECT**, **specimen in 10% NBF accurately labeled** *(EXCEPT frozen section, culture, or lymphoma tissue — never in formalin!)* (name + ID + site — read aloud!), equipment issues & post-op recovery plan."
       ],
       "indianWardPitfalls": [
         "NEVER move a dropped or wet-through drape back onto the incision — lay a fresh sterile drape over it!",
@@ -1324,7 +1324,7 @@
       "subtitle": "Diaphragm vs bell, RAPD swinging flashlight & NC / Mask / NRM / Venturi flows",
       "gaugePill": "NC 1–6 L · Mask ≥5 L · NRM 10–15 L · COPD 24–28%",
       "bmwBin": "red",
-      "bmwNote": "Wipe stethoscope diaphragm/bell & penlight with 70% alcohol swab between every patient · Single-use O2 masks → Red.",
+      "bmwNote": "Wipe stethoscope diaphragm/bell & penlight with 70% alcohol swab between every patient · **Used alcohol swab → Yellow** · Single-use O2 masks → **Red**.",
       "linkedModuleId": "anes-preop-airway",
       "targets": {
         "observed": 2,
@@ -1353,7 +1353,7 @@
           "license": "CC BY-SA 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:NRBer.JPG",
           "preserveUncropped": true,
-          "caption": "Non-Rebreather Mask (NRM): 10–15 L/min (~85–95% FiO2). Always PRE-FILL the reservoir bag before putting on patient!"
+          "caption": "Non-Rebreather Mask (NRM): 10–15 L/min (~60–80% FiO2; up to ~85–90% with tight seal & dual one-way valves). Always PRE-FILL the reservoir bag before placing on patient!"
         },
         {
           "src": "./images/d1_venturi_mask_chart.webp",
@@ -1362,7 +1362,7 @@
           "license": "CC BY 4.0",
           "attributionUrl": "https://commons.wikimedia.org/wiki/File:Adult_with_air_entrainment_(Venturi)_mask.png",
           "preserveUncropped": true,
-          "caption": "Venturi mask gives fixed exact FiO2 regardless of breathing pattern (Blue 24%, White 28%, Orange 31%, Yellow 35%, Red 40%, Green 60%)."
+          "caption": "Venturi mask gives fixed exact FiO2 regardless of breathing pattern (Blue 24%, White 28%, Orange 31%, Yellow 35%, Red 40%, Green 60%). **Always check the exact L/min stamped on the valve** — WHO/Branson chart above: 4/4/6/8/8/12 L/min vs Intersurgical/BTS: Blue 2 L, White 4 L, Orange 6 L, Yellow 8 L, Red 10 L, Green 15 L!"
         }
       ],
       "beforeYouTouch": [
@@ -1380,7 +1380,7 @@
         "**Diaphragm (FIRM pressure):** high-pitched sounds — **S1/S2**, aortic/mitral regurg, **vesicular/bronchial breath sounds**, wheeze/crackles, **bowel sounds**. **Bell (LIGHT touch):** low-pitched — **S3/S4 gallops, mitral stenosis rumble, carotid/femoral bruits**.",
         "**4 Cardiac Valve Areas:** Aortic (R 2nd ICS), Pulmonic (L 2nd ICS), Tricuspid (L 4th–5th ICS sternal border), Mitral/Apex (L 5th ICS mid-clavicular).",
         "**Pupils / Penlight (dim room):** check **size (mm) & symmetry** (note anisocoria!). Test **direct + consensual** light reflex each eye, then **swinging-flashlight test (RAPD)**: paradoxical dilation when light hits injured optic nerve!",
-        "**O₂ Delivery Ladder:** **NC** (1–6 L/min, ~24–44% FiO2 — dry >4 L) → **Simple Mask** (**5–10 L/min**, ~40–60%; **NEVER <5 L** = CO2 rebreathing!) → **Venturi** (fixed 24–60% — COPD!) → **NRM** (10–15 L/min, ~85–95% — **pre-fill reservoir bag!**) → **HFNO / NIV / Intubation**."
+        "**O₂ Delivery Ladder:** **NC** (1–6 L/min, ~24–44% FiO2 — dry >4 L) → **Simple Mask** (**5–10 L/min**, ~40–60%; **NEVER <5 L** = CO2 rebreathing!) → **Venturi** (fixed 24–60% — COPD! *check valve L/min!*) → **NRM** (10–15 L/min, **~60–80%**, up to **~85–90%** w/ tight seal & dual valves — **pre-fill reservoir bag!**) → **HFNO / NIV / Intubation**."
       ],
       "indianWardPitfalls": [
         "Never put an **unfilled** Non-Rebreather Mask on a hypoxic patient — inflate the reservoir bag FIRST by pressing the inner valve!",
@@ -1454,12 +1454,12 @@
         "Standard 12-lead ECG sheet (check 25 mm/s · 10 mm/mV box!)"
       ],
       "steps": [
-        "**CBG (Glucometer):** clean **lateral fingertip pulp** (NOT sensitive center!), let alcohol DRY, prick once, **wipe away 1st drop** (diluted by tissue fluid/alcohol!), gently touch **2nd drop** to strip edge — dispose lancet directly into White sharps bin!",
-        "**CBG Action Rules:** **<70 mg/dL** (hypoglycemia!) — awake: **Rule of 15** (15 g fast carbs → recheck 15 min); drowsy/NPO: **IV 25% Dextrose 100 mL (or 50% 50 mL) STAT** + recheck! *(Always give **Thiamine B1 FIRST** in malnourished/alcohol use!)* **>250 mg/dL + unwell**: check urine/blood ketones + ABG (rule out DKA!).",
+        "**CBG (Glucometer):** clean **lateral fingertip pulp** (NOT sensitive center!), let alcohol DRY, prick once, **wipe away 1st drop** (diluted by tissue fluid/alcohol!), **do NOT squeeze/milk finger hard**, gently touch **2nd drop** to strip edge — dispose lancet directly into White sharps bin!",
+        "**CBG Action Rules:** **<70 mg/dL** (hypoglycemia!) — **awake & able to swallow safely**: **Rule of 15** (15 g fast carbs → recheck 15 min + follow w/ snack if meal >1 h!); drowsy/NPO: **IV 25% Dextrose 100 mL (or D10 250 mL — preferred peripherally over hyperosmolar D50!) STAT** + recheck! *(Give **Thiamine B1 FIRST** in malnourished/alcohol use!)* **>250 mg/dL + unwell**: check ketones + ABG (**DKA** vs **HHS** if >600 mg/dL & minimal ketones!).",
         "**Venous Tourniquet (IV/Blood):** tie **10–15 cm above site**, tight enough to distend veins while **radial pulse remains palpable**, release **ASAP (<1 min!)** to prevent spurious **↑K+, ↑Ca2+, hemoconcentration**!",
-        "**Arterial Tourniquet (Life-Threatening Limb Bleed):** apply **2–3 inches (or high & tight) proximal to wound** (avoid joints!), twist windlass until **bright arterial bleeding STOPS**, lock rod, **WRITE EXACT APPLICATION TIME** in marker, do NOT loosen prematurely in field!",
+        "**Arterial Tourniquet (Life-Threatening Limb Bleed):** apply **2–3 inches proximal to wound** (if site visible; **high & tight** only if obscured/massive, avoid joints!), twist windlass until **bleeding STOPS & distal pulse absent**, lock rod, **WRITE EXACT APPLICATION TIME** in marker (*target conversion <2 h by trained team; do NOT loosen in field if >6 h!*).",
         "**ECG Paper Speed & Rate:** **25 mm/s** horizontal: **1 small box = 0.04 s (40 ms)** · **1 large box = 0.20 s (200 ms)** · **5 large boxes = 1.0 s**. Vertical **10 mm/mV**: **10 mm (2 large boxes) = 1.0 mV** (check calibration square wave!).",
-        "**ECG Rate Shortcuts:** **Regular rhythm:** `300 ÷ (# large boxes between R–R)` → **300 · 150 · 100 · 75 · 60 · 50 bpm** (or `1500 ÷ small boxes`!). **Irregular rhythm (AFib):** count QRS complexes in **10-second full strip × 6** (or 6-s / 30 large boxes × 10)!"
+        "**ECG Rate Shortcuts:** **Regular rhythm:** `300 ÷ (# large boxes between R–R)` → **300 · 150 · 100 · 75 · 60 · 50 bpm** (or `1500 ÷ small boxes`!). **Irregular rhythm (AF):** count QRS complexes in **10-second full strip × 6** (or 6-s / 30 large boxes × 10)!"
       ],
       "indianWardPitfalls": [
         "Reading an ECG accidentally printed at **50 mm/s** (double speed!) cuts heart rate in half and makes narrow QRS look wide — **ALWAYS check the bottom speed stamp first!**",

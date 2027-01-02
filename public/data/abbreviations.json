@@ -918,6 +918,12 @@
     ""
   ],
   [
+    "bpm",
+    "Beats per Minute",
+    "Labs/Rad",
+    "Heart/pulse rate unit (regular ECG: 300 ÷ large boxes)"
+  ],
+  [
     "BPS",
     "Best Practice in Surgery (Univ. of Toronto)",
     "Guidelines",
@@ -1704,6 +1710,12 @@
     "Standard nodal dissection for curable gastric cancer"
   ],
   [
+    "D25",
+    "25% Dextrose in Water",
+    "Surgery",
+    "Hypoglycemia IV rescue (100 mL = 25 g; preferred over D50 peripherally)"
+  ],
+  [
     "D4 / D7",
     "Day 4 / Day 7",
     "Labs/Rad",
@@ -1714,6 +1726,12 @@
     "5% Dextrose in Water",
     "Surgery",
     "Pediatric burn maintenance add-on"
+  ],
+  [
+    "D50",
+    "50% Dextrose in Water",
+    "Surgery",
+    "Hyperosmolar hypoglycemia rescue (50 mL = 25 g; extravasation risk)"
   ],
   [
     "D5LR",
@@ -2944,6 +2962,12 @@
     "High-Flow Nasal Oxygen",
     "Surgery",
     ""
+  ],
+  [
+    "HH",
+    "Hand Hygiene",
+    "Guidelines",
+    "WHO 5 Moments: 20–30 s ABHR or 40–60 s soap & water"
   ],
   [
     "HHS",
@@ -4248,6 +4272,18 @@
     ""
   ],
   [
+    "mm/mV",
+    "Millimeters per Millivolt",
+    "Labs/Rad",
+    "Standard ECG voltage gain (2 large boxes = 1 mV)"
+  ],
+  [
+    "mm/s",
+    "Millimeters per Second",
+    "Labs/Rad",
+    "Standard ECG paper speed: 25 mm/s (1 small box = 0.04 s)"
+  ],
+  [
     "MMA",
     "Middle Meningeal Artery",
     "Clinical",
@@ -4372,6 +4408,12 @@
     "Methotrexate",
     "Surgery",
     "Medical ectopic pregnancy option"
+  ],
+  [
+    "mV",
+    "Millivolt",
+    "Labs/Rad",
+    "Standard ECG vertical calibration: 10 mm = 1 mV"
   ],
   [
     "N/V",
@@ -4576,6 +4618,12 @@
     "Noninvasive Follicular Thyroid Neoplasm with Papillary-like Nuclear Features",
     "Clinical",
     "Bethesda 2023 ROM impact"
+  ],
+  [
+    "NIOSH",
+    "National Institute for Occupational Safety & Health",
+    "Guidelines",
+    "Certifies N95 particulate respirators"
   ],
   [
     "NIV",
@@ -5094,6 +5142,12 @@
     ""
   ],
   [
+    "PAPR",
+    "Powered Air-Purifying Respirator",
+    "Guidelines",
+    "Airborne-precaution alternative when N95 fit fails (e.g. thick beard)"
+  ],
+  [
     "PBD",
     "Preoperative Biliary Drainage",
     "Surgery",
@@ -5610,6 +5664,12 @@
     ""
   ],
   [
+    "QC",
+    "Quality Control",
+    "Labs/Rad",
+    "Routine calibration/strip check for glucometers & POC analyzers"
+  ],
+  [
     "QoL",
     "Quality of Life",
     "Clinical",
@@ -5974,6 +6034,12 @@
     "Ryanodine Receptor 1 Gene",
     "Labs/Rad",
     "Primary gene causing malignant hyperthermia"
+  ],
+  [
+    "R–R",
+    "R-wave to R-wave Interval",
+    "Labs/Rad",
+    "ECG interval between consecutive QRS peaks (rate & regularity)"
   ],
   [
     "S/F",
@@ -7054,6 +7120,12 @@
     "Vanillylmandelic Acid",
     "Labs/Rad",
     "Urine catecholamine metabolite elevated in neuroblastoma"
+  ],
+  [
+    "VRE",
+    "Vancomycin-Resistant Enterococci",
+    "Clinical",
+    "Contact-isolation hospital pathogen (gown + gloves + hand hygiene)"
   ],
   [
     "vs",
