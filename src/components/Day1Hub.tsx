@@ -662,7 +662,7 @@ export function Day1Hub() {
                         ) : (
                           <Square className="w-4 h-4 text-[var(--text-muted)] shrink-0 mt-0.5" />
                         )}
-                        <span>{item}</span>
+                        <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(item) }} />
                       </button>
                     );
                   })}
