@@ -22,7 +22,7 @@ import {
 } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import type { Day1Skill } from '@/types/schema';
-import { safeUrl } from '@/lib/format';
+import { formatInlineMarkdown, safeUrl } from '@/lib/format';
 
 const CATEGORIES = [
   'All',
@@ -596,7 +596,9 @@ export function Day1Hub() {
                         <img src={imgHref} alt={md.alt} className="max-h-64 w-full object-contain p-1.5" />
                       </button>
                       <figcaption className="p-2.5 text-[11px] leading-snug space-y-1">
-                        {md.caption && <div className="font-semibold">{md.caption}</div>}
+                        {md.caption && (
+                          <div className="font-semibold" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(md.caption) }} />
+                        )}
                         <div className="text-[10px] text-[var(--text-muted)] flex flex-wrap items-center gap-x-2">
                           <span>{md.sourceName}</span>
                           {md.license && <span>· {md.license}</span>}
@@ -619,7 +621,9 @@ export function Day1Hub() {
                   <AlertTriangle className="w-4 h-4" /> Before You Touch (Red Flags &amp; Consent)
                 </div>
                 <ul className="space-y-1 text-xs leading-relaxed list-disc pl-4">
-                  {selected.beforeYouTouch.map((b, i) => <li key={i}>{b}</li>)}
+                  {selected.beforeYouTouch.map((b, i) => (
+                    <li key={i} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(b) }} />
+                  ))}
                 </ul>
               </div>
 
@@ -674,7 +678,7 @@ export function Day1Hub() {
                       <span className="w-6 h-6 rounded-full bg-emerald-500 text-slate-950 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">
                         {idx + 1}
                       </span>
-                      <span>{st}</span>
+                      <span dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(st) }} />
                     </li>
                   ))}
                 </ol>
@@ -737,7 +741,9 @@ export function Day1Hub() {
                 <div className="rounded-2xl p-3.5 bg-amber-500/10 border border-amber-500/35 space-y-1.5">
                   <div className="text-xs font-black text-amber-500 dark:text-amber-300 uppercase">Indian Ward Pitfalls &amp; Never Do</div>
                   <ul className="space-y-1 text-xs leading-relaxed list-disc pl-4">
-                    {selected.indianWardPitfalls.map((p, i) => <li key={i}>{p}</li>)}
+                    {selected.indianWardPitfalls.map((p, i) => (
+                      <li key={i} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(p) }} />
+                    ))}
                   </ul>
                 </div>
                 <div className="rounded-2xl p-3.5 bg-[var(--bg-subtle)] border border-[var(--border)] space-y-2">
@@ -755,7 +761,7 @@ export function Day1Hub() {
                       />
                     ))}
                   </div>
-                  <p className="text-xs leading-relaxed text-[var(--text-muted)]">{selected.bmwNote}</p>
+                  <p className="text-xs leading-relaxed text-[var(--text-muted)]" dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(selected.bmwNote) }} />
                 </div>
               </div>
             </div>
