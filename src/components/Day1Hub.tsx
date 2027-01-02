@@ -22,7 +22,7 @@ import {
 } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import type { Day1Skill } from '@/types/schema';
-import { formatInlineMarkdown, safeUrl } from '@/lib/format';
+import { formatInlineMarkdown, getYouTubeMorpheIntentUrl, safeUrl } from '@/lib/format';
 
 const CATEGORIES = [
   'All',
@@ -714,21 +714,31 @@ export function Day1Hub() {
                           </div>
                           )
                         )}
-                        <div className="p-2.5 flex items-center justify-between gap-2">
-                          <div className="min-w-0">
-                            <div className="text-xs font-bold truncate">{vid.title}</div>
-                            <div className="text-[10px] text-[var(--text-muted)]">{vid.sourceName} · {vid.durationLabel}</div>
+                        <div className="p-2.5 space-y-2">
+                          <div className="flex items-center justify-between gap-2">
+                            <div className="min-w-0">
+                              <div className="text-xs font-bold truncate">{vid.title}</div>
+                              <div className="text-[10px] text-[var(--text-muted)]">{vid.sourceName} · {vid.durationLabel}</div>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setZoomSrc(null);
+                                openVideoInTheater(vid.id);
+                              }}
+                              className="px-2.5 py-1.5 rounded-lg bg-orange-500/15 border border-orange-500/35 text-orange-500 dark:text-orange-300 text-[10px] font-bold shrink-0"
+                            >
+                              Theater
+                            </button>
                           </div>
-                          <button
-                            type="button"
-                            onClick={() => {
-                              setZoomSrc(null);
-                              openVideoInTheater(vid.id);
-                            }}
-                            className="px-2.5 py-1.5 rounded-lg bg-orange-500/15 border border-orange-500/35 text-orange-500 dark:text-orange-300 text-[10px] font-bold shrink-0"
-                          >
-                            Theater
-                          </button>
+                          {getYouTubeMorpheIntentUrl(vid.youtubeId) && (
+                            <a
+                              href={getYouTubeMorpheIntentUrl(vid.youtubeId)!}
+                              className="sm:hidden w-full py-2 px-3 rounded-lg bg-rose-500/15 border border-rose-500/40 text-rose-600 dark:text-rose-300 text-[11px] font-extrabold inline-flex items-center justify-center gap-1.5 active:scale-[0.99] transition-transform"
+                            >
+                              <ExternalLink className="w-3.5 h-3.5" /> Open in YouTube Morphe
+                            </a>
+                          )}
                         </div>
                       </div>
                     ))}

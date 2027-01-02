@@ -249,3 +249,14 @@ export function findMatchingAbbreviations(
   }
   return found.slice(0, 14);
 }
+
+/**
+ * Strictly validates an 11-char YouTube video ID and builds an Android intent URI
+ * targeting YouTube Morphe (app.morphe.android.youtube), with graceful fallback
+ * to the standard YouTube watch URL if Morphe isn't installed.
+ */
+export function getYouTubeMorpheIntentUrl(youtubeId: string | undefined | null): string | null {
+  if (!youtubeId || !/^[A-Za-z0-9_-]{11}$/.test(youtubeId)) return null;
+  const fallback = encodeURIComponent(`https://www.youtube.com/watch?v=${youtubeId}`);
+  return `intent://www.youtube.com/watch?v=${youtubeId}#Intent;scheme=https;package=app.morphe.android.youtube;S.browser_fallback_url=${fallback};end`;
+}

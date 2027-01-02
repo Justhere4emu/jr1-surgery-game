@@ -9,6 +9,7 @@ import {
   findMatchingAbbreviations,
   formatInlineMarkdown,
   getRankInfo,
+  getYouTubeMorpheIntentUrl,
   safeUrl,
   todayIsoDate,
 } from '@/lib/format';
@@ -159,6 +160,16 @@ describe('format.ts utilities', () => {
 
   it('returns local YYYY-MM-DD date string', () => {
     expect(todayIsoDate()).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('builds safe Android intent URIs for YouTube Morphe and rejects invalid IDs', () => {
+    expect(getYouTubeMorpheIntentUrl('HMSTSZVWhMI')).toBe(
+      'intent://www.youtube.com/watch?v=HMSTSZVWhMI#Intent;scheme=https;package=app.morphe.android.youtube;S.browser_fallback_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHMSTSZVWhMI;end'
+    );
+    expect(getYouTubeMorpheIntentUrl('javascript:alert(1)')).toBeNull();
+    expect(getYouTubeMorpheIntentUrl('too-short')).toBeNull();
+    expect(getYouTubeMorpheIntentUrl('')).toBeNull();
+    expect(getYouTubeMorpheIntentUrl(undefined)).toBeNull();
   });
 
   it('matches abbreviations on whole word boundaries only', () => {

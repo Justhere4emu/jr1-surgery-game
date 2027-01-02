@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { useGameStore } from '@/store/useGameStore';
 import type { VideoEntry } from '@/types/schema';
-import { extractYouTubeId, safeUrl } from '@/lib/format';
+import { extractYouTubeId, getYouTubeMorpheIntentUrl, safeUrl } from '@/lib/format';
 import { DrillRenderer } from './DrillRenderer';
 
 export function VideoTheater() {
@@ -163,14 +163,24 @@ export function VideoTheater() {
           <div className="p-4 space-y-4">
             {/* Native YouTube embed */}
             {selected.accessType === 'youtube' && selected.youtubeId && (
-              <div className="aspect-video rounded-xl overflow-hidden bg-black">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${selected.youtubeId}`}
-                  title={selected.title}
-                  className="w-full h-full"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
+              <div className="space-y-2">
+                <div className="aspect-video rounded-xl overflow-hidden bg-black">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${selected.youtubeId}`}
+                    title={selected.title}
+                    className="w-full h-full"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+                {getYouTubeMorpheIntentUrl(selected.youtubeId) && (
+                  <a
+                    href={getYouTubeMorpheIntentUrl(selected.youtubeId)!}
+                    className="sm:hidden w-full py-2.5 px-3 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-600 dark:text-rose-300 text-xs font-extrabold inline-flex items-center justify-center gap-1.5 active:scale-[0.99] transition-transform"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5" /> Open in YouTube Morphe (Ad-Free)
+                  </a>
+                )}
               </div>
             )}
 
